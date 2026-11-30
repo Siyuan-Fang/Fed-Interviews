@@ -1,0 +1,180 @@
+# 20240412_160000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 15 turns
+# audio 00:12:30 | processed in 79s (9.6x real time)
+# generated 2026-08-13T23:56:04+08:00
+
+[00:00:00] SPEAKER_01
+    I have no idea what the Federal Reserve will do on interest rates. I do know that
+    the market rates over which it has zero control, although it can affect that,
+    obviously, they continue to back up. A little less so today, but the 10-year is
+    still in and out of about 4.5%, which is the highest we've had since going back to
+    last fall. That's still weighing on stocks right now. The Dow down 361 points.
+    NASDAQ in a deep sell-off that's almost erasing the gains we had yesterday and
+    keeping all the averages either negative on the week or very negative on the week.
+    Very negative on the week. Enter Austin Goolsbee. He's the Chicago Federal Reserve
+    Bank president. Delighted to have him. Austin, good to see you. Great to see you
+    again, Neil. So tell me exactly what the Fed does at the next meeting.
+
+[00:00:45] SPEAKER_00
+    Well, a great relief to my colleagues, and as I always start, I do not speak for
+    anyone else on the committee. I can only speak for myself.
+
+[00:00:54] SPEAKER_01
+    Okay. Now, you've seen all these cross-currents, right? The thing is, we're an
+    environment.
+
+[00:00:58] SPEAKER_00
+    Right. It is weird. Yeah, cross-currents. We're an environment, just like you said,
+    with cross-currents. For the second half of 2023, we made good progress in getting
+    the inflation rate down from the unbearable peaks that it had reached, and we did
+    that without a recession, which was virtually unheard of. And now, at the start of
+    this year, we've gotten multiple inflation readings that are higher than where we
+    wanted them to be. And I always say, one month is no months, but two months, you got
+    yourself a real month. And now we got two to three months of CPI inflation. We'll
+    see what happens on PCE inflation. But we must get inflation back down to target.
+    The law says that we need to maximize employment, stabilize prices. That's the dual
+    mandate. And if we're not getting the job done, we have to get the job done.
+
+[00:01:57] SPEAKER_01
+    We're told that that PCE, that personal consumption expense, and particularly the
+    core part of that, is a favorite of you and your fellow brainiacs at the Fed. And
+    that generally might show, not all the time, a more stable inflation environment. If
+    it does, are we back to the consensus that it built for at least two rate cuts? Some
+    are looking at three rate cuts. Or is that also a jump ball?
+
+[00:02:21] SPEAKER_00
+    Well, I don't like tying our hands to say what we are going to do at future
+    meetings. I don't even like doing that for the future. And I ca n't believe this is
+    a jump ball. How what are we going to do at that time of year with $ body knitting
+    sake prices? Thank goodness we did a kind of an upcoming meeting when we're still
+    going to get a bunch of data between now and then. Much less for these mean, what
+    are you going to do in June and September? And at the end of the year? Now that
+    said, It's clear if you take the long arc on inflation that we we were at real
+    highs, and that it has come way down from those highs. And if we start getting the
+    readings from the We against marginally to my the better measure and that's why the
+    fed mostly looks at that and that's what the target is on if we start getting better
+    readings that show us that that arc of inflation coming down is true that will make
+    us feel a lot better about where we are in in terms of monetary policy environment
+    if the pce inflation is re re-inflating uh then like i say our job is stabilized
+    prices and we will stabilize the prices which means you you will not be cutting as i
+    say i'm not gonna i'm not gonna commit to what the policy should be let's just look
+    at the numbers you know the the data dog caucus is is the is the one i i like to be
+    part of and we we just got to get the numbers okay i i was hoping to get you on a
+    weak moment uh let me get in all seriousness austin about the soft landing argument
+    are you confident that that that could still happen i kept using the phrase the
+    golden path for 2023 that it was the the mother of all the soft landings that you
+    could get inflation down without a big recession uh and in 2023 we did that now this
+    question of the last mile is a little harder uh you're not going to have as much of
+    the beneficial supply developments that we had in 2023 as we go into 2024 and we're
+    still dealing with this question of how persistent is the inflation i for me the
+    most important number to be watching on the inflation front here in the immediate
+    term is what is happening with housing inflation which you go into the the
+    components of core inflation this housing we thought by now would be coming down if
+    you look at market rents they they have come down the inflation rate there has come
+    down but that has not yet showed up uh as we thought it would in in the broader
+    measures of inflation and if it doesn't are you talking about housing costs are you
+    talking housing costs in general the the the real estate market they're housing
+    costs in general but it's but it's kind of a specific measure of housing costs which
+    is based on what the rental prices are okay and an owner occupied rent equivalent if
+    that doesn't go down to something like what it was pre-covered we will have a hard
+    time getting the overall back to target so i i i that's something i'm watching very
+    closely from there everybody we're a long way from there we're a long way from there
+    a long way so so let me step back and get your sense then of the conundrum the fed
+    could be in because obviously you don't want to keep this going on with with rates
+    where they are god forbid higher um because the flip side of that is the soft
+    landing you hope to get uh doesn't materialize and that you could throw the whole
+    country into recession uh if you aired on the side of hiking rather than cutting how
+    do you weigh that well look this this is the this is why every central banker in the
+    united states and around the world goes to sleep each night with indigestion is you
+    got to you got to balance those those things off the the way to square the circle i
+    think is we're mostly gotta just follow the data and and see what happens the law
+    gives us the dual mandate and if we're getting inflation down then the real rate the
+    the rate that we set minus the inflation rate which is kind of a level of
+    restrictiveness even if you're holding the rate steady as inflation falls you're
+    tightening the restrictiveness so if we see that inflation is on this path back down
+    to two percent then we we got to think do we want to remain as restrictive as we are
+    right now for for a long period if inflation doesn't come down then the the that
+    answers it for us i mean we we have to get inflation down um you can't control oil
+    prices and they're what have been spiking largely on some of this recent instability
+    in the middle east so that's a wild card for you right that's definitely a wild card
+    on two counts one is the price of oil and the price of gasoline go into the cost of
+    living so for headline inflation that goes in there but it's a wild card on the
+    second dimension which is when the price of oil goes up that's a key component to
+    the production of a whole bunch of things and from fedex drivers to to manufacturing
+    to etc and so that's a negative supply shock and we've seen over the decades what
+    happens when you get negative supply shocks hitting the economy it's not good it
+    leads to a more stagflationary environment so we're going to have to definitely keep
+    an eye on commodity prices in the meantime we are in a presidential election year i
+    think because we have all these fancy graphics here austin and special music and i'm
+    just wondering if donald I THINK IT'S A GREAT IDEA.
+
+[00:08:21] SPEAKER_01
+    I THINK IT'S A GREAT IDEA. WHILE TRUMP GOT BACK INTO THE OVAL OFFICE, HE'S MADE IT
+    CLEAR HE'S NO FAN OF JEROME POWELL.
+
+[00:08:31] SPEAKER_00
+    SO HE'D REPLACE HIM. WHAT DO YOU THINK OF THAT? WELL, YOU KNOW, WHEN I BECAME A FED
+    MAN, I STOPPED TALKING ABOUT ELECTIONS AND POLITICS AND PARTISAN BATTLES OF THE OLD
+    DAYS. THE FED'S JOB IS TO GO OFF THE CONDITIONS. WE GOT A DUAL MANDATE. THE FED'S
+    JOB IS TO GO OFF THE CONDITIONS. IT'S NOT ABOUT POLITICS, ABOUT THE
+
+[00:08:54] SPEAKER_01
+    STOCK MARKET OR ANY OF THE FOLLOWING. ARE YOU SAYING THE FED IGNORES ALL OF THAT?
+    ARE YOU SAYING THE FED IGNORES ALL OF THAT, THOUGH, ASTON? NEEDS TO. HAS TO. I
+    UNDERSTAND. BUT THAT PRESSURE MUST BE UNBEARABLE BECAUSE WHEN YOU HAVE MANY SAYING
+    THAT, YOU KNOW, JEROME POWELL WANTS TO MAKE, YOU KNOW, THIS A LITTLE BIT BETTER FOR
+    JOE BIDEN TO BE REELECTED, NOT THAT HE CAN ORCHESTRATE THAT OR NOT. THAT'S THE
+    BIGGEST THING. THAT'S THE BIGGEST THING. HE WOULD HAVE A PERSONAL PREFERENCE IF HE
+    HAD HIS BROTHERS. I DON'T EVEN KNOW IF THAT'S TRUE. BUT NONE OF THAT ENTERS INTO THE
+    EQUATION WITH YOU GUYS. YOU DON'T SORT OF SEE WHAT'S
+
+[00:09:31] SPEAKER_00
+    GOING ON AROUND YOU. IT'S THE BIG OLD ELEVENT IN THE ROOM. LOOK, LIKE I SAID, I
+    DON'T SPEAK FOR, I'M NOT GOING TO SPEAK FOR JAY POWELL. YOU SHOULD HAVE AN INTERVIEW
+    WITH CHAIR POWELL AND YOU CAN ASK HIM. I KNOW THAT IF YOU GO LOOK AT THE MINUTES OR
+    THE TRANSCRIPT. WE PUT THOSE OUT PUBLICLY. IT'S NOT ABOUT POLITICS. IT'S ABOUT THE
+    DUAL MANDATE. WHAT'S IN THE EMPLOYMENT AND THE JOB MARKET AND WHAT'S HAPPENING TO
+    PRICES. THAT'S WHAT'S GOING TO DRIVE OUR BEHAVIOR. WE'VE GOT TO TUNE OUT THE
+    ARGUMENTS ABOUT ELECTIONS. THAT'S NOT APPROPRIATE IN THE FED CONTEXT. SO YOU ALSO
+    TUNE OUT THE MARKETS, YOU SAY. I'VE HEARD A LOT OF YOUR COLLEAGUES SAY THE SAME
+    THING.
+
+[00:10:14] SPEAKER_01
+    I DON'T MIND THAT. I DON'T MIND THAT. I DON'T MIND THAT. I DON'T MIND THAT. I JUST
+    THINK IT'S A LITTLE DIFFICULT TIME TO RAPE THROUGH THAT AND AT THIS POINT I WANT TO
+    PAY ATTENTION TO IT. BUT THE MARKETS WERE CLEARLY EXPECTING, YOU KNOW, THREE RATE
+    CUTS. NOW THEY'RE DOWN TO TWO. SOME ARE DOWN TO ONE. I BELIEVE BANK OF AMERICA IS
+    DOWN TO NONE. THEY DON'T THINK WE'LL HAVE ANY RATE CUTS THIS YEAR. YOU DON'T WANT TO
+    GET INTO THOSE PREDICTIONS BUT YOU KNOW WHAT YOU SAY IN THAT REGARD IS THE TYPE OF
+    STUFF THAT RATTLES THEM, THAT'S BEEN RATTLING THE MARKET OF LATE WITH THE BACKUP I
+    DON'T WANT THEM TO FEEL BAD. I DON'T WANT THEM TO FEEL BAD. I DON'T WANT THEM TO
+    FEEL BAD.
+
+[00:10:51] SPEAKER_00
+    THEY ARE KIND OF LOSING HOPE. WHAT DO YOU TELL THEM? DO YOU JUST IGNORE THAT? I
+    DON'T WANT THEM TO FEEL BAD. BUT, YEAH, YOU MOSTLY IGNORE THEM. LOOK, THE THING IS,
+    LIKE I SAY, THE LAW SAYS WHAT WE'RE SUPPOSED TO BE WATCHING. AND IT'S EMPLOYMENT AND
+    INFLATION. IT DOESN'T SAY ANYTHING ABOUT THE STOCK MARKET. IT SAYS WHAT WE'RE
+    SUPPOSED TO BE WATCHING AND WHAT WE'RE SUPPOSED TO BE WATCHING. AND THAT'S THE
+    PROBLEM WHERE WE MAKE CONTINGENT PREDICTIONS OF WHAT WILL BE THE APPROPRIATE POLICY
+    AND EACH MEMBER OF THE FOMC IS ASKED INDIVIDUALLY. WE DON'T DEBATE IT. WE DON'T
+    DELIBERATE IT. WHAT DO YOU THINK? THE MEDIAN OF THOSE AT THE LAST GO AROUND WAS FOR
+    THREE CUTS IN THIS YEAR. IF YOU REMEMBER IN DECEMBER WHEN WE PUT IT OUT, THE MEDIAN
+    OF THE FOMC WAS FOR THREE CUTS IN THE LAST COUPLE OF MONTHS. IT WASN'T FOR THREE
+    CUTS. IT WASN'T FOR THREE CUTS. THAT'S RIGHT.
+
+[00:11:49] SPEAKER_01
+    PART OF ME JUST SAYS. YOU CAN'T IGNORE THAT. IF YOU MESS AROUND, YOU'RE GOING TO
+    FIND OUT. YOU CAN'T IGNORE THAT IN THE MARKET. YOU DON'T.
+
+[00:11:56] SPEAKER_00
+    IF IT'S DOWN A FEW HUNDRED POINTS LIKE IT IS TODAY, THAT'S JUST ALL NOISE TO YOU. I
+    THINK THAT IT'S MOSTLY NOISE. THE THING TO REMEMBER IS FINANCIAL CONDITIONS DO
+    AFFECT THE ECONOMY. THEY ARE LIKE MONETARY POLICY TO THE ECONOMY. IF YOU DON'T KNOW
+    WHETHER IT'S NEXT WEEK OR NEXT WEEK, THAT'S THE PART IS NOISE.
+
+[00:12:17] SPEAKER_01
+    WHAT YOU'RE LOOKING FOR IS A LONGER-LIVED SIGNAL. GOT IT. AUSTIN GOOLSBY, HAVE A
+    SAFE WEEKEND. LET ME KNOW WHERE THAT NEXT MEETING GOES. AUSTIN GOOLSBY IS THE
+    FEDERAL RESERVE CHAIRMAN IN CHICAGO. OBVIOUSLY CARRIES ENORMOUS WEIGHT AND INFLUENCE
+    HERE. WE'LL SEE WHAT HAPPENS ON THAT FRONT.

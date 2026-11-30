@@ -1,0 +1,189 @@
+# 20191015_082500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 26 turns
+# audio 00:10:32 | processed in 38s (16.5x real time)
+# generated 2026-08-13T23:16:13+08:00
+
+[00:00:00] SPEAKER_01
+    President Bullard, wonderful to speak to you again. Jim, I'll cut right to the
+    chase. You changed the economic dialogue a number of years ago with the request that
+    we find regime change. Are we at that moment right now where there's literally a
+    regime change in our economics where the Fed has to shift the way it does business?
+
+[00:00:22] SPEAKER_02
+    Well, I think for Europe, the ECB is facing a difficult situation, so you might look
+    at that as a crossroads, so to speak, of monetary policy. For the U.S., I think
+    we're, generally speaking, in good shape. I have emphasized that we face some
+    downside risks from the trade war, and I've tried to encourage the committee to take
+    action, which we have. To try to mitigate those risks and keep us on an even keel in
+    the U.S.
+
+[00:00:55] SPEAKER_01
+    What is the urgency of the next number of meetings? We see some houses saying one
+    and done, and I don't want you to game the Fed. I know that's not part of the
+    dialogue, but are we too focused on the one next meeting, October 30, versus the
+    what-ifs of December 11 and into 2020?
+
+[00:01:14] SPEAKER_02
+    I think we'll go on a meeting-by-meeting basis here. The committee has taken two
+    moves. And if you look at my remarks this morning, I think we've moved a lot in the
+    last year. If we were sitting here a year ago, we would have been talking about the
+    Fed raising rates in 2019, not lowering rates. And instead, during January,
+    February, we said we were taking the interest rate hikes off the table, and then
+    getting into June, July, August, September, we started talking about reducing rates.
+    So the shift in monetary policy in the U.S. has been quite... Quite dramatic over
+    the last year. I'd say 125, 135 basis points, not just the 50 basis points that
+    we've had. So one part of what we need to do is take stock of where we are, but I
+    think also we have to consider additional insurance in the meetings ahead.
+
+[00:02:11] SPEAKER_00
+    So should the Fed be more aggressive, given the risks to the economy?
+
+[00:02:15] SPEAKER_02
+    Well, I mean, if you buy the argument that I just made, we have been pretty
+    aggressive. And normally you would think with... With long and variable lags in
+    policy that it would take a while for those things to have an impact on actual hard
+    data in the U.S. I would expect those kinds of effects to come online during the
+    second half of 2019, the first half of 2020. And you are seeing some of that in
+    housing markets, for instance, where, say, refinancing activity and other things
+    have picked up.
+
+[00:02:44] SPEAKER_00
+    But you dissented in favor of a half a point cut instead of the quarter point cut.
+    Do you still think next time around that we need half? Half a point cut?
+
+[00:02:53] SPEAKER_02
+    Generally speaking, I'd like to do more, but I don't want to prejudge the meeting.
+    It's let's let's get to the meeting and make a decision there.
+
+[00:03:03] SPEAKER_01
+    Jim Bullard, our Michael McKee enjoys being in the press conference. And the long
+    and variable lag is when he has a question of Chairman Powell and he really doesn't
+    get a chairman like answer. So we're going to try you right now. What is the
+    efficacy of... Have some coffee there. The coffee is better in London, by the way.
+    In St. Louis or New York.
+
+[00:03:24] SPEAKER_02
+    It's a palace over here, Tom. Yeah, I should welcome all of them. It's a palace. You
+    should move over here.
+
+[00:03:28] SPEAKER_01
+    Oh, well, that's it's been considered as well. We can't fly vet bill over there. We
+    welcome all on Bloomberg Radio and Bloomberg Television to this conversation with
+    Jim Bullard. Jim, seriously, Michael McKee has asked and asked and asked the simple
+    question. What is the efficacy of rate cuts with an economy that's doing pretty well
+    or pretty darn good or, as Vice Chairman Clarida says, solid? What is the good that
+    we can get out of these rate cuts?
+
+[00:03:57] SPEAKER_02
+    Well, these always have impacts on the margin. That's the way monetary policy works.
+    And I would say to those that say the U.S. economy is doing pretty well, I would
+    agree in the sense that consumption looks pretty strong and labor markets look very
+    good in the U.S. But those are lagging indicators. You'd be looking backward if
+    that's all you looked at. You have to look forward and think about the risks that
+    might lie ahead. And I think financial markets are a great place to look at what
+    might happen going forward. And that's why I've tried to bring some financial
+    signals to greater prominence in monetary policy discussions like the slope of the
+    yield curve.
+
+[00:04:37] SPEAKER_01
+    Jim Bullard, let me get some India academics out of this. We talked to Michael
+    Spence in the last hour, the laureate from Stanford and New York University. Can
+    monetary policy assuage a trade war? Can you guys fix the pain and the agony of a
+    trade war?
+
+[00:04:54] SPEAKER_02
+    Well, I got this question a little earlier today also, but obviously we can't do
+    anything directly about trade. But we do have our mandate to maintain high
+    employment and low inflation. And we're trying to do the best we can to take on
+    board what's going on with the trade war and other risks to the global economy and
+    to the U.S. economy. And conduct a monetary policy that will help us meet our
+    objectives. That's the best we can do. And frankly, we've been meeting, you know, we
+    certainly have a great labor market, but the inflation side has been somewhat weak.
+    We've been below target. Inflation expectations remain below target. I'd like to
+    recenter inflation and inflation expectations back at our 2% target. I think that
+    would be a great outcome.
+
+[00:05:43] SPEAKER_00
+    What's your read on global growth and trade negotiations? Are things getting better
+    or are they getting worse?
+
+[00:05:51] SPEAKER_02
+    What we're seeing is day-to-day tit-for-tat. Which is a normal part of any
+    negotiating situation. That's what the game theory tells you is going to happen. We
+    can't, as policymakers, be reacting day-to-day because that would just create even
+    more uncertainty around trade and around monetary policy. So I think what we can do
+    is take on board the idea that the 50-year or 75-year consensus about the U.S.
+    pushing toward more and more trade liberalization is broken down and that we have
+    more trade uncertainty and businesses are going to have to take that uncertainty on
+    board and they're going to have to devise business strategies that cope with the
+    high degree of uncertainty that exists in this arena.
+
+[00:06:39] SPEAKER_00
+    James Bullard, I know you don't want to talk too much about the next meeting, but
+    according to the minutes of the last meeting, the FOMC is, of course, discussing
+    when it should end its insurance rate cuts. Could it mean that we should be looking
+    for a change in language to indicate? After this meeting, that the bar is actually
+    higher for extra cuts?
+
+[00:06:59] SPEAKER_02
+    Well, I'd leave that to the chair. That's what he gets paid the big bucks to do.
+    We'll see where the committee comes down on that. I think we obviously do use
+    language changes and have in the past, but whether anything would be brewing on
+    that, I don't know.
+
+[00:07:14] SPEAKER_01
+    Again, on Bloomberg Radio and Bloomberg Television, a conversation with Jim Bullard.
+    Many on radio, you know what the dots look like. Let's bring it up right now. Dots
+    go. It's sort of an ugly chart. He loves this. He's got it on his kitchen wall. Jim
+    Bullard, Dakota Hudson doesn't have a dot on here. He'll be starting for St. Louis
+    tonight. Where's the Bullard dot? And are we done with the dots? Are we going to
+    move on from the dot?
+
+[00:07:41] SPEAKER_02
+    We've talked before. I'm not really a fan of this dot plot, but we're stuck with it,
+    I guess. I think we're trying to give the best indication we can of what we think
+    might happen over the forecast horizon. I don't think the dot. I think the dot plot
+    probably reflects the true degree of uncertainty that exists there. I've put, you
+    know, my ideal scenario is that we do this insurance now, but that the economy
+    actually grows pretty well and labor markets continue to be strong in 2020 and maybe
+    2021. And then we're able to actually take these rate cuts back at some point in the
+    future. That's what happened during the 1990s. Right. And so if I'm just putting out
+    my base scenario, then the future is going to be different. Right. Right. And that's
+    what I'd say. I hope that's what happens. But on the other hand, I want to lower now
+    because I think we want to take out insurance against these risks and the idea that
+    the trade war might morph into something more serious for the U.S. economy.
+
+[00:08:42] SPEAKER_01
+    Jim Bullard, in every conversation I have from the youngest market economist out to
+    the new managing director of the IMF, people are talking about confidence, about the
+    will to move forward into 2020. What is the state of business? What is the state of
+    business confidence in the St. Louis district?
+
+[00:09:01] SPEAKER_02
+    Certainly for agriculture and manufacturing especially and some other businesses as
+    well. They express a lot of angst about trade issues. And I get a lot of stories,
+    detailed stories about how it affects particular markets. So I think that's a major
+    concern. Overall business conditions, however, especially for domestic-facing
+    businesses, remain good. And they're cautiously optimistic going forward. But they
+    are concerned about that policy, the trade policy issue.
+
+[00:09:34] SPEAKER_00
+    This is a very Tom Keene question, Tom. We've been anchoring together for way too
+    long. There's a debate on whether current Fed policy is slightly contractionary,
+    slightly stimulative or neutral. Which one is it?
+
+[00:09:47] SPEAKER_02
+    I'd say we're at neutral and might be able to get to slightly accommodative soon.
+    But that's because I have a lot of experience in the U.S. economy. And I think we're
+    at a lower so-called R-star than other people have. So I would say the neutral
+    policy rate is somewhat lower for me than what it would be for other people.
+
+[00:10:10] SPEAKER_00
+    How behind the curve is the Fed?
+
+[00:10:13] SPEAKER_02
+    Yeah, I don't know if we're behind the curve. I think we did take a lot of action
+    over the last year, as I was describing earlier. And so I think we've taken on board
+    the idea that these risks have been brewing. And I think that's important, whether
+    we've got it exactly right. Of course, you never know. But I'm hopeful that we're
+    right on track here. Thank you.

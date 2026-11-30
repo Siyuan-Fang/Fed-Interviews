@@ -1,0 +1,275 @@
+# 20260604_154000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 27 turns
+# audio 00:15:21 | processed in 70s (13.2x real time)
+# generated 2026-11-30T11:13:06+08:00
+
+[00:00:00] SPEAKER_02
+    We are live from the Bloomberg Tech event in the heart of San Francisco. And Ed,
+    look, the debate is rich around AI's economic disruption. Is it growing more
+    intense? Some see the technology that can unlock enormous gains in productivity and
+    growth, but others think they want a disruption of unintended consequences. And we
+    want to try and understand the sort of messy middle of all of this with Mary Daly,
+    President of Federal Reserve, Bank of San Francisco. Mary Daly, extraordinary the
+    data that you now have to lean upon, trying to understand what is fact, what is
+    fiction, what is utopia, what is sensationalism. Who do you go to for your data on
+    whether productivity is working?
+
+[00:00:37] SPEAKER_01
+    I go to the businesses who are using the technology, because you can always
+    encounter enthusiasts or doomsayers, but it's really the people in the middle, as
+    you said, who are using that technology, thinking about it. And I've seen tremendous
+    interest in it last year, and now I am seeing tremendous investment in it, thinking
+    about how do they train their workforces to be AI ready. How do they think about
+    what AI can do, not just in the back office, but in the front of house of
+    operations. And we're seeing this in small businesses, medium and large, in global
+    companies and more regional ones, and importantly, in everything from agriculture to
+    machining and building things to services. And I think that's really the place. We
+    haven't seen widespread productivity gains yet. The ROI is still to be developed,
+    but I'm definitely seeing the enthusiasm, and it's picked up tremendously in the
+    last year.
+
+[00:01:28] SPEAKER_00
+    We haven't seen the productivity gains yet. You're being very clear on that. As you
+    remember, I asked you over and over again for an hour, please show me the
+    productivity gains. But in the economic data, whichever set of data you want to look
+    at, do you see an impact from AI, negative or positive?
+
+[00:01:47] SPEAKER_01
+    It's really hard to take. We have had productivity growth that's been outside of the
+    historical norm, and I think that's a positive for the US economy. Everyone wants to
+    say that's AI. What I think of it is as, sure, it's possible that businesses are
+    looking for cost savings, and they hire fewer workers than they do just as much
+    because they're using an LLM assistant to help. But we just haven't heard from
+    businesses that they're seeing transformative, ongoing productivity gains yet. And
+    they want to always underscore yet. And so then I said, well, what's the timeframe?
+    And they said, next year, year after. Because what we know is it isn't just about
+    getting a model and using it for things or an agent. It's about transforming it.
+    It's about transforming your business processes so that you really take advantage of
+    things we don't even think about today. What can be done differently that will
+    transform the economy? So you can definitely find a single business or sectors who
+    are using it and seeing the gains, but we haven't seen that across the economy going
+    forward. But I'm pretty bullish. I see the possibilities, and I'm hearing more and
+    more that people are seeing early rewards and really recognizing that next year is
+    the litmus test.
+
+[00:03:00] SPEAKER_02
+    Today, putting aside the slight dip in the market, the exuberance that we have seen
+    in financial markets to want to back these companies, and we're about to get more
+    public companies coming, more liquidity, more money. Is that in and of itself a
+    financial stability issue? Are you worried about the markets riding so high?
+
+[00:03:20] SPEAKER_01
+    You remember, you know, who's doing most of this investment, the MAG7, who's really
+    there? This is actually something they can do and fund. And this is actually
+    something they can do and fund. And this is actually something they can do and fund.
+    And their enthusiasm is real. They see what's possible. But I don't think that we
+    should think, oh, there's financial stability concerns just because the market's
+    gone up. It could go up or down as it has in the past. But a financial stability
+    issue would mean it's spread to the banks, it's spread to consumers or businesses.
+    Right now, I'm not seeing evidence of that. We keep our eye on it for absolute sure.
+    But what I am seeing is that companies other than the technology enthusiasts,
+    companies outside of technology, are using AI to think about how to do their
+    business better in real ways. I mean, I was just meeting with some machines for a
+    living. That's what they do. And they're thinking about how do I scan in 50 years of
+    plans of these machines I've built for companies and then use those plans and a
+    model to generate innovative new ideas of things I can sell that will be faster,
+    better, cheaper than things I've sold before. We toured a robotics company that
+    builds things that help manufacturers do better in terms of shipping and
+    distribution. These are real things that do have a capacity to change the economy.
+    So I'm not that's why that's the underlying part of my bullish. It has less to do
+    about the investments that tech companies are making and more about the investments
+    that everyday regular companies that make things and provide services, the things
+    they're doing.
+
+[00:04:51] SPEAKER_00
+    President Daly, inflation is still the biggest risk. And we those are not my words.
+    We heard it all week long. The blue Bloomberg Credit Forum, for example. One of the
+    things that you and I have discussed in the past is, is the massive CapEx
+    commitment, build out of data center, in conjunction with a bottleneck in some core
+    areas like memory, inflationary? Or is it disinflationary? You know, that's the
+    thesis that like a utility of PG&E would argue, disinflationary, because the big
+    guys are buying in aggregate. I still don't understand where we are with that.
+
+[00:05:27] SPEAKER_01
+    It's a timing issue, in my judgment, that, you know, in the beginning, of course,
+    when companies want to invest in big construction projects, a lot of electricity
+    demand, then the companies that are providing those things or areas that are
+    providing those things are going to see competition for the limited amount of
+    services they have. But what they're building creates the infrastructure, the data
+    centers create the infrastructure, or if the big guys come in, as you just said, and
+    help with electrical plants that help with electricity generation, that's going to
+    be a big deal. Thank you. That eventually can help with the prices of those things.
+
+[00:06:01] SPEAKER_00
+    But not here and now.
+
+[00:06:02] SPEAKER_01
+    But you just have to think about the timing. And one of the things that's really
+    important in policymaking is that we not assume we know, we actually look for the
+    evidence of what are we seeing in prices today? What are we seeing in, what is the
+    forecast of prices tomorrow? And then how do we think about policy? So right now,
+    I'm focused on, you know, other energy prices, oil prices, and food prices are
+    driving up inflation. But we do know that down the road, these things could maybe,
+    maybe compete for services and costs and raise costs. But we haven't seen real
+    evidence that that's the limiting factor. The limiting factor seems, it's hard to
+    get generators, it's hard to get the infrastructure equipment you need. And so you
+    see the big tech companies thinking about solutions they can provide for themselves.
+
+[00:06:43] SPEAKER_02
+    The inflationary data must be fascinating here in San Francisco. When I think about
+    all these companies potentially going public, what that means to the employee base,
+    what that means for your house price, and the ability to be able to buy yet more
+    real estate here, what it means for the cost of labor as well. Is there an
+    inflationary pressure that you're seeing here in San Francisco?
+
+[00:07:00] SPEAKER_01
+    I've lived through, so I moved to San Francisco in 1996, and then we had the dot-
+    com, and I know what it feels like to not be able to rent a place that's affordable
+    because the people who are making many more orders of magnitude. And I was, you
+    know, in a position where that's manageable, but that's what's happening, is people
+    feel like they're getting crowded out because other things are happening. But that's
+    more about the supply of housing than it is about the demand for housing. We want
+    people to come and invest in this community. We want the city to thrive. We want
+    regional activity to thrive and employment to grow. But as you said, you know, the
+    more interest people have in living in a place, if you have limited supply of
+    housing, then you're going to have a run-up. So those are the things that not the
+    Fed but other policymakers, other federal policymakers and local policymakers like
+    the mayor are working on. But it looks very, you know, you can see the elements of
+    1996 already here, where there's productivity growth. There's enthusiasm. There's
+    enthusiasm, et cetera. But the data is still out. Is it a bubble? Is there a risk
+    that we're in that same? You know, the dot-com was very different than the AI boom.
+    And so I just want to, you know, there's a lot there that's already being put into
+    businesses. And it's very pervasive. It's not just the dot-com. So I don't jump to
+    the conclusion that if it has similarities to the 90s, it's going to be the 90s.
+
+[00:08:18] SPEAKER_00
+    Well, if I may, President Eddy, you went out and did some of the most important work
+    in that era of how the advent of the Internet would change the economy. Look, so
+    you've kind of established where we sit right now. Inflation continues to rise. How
+    likely or unlikely would that make a rate cut in 2026? How do you tie the two
+    together from this juncture onward?
+
+[00:08:40] SPEAKER_01
+    You know, I think one of the questions I get asked regularly is what's the path for
+    the rates going forward? Yeah. And the answer I give, because this is how I really
+    think we have to think about it, is we don't know how the economy is going to play
+    out. We have, as we've been talking about, this tremendous possibility with AI. But
+    we have at the same time the war in Iran that is with an uncertain end, which has
+    pushed oil prices up and fertilizer prices, which have filtered into food prices.
+    And right now those are fairly contained. And if you look at the futures market for
+    oil, it's $80 a barrel by the end of the year. But, you know, we have to think about
+    that. And so right now policy is in a good place. We are prepared to respond either
+    way, whatever the economy. But I think giving more forward guidance about what's
+    possible could be misguiding in the end, because we just have to wait for the
+    economy to evolve. Everybody wants to resolve the uncertainty today. But I think
+    that's a mistake because it will close off our mind about what we really have to
+    look at. The inflation risk possibility, but also the possibility that the war ends,
+    oil prices come back down and we're back to the underlying dynamics with some of the
+    positives of AI we've been talking about.
+
+[00:09:53] SPEAKER_02
+    Can I ask you about the labor market as well? Because you've tried to bring this
+    transparency of how you're thinking about things with your blog, for example. And
+    one of the really interesting ones that I was reading and catch my attention was the
+    idea that we've got zero labor growth now. Immigration has changed, the way in which
+    demographics change. Are you feeling like we've seen some improvement, some
+    resilience in the labor market? We have seen resilience. And will that hold?
+
+[00:10:15] SPEAKER_00
+    Has it firmed?
+
+[00:10:16] SPEAKER_01
+    Yeah. You know, I think it's too early to say firmed. I think we're, you know,
+    there's always statistical error so you can bounce around from month to month. But
+    if you, you know, I was one of the people who policymakers who were a little worried
+    about the labor market at the end of last year was very supportive of the cuts that
+    we took to stabilize conditions there. So relative to that point, I think this is
+    we've really stabilized. And I'm starting to see businesses feel a little more
+    cautiously optimistic, which will feed through to hiring. But they're not being, you
+    know, they're not just running out to hire people. They are being cautious, right?
+    They can get an agent. They're interrogating how much AI can do for them. Before
+    they hire. And, you know, regularly we talk to our businesses and they say, we don't
+    want to hire a bunch of people, find out AI can do certain things. And we did a
+    different set of skills. So we want to wait. We want to be patient on our hiring and
+    make sure we're not over hiring. Because, you know, if you're, if you ever go
+    through a period of time where a business has to lay workers off, it's a painful
+    experience for the workers and for them. And so they just don't want to get overly
+    confident only to find out they have to make adjustments. So that caution will be
+    with us.
+
+[00:11:24] SPEAKER_00
+    For a bit, we are live on Bloomberg Television and Bloomberg Radio. We're in San
+    Francisco and we're at the Bloomberg Tech event and we're speaking with San
+    Francisco Fed President Mary Daly. Reset a little bit. But if I may, it's the first
+    opportunity we've had to ask you, have you spoken to Chairman Walsh about how he
+    sees the Fed evolving, about changes to the institution? And if you may fold in the
+    context of your district, San Francisco Fed, yes, much more than that. And your
+    role. Going forward.
+
+[00:11:55] SPEAKER_01
+    Sure, absolutely. So, you know, I think what we really want when any new chair comes
+    in and what we want from all of our leaders of Federal Reserve banks and all of our
+    governors is that you're thinking constantly about how can the Fed be better? How
+    can it better serve the American people? How can we do our work more efficiently,
+    more effectively and more resiliently? You know, ultimately, everything we talk
+    about is is put between two bookends. We are fiduciary stewards of public trust,
+    which means we better have services. That people can depend on and we better work
+    hard to achieve our goals. And we're fiduciary stewards of public funds, which is we
+    are very careful about how we spend taxpayer dollars. So with those two things in
+    mind, you know, I mentioned I joined the Fed back in the 90s. So I joined the Fed in
+    the 90s and we had check processing member checks. We had check processing. I
+    stopped the right loads everywhere, everywhere in the everywhere. We had a location.
+    We had people who process checks, but then check demand started to fall. And so we
+    consolidated those activities into a few locations. And that level of modernizing,
+    constantly thinking about how can you do better, is what I see now.
+
+[00:13:04] SPEAKER_00
+    So what is the chair's equivalent of that present day?
+
+[00:13:07] SPEAKER_01
+    Well, he just joined. So I'm going to give him the right time he has to announce
+    that. He's talked about making sure he's holding on to that tradition and he comes
+    in with a lot of ideas. But, you know, what I've heard him say again and again,
+    which I really appreciate because all he's the fifth chair I've worked with. Wow.
+    All of the chairs. All of the chairs I've worked with have the same basic compass.
+    It is to do our best work for the American people and work with all the individuals
+    who are earnestly doing their work in the Fed to do it well. And I see that in Chair
+    Walsh.
+
+[00:13:39] SPEAKER_02
+    That earnest work within the Fed, how much of that is being modernized to use adopt
+    AI? How hard or easy is it at this moment when you're such a regulated institution
+    in and of yourself?
+
+[00:13:49] SPEAKER_01
+    Well, we're careful, like all regulated institutions and importantly, like all
+    businesses. Businesses, you know, when I talk to businesses, the last thing they
+    want to do is take huge risks that destroy their shareholders, the value of their
+    company. The same is true for us. Good fiduciary stewards of public trust and good
+    fiduciary stewards of public funds, which means we're always driving to adopt new
+    technology to do our work more efficiently. But we recognize we have to do that
+    safely. You know, people want to know they can get their money when they need it.
+    They want to know that the banks are well supervised. They want to know that
+    monetary policy is not made by machines. It's made by people. Making judgments not
+    only about models and rules, but also about the lived experiences of people across
+    our country.
+
+[00:14:31] SPEAKER_00
+    Very quickly, before the show ends, what are you seeing in credit? That's a big
+    story for us in how data centers are financed. For some, it's very worrying.
+
+[00:14:42] SPEAKER_01
+    Well, you know, we're watching that carefully. I watch that carefully. What we do
+    see is that there's a lot of there's those companies investing a lot of their own
+    resources in those. So it's something to keep our eye on. But at this point, you
+    know, again, if you stack rank the things that are worrying today, I'd say getting
+    inflation back to target, getting Americans the relief they deserve that we've been
+    working on for quite a while. That's my number one priority.
+
+[00:15:09] SPEAKER_00
+    San Francisco Fed President Mary Daly, you've been very generous with your time and
+    we always cover such a broad spectrum of topics. Really grateful to have you here
+    with us in San Francisco at the Boombo Tech event.
+
+[00:15:20] SPEAKER_02
+    Yeah, what an event.

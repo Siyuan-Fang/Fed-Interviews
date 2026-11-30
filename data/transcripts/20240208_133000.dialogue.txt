@@ -1,0 +1,230 @@
+# 20240208_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 31 turns
+# audio 00:10:40 | processed in 67s (9.5x real time)
+# generated 2026-08-13T23:49:06+08:00
+
+[00:00:00] SPEAKER_01
+    President Barkin, good morning to you, sir. Thanks for having me here, and I am
+    happy the data didn't surprise. Well, let's talk about this data. Let's talk about
+    how much weight you're putting on it. It's really strong coming out the gate for
+    2024. How much weight are you putting on this stuff at the moment?
+
+[00:00:13] SPEAKER_03
+    Well, I think the data has been remarkable, and it's been remarkable across the
+    board. The fourth quarter GDP, 3.3 percent, the jobs numbers last month, and I think
+    all of them do talk about an economy that's fundamentally healthy. That's a great
+    thing. I am always cautious about numbers around the turn of the year. I mean, there
+    are big seasonal adjustments. A great example would be the jobs numbers last month.
+    The actual jobs were actually down 2.5 million because a lot of the retail folks who
+    were hired for Christmas, you know, then got laid off after. But the seasonal
+    adjustments bring it up to a positive 353. So that's a pretty big seasonal
+    adjustment. I look hard at it. I'm glad to see it coming in. That's the best data we
+    have. But I'm not sure I'm going to take too much. I'm not sure I'm going to take
+    too much out of any one month.
+
+[00:00:58] SPEAKER_02
+    Markets are obviously interested in if and when the Fed is going to cut emphasis on
+    the when. And I know you've said we don't have to be in any rush. But with the data
+    like this, basically, are you telling people, you know, we're doing fine with rates
+    where they are?
+
+[00:01:16] SPEAKER_03
+    Well, I have said you don't have to be in any particular hurry. You've got a dual
+    mandate with employment and inflation and the employment side of the mandate. I
+    mean, it's actually. It's actually operating at historic levels, 3.7 percent
+    unemployment, job gains. We talked about initial claims, job openings. It's a very
+    strong labor market still. And so I'm gratified to see inflation coming down, hoping
+    it continues to come down. And I think we've got some time to be patient.
+
+[00:01:41] SPEAKER_02
+    I know you said you don't have a roadmap for rate cuts. Yesterday, Carlisle Group
+    Chief Executive Harvey Schwartz said investors should not be thinking the Fed would
+    cut rates five times this year because that would imply something's wrong with the
+    economy. I assume you would agree. I would agree with him.
+
+[00:01:57] SPEAKER_03
+    Well, it's hard for me to get into the market forecast because there's always two
+    elements going on in those forecasts. One is rate normalization under a healthy
+    economy and inflation coming down. But the other, of course, is the economy takes a
+    wrong turn and you come down faster. And so those things are a weighted average. To
+    me, there is certainly a model that you take rates down quickly. That's not a model
+    that's good for the economy. That's just one of the things that could happen. And
+    then there's the model where, you know, you toggle rates down as you know, the
+    economy. It comes back into balance.
+
+[00:02:28] SPEAKER_00
+    Underpinning this is really the mystery of the neutral rate. It's sort of this
+    vague, mysterious concept that people throw around. Matt Lozetti over at Deutsche
+    Bank changed his view recently, saying that he thinks the neutral rate, instead of
+    being about three percent in the post-pandemic reality, might be around three and a
+    half percent or even four percent. Does that jive with your thinking?
+
+[00:02:46] SPEAKER_03
+    It's certainly conceivable to me that it's come up from the estimates that we saw
+    before COVID. The challenge with all these neutral rate estimates is the standard
+    deviations. Two hundred basis. And so the center of the SEP, I think, in the last
+    meeting was about two and a half. So it could be a half. It could be four and a
+    half. And so I think you have to sort of make your decisions not based on trying to
+    hit a theoretical neutral, but based on what you see in the economy and what you
+    learn about how the economy reacts to rates. And that's what I'm trying to do.
+
+[00:03:15] SPEAKER_00
+    I guess as I'm watching some of the data come in and I hear from all of these
+    investors, they're concerned about re-accelerating inflation later in the year. Some
+    of these comps change. Are you also starting to worry? Are you going to worry about
+    that a little bit more?
+
+[00:03:28] SPEAKER_03
+    Well, we've already had a lot to worry about in today's conversation, so I won't
+    focus on all of the worries I have. I saw the shipping conversation earlier today.
+    Lisa specializes in worry. There's a lot to worry about. Yeah, I mean, I think you
+    have to acknowledge how good the inflation data has been for the last seven months.
+    I mean, last seven months, core inflation, one point nine percent. That's right on
+    target. That's terrific. Right. And I'm not rooting against inflation, but I'm
+    always, you know, trust but verify. You know, let's make sure that's really right.
+    We'll get a few more months. It would be I would very much like to see that trend
+    continue and, you know, broaden because it's been disproportionately goods deflation
+    that's been masking higher than normal prices and rents and shelter. So I'd love to
+    see it broaden. And maybe it will. You know, the trend is good and you can't argue
+    with that. That trend. Let's just see how we go.
+
+[00:04:16] SPEAKER_02
+    How do you parse inflation these days, though? Because, yes, the PCE is down below
+    three percent. But when you look at things like the Cleveland and Dallas trimmed
+    means, the Atlanta Fed.
+
+[00:04:26] SPEAKER_03
+    And now we're back to the And so goods deflation, which has always been a factor, is
+    even more significant than it has been over the last 20 years. Rents and services
+    are higher. these trim mean measures look at the center of the distribution and so
+    they're looking at that center part which is higher as opposed to the weighted
+    average which is lower if it broadens everything will come down if it doesn't it
+    won't and we'll just see what happens
+
+[00:05:08] SPEAKER_02
+    well how do you make a judgment then on when you think it'll be appropriate to cut
+    what are you looking for the phrase I think the chairman and others have used as
+    measurable progress toward the 2% target how would you define that
+
+[00:05:22] SPEAKER_03
+    if I could get this kind of numbers sustained and even better broadened that's
+    that's what I'm looking for
+
+[00:05:27] SPEAKER_01
+    sustained and broadening there was a worry in the news conference and you could
+    sense that with Chairman Powell that he was uncomfortable yet and I wonder if you're
+    not comfortable either just with this idea that maybe the improvement we've seen
+    over the last six months is down to so-called one-off factors do you share that
+    concern as well
+
+[00:05:43] SPEAKER_03
+    well another way to put it is that core inflation I mean headline inflation for last
+    year was whatever 2.6 percent there was a three point three percent six-month period
+    and a one point point nine percent six month period. So which do you believe the
+    three point three or the one point nine. So we're rounding now over those three
+    point three months. January last year was a very inflationary month. So everything
+    is leaning in terms of the numbers should be coming down and I expect them to come
+    down over the next few months. But let's see if they do.
+
+[00:06:11] SPEAKER_01
+    It speaks to this risk that maybe we stabilize above target on inflation. And Mike
+    as you know the worry is that we do stabilize above target. And if you've started to
+    cut interest rates you have to start hiking again. Is that a concern that you have
+    that if you do start to move you're stuck in that cycle then and you have to
+    continue and you can't start hiking again.
+
+[00:06:29] SPEAKER_03
+    Well you're always trying to be cautious because you don't really want to reverse
+    course. An interesting period to look at is 86 and 1986 after the end of the Volcker
+    era inflation was actually under 2 percent. And the Fed which had tightened
+    significantly started loosening significantly in 87 inflation basically doubled from
+    where it was in 86 and the Fed started increasing again. So that stuff has happened
+    in history. And you certainly aware of that. And to the extent you could avoid it
+    you'd love to avoid it.
+
+[00:06:56] SPEAKER_01
+    Is that way on you as an official just the experience of a Volcker and co.
+
+[00:07:01] SPEAKER_03
+    Well a lot of people write about the history of Fed tightening cycles don't don't
+    end well. And so you know it'd be awesome for it to end well. But as you go study
+    the past it's not like you study the past and see lots of great examples that you're
+    just dying to duplicate.
+
+[00:07:15] SPEAKER_02
+    Let me take the other side of the argument and that is that inflation is going to
+    keep coming down but you're not going to move fast enough and the economy is going
+    to slow more than it needed to or even go into recession because the Fed waited too
+    long.
+
+[00:07:29] SPEAKER_03
+    That's the risk you're trying to balance. And like I said I take a lot of signal
+    about just how historically strong the labor market continues to be including the
+    claims numbers we saw this morning. And so you are trying to balance the risk to the
+    employment side of the mandate versus the risk to the inflation side of the mandate.
+    Inflation still elevated the unemployment side still very strong. I think that's how
+    I net out right now.
+
+[00:07:49] SPEAKER_01
+    We were in Jackson Hole a number of months ago. We were talking to some of your
+    colleagues about some of the anecdotal they were hearing in their district. Remember
+    that conversation Lisa. And the guidance that we were getting from some Fed
+    officials is that what they're hearing in their district was different to what they
+    were seeing in the data. Do the anecdotes conflict with the economic data.
+
+[00:08:07] SPEAKER_03
+    Well I'll give you some anecdotes. I was in Western Carolina earlier this week. Just
+    some things that might be interesting. One is that I saw great clips had a sale on
+    haircuts for nine ninety nine. And so that's interesting that even some services are
+    coming down in price that would be consistent with the data. There's a big paper
+    mill that laid off eleven hundred people in a county of seventeen thousand. And a
+    year later unemployment in that county is down not up because there were so many
+    openings for people in manufacturing positions that all of the people who were
+    surplus who didn't retire you know had jobs. So that's confirmatory of a strong
+    labor market. I think the third quarter five percent GDP stuff that wasn't what I
+    was hearing either. And I said the same thing. But today what I'm hearing is people
+    aren't hiring as much but they're not firing as much. I think the third quarter five
+    percent GDP stuff that wasn't what I was hearing either. Price setters understand
+    they're on the back end of the price curve. It's not over yet but they're on the
+    back end of it. And demand especially on the consumer side is still healthy.
+
+[00:09:04] SPEAKER_00
+    Do you trust the data. And I say this because some of the headline data people have
+    been saying people aren't responding to the surveys to the same degree post pandemic
+    as they were pre pandemic. Does that factor in.
+
+[00:09:15] SPEAKER_03
+    Well you have to always take data with a grain of salt. You also have to accept it's
+    all you've got. Right. And you have to be wary of confirmation data. And you have to
+    be wary of confirmation data. And you have to be wary of confirmation data. And you
+    have to be wary of confirmation bias. You know I like the data when it agrees with
+    what I think and I don't like the data when it doesn't. So when the data comes in I
+    take it for what it is. And I try to dig into it and understand you know does it
+    what's behind the numbers like the seasonal adjustments I was talking earlier. But
+    but I accept it and then try to test it as opposed to rejecting anything that
+    doesn't agree with my prior hypothesis.
+
+[00:09:43] SPEAKER_02
+    I think that great clips offer was for mullets for the Super Bowl. So did you see
+    anybody walk around with mullets.
+
+[00:09:50] SPEAKER_03
+    You're nice to say it wasn't just because of my hairline. I got a cheap offer.
+
+[00:09:53] SPEAKER_02
+    And they try to be nice. We'll try to take that context and figure things out. And
+    he's scary. The hiring that we have seen in recent months. Do you expect that. Well
+    first of all was it a surprise to see the December January numbers. And do you
+    expect that to continue or are we going to fall off dramatically and well we see
+    unemployment start to go up to the 4.1 percent the SCP calls for.
+
+[00:10:15] SPEAKER_03
+    I was surprised at how strong the numbers were in in December and in in January
+    December revised in January.
+
+[00:10:22] SPEAKER_03
+    What I'm hearing is not as much hiring. much firing. That's how I put it together.
+    Labor hoarding? That's sort of the technical phrase. But especially with frontline
+    people, if you have really fought hard over the COVID era to bring people into your
+    factory or into your restaurant, you're just loathe to take the risk of letting them
+    go.

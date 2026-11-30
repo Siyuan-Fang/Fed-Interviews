@@ -1,0 +1,285 @@
+# 20251120_151500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 34 turns
+# audio 00:13:39 | processed in 68s (12.0x real time)
+# generated 2026-11-30T10:31:14+08:00
+
+[00:00:00] SPEAKER_02
+    Steve Leisman joins us now with Cleveland Fed President Beth Hammack. Steve.
+
+[00:00:06] SPEAKER_00
+    Yeah, thanks very much, Sarah. I am at the Cleveland Federal Reserve Bank with the
+    President Beth Hammack. Beth, thank you for having us here in Cleveland.
+
+[00:00:12] SPEAKER_01
+    Steve, we're thrilled that you came out and made the trip.
+
+[00:00:14] SPEAKER_00
+    Great. What an interesting conference you're putting on about financial stability. A
+    good time for that, but also a good time to talk about the outlook for Fed policy.
+    Let's start with the easy thing, which is my question about your takeaway from this
+    morning's jobs report.
+
+[00:00:27] SPEAKER_01
+    Well, we've only had a short amount of time to break down the report, and it's only
+    just one number. Again, we don't make too much of any one individual report, and
+    this one is a bit stale. It's a bit dated because it comes from September. It does
+    look like it was a mixed report, but it's in line with my expectation that we would
+    see some further softening in the jobs market, which just highlights the difficult
+    time that this is for monetary policy because we are seeing some signs of softening
+    in the labor market, but we're still seeing elevated signs of inflation. And so we
+    have to balance those two things as we're looking at our dual mandate.
+
+[00:00:56] SPEAKER_00
+    Yeah, the operative phrases have been downside risk to employment and upside risk to
+    inflation. So let me just probe a little bit further on this issue of downside risk
+    to employment. You got a pretty robust payroll number on the one side, but the other
+    side, kind of like the Rorschach test of this thing, which is that they had an 11
+    basis point increase in the unemployment rate. Does this increase your concern about
+    downside risk to employment?
+
+[00:01:20] SPEAKER_01
+    Again, it's one number, and we try not to make too much of any one number, and I try
+    to round it out with a variety of other data. So the unemployment rate and this BLS
+    payroll report is the gold standard, so it's great that we're getting this data
+    again, but we have been complementing it with other data, whether it be the ADP jobs
+    data, the war notices that we do a lot of research on here at the Cleveland Fed.
+
+[00:01:40] SPEAKER_00
+    Which are layoff notices, right? Correct.
+
+[00:01:42] SPEAKER_01
+    Yes, those are the large layoff notices that come out. And we are seeing that they
+    have been moving up slightly, and so that's something we're attentive to and want to
+    keep our eyes on. But we also really importantly spend a lot of time, I spend a lot
+    of time, out in the district talking with different business leaders. And hearing
+    from them about what they're doing. I was down in Cincinnati a few months ago,
+    earlier this month I think, and we were talking with some business leaders there and
+    some workers about their experiences. And what we hear from the workers is that
+    they're holding on to their jobs for dear life if they have them. We are in this low
+    hiring, low firing environment. But what I also heard at that same roundtable was
+    that the money that they have coming in is just not stretching as far as it used to.
+    That $30, what used to cost $30 now costs $50. And so they really, you know, that
+    inflationary pressure is still very salient for them.
+
+[00:02:30] SPEAKER_00
+    How do you make determinations about what's going on on the inflation side in the
+    absence of data? We've used price stats, and without giving a long list of data, do
+    you feel like you have a pretty good understanding of what's happening on the
+    inflation side?
+
+[00:02:42] SPEAKER_01
+    I feel like we have a good understanding of what's happening in inflation. Of
+    course, I would love to see the official statistics because those are the gold
+    standard. And we'll be getting those just on a delayed basis. But the information
+    that we get from being out and talking, to various businesses, is really helpful.
+    You know, we were talking with a grocery chain in the greater Cleveland region, and
+    they were telling us about how they're managing their prices. They're seeing
+    elevated prices, elevated pressures coming from energy prices. And they're thinking
+    about how much of that they can pass on to their clients. Right now, what they've
+    told us is that they're seeing much more demand in products when they're offering
+    specials, and that if they're not offering specials, that people aren't coming into
+    the store quite as much. So individuals are looking for value.
+
+[00:03:27] SPEAKER_00
+    Kind of suggests downward pressure on inflation, right?
+
+[00:03:29] SPEAKER_01
+    It does look like there is some softening in demand. But in the aggregate, the data
+    that we have on the demand side and on the spending side seems to be holding up
+    reasonably well.
+
+[00:03:37] SPEAKER_00
+    But you're a markets person, and I think you come from the standpoint that markets
+    ain't stupid, which is a point of view to have. And they're not telling us very much
+    about concern about inflation if you look at market-based inflation expectations.
+
+[00:03:51] SPEAKER_01
+    Inflation expectations have been contained, which is really a good thing for us.
+    That makes our job at the Fed much easier. When the markets are thinking that
+    inflation is going to stay and going to get back down to our target. But that's only
+    one factor that we look at. I have to think about how it's impacting individuals.
+    And when I'm out talking to workers and I'm talking to people in the district, what
+    I hear is that the pressure from inflation is still really significant and that
+    they're using their paychecks much more just for food and housing and energy and
+    gasoline costs, and they really don't have anything left over at the end of the
+    month.
+
+[00:04:21] SPEAKER_00
+    So when it comes to thinking about December, um, the way, the minute's read was not
+    even evenly divided. It sounds like many or even a majority of board members do not
+    want to hike rates. Where do you put yourself in that?
+
+[00:04:36] SPEAKER_01
+    Um, I walk into every meeting with an open mind, and so we're going to continue to
+    get information. I'm going to continue to do outreach over the next couple of weeks
+    heading into our December meeting. Um, but I will say what I've been saying, which
+    is that we're at a challenging time for monetary policy. We have to balance both
+    sides of the mandate. We are seeing some softening in the labor market. But it's in
+    line with my expectations of what I had thought would happen. And on the prices
+    side, we see inflation that's still too high. And some of the recent indicators that
+    we've seen, albeit somewhat stale, have been trending in the wrong direction. And so
+    to me, I think we need to continue to keep policy somewhat restrictive to bring
+    inflation back.
+
+[00:05:13] SPEAKER_00
+    What are those indicators that you're focused on that have been going in the wrong
+    direction?
+
+[00:05:16] SPEAKER_01
+    If you look at services inflation, some of the recent prints that you've seen in
+    core services, X housing that's continued to go up. Um, if you look at like a three
+    month average, uh, over the past three months where that's that's that's been
+    trending upwards, not downwards.
+
+[00:05:28] SPEAKER_00
+    My colleague Sara Eisen, who appears to be in a warmer place than we are right now,
+    has a question for you.
+
+[00:05:35] SPEAKER_02
+    I don't know. It's not that warm here at 7 20 in the morning in Vegas, but it's good
+    to see you, President Hannock. And thanks for joining the show just on. I mean, it
+    feels like you lean toward inflation is the bigger risk than the weaker jobs number.
+    And that's somewhat of a hawkish view right now. You know, you referenced the
+    weakening in the labor market. It's not just, you know, the higher unemployment rate
+    we saw today. It's the war notice. As you said, it's the ADP numbers like the weekly
+    numbers. We got 2500 jobs per week on average is how much companies were shedding
+    the challenger numbers about October layoffs being the highest since 1994. Isn't it?
+    Isn't it the feds job to get ahead of some of this weakness and preserve the labor
+    market? Isn't that going to be a harder thing to reverse than say if inflation is a
+    little firmer down the road when it comes to, you know, monetary policy?
+
+[00:06:28] SPEAKER_01
+    Well, Sarah, it's great to see you and we look forward to hosting you out in
+    Cleveland at some point so you can come and enjoy the cold weather that we have all
+    through the winter and the great snow that we get our lake effect snow. Look, I
+    think when we look at where we are from a labor market perspective, I had been
+    anticipating in my forecast that we would see some further cooling in the labor
+    market. And that seems to be what I'm seeing when I look at all those various
+    indicators that you pointed out. Um, it's important that we, that we balance that we
+    have reduced rates 50 basis points already through the last couple of meetings. And
+    so I think that we need to maintain a modestly somewhat restrictive stance of policy
+    to make sure that we are continuing to bring inflation back down to our 2%
+    objective. It's great that inflation expectations remain contained, but that is a
+    place that I remain focused that we continue to bring inflation back down to target.
+    And so right now, to me, monetary policy is barely restrictive if at all. And I
+    think we need to make sure that we're maintaining that. Somewhat restrictive stance
+    to bring monetary to bring inflation back down to target.
+
+[00:07:29] SPEAKER_02
+    I'm just not sure that a lot of folks would agree with you, for instance, in the
+    housing market. I mean, it feels very restrictive. Housing affordability has been a
+    problem. The average first time homebuyer now is 40 years old, in part because of
+    affordability challenges with higher mortgage rates. We also continue to hear this
+    growing gap between low income and high income consumer. The walmart CFO just told
+    me about it. That's getting worse. So doesn't that feel like, a restrictive policy
+    that the fed should try to make things easier for?
+
+[00:07:59] SPEAKER_01
+    Well, on the housing side in particular, when I was down in Columbus meeting with a
+    variety of businesses, there were some construction companies represented. And what
+    I heard from them was that the cost of materials and labor is as impactful and is as
+    much of a deterrent in terms of new home production as mortgage rates. They're
+    buying down mortgage rates. And so there's been some support that happens on that
+    side. But what I hear all across Ohio and eastern Kentucky and western Pennsylvania,
+    the various parts of the district, is that it's really hard to find laborers,
+    particularly skilled trades, and that that's a place where it's continuing to
+    elevate home prices.
+
+[00:08:33] SPEAKER_00
+    Beth, we're here at the Financial Stability Conference that you hold every year for
+    13 years since the great financial crisis. And I think I got to know you in the 2019
+    repo flash, whatever. What do we call that? Repo-ruptions. Repo-ruption. Okay. Did
+    you have a little deja vu at the end of October? Were you, did you begin to be
+    concerned about what's happening with the tightrope? Was there anything with the
+    tightness in the repo market?
+
+[00:08:57] SPEAKER_01
+    We expect to see some fluctuations in money markets. You know, we had fed funds,
+    which is our target rate, was squarely within the range. What I would have liked to
+    see was more usage of the standing repo facility, which is a monetary policy tool we
+    put in place to help manage, manage rates to keep the broad constellation of money
+    market rates within the range, the band that we put forward, which right now is
+    three and three quarters to four percent. And so it's something that we need to
+    monitor closely. But I'm glad that you brought up the financial stability conference
+    that we're going on right now. It's really exciting that this is our 13th year that
+    we've been hosting it. We have two great keynote speakers here in Itai Goldstein
+    from the Wharton School. It's going to be talking about fragility, the sources of
+    fragility in financial markets. And tomorrow we'll have the vice chair for monetary
+    policy, Philip.
+
+[00:09:39] SPEAKER_00
+    But I want to ask you about fragility because a couple of things that you've
+    mentioned, private credit and the AI bubble. Could you take those separately and
+    tell us, and then together, the extent to which you have concerns about stability?
+    And the financial system from those two sources?
+
+[00:09:54] SPEAKER_01
+    Sure. I talked about three things that I called out this morning in my remarks. One
+    was private credit, which is a place that I'm spending a lot of time looking at
+    that. The second was stable coins. And the third was the emerging risks from easing
+    policy into accommodative financial conditions. AI is something we're spending a lot
+    of time on as well. There's a lot of innovation in the district around AI. Last week
+    I was out in Pittsburgh meeting with some folks from BNY who have actually, their
+    largest U.S. office in Pittsburgh. And that is the center of a lot of their
+    innovation around AI and the focus that they're doing. They showed us some of the
+    tools that they're using. And they're really at the cutting edge. When I travel the
+    district broadly, I'm hearing a lot of different stories about how AI is getting
+    incorporated into different workflows. At Ohio State, they talk about making sure
+    that every student is taking classes in AI to think about how they should be using
+    it. And so they're more forward leaning in it. What I hear most often is that AI is
+    going to be a complement rather than a substitute. So this is a very important
+    innovation. It's going to be an innovation that's going to help people get to work.
+    It's going to help businesses get to work. It's going to help people get to work.
+
+[00:10:57] SPEAKER_00
+    And businesses are using it to help enhance the customer experience and give them
+    better insights around what's going on. The way I think about it is whether or not
+    it's something that's going to keep me up late at night or get me up early in the
+    morning. And I'm a little selfish about this because the only thing I really care
+    about is systemic risk. Or how much sleep you get. No, no, no. That doesn't matter
+    to me. But here's the thing. People can lose as much money as they want going into
+    something. this. Do you think about the concentrations? Does the AI bubble have a
+    wider impact on the financial system? We woke up to the derivative explosion in
+    2007, 2008, and found out it was directly linked to the banking system. Do you have
+    concerns either private credit or what's happening with AI have tentacles back into
+    the banking system that are reasons for concern?
+
+[00:11:45] SPEAKER_01
+    Yeah. So the financial markets are not the real economy, but they are an important
+    transmission into the real economy. And so it's a place that I watch carefully. In
+    private credit in particular, there's a lot to feel good about in private credit
+    markets. They tend to have reasonably stable funding. They've got seven to 10 year
+    lockups. There's no early redemption features. That means that they can stay in the
+    investments that they have for a long period of time. On the other hand, there is
+    ties back into the banking sector in that there's a lot of lending that's happening.
+    There's been significant growth in the lending that's happening from the banks into
+    the private credit universe, whether it be NAV loans, capital call lines, or other
+    sorts of lending. And what you tend to find in private credit, because it's outside
+    the banking system, is that they use special features like payment in kind, which
+    can increase some of the borrowings that some of the riskiest lenders or less
+    profitable companies can undertake. And so it's an area that I think we need to
+    watch. I feel generally good about private credit because of the long dated funds
+    that they have. But you have to remember that many of the investors are going to be
+    endowments, pension funds, and insurance companies. And if we see that, if we see
+    significant losses for pension funds, I'm not going to feel great about that.
+
+[00:12:53] SPEAKER_00
+    One last question on rates. I want to get back to that. Are you a Fed official who
+    believes that long term rates should come down? In other words, we're operating
+    above neutral, but it's a question about the pace? Or do you think we are at a
+    neutral rate right now and we're okay here?
+
+[00:13:12] SPEAKER_01
+    I think we're right around a neutral rate. I think we're barely restrictive, if at
+    all. You know, I grew up in the 90s. I grew up in the 90s. I grew up in the 90s. I
+    grew up in the 90s. And so when I look at the level of rates, to me, they don't seem
+    particularly elevated. You know, I grew up when rates were kind of 3% to 6%. And so
+    having a front end and a yield curve that's right around that 4% range feels to me
+    like actually pretty modest interest rates.
+
+[00:13:35] SPEAKER_00
+    Beth, thanks for having us here in Cleveland. And thanks for joining us this
+    morning.
+
+[00:13:37] SPEAKER_01
+    Yeah, thanks so much for making the trip.

@@ -1,0 +1,96 @@
+# 20230825_163000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 13 turns
+# audio 00:04:53 | processed in 25s (11.6x real time)
+# generated 2026-08-13T23:37:23+08:00
+
+[00:00:00] SPEAKER_00
+    Austin Goolsby, Steve. Scott, thanks very much. I am here in Jackson Hole with
+    Chicago Fair President Austin Goolsby. Austin, you've been among the more, I don't
+    know, optimistic, outspoken folks about the possibility of a soft landing. Do you
+    still feel that way?
+
+[00:00:16] SPEAKER_01
+    I still feel like there's a path, you know, I keep calling it the golden path, that
+    we could get inflation down without having a big recession. That would be virtually
+    unprecedented for inflation to come down as much as we need it. But thus far, it's
+    been going okay. So, you know, we still need more information coming in, but
+    nothing's happened in the last two months that make me think that the golden path is
+    impossible.
+
+[00:00:45] SPEAKER_00
+    I want to get more broadly to Chair Powell's speech, but he did say, and he re-rated
+    from a comment he made last year, that bringing inflation down is going to require a
+    period of below potential growth. He said that last year we haven't had it.
+    Inflation came down. Do you think we can do that without falling below potential
+    growth and without a rise in the unemployment rate? Maybe.
+
+[00:01:03] SPEAKER_01
+    I mean, that kind of raises the bar. My standard for what would be a major triumph
+    for the Fed would be if you didn't have a big recession. You got inflation down from
+    high levels down to target without a big recession. There's a second thing. Maybe if
+    you got beneficial supply shocks, you could even do it without an interruption of
+    growth. Maybe. But I do feel like that's a higher threshold. That's a higher bar.
+    Tell us about your base case. Are you done hiking? I don't know. As you know, I
+    don't like to speculate before the meeting, especially when you got important data
+    coming in on prices and inflation. It does feel like we're in a period where if
+    conditions keep going like what we've seen the last couple of months, our argument
+    is going to revolve around, well, how long should we keep rates? At the levels they
+    are rather than how much higher should the rates go?
+
+[00:01:59] SPEAKER_00
+    You know, since you don't want to speculate, I'll ask you to speculate even longer
+    term. What about next year?
+
+[00:02:04] SPEAKER_01
+    Is that a year when the Fed might be easing back on interest rates? Look, tell me
+    what happens to price inflation, especially. That's why we hire you is for you to
+    tell us. So we just got to watch the conditions on these. There are scenarios in
+    which I feel like it will be obvious that the Fed, the Fed needs to be more
+    aggressive. There are scenarios in which it's clear the Fed needs to be less
+    aggressive. And we're all trying to play by ear because this business cycle and this
+    circumstance is really very unusual.
+
+[00:02:41] SPEAKER_00
+    Talk about the Fed chair speech. It wasn't a victory speech. It wasn't a mission
+    accomplished speech, even though inflation has come down from 8 percent to, say, 3
+    percent or 9 percent to 3 percent. But they want to measure it. Should it be? Should
+    it be more of a victory speech that inflation is closer to being vanquished?
+
+[00:02:58] SPEAKER_01
+    Look, I learned from the first day I got here. I don't tell the chair what to what
+    to say or what to do. I think he was properly sober. Let's not conclude too much.
+    We've gotten a couple of good months of of improvement data on inflation. We saw
+    progress in the areas that we've been wanting to see progress on goods, on the
+    beginning of housing. But there's still a long way to go. So I think if the chair
+    had gotten up and said mission accomplished, that seems like it'd be premature.
+
+[00:03:32] SPEAKER_00
+    One of the things I remember about in the wake of the Silicon Valley bank is you
+    were among those who were more concerned about the potential impact of bank credit
+    tightening on the economy. It doesn't quite seem to materialize.
+
+[00:03:43] SPEAKER_01
+    So far, it does not seem like a materialized. You were wrong. There's been. Well, I
+    said I wanted to watch that. OK. And I've been happy to find that there has been
+    definitely been credit tightening. And you saw Chair Powell say there's been intense
+    credit tightening, but we raised the interest rate five hundred plus basis points in
+    a short period. There's always going to be credit tightening. The question was, is
+    there going to be more than just what you'd expect from monetary policy? So far, it
+    doesn't seem like there has been. So that so that's that's promising. Well, so far
+    is a good phrase because we have recently had a recent spike up in interest rates.
+    Yes. Does it cause you some concern for the economy? Does it change your outlook on
+    the long run? A little.
+
+[00:04:17] SPEAKER_00
+    You know, some concerns in the long run. You know, some concerns.
+
+[00:04:23] SPEAKER_01
+    It is what it is in a way. We're in a position where we're balancing off. There are
+    other readings like the GDPNow type readings that say maybe growth is accelerating.
+    So if the longer rates are going up and if there's some restraint coming, coming on
+    that side to bring it into balance, maybe that's OK. You don't have to react to
+    that. It's OK.
+
+[00:04:49] SPEAKER_00
+    Maybe that's okay. That's what we're trying to win. Scott Wapner's got a question
+    for you.

@@ -1,0 +1,376 @@
+# 20251215_160000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 45 turns
+# audio 00:17:26 | processed in 95s (11.0x real time)
+# generated 2026-11-30T10:34:38+08:00
+
+[00:00:00] SPEAKER_00
+    Welcome back. Our next guest issued a dissenting vote at last week's big Fed
+    meeting, pushing for even steeper rate cuts. Joining us here at Post 9 in a CNBC
+    exclusive is Federal Reserve Governor Stephen Myron. Governor, it's great to have
+    you back at Post 9. Welcome.
+
+[00:00:13] SPEAKER_02
+    Good day. Thanks for having me back.
+
+[00:00:14] SPEAKER_00
+    So I know you just gave this big speech at Columbia about inflation. And before we
+    dive into that, maybe you could just explain why you dissented for even sharper rate
+    cuts when some of your colleagues dissented because they didn't want to cut at all.
+
+[00:00:26] SPEAKER_02
+    Sure. So I think that policy is too tight. I think that underlying inflation, as I
+    just talked about at Columbia, is already running pretty close to our target, within
+    noise of our target. And the labor market, you know, sort of showing some signs of
+    worry. And so there's some lags between when the Fed does something and when it hits
+    the economy. We have to make policy for a year plus out. And my worry is that if we
+    remain too tight for too long, we're going to exert too much restriction on the
+    labor market and the unemployment rate will move too high.
+
+[00:00:54] SPEAKER_00
+    So there's a lot there. But how about the fact that you see inflation closer to
+    target? Because most people see inflation and they say 2.8% PCE, 3% CPI. That's not
+    target, 2%.
+
+[00:01:06] SPEAKER_02
+    No, it's not. 2% is the target. And there's a lot of folks who point to measured
+    inflation being closer to 3%. But my point is that a vast majority of the inflation
+    excess over target is a result of quirks of how inflation is calculated. And so
+    there's two main things that go into that. One of them is the housing market. The
+    way that housing inflation is made is measured is really, really lagging because it
+    looks at all rents. And people most usually only reset their rent when they leave,
+    when they change their lease, which means they move or they renew their lease or
+    they're changing homes. And that means that leases, all leases will lag current
+    market rents. So we know there's a real lag there. And we know that market rents
+    have been growing at about a 1% rate for a couple of years now, at least. So there's
+    going to be a lot of, there's going to be a lot of downward convergence and shelter
+    inflation. And the thing that gives me confidence in this is the period of catch up
+    when you compare certain measures of all tenant rent to new tenant rent, the catch
+    up is done, which means the uncertainty there is gone. The other thing that really
+    is distorting our view of inflation is what we call imputed prices for non-market
+    services. And so I gave one example this morning of something that's really
+    distorting people's view of inflation in my opinion, and that's portfolio management
+    fees. Portfolio management fees have contributed about a quarter of a point, 25
+    basis points to inflation in the last year. It's big, right? That's a really, that's
+    a really substantial contribution, way in excess of its historical averages, but
+    it's totally imputed. And it's based on the stock market moving higher just because
+    that's how BEA calculates it. But if you look at fees in the industry, everybody in
+    the financial industry knows that fees have been in downward trend. They've been in
+    deflation for 20 plus years. They fell 6% last year in 2024, right? So we know that
+    asset management fees are in trend deflation and have been for decades. And yet it,
+    because of the quirks of the, of the measurement process, it ends up being one of
+    the most important factors to core inflation, the way we measure it. And to me,
+    that's sort of, that just seems really wrong. We shouldn't keep rates too high. We
+    shouldn't ask people to lose their jobs because of quirks of the statistical
+    measurement process. That's just not how we should be setting policy.
+
+[00:03:05] SPEAKER_00
+    So do you disagree with Fed Chair Powell, who said that a lot of the inflation
+    remaining stubbornly high has been tariff induced?
+
+[00:03:13] SPEAKER_02
+    Yeah, I don't see it that way. I don't see tariffs as being a major driver of
+    inflation. You know, and I went through a lot, I went through this in a lot of
+    detail in my speech this morning about why I don't see that being the case. And I've
+    been consistent about it. I've been consistent about it. I've been consistent about
+    it. I've been consistent about that being the case. Now, you might think that if I
+    don't think the tariffs are driving inflation higher, then core goods will stay high
+    for a long period of time. And that would be a problem if I want to cut rates. But I
+    see so much disinflation in the pipeline because of shelter that that doesn't bother
+    me at all. As I said, market rents have been growing at a 1% rate for a couple of
+    years now. I see shelter inflation coming down below where it had been growing pre-
+    pandemic. And I think Goldman actually just a couple of days.
+
+[00:03:50] SPEAKER_01
+    They did over on Friday. Yeah. They see below pre-pandemic, below 2019 shelter
+    inflation. And then PCE housing going to 2.1 by December.
+
+[00:04:00] SPEAKER_02
+    So they see the same thing. So look, I don't see tariffs driving core goods at all.
+    But if that's not the case, then core goods may stay high for a longer period of
+    time. Doesn't bother me because there's going to be so much disinflation in the
+    pipeline from shelter that we can tolerate it. And we know that shelter disinflation
+    is coming because we can see where the market rents are. They are a window into the
+    future.
+
+[00:04:18] SPEAKER_01
+    To your point, though, on leases, makes total sense. People get how leases renew and
+    they stair step over a year, you know, it takes a while. Couldn't you say the same
+    thing about tariffs or pricing in general that's contract based, that maybe some of
+    those aren't fully set yet? A seller hasn't had the chance to reset a price?
+
+[00:04:35] SPEAKER_02
+    Yeah, you know, you could. And as I said, you know, I don't yet see tariff induced
+    inflation in the inflation data. I do not. My read of the data is that tariffs are
+    not driving any material increase in inflation. However, I do allow for the fact
+    that that may yet come. You may yet see tariff induced inflation. However, if you
+    do, I think there's a couple of things to be said about it. One of them is that it's
+    the type of thing that you would look through. Monetary policy works by balancing
+    supply and demand in the economy. If demand is too high, we can raise interest rates
+    to pull it back. If you get prices going up because of something like a tariff or
+    something like a value added tax, standard central bank practice is to look through
+    it because that increase in prices is not indicative of a supply demand imbalance.
+    Prices didn't move higher because demand move higher. And so as a result, it's not
+    necessarily to pull in demand to compensate for that. That's just not how that's
+    just not how central banks should behave. So I don't yet see tariff driven
+    inflation. We may get some eventually. We haven't yet. If we do, standard practice
+    would be to look look through it.
+
+[00:05:34] SPEAKER_00
+    And you don't really see it in the longer term inflation expectations. You'd see it
+    show up there and we're not really seeing that. But here's my question, Governor
+    Meyer. And even if even if you're right and inflation isn't as pressing of an issue
+    as some on the Fed think it is, arguing for a double rate cut at a time where the
+    economy is doing pretty well and GDP is tracking three point six percent. Seems
+    extreme. Yeah.
+
+[00:05:56] SPEAKER_02
+    So one, we don't know exactly how the economy is doing. The labor market has been
+    showing, you know, a trend of weakening over the past several years. And there's no
+    evidence that the trend has changed. And the unemployment rate, you know, sort of
+    has poked up a little bit. Now, Congress didn't tell us to target economic growth.
+    They told us explicitly to target employment. And so that's what I think we need to
+    we need to be looking at it. And indicators there are still that we're not at a
+    maximum employment rate. We're we're we're we're actually quite a ways away from it.
+    And the trend that we're on is is is not like severe stress in the labor market yet.
+
+[00:06:29] SPEAKER_00
+    Yes, the unemployment rate has ticked up. Trend is is not good. But that's why the
+    Fed's cutting rates.
+
+[00:06:34] SPEAKER_02
+    No, there's not. There's there's there's far from severe stress. The labor market as
+    a whole, as it currently stands, is still currently in a good place. The question
+    is, what's the trajectory and how long are the lags of monetary policy? Now, nobody
+    knows exactly how long the lags are, but I think conventional wisdom is there about
+    twelve to eighteen months. I would say that's probably fair. And if that's the case,
+    then you need to make policy now for twenty twenty seven. We need to make policy now
+    for twenty twenty seven. And if we are looking at, as I said before, the supply
+    demand and that imbalance in housing being more reflective of twenty twenty two.
+    Right. We shouldn't be making policy for twenty twenty two. We need to make policy
+    for twenty twenty seven. And if the labor market continues on trajectory, it's on we
+    and inflation continues upon the trajectory that I outlined this morning. We will be
+    in a really bad spot in twenty twenty seven because inflation will be undershooting,
+    you know, will be down towards our target and the labor market will be, you know,
+    will be quite a bit weaker because we kept policy too tight. Policy right now is too
+    tight. If we don't take steps to adjust it, it'll be too weak, you know, you know,
+    further out in time.
+
+[00:07:33] SPEAKER_01
+    This this the statement by Powell the other day that we're overstating jobs by as
+    much as what, 60K. Is that is that a widely held view is shared by you?
+
+[00:07:42] SPEAKER_02
+    You know, it may be. I'm sort of not one to try and gain the revisions in the
+    system. You know, economic data are are almost. Always revised. CPI, of course, is
+    an exception. I'm not one to try and second guess exactly exactly what their
+    revisions will be when I try and get a more nuanced view of economic data
+    measurement. It's of the type that I did this morning, not in terms of second
+    guessing is are the are the data going to get revised away, but more of do the data
+    mean what we think they mean? Right. Do the concepts relate exactly to the concepts
+    that we actually want to focus on? And the things that I analyzed this morning, I
+    think the answer is no. On a. A couple of them, right, especially especially the
+    portfolio management fees, which, as I said, we know we all know in the financial
+    industry they've been in trend decline for decades. I don't think that would be
+    surprising to anybody watching this program every year. There's a new article about
+    how investors are benefiting from the lowest fees ever. So how is the case this
+    would be one of the biggest contributors? I agree.
+
+[00:08:40] SPEAKER_01
+    When PCG comes out, we talk about it on every print. How kind of silly it is.
+
+[00:08:44] SPEAKER_00
+    It's silly. It's a reflection of the stock market.
+
+[00:08:46] SPEAKER_02
+    We shouldn't ask people to lose their jobs for that. I mean, I just think that's I
+    just think that that's wrong. But so I'm more of a more of. Let's sort of think
+    about the data in a very in a very nuanced way. Do they mean what we think they
+    mean? Do they relate to the concepts that we actually care about and that the
+    Congress told us to focus on? I'm less of somebody who's inclined to sort of say
+    that the data are are are sort of false at face value and are going to be revised
+    away. And that may be the case. It's just it's just never really been one of one of
+    my one of my sort of go to.
+
+[00:09:14] SPEAKER_00
+    The other case we hear from the Hawks, not just the worried about the worries about
+    inflation and we're not a target. The other case that we hear is that doesn't seem
+    like the. Monetary policy is too restrictive right now. It sounds like you very much
+    disagree with some of your colleagues about just how restrictive policy is right
+    now.
+
+[00:09:31] SPEAKER_02
+    Yeah, I mean, I disagree. I think, first of all, if you look at the labor market
+    data, they speak for themselves in terms of confidence indicators of how plentiful
+    jobs are or small business sentiment indicators about how difficult it is to find
+    employees. I think the trajectory of the labor market data is pretty clear. And then
+    I think if you look at the if you look at the housing market, you know, which, of
+    course, is the most important financial condition and most cyclical. And that's the
+    most important factor of the economy. You know, it's remained in pressure for for a
+    while now. I think that there's
+
+[00:09:59] SPEAKER_00
+    no question about it. But the Fed is cutting rates and the market rates are not
+    reflecting lower rates, at least on the long end. And that is keeping mortgage rates
+    very high.
+
+[00:10:09] SPEAKER_02
+    What do you make of that? Well, some of that was some of that was front. Some of
+    that was front run, right? The decline in interest rates happened gradually over the
+    over the course of the year, even before we actually started cutting rates. And and
+    and I would expect that they eventually would come in with lower. With lower. With
+    lower interest rates. I don't see anything in inflation expectations data that make
+    me think that we're that we're making a mistake by saying at all.
+
+[00:10:29] SPEAKER_01
+    So you think you don't think cutting the short term rates would steepen further the
+    curve?
+
+[00:10:33] SPEAKER_02
+    No, it might see it will steepen further the curve. That's what happens with
+    interest rates. But I would still expect long rates to decline along with short.
+    Yeah, but maybe they just don't decline by as much. I mean, every cutting cycle
+    steepens, steepens the the yield curve. It's just that long rates don't go down by
+    quite as much.
+
+[00:10:50] SPEAKER_00
+    Yeah. I mean, a lot of people think that the monetary that more cuts. Won't have
+    that big of an impact because there's still some sort of housing shortage, which is
+    keeping prices high. And then there's A.I., which may be keeping the unemployment
+    rate drifting a little bit higher. At least we're seeing fewer hirings.
+
+[00:11:06] SPEAKER_02
+    Yeah. Well, if we are seeing fewer hirings because of A.I., then there's then
+    there's two questions. First of all, I'm not totally convinced that's the case. But
+    if that were the case, then there's two questions. One is, is that permanent or is
+    that transitional? Right. And if it's permanent, then you might think that that's
+    the type of thing that Montagnard. Policy shouldn't respond to because it just means
+    that maximum employment has changed. Right. The amount of maximum employment has
+    gone down if it's permanent. Now, I would say that I think that we've you know, the
+    country's, you know, 250 years old. We live through a lot of technological
+    innovations, a lot of technological changes. A.I. is obviously, you know, if it if
+    it lives up to promise, it'll be one of the more important ones that that we've
+    experienced. But in none of the previous ones did we really have, you know, a
+    permanent change in maximum employment. Right. Sectors rise and fall and new
+    technologies. Create new opportunities and new jobs. And so I would be disinclined
+    to think that if if people are losing their jobs because of A.I., I would be
+    disinclined to think that it's it's in any sense permanent. Now, it could be
+    transitional as new industries get created. And one example that I like to give is
+    that, you know, you think about social media, you know, sort of destroyed lots of
+    jobs in, for example, journalism. Right. But it also created new job categories like
+    social media advertising strategists that didn't exist before. And then we created
+    tens of thousands of that. And so I think that's a pretty good example of that type
+    of job. And and I don't know what new jobs A.I. is going to create that we haven't
+    even conceptualized now because we don't even we can't even define the category like
+    prompter. Right. Like, are we going to have professional like I'm professional
+    prompter, right? Like like, is that going to be a job that we didn't even think
+    could have possibly existed a year ago? So I'm inclined to think that technology,
+    yes, it destroys jobs, but it also creates new jobs. And to that extent, if people
+    are not being employed now because of it, that is something that the Federal Reserve
+    has to accommodate by creating a labor market in which those new jobs can actually
+    create jobs. Right. Right. Right. Right. Right. Right. Right.
+
+[00:12:56] SPEAKER_00
+    Right. And so I think that's a good example of a job that's going to come into being
+    instead of snuffing them out before they get started.
+
+[00:13:00] SPEAKER_02
+    Speaking of new jobs, Kevin Hassett versus Kevin Warsh. Do you have an opinion
+    either? I do not make personnel decisions. You know, I think I think I think Kevin
+    is I think Kevin is a fantastic name. You know, it's it's it's a great name.
+
+[00:13:11] SPEAKER_00
+    I'll ask another way. So so Kevin Hassett's, you know, there's been some he's been
+    dog lately by by being too close to Trump.
+
+[00:13:19] SPEAKER_00
+    There's some, you know, there are reports that there's been some concern. I don't
+    know. Maybe there'll be credibility issues because he's close to Trump and he's just
+    going to do what he wants. This is something that came up when you were nominated to
+    be Fed governor. So I do wonder if you could just reflect on that and whether that's
+    a legit concern.
+
+[00:13:35] SPEAKER_02
+    Yeah. So, look, I mean, I think the most important thing is getting the policy
+    right. And if you get the policy right, then the economy will do well. And if you
+    don't get the policy right, the economy will not do well. And if you get the economy
+    right. So if you get the policy right and the economy does well, financial markets
+    will reflect that, too. At the end of the day, financial markets care about
+    outcomes. They care about cash flow streams. They care about streams of income. And
+    that will be a function of the policy choice that's made, not of sort of words of is
+    this person close to that person? Is this person doing something for good motives or
+    bad motives? I don't think any of that matters. At the end of the day, financial
+    markets care about cash flow. They care about streams of income. And if the streams
+    of income are good because the Fed is doing its job and preventing recessions and
+    preventing law and preventing large inflations, then the streams of income will be
+    good. And financial markets will reflect that. And the economy will reflect that,
+    too.
+
+[00:14:26] SPEAKER_00
+    So the markets will be the check, which is what I've said about the bond market.
+    But, I mean, the fact that President Trump really is vocal about wanting lower
+    interest rates, does that not enter your mind? Is that not going to be a force for
+    the next Fed chair?
+
+[00:14:39] SPEAKER_02
+    Look, like everyone else, he's entitled to an opinion. You know, he's entitled to an
+    opinion on rates. We have lots of people in the political world who give their
+    opinions on rates on both sides of the aisle. Lots of people have an opinion, and
+    everyone's entitled to give it. My perspective is that groupthink is really, really
+    bad and that it's very easy to settle into a lazy and complacent consensus where you
+    don't have your views checked and challenged. And so I want to hear as many views as
+    I can about differing views on the economy, inflation, labor markets, interest
+    rates, so that I can always interrogate my views and figure out where I might be
+    wrong and thereby arrive at a better conclusion. I don't care where those views come
+    from. They could come from President Trump. They could come from anyone else. They
+    could come from anybody in the world. If it's a good idea and a good thought, I want
+    to hear it.
+
+[00:15:23] SPEAKER_00
+    Has he talked to you about – so your term is up, right, end of January. Has he
+    talked to you about continuing in that role because that will be a seat to fill or
+    whether he would use that to put in the next Fed chair?
+
+[00:15:34] SPEAKER_02
+    He has not talked to me about that. And, you know, yes, my term ends the end of
+    January, yeah.
+
+[00:15:42] SPEAKER_00
+    So you'll be there for the January 28th meeting?
+
+[00:15:44] SPEAKER_02
+    I will be there for the January 28th meeting. And until somebody else is confirmed
+    for it, I won't be there. For my seat, I anticipate I would continue in that seat
+    until somebody is confirmed for that.
+
+[00:15:54] SPEAKER_00
+    And will you keep dissenting for 50 basis points?
+
+[00:15:57] SPEAKER_02
+    You know, it depends what we do on policy. You know, we have, as you pointed out
+    before, we have been cutting rates. And so the amount of restriction has been
+    declining somewhat. It's still not declined as much as I really would like it to,
+    but it has declined somewhat. And as that amount of restriction declines, the
+    imperative to dissent for an extra big cut, becomes similarly lessened. So, no, I
+    won't commit to always dissenting in favor of 50.
+
+[00:16:26] SPEAKER_00
+    You're also going to get some new hawkish voters on the committee next year as well.
+    I wonder if you think that's going to change the trajectory of policy.
+
+[00:16:34] SPEAKER_02
+    Yeah, we'll get some new hawkish voters. We'll lose some old hawkish voters. And,
+    you know, we'll have to see where the balance chips out. You'll have to battle each
+    one of them. But, you know, look, I'm of the view that monetary policy needs to be
+    forward-looking because of lags, right? So we need to keep that in mind. So we need
+    to make policy based on a forecast. A lot of my colleagues have a view that monetary
+    policy should be more data-dependent, that you should respond to the data that come
+    out. My view is that's too backward-looking. And if you wait to sort of see all the
+    outcomes you want in the data, you're going to end up with a bad policy because of
+    these lags. And so you'll wind up just jumping around too much. Now, if the data
+    come out in ways that are more indicative, that lower policy is appropriate, I
+    suspect even the most hawkish of hawks will have a reasonable, reasonable response
+    to that and become less hawkish.
+
+[00:17:19] SPEAKER_00
+    All right. Well, thank you for joining us to discuss the views. Always, always
+    helpful. Thanks for having me. Stephen Myron, Fed governor.

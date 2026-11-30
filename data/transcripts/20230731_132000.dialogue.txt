@@ -1,0 +1,170 @@
+# 20230731_132000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 23 turns
+# audio 00:10:32 | processed in 57s (11.1x real time)
+# generated 2026-11-30T10:02:49+08:00
+
+[00:00:00] SPEAKER_00
+    Well, the Federal Reserve raised rates for the 11th time last week, just before
+    receiving a cooler inflation report on the Fed's favored inflation gauge. Wall
+    Street thinks the Fed should be finished raising rates, but policymakers see one
+    more rate hike before the end of this year. So how much more work is there left to
+    do? And a first on Yahoo Finance, I want to bring into the program, President of the
+    Chicago Federal Reserve, Austin Goolsbee. President Goolsbee, it's great to see you.
+    Thanks so much for joining me.
+
+[00:00:29] SPEAKER_01
+    Yeah, thanks for having me back.
+
+[00:00:32] SPEAKER_00
+    So you voted to raise rates again last week. And since then, we've gotten a reading
+    on your favored inflation gauge, core PCE, showing an easing in inflation for the
+    month of June, sort of echoing what we saw with the CPI report for that same month.
+    And we also got some cooler wage growth data for the second quarter. So taking this
+    data together with last week's rate hike, how restrictive do you see the policy
+    right now?
+
+[00:00:59] SPEAKER_01
+    Well, I, it was fabulous news, to get inflation, to see that inflation is coming
+    down in this way. And it's important to note, there's different ways you can view
+    inflation. And we tend to look backwards for over the last year. But the new
+    information, of course, is just the monthly reading. And the monthly readings have
+    been coming in quite good. So our goal is to stick on what I call the goal. golden
+    path, which is let's get inflation down without causing a major recession. And that
+    will be a triumph for the Fed, a historic triumph. It's very seldom happened that
+    way. We've never been able to get inflation down even as much as we've gotten it
+    down so far without a recession. So the restrictiveness of the policy rate, we're
+    going to have to play by ear and we'll get several more major data points before the
+    next meeting. But it's looking like we're walking the line pretty well.
+
+[00:02:05] SPEAKER_00
+    Okay. I want to come back to that in just a second. But before that, last time you
+    and I spoke back in May, you were worried about the early innings of a credit
+    crunch. We're now more than four months since the failure of Silicon Valley Bank,
+    other regional bank failures. How do you view credit conditions now?
+
+[00:02:23] SPEAKER_01
+    So far, that's been the dog that has not been barking. So we've seen a stabilization
+    in the bank sector. We've seen money coming back into bank deposits. Whenever you
+    get a rate tightening cycle like the one that we've experienced where we're up 500
+    basis points in 15 months, let's call it, that will mean tighter credit conditions.
+    But so far, we have not seen anything tighter on the credit conditions than what you
+    would expect for such a rate tightening cycle. So that's been heartening to see.
+
+[00:02:59] SPEAKER_00
+    Okay. So you mentioned things are looking pretty good on the inflation front. You
+    got that better PCE number, the better CPI number. The dog hasn't barked, like you
+    just said, on credit conditions. So how much more work do you see left to do to
+    really bring inflation down from here?
+
+[00:03:17] SPEAKER_01
+    That's the key question. Thus far, I think we have been disproving the folks that
+    have, let's call it a stable Philippine. That the only way to get inflation down is
+    to crank up the unemployment rate and engineer recession. And there are a great many
+    economists who have been arguing that. The last six months have proven that wrong.
+    And the stable Phillips curve idea was kind of broken before there ever was COVID.
+    And now we're coming out of COVID and it's broken again. And as I say, two brokens
+    do not make it fixed. I think let's... Let's follow the data. And this business
+    cycle was so sufficiently strange and sufficiently unusual that I don't think that
+    the normal rules of a direct trade-off between unemployment and inflation
+    necessarily have to apply. They certainly have not applied in the last six months.
+
+[00:04:16] SPEAKER_00
+    So to your point, given the resiliency that we're seeing, does that still allow you
+    for more room to do one more rate hike later this year?
+
+[00:04:25] SPEAKER_01
+    I don't know. As you know, Jennifer, I'm not a fan of tying our hands before we get
+    the data. We still have months before the next meeting. I will say thus far, we're
+    on the golden path. And we got to walk that line. We're going to stick to it. But
+    that effort to get inflation down thus far is working. And if we can do that without
+    generating a major recession, that's a big achievement for the Fed.
+
+[00:04:53] SPEAKER_00
+    You've been a fan of moving more cautiously. Do you feel it would be prudent to skip
+    the September policy meeting to allow for more time to collect data and then decide
+    whether you would want to raise rates again later in the fall?
+
+[00:05:08] SPEAKER_01
+    I don't know. You know, it's a hypothetical. We're going to get multiple important
+    observations about both inflation and the job market between now and September. And
+    I'm open to reading the data. If there's a major change of conditions, I haven't
+    made up my mind, for what should happen in September. But this golden path, which so
+    far we're sticking on that line, that would be a triumph. And it's certainly a
+    possibility at this point.
+
+[00:05:40] SPEAKER_00
+    Certainly a possibility to skip September or to stop raising rates if you have
+    enough good inflation by September.
+
+[00:05:49] SPEAKER_01
+    As I say, all of the above. There's nothing off the table. There's nothing
+    specifically on the table. Let's not tie our hands of what we're going to do before
+    we get the information. So far, we've gotten inflation down without a recession and
+    indeed without even raising the unemployment rate, a thing that many economists said
+    was literally impossible. So let's keep our eye on the new monthly inflations in
+    core, both goods and services and housing, because the goods inflation, we've seen
+    nice progress. Housing is now supposed to start dropping. The housing inflation is
+    supposed to start dropping as we get the market rents kind of flowing through into
+    the way the index is calculated. And anything that we're getting in the near term,
+    reducing services inflation, is in a sense just an added bonus. Because we have not
+    thought, we have always thought that to be the stickiest part of inflation, that
+    we've seen actually some progress on that front, was unexpected and a nice bonus.
+
+[00:06:59] SPEAKER_00
+    So in order to move into that extended hold, if we were to get a couple more
+    readings on core inflation, similar to the last couple that we received, would the
+    data suggest stopping?
+
+[00:07:13] SPEAKER_01
+    Well, you saw the median SEP at an earlier Fed meeting. And I will just point out,
+    the market expectations about rates are pretty similar to what's in the SEP, even a
+    little less aggressive. And yet the market expectations of inflation are firmly
+    anchored right around the target. That's what you want on the Golden Path. And it
+    doesn't forecast a major recession to do that. And that will be a triumph. If we get
+    to that and we come into September on the Golden Path, I think everybody will be
+    feeling good about where we are.
+
+[00:07:54] SPEAKER_00
+    All right. So maybe that, that could have marked the peak then if we continued on
+    this golden path and it sounds like then kind of looking ahead eventually as you
+    look to hold rates for some time at you know certain elevated levels as inflation
+    comes down how will you judge whether the policy rate has become too restrictive and
+    needs to be trimmed
+
+[00:08:20] SPEAKER_01
+    that's super important that's the balancing act of of walking the line is that once
+    once you find the golden path you gotta stay on it and and you gotta just keep
+    monitoring the new information now i've seen a lot of people trying to emphasize
+    wages almost treating it like it's a leading indicator for price inflation and the
+    only thing i will observe is that historically it's not at all wages lag price
+    inflation they do not they're not a leading indicator of it so i i would caution
+    everybody don't don't make too much of about inflation prediction when you see what
+    wages are doing it's more like what's happening to price inflation today is the
+    indicator of what will happen to wages six months from now
+
+[00:09:10] SPEAKER_00
+    all right and then before we wrap up i do want to get your thoughts on the proposed
+    capital requirements uh last week from uh vice chair of supervision michael barr how
+    do you think that capital proposals will impact lending as well as liquidity and
+    capital markets and do you think that they could address some of the problems that
+    led to the downfall of silicon valley bank and other regional bank failures
+
+[00:09:36] SPEAKER_01
+    well jennifer as you know i'm a long time advocate of high capital in the entire
+    financial system but especially in the banking sector i'm it's it's not the role of
+    the of the regional banks to set policy that comes from the board in dc but i will
+    say that the in in an environment like the one we're in where we've raised rates
+    quite a lot in a short period anything you can do on the macro prudential side to
+    strengthen the banking sector and keep it resilient and prevent financial crisis
+    that that's a big win it's important that we do that at the same time we're trying
+    to navigate this golden path of getting inflation down
+
+[00:10:19] SPEAKER_00
+    all right president goolsby we'll have to leave the conversation there but thank you
+    so much for your insight as always look forward to speaking with you soon
+
+[00:10:27] SPEAKER_01
+    yes thank you jennifer
+
+[00:10:29] SPEAKER_00
+    that's austin goolsby president of the chicago Federal Reserve

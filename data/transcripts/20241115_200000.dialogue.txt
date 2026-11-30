@@ -1,0 +1,213 @@
+# 20241115_200000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 20 turns
+# audio 00:11:49 | processed in 60s (11.8x real time)
+# generated 2026-08-14T00:22:30+08:00
+
+[00:00:00] SPEAKER_00
+    Tom, thanks so much for joining me. It's great to have you back on the program.
+
+[00:00:03] SPEAKER_01
+    Glad to be here.
+
+[00:00:04] SPEAKER_00
+    This week, we got new readings on consumer and producer prices that did not show
+    progress towards your 2% inflation target. The consumer price index holding steady
+    on a core basis at 3.3%, the same level since September, up a tick from this summer.
+    Producer prices also similarly warmer. Fetcher Powell says he now expects an uptick
+    in your core PCE preferred inflation gauge for the month of October. Does the
+    stickiness of core inflation signal that inflation risks getting stuck above your
+    target?
+
+[00:00:38] SPEAKER_01
+    Thanks. So maybe I'll talk about the data and then also what I'm hearing in the
+    marketplace. You know, on the data side, I've always expected that the last half of
+    this year, core inflation would stay flat somewhere in the high twos on a PCE basis.
+    And the reason for that is that the reads last year. We're so good in the second
+    half of the year that the comps were just very difficult. And so the numbers are
+    coming in there about what we expected. We may get some good news in the first
+    quarter of the year because you'll remember the first quarter was not very good from
+    an inflation standpoint. I am still seeing progress. And where I'm seeing it most is
+    when I talk to people and the way I put it is this consumers have been frustrated by
+    high prices for a while, but they're finally acting on it. They're buying on
+    promotion. They're trading down. They're going to lower price outlets. You can look
+    at earnings reports of the everyday low price guys and you can see it. Consumers are
+    making choices and those choices are sending messages to price setters that their
+    pricing power has just gotten limited. And so I'm seeing that roll out as I test
+    with businesses what they're planning for the first quarter in terms of price
+    increases. I'm not hearing the kind of inflation we've seen in the past. And that
+    gives me hope that as we get through the first quarter, those numbers will come
+    down.
+
+[00:01:46] SPEAKER_00
+    So it sounds like going into next year, do you do expect inflation to come down from
+    this sort of sticky core level that we've seen in the past? So it sounds like going
+    into next year, do you do expect inflation to come down from this sort of sticky
+    core level that we've seen in the past? So it sounds like going into next year, do
+    you do expect inflation to come down from this sort of sticky core level that we've
+    seen in the past?
+
+[00:01:53] SPEAKER_01
+    It's my expectation and it's my hope. You know, trust but verify.
+
+[00:01:59] SPEAKER_00
+    Of course. President-elect Donald Trump has pledged across the board tariffs 10% on
+    all U.S. imports, 60% on all Chinese imports. Do you see tariffs as a one-time reset
+    in prices or could there be ongoing longer-term inflationary effects that would
+    cause you to rethink the battle with inflation?
+
+[00:02:21] SPEAKER_01
+    We have a researcher on my team. We have a researcher on my team. He wrote a great
+    article on electoral uncertainty saying you think election uncertainty is about the
+    candidate, but it's actually more about what's the agenda actually going to be as
+    opposed to, you know, what people have talked about and then how much of it gets
+    implemented. And I think we're a long way away from knowing what we're going to have
+    in tariffs, how big they're going to be, whether we have retaliation or not. And so
+    it's awfully hard to know what the impact is on inflation. Obviously, if you
+    increase the cost of goods coming in the country, that cost will at least in some
+    part get passed on. But a lot depends on what we've got, how long it lasts, what the
+    behaviors are on the back side. And it's just hard to make a call on that.
+
+[00:03:01] SPEAKER_00
+    How are you viewing the strength in the job market now?
+
+[00:03:04] SPEAKER_01
+    Hiring levels down to 2014 levels. People are managing headcount down largely
+    through attrition. But they're also still being very cautious on letting people off.
+    You saw initial claims yesterday, still very low. And so it's a low hiring, low
+    firing environment. That doesn't feel to me like a long-term equilibrium. It feels
+    to me like. Either people are going to end up, you know, trusting demand, finding
+    that they're short staffed and hiring again, or feeling the margins compressed and
+    starting to lay people off in my conversations. That's why I then push on. Are you
+    planning layoffs? And I have to say, you're just not hearing it at any scale. And,
+    you know, well, it takes time to plan a layoff.
+
+[00:03:42] SPEAKER_00
+    All right. So given your sentiments on inflation and the job market, how restrictive
+    do you think you are right now?
+
+[00:03:49] SPEAKER_01
+    I think we're restrictive enough. The whole notion of what the neutral rate is. Is
+    one of these unobservable variables that people look for in the forest and can never
+    find. And so I think you have to sort of see how restrictive you are by what's
+    happening in the economy. I do think inflation is coming down. That's a sign we're
+    restrictive. It's just hard to know whether we're somewhat restrictive, a little bit
+    restrictive, very restrictive. And you've seen in the SEP the broad range of
+    estimates of our star of me and my colleagues. We'll just have to figure it out as
+    we go.
+
+[00:04:19] SPEAKER_00
+    Yeah, I guess to follow up on that, I mean, how restrictive do you think you need to
+    be? In this environment and going forward, given your outlook?
+
+[00:04:27] SPEAKER_01
+    Well, I'd like to get inflation sustainably down to two percent. That's the core of
+    being restrictive. I don't think we have to be as restrictive as we were, you know,
+    three or four months ago. That's why I voted for the last two rate decreases,
+    because I think we can recalibrate rates to a somewhat less restrictive level and
+    still have the impact we want to have on inflation while having somewhat less impact
+    on demand.
+
+[00:04:49] SPEAKER_00
+    What would cause you not to cut rates in December?
+
+[00:04:55] SPEAKER_01
+    There's so much that's going to happen between now and then I let the data come in.
+    We've got the option value of allowing it to come in and then we'll have a good
+    discussion to make a call.
+
+[00:05:04] SPEAKER_00
+    Treasury yields have backed up some 90 basis points since you first cut rates in
+    September. You've cut rates by cumulative 75 basis points. How does that work into
+    your calculus for setting rates? And does that complicate your job?
+
+[00:05:20] SPEAKER_01
+    Well, I thought you were going to say, why is the yield curve been inverted for so
+    long and now it's finally un-inverted? So we'll take that into account. That is some
+    good news. Look, rates came down significantly during the summer, I think, in
+    anticipation of what was going to happen since we first started cutting rates. I'd
+    say the data has come in, the demand data has certainly come in stronger. There's a
+    lot of conversations going on about what next year might look like. And most people,
+    I think, are moving toward the, hey, the demand might be healthier than I'd
+    otherwise thought. And, you know, that's probably got some implication to maybe
+    fiscal's playing a role. Most people don't understand we control the short end of
+    the curve. We don't control the long end. And there's a lot of factors going on
+    there. And so I think we're doing the right thing on the short end of the curve. I
+    know a lot of people are happy that the yield curve is un-inverted. We'll see what
+    happens over time. As we've shown in the last four or five months, it can move
+    around a lot.
+
+[00:06:11] SPEAKER_00
+    And to your point, the economy does look like it is remaining strong here, strong
+    retail sales numbers out today, consumer spending solid. You mentioned your
+    sentiments on the job market. You think inflation is going to be a big factor. Yeah.
+    Yeah. Yeah. Yeah. I think inflation is going to continue to come down. So what does
+    that spell for the pace of rate cuts? Given that you do have a strong economy and
+    that demand seems to be strong right now, does that spell a slower pace for rate
+    cuts going forward?
+
+[00:06:40] SPEAKER_01
+    Well, I think about it in two phases. There's recalibration and then there's
+    normalization. Recalibration is what, you know, we've been doing, which is to say
+    with inflation as close to target as it's been, with unemployment as close to the
+    natural rate as it's been, you know, it's going to slow down. The one number that
+    seemed a little out of sync was the fed funds rate. So you can afford to bring that
+    down to a somewhat less restrictive level. And so that's what we've done the last
+    couple of meetings. You're going to have to then turn to normalization. When we
+    start to normalize rates in a world with an uncertain R-star and an uncertain
+    forecast for the economy, you probably do want to be a little bit more careful. I
+    think was it? I think President Logan gave a speech I liked yesterday talking about
+    slowing the boat down. the boat down as you approach the dock uh so then you said
+    you think you're fairly restrictive now and you're pointing to slowing down the boat
+    as you approach the dock there's still room to cut a little bit here though is that
+    correct well if you look at where we are right now we're above each member of the
+    fomc's best estimate of what neutral is at the september meeting and so that does
+    suggest that every one of us imagines that where we are right now is restrictive yes
+    and so how where do you see neutral and how much room there is left to cut at this
+    point well we'll see i think i i'm always been the mindset that trying to pick a
+    number when the models will give you a standard error of 200 basis points either way
+    and the models vary by 200 basis points themselves is sort of a fool's errand and so
+    i'm more in the world of trying to understand whether i think we see demand
+    flourishing or weakening whether we see uh you know inflation settling or staying
+    stubbornly high and to respond with interest rates based on that information not on
+    a minute by minute basis or even a month by month basis but on a medium term basis i
+    think that's the way you sort of sort your way through neutral and um and i think
+    that's probably a better way to conduct policy than to try to pick a number decide
+    that's neutral and go move the boat to that dock want to ask you what's your view on
+    productivity how are you viewing productivity and the possibility that it could
+    remain strong as you look at a strong economy perhaps stick your core inflation at
+    the moment uh the job market and the sentiments you shared on that and how that
+    would factor in to the pace of rate cuts well really gratified by how strong
+    productivity has been over the last couple of years obviously that's helped us you
+    know keep wage inflation unit cost uh down and that also uh grow so it's been a huge
+    help um we'll see how long it lasts i do believe a lot of today's activity everyone
+    wants to talk about ai and maybe that'll help in time but i think a big part of
+    what's happening here is the aftermath of the experience of two years ago companies
+    were short workers they needed to do something and so people invested in automation
+    they redesigned their processes and what we're seeing now in productivity i think is
+    the outgrowth of the investments made a couple years ago now i believe those
+    investments can and will continue because i think we are likely to be short labor
+    for you know not just a year or two but for 10 or 20 given demographics and
+    fertility and all the rest of that and so i do think there's incentive for
+    businesses to continue to be investing in productivity then you can see that on the
+    back end so i'm encouraged by it i'm hopeful we'll see more i attribute it much more
+    to specific targeted initiatives taken in the context of shortage than i do to you
+    know some mega galactic thought like artificial intelligence so they may help us
+    that may help us in time speaking we were talking about the treasury market i'm
+    curious if there's so much volatility in the treasury market would that cause you to
+    stop your balance sheet runoff well um we uh made significant investments in the
+    balance sheet during the coveted era um you know we've committed to try to normalize
+    as best we can um we are looking for signals the the desk has been very clear about
+    some of the ones we look at that would suggest that uh you know we hit the time
+    where we go from uh abundant to ample uh reserves and uh we're not really seeing
+    those signals yet who knows you know when they'll show up i don't think the treasury
+    rate though is one of those signals i think it's more about the functioning of the
+    markets if president trump i should say president-elect trump were to pressure the
+    fed to lower rates but the fed did not feel that that was the appropriate course of
+    action how would the fed respond to that we run a a committee that i think the
+    american public would be proud of you've got 19 independent people uh very
+    thoughtful independent research staffs trying their best to do the right thing for
+    the american people and then have a conversation where we put all of our best
+    thinking on the table and wrestle with the issues and try to come up with the best
+    answer and that's what we've been doing through my seven years on the committee and
+    that's what i anticipate continuing tom thank you so much for your insights so
+    appreciate it hope to speak with you again soon

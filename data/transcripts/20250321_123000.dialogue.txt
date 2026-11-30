@@ -1,0 +1,223 @@
+# 20250321_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 25 turns
+# audio 00:14:28 | processed in 54s (16.0x real time)
+# generated 2026-08-14T00:36:04+08:00
+
+[00:00:00] SPEAKER_01
+    We are pleased to be joined by Austin Goolsbee, the Chicago Federal Reserve
+    President. Austin, thanks for joining us this morning.
+
+[00:00:07] SPEAKER_02
+    Yeah, Steve, great to see you again.
+
+[00:00:08] SPEAKER_01
+    Okay, so the last time we talked, you said, tell you the weather, you'll tell me the
+    jacket. And that's part of your way of saying that you don't comment on the weather,
+    you just have to react to what's out there. Okay, so we had the Fed meeting this
+    week, and we learned that inflation is hotter and growth is cooler. So now tell me
+    what jacket to wear.
+
+[00:00:32] SPEAKER_02
+    We're still waiting to go outside. You know, when you got a lot of uncertainty, I do
+    think you need to wait to see some of these things get cleared up. On the policy
+    side, as you know, Chicago's the 7th district, it's part of the Midwest. I'm out
+    talking to business people and civic leaders throughout this region, and there's
+    been a decided turn in these conversations over the last six weeks of anxiety.
+    Anxiety of pausing, waiting on capital projects, capex, et cetera, until they figure
+    out tariffs, other fiscal policy. So I don't think we can decide the jacket quite
+    yet. We're going to have to see through this bumpy patch.
+
+[00:01:19] SPEAKER_01
+    I want to get to that a little later, but I'm interested, Austin, in this idea that
+    stocks were very optimistic, and then they became less optimistic. Business
+    sentiment numbers were up, and then they've cooled off a bit. Is all of this the
+    equivalent of an economic shock that could really derail the prior trajectory of the
+    economy?
+
+[00:01:39] SPEAKER_02
+    Sometimes, slash maybe. It depends how big they are. It depends how long they last,
+    and it depends what form they are. At the end of the day, I still think that the Fed
+    needs to be the steady hand and take the long view. I understand why the market
+    wants to get the information as rapidly as possible by Monday morning, or by the end
+    of today, what's going to be the path for rates, for tariffs, for fiscal policy for
+    the entire rest of the year. But it's not realistic at this moment to do that. There
+    is a self-fulfilling prophecy logic that goes, if everybody talks about prices,
+    tariffs, problems, then it makes those prices, tariffs, problems more likely to
+    affect the economy. But it's not realistic. But the markets go up, the markets go
+    down. They've got a lot of short-run volatility. If you take the longer view, I
+    still think that there's a lot of strength in the hard numbers on the economy. If a
+    Martian came down by parachute and just looked at the unemployment rate and looked
+    at the path of inflation over the last two years, if they knew what the dual mandate
+    was, they'd be saying that's progress on the dual mandate.
+
+[00:02:57] SPEAKER_03
+    It's a vacuum in space. Yes. You can't have a parachute in space. That's what you're
+    arguing with, aren't the Martians? I don't know, but you can't have a...
+
+[00:03:05] SPEAKER_01
+    I'm arguing with the idea of Martians coming down here. I just can't get over that.
+
+[00:03:10] SPEAKER_03
+    That would be like, whoa, I'm not doing anything. I'm just...
+
+[00:03:15] SPEAKER_01
+    Austin, let me just do one more question here. Just to tell you, we were hoping for
+    an answer to the path of monetary policy by the end of this interview, not the end
+    of the day. But that said, there's a couple of different views. One is on the impact
+    of how tariffs work through the economy. There's the idea that there are these one-
+    time price levels, and there's the other idea that maybe because of the specific
+    circumstances of what we've just been through, whether or not there's pricing power
+    in the economy, that they could stick around and create a broader base to inflation.
+    Have you changed your view on this? What are you thinking about the outlook on that?
+
+[00:03:52] SPEAKER_02
+    Well, first of all, let me say I love... If we go to the press conference, there's
+    the reporters asking Chair Powell about, about economic theory and how should
+    monetary policy react to hypothetical and theoretical changes to tariffs. You know
+    that several parameters need to be answered before you can truly say how should
+    monetary policy react. How long are the tariffs going to last? Are they one and
+    done, or are we on a chain of retaliation and then counter tariffs? And how much are
+    those tariffs getting passed through by the private sector? In... Out of just the
+    goods where the tariffs are being applied. So if there are tariffs on intermediate
+    goods and parts and components that are going to wind up being inflation in
+    spillover industries, all of those things matter a lot. At the end of the day,
+    remember, imports are only 11% of GDP. So one-time tariffs that are not followed by
+    retaliation and that do not spread out of what they're initially applied to,
+    they're... They're more likely to be transitory and the... On inflation. Well,
+    that's... And the monetary policy would look through it. Now, you should always be
+    careful whenever you're saying something is theoretically going to be transitory. We
+    learned through the pandemic. So the bigger they are and the more like supply shocks
+    they are, the harder it is to say that we should look through them.
+
+[00:05:23] SPEAKER_00
+    Well, what is transitory then, Austin? I mean, if we see a, you know, flow through
+    to PPI or CDI, or whatever inflation metric you want to point to, how many months is
+    transitory? How many data points is transitory? What does that mean?
+
+[00:05:41] SPEAKER_02
+    Well, you know, as Steve is the one who coined the difference between transitory and
+    transitory, and so that's why I don't like using that word when they got in the
+    press conference arguing about theory.
+
+[00:05:53] SPEAKER_00
+    But it was used and it was revived from that period when the Fed lost a lot of
+    credibility. So people want to know what does it mean this time around?
+
+[00:06:01] SPEAKER_02
+    The answer to what it means this time around depends on how long are the tariffs in
+    place and whether there's retaliation and whether the private sector is going to, if
+    they're going to apply the tariffs to intermediate goods like steel, there are a lot
+    of steel users. And when I'm out talking, I talked three weeks ago to executives at
+    a major auto industry firm. They said tariffs at 25%. They said tariffs at 25% would
+    be 100% of their capital budget for the year. So there's a lot of hesitancy to
+    engage in capital expenditure while you're still waiting to figure that out. That
+    would be multiple months and spreading it out of the lane just of the goods that the
+    tariffs apply to. If it started freaking out consumers or businesses, those would be
+    channels by which the tariffs would have an impact that lasted longer and got out of
+    just the 11% of GDP part of their lane.
+
+[00:07:05] SPEAKER_03
+    Mr. President, in the last week, I have had people on here that have told me the
+    economy is really resilient and it's got, it's in really good shape. And, you know,
+    credit spreads, there's really nothing on the horizon that looks bad. It looks like
+    more of the same economy that we had for the past year. And the next guest comes on
+    and says, there are so many. There are so many signs of a weakening economy in
+    labor. And, you know, people are borrowing more and the consumer is starting to be
+    much weaker. That's like the next guest, Austin. And then we have Fed people on. On
+    one hand, I hear how restrictive the Fed still is and we need to cut. And the next
+    guest comes on and says, oh, my God, I can't believe we cut. Inflation is still in
+    the pipeline and tariffs are coming. We definitely are too easy. I don't know. I
+    mean, I really, it's amazing where we are right now. Can you tell me the answer to
+    both of those questions?
+
+[00:08:02] SPEAKER_02
+    First of all, you better check your booking agent because it depends who you bring
+    on. There are, the economy is huge. There are, if you're a pessimist by nature, for
+    sure you can find things that will make you more pessimistic. If you're optimist by
+    nature, there's a lot in the hard data that's strong. This is why it's not an easy
+    job to be central banker. You got to what keeps you up at night. Your job is not to.
+    Sleep at night. You got to think through every scenario. I still think the economy
+    is resilient. And if we get past this bumpy period of some uncertainty, I still
+    think that there is when the unemployment rate and the job market are settled in at
+    what looks like full employment, if we can continue to make progress on inflation
+    over the long run. I believe that rates 12 to 18 months from now. We'll be lower
+    than where they are today. And if you look at the dot plot, that's still the general
+    sentiment of the whole committee. But when you have uncertainty, it's like I say,
+    we're the I'm in the data dog caucus, the doves and hawks and other birds. But I'm
+    with the dogs. And the first rule of the dogs is there's a time for walking and
+    there's a time for sniffing. And we need to distinguish which is which when there's
+    uncertainty. That's the time for getting as much data as you can and sniffing
+    around. But, you know, we don't sniff all the time. Why did you have to go? I don't
+    know. But I don't know why he.
+
+[00:09:35] SPEAKER_00
+    First, it's the parachute.
+
+[00:09:37] SPEAKER_03
+    And OK, look, they sniff each other.
+
+[00:09:41] SPEAKER_02
+    Joe, look, you changed the analogy because you didn't like the other one. Well, now
+    I'm grossed out by the last three dogs.
+
+[00:09:48] SPEAKER_03
+    That's all they do is.
+
+[00:09:50] SPEAKER_01
+    Let me let me ask you this question. Now, there's there's multiple questions about
+    one's views about the policy rate. Normally, I'd ask you, do you think we're? Going
+    to do a couple of cuts this year? And that is my question. But now there's two added
+    questions, which is what's the timing of those cuts? And why do we get to those cuts
+    in your mind? Do we get there because the economy weakens or because inflation
+    declines some combination of both? Can you answer all three parts of that question?
+    OK, those are those are each
+
+[00:10:21] SPEAKER_02
+    of those is an important question. I don't we when there's uncertainty, you got to
+    wait for the dust to get out of the air. It's hard to see what we're doing because
+    the dust has got to clear. But waiting isn't free in that you gain information, but
+    you lose the ability to move gradually. So I think the longer you wait, the the cuts
+    when they come are going to be back loaded. And so that's why I say 12 to 18 months
+    from now, I think rates are lower. But in this period right now, we just have to
+    wait. They're they're calling for. Big tariffs to come next month. A bunch of
+    countries have said they're going to retaliate. We've got to kind of work through
+    that. We've got to think through the tax cut. Is there going to be a major tax cut
+    or is it going to be smaller than than what some of the things that are called for?
+    And as Chair Powell said yesterday, what matters is the totality. All of these
+    things added together where the cuts would come from. Remember, before we got into
+    this uncertainty, I thought rates would be. Coming down over this interim period or
+    meet medium run period because the unemployment and job market look like they're at
+    stable full employment. Inflation coming down to target, I believed on path to two
+    percent, and therefore rates would be naturally going toward their stopping point.
+    If you saw a slowdown in the economy, that'd be another reason to cut to cut rates.
+    But on the other. Side, if inflation started kicking up outside of just the tariffs
+    part and it's it started looking like in inflation expectations data, we were not on
+    path back to two percent, then we would have to revise the story because that'd be a
+    pretty fundamentally different situation.
+
+[00:12:18] SPEAKER_01
+    There's an idea out there, Austin, that you are not a passive player in whether or
+    not tariff induced inflation is transitory. That. Is. Really the Fed who sets the
+    preconditions to it, and the Fed is the one that decides whether or not that tariff
+    inflation spreads to broader inflation. Do you agree with that? And are you doing
+    enough now to make it clear to people that you will respond to higher inflation by
+    raising rates?
+
+[00:12:49] SPEAKER_02
+    I don't know that I that I agree with that. I mean, I think the fundamental thing
+    about whether tariffs impact on inflation spreads out of just. The 11% of GDP where
+    that the tariffs might apply to. That is fundamentally an economic question, not a
+    Fed question. That's why I'm out talking to executives in the region and the other
+    people in the around the FOMC table are out talking to their contacts to figure out
+    if they apply to intermediate goods, how much of these cost increases are going to
+    be passed through to consumers? How much do the executives think the consumers will?
+    Will bear or will they push back and and they'll have to eat it themselves? That's
+    the fundamental to me question about tariff inflation. The commitment of the Fed to
+    make sure that we are on path to get back to 2% is complete and total rock solid. I
+    believe that when you saw inflation, actual inflation get almost a double digits and
+    the long run market expectations. Of inflation remained very solidly anchored at
+    just about the announced Fed target. That was a sign of credibility. If you see
+    those market expectations long run start rising and they do not point to the to
+    inflation getting back to 2% I don't see how the Fed wouldn't would not have to act
+    in that I certainly think that that's those are critical indicators that we should
+    be watching.

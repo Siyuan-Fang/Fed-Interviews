@@ -1,0 +1,193 @@
+# 20230825_180000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 21 turns
+# audio 00:12:13 | processed in 38s (19.3x real time)
+# generated 2026-08-13T23:38:01+08:00
+
+[00:00:00] SPEAKER_00
+    We first have to ask you about Jay Powell's speech. There's been some feeling it was
+    generally hawkish. What's your take on it as somebody he's going to try to persuade
+    one way or another?
+
+[00:00:12] SPEAKER_01
+    I don't totally know. I don't want to try to get in Jay's head. I thought he
+    rightfully was respectful on this not a mission accomplished announcement. We've
+    seen progress for a few months on price inflation, which is what we need to see,
+    highlighting the kind of the three areas of goods, services and housing. But the
+    job's not done. You know, the inflation rate is still higher than where we want it
+    to be. And so the implication being all this discussion about, oh, maybe we should
+    change the target, declare victory, that you can't do that until you've hit the
+    target. You can't just say, ah, we didn't want it anyway.
+
+[00:00:55] SPEAKER_00
+    Well, what's it going to take to hit the target? He raised the idea that the economy
+    is growing faster than you all had expected, and therefore that could be
+    inflationary and you might have to take action against it.
+
+[00:01:06] SPEAKER_01
+    You know, look, we might. I've been talking about what I call inflation. I call the
+    golden path, which which is not normally feasible. It's not normally an option for
+    central banks that if you could get inflation down without a big recession, that'd
+    be a major triumph for the Fed or anybody could be virtually without precedent. But
+    we're part of the way down that road. And we've been getting good news. We just have
+    to keep getting good news. I mean, I think the the argument that there's a stable
+    relationship, let's call it between economic growth or the unemployment rate and the
+    rate of inflation, that that's a model. That's a theory. And that theory hasn't
+    hasn't done very well. It wasn't doing that well even before the pandemic, and it
+    hasn't done that well coming out of the pandemic. So I guess I would just have a
+    note of caution. Let's not let's not over index on numbers like growth as an
+    indicator of inflation, because historically that has tended not to be a leading
+    indicator for price inflation. And let's not over index on a quarterly growth rate
+    as that means what's what's about to happen to inflation, because we've been several
+    months now where those two haven't been that correlated.
+
+[00:02:31] SPEAKER_00
+    Well, the implication of a faster growth rate is that demand is going to be greater
+    than supply, which will be inflationary. Do you see the economy in that situation?
+    Well, I think now hold on.
+
+[00:02:42] SPEAKER_01
+    It could mean that that could be one interpretation. But the other important
+    interpretation and some of the researchers that are presenting their papers here at
+    the conference are highlighting. You can't forget about what's happening on the
+    supply side. We went through this period where some significant chunk of the
+    inflation that we saw that was unexpected came from the supply side deteriorating
+    into interference supply chain. Interruptions, etc. So if you fix the supply chain
+    interruptions, you could get a drop in inflation without a decrease in in output. Or
+    you could have GDP growth that was faster than even trend without it being
+    inflationary. So that's part of the that's part of the confusing cloud that we're
+    that we're, you know, trying to trying to see through. So I do think we should keep
+    both sides of it in mind.
+
+[00:03:43] SPEAKER_00
+    One of the things that was inflationary, as you point out, it follows inflation, but
+    that's wages. And now we're getting into the contract pattern bargaining season,
+    especially with auto workers. You have a big auto workers district. Are you
+    concerned? By the way, the United Auto Workers took their official strike vote
+    today. You probably know that that they could go on strike before September 15th. Do
+    you worry about that?
+
+[00:04:09] SPEAKER_01
+    I definitely worry about that. It seems like every three to four years in the
+    seventh district where Chicago's the head, that's the most auto intensive of all the
+    Fed districts. Every three or four years, we think about this issue. If there was a
+    big strike that affected multiple auto manufacturers and lasted for a long time, my
+    fear is that would have a pretty material impact on the manufacturing economy. So
+    that's that's where my head is about wages. As I highlight, as I highlight, as I
+    highlight, as I highlight, as I highlight, as I highlight, as I highlight, as I
+    highlight, as I highlight, as I highlight, as I highlight, as I highlight. As we've
+    just described, I think wages move slower than prices. When things happen in the
+    economy, prices go up first, then wages go up. As prices come down, then wages will
+    come down. If your decision rule were, I'm going to just keep slamming on the brakes
+    until I finally see wages get down to growth of 2% a year, consistent with 2% a
+    year, you will almost certainly overshoot because the prices will have happened.
+    That will have happened in prices. Before before wages. So I do think we should keep
+    that in mind as we're going into contract season. Much of what we're seeing on wages
+    now are reflecting what happened with prices six months ago.
+
+[00:05:26] SPEAKER_00
+    Well, if we get big increases, do you think the auto companies and then all the
+    parts suppliers are going to see a trickle up of higher prices to make up for it?
+
+[00:05:37] SPEAKER_01
+    Well, I think that's describing a wage price. Spiral that it's like, hey, if the
+    wages went up, would that lead to higher prices? Rather than talk about that in
+    theory, I would like to think about that in the data. Historically, and in this
+    current period, we're not seeing really any evidence of wage price spiral at this
+    point. What we're seeing in wage growth is largely what we saw in price growth from
+    six months ago. They're a lagging indicator, not a leading indicator. So that's why
+    I've tried to highlight. Let's look at the new months of price inflation data,
+    especially goods and housing, which in the short run, those are the things that got
+    to start coming down. Notably, they did for a couple of months, and that needs to
+    continue for the Fed to feel like it's it's on the golden path.
+
+[00:06:30] SPEAKER_00
+    You mentioned housing. It's an unusual situation because we went into this higher
+    inflation period with so many people having very low mortgages. But the housing
+    market is essentially frozen now. Have you sort of destroyed the housing market for
+    a generation?
+
+[00:06:48] SPEAKER_01
+    I hope not. I mean, I think you're right. It's unusual. And as interest rates change
+    in the short run, especially when they go up rapidly like they have over the last
+    year and a half, it affects both the demand for housing, the traditional channel,
+    but also the supply of housing. People like, well, I don't want to sell my house.
+    I've got a three and a half percent mortgage. If I buy a new house, I'm going to
+    have a seven and a half percent mortgage so it can gum up the works a little bit. I
+    don't feel like that's a permanent effect. I mean, in a way, like with all the
+    housing in inflation, it just takes some time to work its way through. And I don't
+    ever get down to a three and a half percent mortgage again.
+
+[00:07:29] SPEAKER_00
+    Does the Fed get down interest rates low enough that we see the market rates come
+    down as well that far? Well, now you're in a this is a deep. I'm definitely trying
+    not to.
+
+[00:07:42] SPEAKER_01
+    Use the word r-star, but that's kind of the question of if you come back five years
+    from now, will we be back in this environment where the Fed's trying to figure out
+    what to do in the interest rate of zero percent? I don't think anybody really knows.
+    I think there are a lot of people have opinions about will we go back to what things
+    were in the mid 2000s where rates were zero or will we go back to more historical
+    norms? Some of that has to do with demographics. We were getting a little too big
+    for our britches, you know, in the central bank world as we contemplate that in the
+    here and now. I think this let's watch the immediate inflation numbers, the new
+    numbers that are coming in to whether we convince ourselves that we can stay on this
+    path where we can get inflation down on approaching target without having a big
+    recession. That will be a triumph. I can't. I can't emphasize enough. That's
+    virtually unprecedented. That would absolutely be a triumph. And that's where we
+    should put our eye right now.
+
+[00:08:47] SPEAKER_00
+    Well, the long and variable lags theory would suggest we're still going to see
+    restraint hit the economy and we could see a real drop in growth. And some of the
+    soft data that we're getting, the sentiment data suggests that maybe that's coming.
+    Do you think that's a danger at this point? Or can we put the hard landing to bed?
+    Is it? Look, it's definitely a concern.
+
+[00:09:08] SPEAKER_01
+    And I don't see how you can look at the historical record. And not think hard
+    landing should be a concern. It's virtually unprecedented to get inflation down a
+    lot without generating a hard landing and a tough recession. That said, for the last
+    four or five months, we've done something that if you asked a year ago, is that
+    possible? They probably would have said no, it's not possible. You can't get
+    inflation down as much as we have without unemployment soaring.
+
+[00:09:41] SPEAKER_01
+    But in a way, we just we're going to have to continue to play by ear on the data and
+    and and manage point to point, as it were.
+
+[00:09:51] SPEAKER_00
+    If you don't know where neutral is essentially, but you have a continuing drop in
+    inflation, you're going to get real rates going up and adding to the tightness of
+    the credit markets. So do you anticipate that sometime next year you might be
+    essentially cutting rates, but basically trying to adjust them?
+
+[00:10:12] SPEAKER_01
+    Rather than get in the hypothetical of what would happen if we had done this and
+    conditions came in, I think you're right to highlight the real rate is our preferred
+    measure. That is the rate minus inflation. That's the right way to think about how
+    tight is the environment and holding the rate at whatever, five and a half, five and
+    a quarter or something as inflation goes down is implicitly tightening because the
+    real rate will be going up. It all depends. Nothing's off the table. Nothing's on
+    the table automatically. It all depends on how's inflation going. And, you know, we
+    were meeting every six weeks to try to stay stay up to date with that. And that's
+    that's what makes the job difficult. I mean, that's that's why it's still going to
+    be a time before Chad GPT replaced the FOMC. You know, it's not always obvious. We
+    were out talking to business people talking to consumers. On the ground trying to
+    get a real time update that's not yet showed up in the data. We could both get
+    replaced out here, but I hope
+
+[00:11:19] SPEAKER_00
+    not because we like the view. One last quick question. And that is about the balance
+    sheet. You haven't really hit your targets until very recently. The monthly targets
+    because just because of the maturity profile of what the Fed is holding. Do you
+    think you need to speed it up?
+
+[00:11:34] SPEAKER_01
+    Look, it's a fair question. We should be thinking about the balance sheet size
+    separate from just the race. All it seems like a lot of the debate is about the
+    rates. I feel like there should be a high bar to get off of the preplanned approach
+    to QT. Just as we learned in the run up of QE, some forecastable certainty is worth
+    a fair amount. So you avoid taper tantrum type situations. I feel like on the
+    downside, there could be conditions that we would want to change it. But overall,
+    it's got to be a high bar. to change it from from what's expected.

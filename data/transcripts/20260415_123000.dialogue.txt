@@ -1,0 +1,255 @@
+# 20260415_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 28 turns
+# audio 00:13:29 | processed in 58s (13.9x real time)
+# generated 2026-11-30T11:04:17+08:00
+
+[00:00:00] SPEAKER_01
+    And that, I believe, is what our next guest, Beth Hammack, the Cleveland Fed
+    president, is going to talk to us about, is the difference in the concern between
+    the headline and the core. Beth, thank you for joining us this morning. Thanks for
+    having me, Steve. It's great to be here. Give us your general view, if you don't
+    mind, of what and how you're thinking about this surge in energy prices. And
+    significantly, it didn't show up in a big way yesterday in the PPI, and it's modest
+    today in the import price numbers.
+
+[00:00:30] SPEAKER_03
+    Well, the important thing to look at as it relates to the energy prices is how high
+    are energy prices going to stay, and for how long are they going to stay there? As
+    you know, energy prices are really important for individuals and for consumers. They
+    feel the price of gasoline at the pump every time they go to refill their cars, and
+    so it really can weigh on them. And so we have to look at both sides of that impact.
+    On the one hand, it may be more inflationary, and it may be keeping prices higher
+    than we would otherwise want. But on the other, if it starts to impact consumers...
+    Consumers and their willingness to spend, that could mean that we see some impacts
+    flow through in the growth numbers that could ultimately flow through into the
+    employment numbers. We have two sides of our mandate that we have to balance, both
+    the employment and the inflation side. And that's why I think that rates are in a
+    good place. My baseline is that we're going to remain on hold for a good while. But
+    I do think that there's two-sided risk to rates. I think there's risk that we might
+    need to be more accommodative or more restrictive, depending on how the data comes
+    out. But that's why it's a good time for us to stay patient and wait and see how the
+    data flows through.
+
+[00:01:33] SPEAKER_01
+    Do you have a bigger concern here when it comes to both sides of the mandate? Is
+    your bigger concern on the inflation side, or is your bigger concern right now on
+    the concern about economic weakness?
+
+[00:01:45] SPEAKER_03
+    I'm concerned about both sides, but from my perspective, what I see is a labor
+    market that's reasonably in balance. It's a curious balance. We're not creating a
+    lot of new jobs, but given the supply side on the labor picture, it looks to me like
+    we're roughly in balance. On the inflation side, we've been missing on our inflation
+    target for five years. And what that means, you know, I'm focused very much on what
+    this means for everyday individuals. Since we've been missing on our inflation
+    target, we've been above that 2% goal over the past five years. Individuals have
+    experienced a decade's worth of inflation in that time period. Let me put that into
+    practical terms. If you're going to the grocery store and you used to spend $100 to
+    fill your cart, it now costs $120. If inflation had been at 2% over that. It would
+    be closer to $110. And that applies to groceries, that applies to haircuts, getting
+    your car fixed, whatever it might be. And those are the things that I hear when I'm
+    out in the district. Individuals who are really struggling to make ends meet,
+    they've had to trade down over time. They've had to go from name brand to store
+    brand. They've gone from buying steaks to ground beef to maybe now they're only able
+    to afford beans and pasta. And so I have to look at both sides of the mandate. And
+    to me, I think that we're right around where we want to be on the labor side, but
+    we're still persistently missing on that inflation.
+
+[00:03:00] SPEAKER_01
+    President Hammock, the last minutes to the Fed meeting said that some believe that a
+    rate hike could be appropriate if inflation were to remain above target levels. Were
+    you among those people who believe a rate hike could be appropriate?
+
+[00:03:13] SPEAKER_03
+    My baseline is that we're going to be on hold for some time. But I do think that
+    there's risk that we might need to be either more accommodative or more restrictive
+    in policy. I think it's just too early to say. We've had a series of these supply
+    shocks over the past couple of years. We were on a good path. At the end of 2024,
+    when we first began reducing rates, inflation had come from above seven to below
+    three. And we had good line of sight to getting back to that 2 percent objective.
+    Then, of course, we had the tariff shocks and more recently the conflict in Iran.
+    All of these successive supply shocks are hard to think about how we're supposed to
+    handle those from a monetary policy perspective. Normally, you like to look through
+    these types of supply shocks. But when it's coming on the back of already elevated
+    inflation, it may not be the same as it would be. Had we be entering this period at
+    low and stable inflation.
+
+[00:04:01] SPEAKER_01
+    A central theme of those who have suggested the Fed could and should cut interest
+    rates now is their belief that the labor market will not be a source of inflation.
+    How much confidence do you have that the labor market will not be the one where
+    wages go up and push overall inflation higher?
+
+[00:04:21] SPEAKER_03
+    You know, I don't think right now that the labor market is a source of inflationary
+    pressure. That's not what I'm hearing. I hear that there are some risks in their
+    pockets, particularly out in the fourth district, the Cleveland district. What I
+    hear, particularly from manufacturers or from construction companies, is that they
+    have a hard time finding workers. It's hard to get people to come and show up to be
+    there repeatedly. What I'm focused on on the inflation side is that we make sure
+    that we're maintaining inflation expectations. We've talked a lot in the recent past
+    about how the labor market, when it goes, when it when unemployment increases, it
+    can increase quite quickly. And so you want to get ahead of that. That's also true
+    on inflation expectations. Right now, inflation expectations look to be reasonably
+    well contained. But it's important that they stay that way. And that gives us time
+    to be patient and to make sure that we can deliver on both sides of the mandate.
+
+[00:05:13] SPEAKER_02
+    Beth, it's Kelly here just to jump in. I like that discussion you were having about
+    the price of groceries. Over what period of time was that you said we did? We did a
+    decade's worth of inflation. And how many years? In five years. In five years.
+
+[00:05:23] SPEAKER_03
+    So if you look back to February of 2021 to February of 2021, we did a decade's worth
+    of inflation. 2026. So this is even before the recent surge in energy prices. Using
+    the PCE inflation, it was around 21 and a half percent. And if you run the math on 2
+    percent inflation over five years, that's like 10.4 percent. So we've seen a
+    decade's worth of inflation in five years.
+
+[00:05:42] SPEAKER_02
+    I just like that framing because I think that's how it feels to people. And that's
+    why it's so frustrating. And so, unfortunately, the Fed can't really make prices
+    come down now. I mean, certainly not without massive economic disruption. So what do
+    you do when you go, OK, well, we can't make we can't take that back. We can't make
+    prices come down now. So now we're just trying to kind of help support the economy
+    so people get more money and can afford this more. But we, you know, the home price
+    thing goes into that as well. I mean, it's tough. And so if you hike because, you
+    know, people have been through this cost of living shock, the economy could do
+    worse. Labor market could do worse. And if you ease and the inflation problem you're
+    talking about is worse, even at the margin, people are going to be furious. I mean,
+    it's a really tough situation.
+
+[00:06:26] SPEAKER_03
+    It is a tough time for monetary. Policy, indeed. That's why I value the independence
+    that we have in setting policy. I think it allows us to focus on the data, the
+    stories that we hear when I'm out through the district, whether it's Columbus or
+    recent roundtable we did in Akron. I'm hearing from individuals and businesses about
+    these struggles, both on the inflation side and about their ability availability of
+    finding labor. And so what's really important to me and is important to all my
+    colleagues is that when we walk into that monetary policy room, all I'm focused on
+    is the data and those stories and making sure we can.
+
+[00:06:57] SPEAKER_01
+    And then you have this small issue, which we've talked about 10 minutes and haven't
+    even discussed, which is AI coming through, boosting productivity, raising the run
+    rate of the economy. Is it time now, President Hammock? There are there are people
+    who believe now is the time to begin to incorporate the coming and the existing
+    increase in productivity into monetary policy. Right now, which could allow you to
+    lower rates and not fear inflation.
+
+[00:07:32] SPEAKER_03
+    There are a lot of impacts that AI and the the AI boom that we've seen could have on
+    the economy. Some of them can be impacts on growth, positive impacts on growth
+    because of all the building of data centers. That could also be inflationary, but it
+    could also mean that we're getting new labor saving tools which could help on the
+    productivity side. As you mentioned, it's not clear to me how the balance of this is
+    going to weigh out. And I think right now. It's too soon to say what it's going to
+    mean when I'm talking to companies in the district. Almost all of them will tell me
+    they think they're behind the curve on AI. I hear from very small companies like
+    think less than five people companies. I hear from very large companies, you know,
+    more than 5000 employees. Those are the companies I see that have really adopted AI
+    in large stead. They're using it. They're finding new ways to get some of that labor
+    saving technique. But, you know, the middle group of companies, those sort of small
+    and medium sized enterprises, they're experimenting. They're looking at it, but
+    they're not using it heavily. And so to me, it's still a little too early to draw a
+    conclusion about how this is going to impact the economy overall.
+
+[00:08:35] SPEAKER_01
+    Shifting gears, there was a story in The Wall Street Journal, which we at CNBC have
+    now confirmed that two officials from the U.S. Attorney General's office visited the
+    Fed construction website and were turned away. And a letter was written to from the
+    Fed's outside counsel to Jeanine Pirro's office saying you're not allowed to be here
+    because the judge quashed the quashed the subpoena. And the president saying that if
+    Powell doesn't leave, he'll be fired, all of which I'm sure you want to comment on
+    in detail. So the question I'll ask you, President Hammack, is how much concern do
+    you have for Federal Reserve independence?
+
+[00:09:14] SPEAKER_03
+    Federal Reserve independence is really important. So that I and my colleagues can
+    continue to deliver for the American people. I think you've seen a number of these
+    threats to compromise Fed independence over the recent past. It makes me just focus
+    more on being able to do my job. We're independent on the policy area, but we're
+    accountable to Congress. Congress is who has set our dual mandate of maximum
+    employment and price stability. And it's important that we're able to follow their
+    instructions and be able to deliver against both those goals for the public.
+
+[00:09:45] SPEAKER_01
+    OK, and just lastly, it was. It would be a literal crime for me not to ask you about
+    the balance sheet since you at Goldman as treasurer saw Goldman Sachs through the
+    2019 disruption of the balance sheet. And there's a lot of talk about through
+    deregulatory means bringing down the balance sheet, but also just bringing it down.
+    How much concern do you have that bringing down the balance sheet could create
+    another sort of event like we had in 2019? Or are you on board with reducing the
+    Fed's six point seven trillion dollars?
+
+[00:10:18] SPEAKER_03
+    One of the things that I love about being on the committee is that we have very
+    robust, rigorous discussions around these important topics like the balance sheet.
+    So I'm looking forward to engaging with colleagues and talking to them about their
+    views on what the size of the balance sheet should be. To me, the balance sheet is
+    really a tool for us to make sure that we're maintaining effective rate control and
+    that we're keeping interest rates within the band that we want. On the other hand,
+    we can only take rate. We can only take the balance sheet down so much if banks
+    continue to. Demand reserves. Right. So our balance sheet is like any other balance
+    sheet. There's an asset side and a liability side. People spend a lot of time
+    thinking about the asset side, thinking about the securities that we hold. But we
+    hold those securities because of the liabilities, which are bank reserves, currency
+    in circulation, the FEMA repo account and the Treasury general account. Those are
+    kind of the big numbers. If you want to take down the size of our balance sheet, you
+    need banks to demand fewer reserves. You need Treasury to have a smaller operating
+    balance that they keep with us. Those are the things that would enable us to be able
+    to. Reduce the balance sheet over time. There are pros and cons. Most of the things
+    that I experience in life are really just trade offs. And so it's about balancing
+    the financial stability benefits with some of the reputational benefits of having a
+    smaller balance sheet.
+
+[00:11:30] SPEAKER_00
+    I think I have to ask you that I haven't heard your opinion on this and you can
+    settle a long running dispute that we have listening to that five years of
+    inflation, a whole decade in five years begs the question, what caused that once
+    again? And. Lately, we have seen a narrative that we were it was totally out of our
+    control and it was COVID and it was supply chain issues that caused that, which begs
+    the question to me, why would the Fed have been able to stop that? And why would why
+    do we why does the Fed now acknowledge that they were late to the party if it was
+    purely supply? All they can do is really affect demand. So why would they be copying
+    to being late and letting inflation get out of control if it was in? Inevitable
+    anyway, just because of the supply chain. And it wasn't the Fed's fault or the Biden
+    administration's fault for overspending or anything else. How did it happen? How did
+    we manage to get that much inflation in five years?
+
+[00:12:30] SPEAKER_03
+    So, Joe, I'm not in the blame game. That's not the job that I'm in. Could you just
+    be for a
+
+[00:12:33] SPEAKER_00
+    second here with Steve listening? I really can't be.
+
+[00:12:37] SPEAKER_03
+    Can you hang it on somebody else?
+
+[00:12:40] SPEAKER_00
+    Say somebody else said it. There's no bad weather.
+
+[00:12:42] SPEAKER_03
+    There's only bad gear. We say that in Ohio, just like they say it in Chicago. And
+    so. Only bad gear. It's really about making sure we can steer the ship, given the
+    terms that were dealt with, given the environment, the economy.
+
+[00:12:51] SPEAKER_00
+    Why would the Fed cop to it if it was out of their control?
+
+[00:12:56] SPEAKER_03
+    We're doing the best that we can to make sure we're balancing the two sides of our
+    mandate. Oh, I know. I know. I think you all have acknowledged this is a difficult
+    time for monetary policy. If we're being challenged on both sides, if there's this
+    potential for weakening on the employment side and there's this above target
+    inflation that's been persistent for five years, that's really the most difficult
+    time for policymakers.
+
+[00:13:16] SPEAKER_00
+    If you've got an answer for that. I do. If the Fed admits it was a demand problem,
+    then why blame it on why blame it on COVID? And the story. The story. You've got to
+    say goodbye. We have to say
+
+[00:13:26] SPEAKER_01
+    goodbye to Beth Hammack. Great. Thank you for joining us. He's all.

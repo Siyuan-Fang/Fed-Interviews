@@ -1,0 +1,212 @@
+# 20250509_131500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 24 turns
+# audio 00:10:38 | processed in 51s (12.6x real time)
+# generated 2026-08-14T00:49:33+08:00
+
+[00:00:00] SPEAKER_01
+    I mean, there's a dual mandate at the Fed. We all heard also Jay Powell on the FOMC
+    not cutting rates. You're putting firmly the focus on inflation. Why now?
+
+[00:00:11] SPEAKER_00
+    Well, first of all, we do have a dual mandate of maximum employment and price
+    stability, and these are both very important. But one thing we've learned from
+    history is that having well anchored inflation expectations, having the public have
+    confidence that regardless of whatever's happening today, that inflation will come
+    back to 2% and that we'll make sure that happens is very important. For price
+    stability and also for economic stability, it helps actually reinforce our ability
+    to achieve both of our goals. And given the uncertainty, given the experience of the
+    past five years, it's been very important to keep inflation expectations anchored.
+    That has been successful. It's really important to keep them that way in the future.
+
+[00:00:48] SPEAKER_01
+    But given the uncertainty on tariffs and trades, how difficult is it to even have a
+    projection for inflation in the future?
+
+[00:00:54] SPEAKER_00
+    Well, right now there's a lot of uncertainty about what's happening with trade
+    policy or other policies. So for me, what's important is think through a lot of
+    different scenarios. Right now, the economy's in a really good place in the U.S.
+    Unemployment's in 4.2%. Inflation's 2.3%. The other indicators show we're still a
+    pretty solid economy. So right now we have time. We're in a good place now. Policy's
+    in a good place. Let's collect more data and information about what's happening with
+    trade policy, what's its likely effects on the economy. And then once we have that
+    more information, we can kind of think of what's that mean for the achievement of
+    our goals and our policy.
+
+[00:01:30] SPEAKER_01
+    I know you don't like when people say, look, the Fed seems unwilling actually
+    because of inflation to act preemptively to bolster the labor market. So how would
+    you explain this contrasting in the future?
+
+[00:01:40] SPEAKER_00
+    Well, right now, again, the labor market has proven to be resilient and strong even
+    through the data through April. So what we want to do is really get an idea of what
+    the tariffs are going to be, other policy decisions, or run these through different
+    scenarios, through our models and our analysis. Listen to what business and other
+    leaders are telling us, what they're actually doing. Listen to what business and
+    other leaders are telling us, what they're actually doing in response to these
+    policies. And then come to a view of what's happening to employment, inflation, and
+    importantly, the risks to that outlook. So once we have that better information, we
+    can assess the situation and make decisions. So it's about getting the information
+    so we understand the direction of travel for the economy and make the best decision
+    possible. But right now, things are still quite in a good place.
+
+[00:02:30] SPEAKER_01
+    We're still worried about inflation. Does it mean that Fed cuts will have to be
+    quite aggressive quite quickly?
+
+[00:02:34] SPEAKER_00
+    You know, it's really hard to speculate on what would you do if this situation
+    happened or that situation. I mean, where we're in a situation, which we could be
+    in, where inflation is higher and unemployment is higher, we need to balance the
+    achievement of both of those goals. We need to take actions that we think will bring
+    the economy back to 2% inflation and achieve maximum employment as well as we can
+    while anchoring inflation expectations. So it really depends on the situation. It
+    depends on what happens, how did the data change, and also kind of how long the
+    inflationary effects, say, of tariffs seem to be lasting. Right now, we can theorize
+    what may or may not happen. Once we have more information, we see how that's going
+    through the economy, then we can make more informed decisions.
+
+[00:03:19] SPEAKER_01
+    And I know it's difficult and we don't want to speculate, but the market is
+    speculating. The market is expecting at the margin one cut this year. Are they more
+    or less right?
+
+[00:03:27] SPEAKER_00
+    Well, I don't like to say the market's right or wrong. market participants are doing
+    exactly what we're doing. They're analyzing. They're looking at the data. They're
+    looking at the the announcements. They're analyzing that. One of the things you
+    definitely see in the market pricing in the U.S. is kind of the modal kind of
+    forecast for interest rates is a relatively gradual decline of interest rates
+    reflecting the economy doing reasonably well. But they also market participants are
+    thinking about what happens if the economy weakens more. And that would call for
+    more rate cuts in that in that environment. So they are having to think through
+    that. They have to kind of guess what may or may not happen and make those
+    decisions. But right now we're just it can be focused on what we're doing today and
+    and really think through all the different scenarios so that we're ready as we get
+    more data to kind of know what to how to interpret the data and eventually what do
+    we need what we may need to do.
+
+[00:04:21] SPEAKER_01
+    And it is scenarios. It's not like two three data points. It's actually trying to
+    understand the picture because I guess it's right. What the outcomes could be so
+    wide.
+
+[00:04:28] SPEAKER_00
+    Right. And again with a focus on unemployment and inflation. But with tariffs as a
+    specific example it really depends on which countries which goods. It depends on you
+    know a lot of different factors. There is no one rule that says a tariff of X causes
+    inflation. Why. So luckily in the you know the Fed and of course elsewhere we have a
+    lot of experts who have studied this for decades. They've looked at past episodes
+    and and done a lot of careful analysis. But one of the things you learn from that is
+    the answer you get depends on how good the information you have. So we're going to
+    have to see obviously the you know the trade policies are very much still in flux.
+    That's changing. We're going to keep watching that those developments and along with
+    everything else is happening in the global economy. It's not just about trade
+    policy. And then you know you know take it from there.
+
+[00:05:16] SPEAKER_01
+    How's the U.S. consumer doing.
+
+[00:05:17] SPEAKER_00
+    Well it's interesting the U.S. consumer never lets us down. I mean really we saw a
+    lot of predictions of weakness back in 2020. 22 when we were raising rates quickly
+    that the consumer would finally balk and slow down and they continue to be consumer
+    spending continue to be good. I mean clearly again this is kind of the line between
+    the hard data and the soft data. The actual consumer spending has held up pretty
+    well. But we are hearing more reports from businesses and others that you know
+    consumers are starting to pare back some of that discretionary spending. We do think
+    that consumers did load up on some imported goods early in the year because before
+    tariffs hit. We know businesses did that. That's for sure. So there was a bit of
+    that behavior. So people are definitely again. I think consumers have been pretty
+    healthy. There's also been kind of preparing for what happens if tariffs come in.
+
+[00:06:06] SPEAKER_01
+    President Williams I mean you've done such a really significant work and research on
+    neutral rates is how important is it actually in all this uncertainty to have that
+    in mind.
+
+[00:06:16] SPEAKER_00
+    Well I would say it's it to me again. I've spent a lot of my life studying this. I
+    guess it's important. It's important as a way of thinking about what's a a normal
+    interest rate. When we think about where our interest rate is today you want to
+    compare it to something that's normal. So I think having this idea of a long run
+    neutral interest rate is an important thing to kind of have in mind. But in terms of
+    my meeting to meeting thinking about what's the right setting of interest rates.
+    That's not what we're thinking about. At least I'm thinking about. It's you know
+    what you're thinking about then is what's happening with employment inflation and
+    the risks to achieving our goals. So it's something I think is conceptually
+    important to have in the back of your mind. But it's not the thing saying today what
+    you need to do to give it on a given day.
+
+[00:06:55] SPEAKER_01
+    I mean does it not give you that you know in the more immediate term a good
+    benchmark and you know compared to what interest rates are. Does it fluctuate too
+    much.
+
+[00:07:01] SPEAKER_00
+    You know it's uncertain. My estimates from our model that I've worked on have
+    actually been relatively constant over the last year and a half at around three
+    quarters of a percent for a real interest rate short term real interest rate. So it
+    doesn't seem to be fluctuating a lot now. But there's some uncertainty about it. So
+    yes I when you know you ask me do I think of is monetary policy restrictive. I think
+    of that in different ways. I do think it's mostly restrictive now mainly because I'm
+    looking at how the economy is performing. But also in the back of my mind is some
+    notion of real interest rates are above kind of typical estimates of long run
+    estimates of the new chart.
+
+[00:07:40] SPEAKER_01
+    Even if President Trump doesn't do you know he has a lot of thoughts on monetary
+    policy. He was again talking about last night even if he doesn't do anything with
+    the chair removes him or anything like that. Does it make the job of Jay Powell's
+    successor a lot harder. To make sure that there's you know central bank independence
+    is intact.
+
+[00:07:57] SPEAKER_00
+    Well I do think central banking independence is very important. I think it's
+    important because if history shows it leads to better outcomes lower inflation more
+    stable inflation. We've seen that around the world in central banks in many many
+    countries that have independent most countries have independent central banks. For
+    me you know I've been in the Fed for over 30 years. You know I come to work every
+    day just focus on our mission. Maximum employment price stability work with people
+    who are choosing to work at the federal reserve bring all of their knowledge and
+    experience to help us do that along with our other responsibilities. So we're
+    nonpartisan we're not political. You know we just do our job as well as we can. And
+    you know kind of what's happening outside in the political world is it's not what
+    I'm thinking about.
+
+[00:08:40] SPEAKER_01
+    Do you feel internal pressure or again. Not so much doesn't actually impact. Does
+    the central bank have to try harder to make sure that everybody understands that
+    you're independent or does it not factor.
+
+[00:08:51] SPEAKER_00
+    No I don't. I think you know it's it's the same as again throughout my career. It's
+    like we're not partisan we're not political. You know I'm not even you know was
+    nominated by a political figure through the Federal Reserve Bank president process.
+    So you really feel like this is how we've always operated again through many
+    different administrations who through my career. And that has served us very well.
+    And that's what I think the American people quite honestly expect from us. Like
+    we're pretty technocratic and to be honest very nerdy very focused. And the data of
+    the analysis and doing our best for the American people regardless of you know
+    outside commentary or politics.
+
+[00:09:31] SPEAKER_01
+    Do you think U.S. citizens understand what what the central bank does. Does there
+    need to be more outreach to make sure that they think they grasp these subjects.
+
+[00:09:41] SPEAKER_00
+    Well I think you know one of the things I'll just be real about it actually is you
+    know people have lives they've got family and they've got maybe people they're
+    taking care of they've got jobs they've got a lot of responsibilities. You know I
+    would. I wouldn't expect people to spend a lot of time thinking about the FOMC
+    meeting and the statements in the and the in the minutes from the meeting. I would
+    hope that if we do our job really well we're taking the concerns about inflation of
+    the future concerns about is the Fed going to be there to do their job off the table
+    so that people whether your families or businesses can focus on the things that's
+    really important for them to get right in their lives and that our job is to make
+    them not have to worry as much about economic and price price instabilities. And so
+    I feel like in a way a sign of success is that people are not you know kind of so
+    focused in their everyday lives about what we're doing. But we just have to you know
+    that commitment just has to show through in the act or actions and hopefully the
+    outcomes that we're able to achieve.

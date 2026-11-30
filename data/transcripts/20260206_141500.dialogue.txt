@@ -1,0 +1,270 @@
+# 20260206_141500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 35 turns
+# audio 00:13:41 | processed in 72s (11.4x real time)
+# generated 2026-11-30T10:42:44+08:00
+
+[00:00:02] SPEAKER_01
+    Bloomberg Audio Studios.
+
+[00:00:04] SPEAKER_00
+    Podcasts, radio, news.
+
+[00:00:07] SPEAKER_01
+    Good morning. I'm Michael McKee, the international economics and policy
+    correspondent for Bloomberg, and we are here in Atlanta. Welcome to all of our
+    viewers and listeners around the world on Bloomberg television and radio. We're
+    speaking with the Atlanta Fed President, Raphael Bostic, who is retiring at the end
+    of this month. So this is sort of your H.R. exit, exit interview.
+
+[00:00:31] SPEAKER_02
+    Mike, it's always good to see you.
+
+[00:00:33] SPEAKER_01
+    I want to ask you, as you travel around your district for the past year, what's the
+    mood like among companies and consumers? We've seen the surveys show that people are
+    getting very, very pessimistic.
+
+[00:00:47] SPEAKER_02
+    Well, I'd say it runs in two ways. So first of all, what has been true throughout
+    the last year is a tremendous amount of resilience on the part of both businesses
+    and consumers. You know, when April 2nd, when the tariffs were announced, it's very
+    high levels that put everyone back on their heels and there was a lot of
+    uncertainty. And what's happened through the year is people have figured out ways to
+    deal with that uncertainty. So as for today, I think most businesses and most
+    households are not thinking that the worst of the possible outcomes are going to
+    happen. They're not sure they can get to the best ones, but everyone's trying to
+    find a steady state where they can get through. So I think the sentiment is one of
+    cautious optimism. But I put emphasis on the caution. So I think the sentiment is
+    one of cautious optimism. But I put emphasis on the caution. So I think the
+    sentiment is one of cautious optimism. But I put emphasis on the caution. I think
+    people are really trying to wait and see what happens.
+
+[00:01:33] SPEAKER_01
+    Well, what do you think that means for the economy?
+
+[00:01:35] SPEAKER_02
+    Well, I think it means that the things that we've seen for the second half of 2025,
+    we will continue to see through 2026. And I've talked to a lot of folks over the
+    last six weeks or so, and they said, we think our experiences in October, November,
+    December are likely to move on. And then there are some reasons why they think it
+    might actually get stronger. You know, the tariffs, people have gotten used to
+    those. And so those effects will have run through by the middle. We've seen some of
+    the stimulative aspects of the tax bill last summer. Those will be coming on board.
+    And if consumers start to feel like there's more certainty, then I think businesses
+    think there's some upside potential in the economy.
+
+[00:02:16] SPEAKER_01
+    Well, this last week, we've gotten a lot of bad news on the employment front with
+    ADP and Challenger and the other numbers that have come out. Does any of that, you
+    don't have another meeting to vote at, but does any of that give you pause about the
+    Fed pausing? Does any of that give you pause about the Fed pausing at this point?
+
+[00:02:31] SPEAKER_02
+    For me, no. You know, I think we've been in a situation where inflation has been too
+    high for too long. And by many readings, it's been kind of marking time has been at
+    a plateau well above our target for the better part of two years. That's not
+    acceptable. And for me, I think we can't lose sight of the inflationary concerns.
+    The labor market is very turbulent right now. And some of it is because there are
+    some big structural things that are happening. And the economy, when I talk to
+    businesses, they're reluctant to hire entry-level people the same ways that they did
+    before because they think things like AI can replace that and they can deploy
+    resources for other things. And I'm hearing that kind of reticence. There's also the
+    reality that during the pandemic, a lot of companies ramped up because the demand
+    ramped up and they've been slower to right size. We see a bunch of that right sizing
+    happening as well. And then we have issues around the labor supply. And whether the
+    immigration shifts are going to be temporary or permanent. And if they're permanent,
+    then we're going to have a lower steady state job creation. So for all those
+    reasons, I think it's very hard to make a clear statement. And then, of course, we
+    don't have a jobs number today. So we're not getting the data in a timely basis. My
+    team tells me it'll be April or May before we start to be able to draw clear signals
+    from the data to really understand what's going on.
+
+[00:04:00] SPEAKER_01
+    Yeah. We wanted to wish you a happy non-jobs day today. You started a long and
+    varied career at the Fed in 1995. Since then, what have you learned about the
+    economy and about inflation?
+
+[00:04:13] SPEAKER_02
+    Well, I think for the economy, one thing that is true is that it is a very complex
+    economy. It's very large. And to understand it, you really have to get out and see
+    all parts of it. And one of the things that's been great in my role here is I've had
+    a chance to do that. I think it's given me a deeper understanding of, of just how
+    people engage and experience the economy and how they make decisions to move it
+    forward. In terms of inflation, you know, what I've learned is that we really don't
+    want to have inflation. Right? Once inflation gets entrenched in people's minds, it
+    changes how the economy evolves. And it's one of the reasons why I think that we
+    need to keep our policy in a restrictive posture so that we get inflation back to 2
+    percent. That's paramount. High prices and the prospect of rising prices really do
+    have a lot of families on the edge. And you, I mean, you all know that. I mean, you
+    all know that. I mean, you all know that. I mean, you all know that. The New York
+    Journal have reported a lot about the K-shaped economy. There are lots of families
+    that are feeling very precarious right now, and that's a source of concern.
+
+[00:05:07] SPEAKER_01
+    Do you think the economy is becoming more K-shaped? You know, I don't know more.
+
+[00:05:12] SPEAKER_02
+    I mean, it's been that way for a while. Just before the pandemic, I had been talking
+    about this. And we were trying to find some metrics to really detail how there's a
+    split. I used to call it the barbell economy, where either you're at the high end or
+    at the low end. The K-shape is the same thing. What I know is that there are a lot
+    of families that are precarious. And are feeling very uncertain about their
+    prospects for the future, and the prospects for their children for that matter. And
+    that concern, I think, does underlie a bit of the lower and the low consumer
+    confidence that we continue to see being reported. And what we'll need to do is
+    really give people a reason to be optimistic. Show them where the new jobs are
+    coming from, and show them how they get the skills to compete for it.
+
+[00:05:56] SPEAKER_01
+    Well, this week, Treasury Secretary Besson said that the Fed has lost the confidence
+    of the Americans. Well, this week, Treasury Secretary Besson said the Fed has lost
+    the confidence of the Americans. Well, this week, Treasury Secretary Besson said the
+    Fed has lost the confidence of the Americans. American people. Do you think you have
+    lost the confidence of the American people? In your district, do you hear people
+    raising questions about that?
+
+[00:06:09] SPEAKER_02
+    That's not been my experience. As I go around the 6th District, people tell me,
+    we're grateful for what you're doing. You have a very hard job, and we want you to
+    be as data dependent and as open to information so you can make the best judgment
+    that you can. Look, the world is very complicated. It's actually more complicated
+    today than it has been my whole time here. So I think most people understand that,
+    and they know that we're doing the best job that we can under very difficult
+    circumstances.
+
+[00:06:36] SPEAKER_01
+    Well, you have a unique perspective, because when you took office at the Atlanta Fed
+    in 2017, you were the first black president of a regional Fed bank. Looking back now
+    and hearing the criticism that we get from Washington, do you think the Fed was too
+    woke? And perhaps the inclusive employment idea was too woke?
+
+[00:06:56] SPEAKER_02
+    I don't think so. Look, what we have is an economy that needs to work for everyone.
+    And if we're not mindful about the ways that the economy is not working for people,
+    then our maximum employment outcome is going to be lower than it can be, and it
+    doesn't serve the American people as well as it could. So I think the focus on every
+    American and every American's experience is exactly the thing that the Federal
+    Reserve needs to be doing. That's different than saying, that that is unduly
+    influencing our policy decisions. And, you know, I will say, through this whole
+    episode, the whole time I've been here, you can look at the market predictors and
+    the market projections. They, in many instances, were more extreme than ours, right?
+    And so I actually think we've been doing the best that we can, and we've been data
+    dependent the way we've been for a hundred and some odd years. So I don't take on
+    board those arguments.
+
+[00:07:54] SPEAKER_01
+    Well, the new chair-designate, Kevin Warsh, says the Fed needs regime change. What
+    does that mean to you? I have no idea.
+
+[00:08:01] SPEAKER_02
+    I mean, you're going to have to ask him what that means. Look, I think we definitely
+    need to be data dependent. Our bank has really taken on board the notion that we
+    need to go out and engage and talk to business leaders, find out how they're
+    engaging with the business, how they're making decisions. And that combination we
+    have found to give us the best perspective on how the economy is performing. I don't
+    think that we should change from that. I think we might need to even lean in more to
+    those non-official data sources as the economy is changing so rapidly because those
+    are all looking backwards, and we need to be looking forward.
+
+[00:08:37] SPEAKER_01
+    Well, he's been very critical of what he calls the Fed's mission creep. Does he have
+    a point?
+
+[00:08:43] SPEAKER_02
+    I actually don't even see the mission creep argument. Like, for me, on the banking
+    side, for example, our job is to make sure that every bank that's alive today is
+    alive tomorrow. And so we need to make sure that banks are thinking about the risks
+    they're taking. We need to make sure that banks are thinking about the risks that
+    could cause them to need to deploy capital in ways other than in loans. And so
+    having conversations about those things I think is fully appropriate, and we should
+    be doing that. We don't tell banks where to lend. I've never told a bank don't do a
+    loan or don't do that sort of thing, and my examiners don't as well. I think we're
+    asking prudent questions to make sure that financial sector, business leaders are
+    aware of trends that could be introducing risk.
+
+[00:09:23] SPEAKER_01
+    Warsh also says that he wants to shelve QE. And significantly shrink the balance
+    sheet and perhaps go back to a scarce reserves regime for managing the interest
+    rates of the country. Could he do that? Would that be a good idea? Or how hard would
+    that be?
+
+[00:09:42] SPEAKER_02
+    So I think it's doable. To me, I was not at the Fed when the decision was made to go
+    from the scarce reserves to an abundant reserves regime. I do know there were
+    tensions and a lot of volatility. So I think it's doable. To me, I was not at the
+    Fed when the decision was made to go from the scarce reserves to an abundant
+    reserves regime. There's a lot of volatility to happen in the scarce reserve
+    environment. And so if you were going to move back to that, I would hope that
+    there'd be a discussion about how to mitigate that volatility. Because so much of
+    what we've done is just to make sure there's liquidity in the marketplace. And that
+    liquidity is actually important to make sure that consumers and businesses are not
+    worrying about, is this a good decision, as opposed to whether I can execute on the
+    good decision. That leads to different kinds of allocation of capital is not
+    helpful.
+
+[00:10:23] SPEAKER_01
+    Tell me about Jay Powell and what he means to the public. and what he means to the
+    Fed?
+
+[00:10:27] SPEAKER_02
+    Jay has been great. He's a colleague. I consider him a friend. Very open and very
+    transparent. And he's led the institution. He's been at the institution for a long
+    time through a lot of significant periods. I think his legacy will be quite
+    positive. And I'd be sad to see him leave the board if that's what he chooses to do.
+    But it's been a great relationship for me with him. And it's been my pleasure to
+    serve under him.
+
+[00:10:53] SPEAKER_01
+    Do you agree with the sentiments he showed when he made his video a couple of weeks
+    ago?
+
+[00:10:59] SPEAKER_02
+    So I'm not going to talk about the specifics of the legal action from the Justice
+    Department. What I would say is this. It is essential that the Fed perform its duty
+    mindful to its charge, which is stable price and maximum employment, to really focus
+    and create long-term stability and predictability in the U.S. economy. And if you
+    want to call it an investment, an independence or whatever you want to call it, you
+    can do that. But that's the charge. And we need to stay true to that, even when
+    people with different horizons and different objectives have their views about what
+    we want to do.
+
+[00:11:37] SPEAKER_01
+    There were questions about the Fed and its ethics rules. You ran into some problems,
+    as did others with those. Was that the rules or was that the individuals who created
+    the problems?
+
+[00:11:50] SPEAKER_02
+    Well, you know, individuals make the rules. I will say, for me, I thought I was
+    doing the right thing and I found out that I wasn't. So once I discovered that I
+    didn't, I wasn't doing that in the reporting side, then I changed them. And I
+    changed our rules. I want to make sure that no one goes through that at all. And
+    I've been grateful that the IG report validated that I wasn't using insider
+    information. And so to me, I think, we need to make sure the rules are clear and
+    they draw a bright line so that laborers, people can come in and use them in ways
+    that allow them to avoid the challenges that I had. And then, you know, there may be
+    some people that have problems, but that's not what I've seen in terms of my
+    experience.
+
+[00:12:36] SPEAKER_01
+    Well, last question. What would you tell Donald Trump if you had the opportunity
+    about Jay Powell and about the Fed?
+
+[00:12:44] SPEAKER_02
+    I'd say Jay's trying to do the best that he can. He's a smart man. He understands
+    markets. And if you want him to succeed, you should let him succeed.
+
+[00:12:55] SPEAKER_01
+    The Fed itself, do you think it is under threat from this administration?
+
+[00:12:59] SPEAKER_02
+    Threat? I don't know. What I would say is my whole time here, and I think that most
+    of the history of the Fed, there have been people who thought the Fed should do
+    other things and talked about that and called them out. This is another one of those
+    times. And we need to be mindful and we need to be solid and resolute to understand
+    that, that's part of, that comes with the territory and with that territory then
+    requires our strength and our resoluteness to stay focused on what we've been asked
+    to do.
+
+[00:13:35] SPEAKER_01
+    Raphael Bostic, thank you very much for joining us. President for another couple of
+    weeks of the Atlanta Fed.

@@ -1,0 +1,145 @@
+# 20260320_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 21 turns
+# audio 00:06:43 | processed in 28s (14.6x real time)
+# generated 2026-11-30T10:55:58+08:00
+
+[00:00:00] SPEAKER_00
+    Time now for an exclusive interview with Fed Governor Waller, Christopher Waller.
+    Let's get to Steve Leisman. Great time for this, Steve, in light of everything, I
+    guess.
+
+[00:00:10] SPEAKER_01
+    Yeah, in light of everything is a good way to put it, Joe. Thanks very much. We're
+    here in Washington with Fed Governor Chris Waller. Governor Waller, thanks for
+    joining us this morning.
+
+[00:00:17] SPEAKER_02
+    Thanks, Steve. Great to be back.
+
+[00:00:19] SPEAKER_01
+    Well, let's talk about the idea, the main stories out there, which is the higher oil
+    price. And you were, a couple weeks ago, not that concerned. Has your views changed,
+    given what's happened with the straight-of-work moves and what's happening in the
+    war in Iran?
+
+[00:00:32] SPEAKER_02
+    Yeah, so two weeks ago, when the jobs report came out, and it was, you know,
+    negative 92,000, I thought, that's it, I'm dissenting, I'm supporting a rate cut.
+    Because at that time, exactly, it looked to me like this was going to be a very
+    short-lived spike in oil, no inflation issues looked through. Since that time, the
+    straight-of-work moves was closed. This is looking like it's going to be a much more
+    protracted conflict, and oil prices are going to stay high for a longer time. So
+    that suggested inflation was more of a concern than I was putting it. The second
+    piece of information that came out, and Chair Paul talked about this a bit on the
+    press conference, was that we've seen a lot of research recently that suggests that
+    this year, labor force growth is going to be zero, or close to zero. If that's the
+    case, then you don't need... You don't need any, you know, zero is the break-even
+    for net new jobs.
+
+[00:01:23] SPEAKER_01
+    For the unemployment rate not to change.
+
+[00:01:25] SPEAKER_02
+    Yeah, exactly. And then for the last three months, it's averaged right around zero.
+    So I'm kind of in this kind of odd spot where, like, my brain understands the math,
+    but I can't get through my gut that this is okay. Right. So that was kind of one of
+    the things that made me think...
+
+[00:01:46] SPEAKER_01
+    Right. The math suggests it is enough to keep the unemployment rate unchanged.
+
+[00:01:52] SPEAKER_02
+    Yeah, I've been doing this for 45 years as an economist, and if you told me
+
+[00:01:55] SPEAKER_01
+    zero was normal, I'd say you've got to be out of your mind. And you'd be saying the
+    Fed needs to respond to that because you're bleakness in the job market.
+
+[00:02:00] SPEAKER_02
+    I mean, the idea we'd get a minus 92,000 and the Fed would go, eh, whatever, you
+    know, your head would explode.
+
+[00:02:07] SPEAKER_01
+    So let's talk about your general framework for thinking through a rise in the price
+    of oil and what that would mean for policy. How much concern do you have that it
+    bleeds into the core?
+
+[00:02:18] SPEAKER_02
+    Well, that's the issue. If it's a very high level and it stays high for months on
+    end, then at some point it bleeds through because oil is an input into so many
+    products. This is very different than, say, a tariff on toys. You put a tariff on
+    toys, it doesn't bleed through into all the other goods in the economy. But oil is a
+    major intermediate import, and it will at some point bleed through. And that's where
+    you worry about high and persistent oil shocks. It's not like a transitory goes up
+    and then comes right back down.
+
+[00:02:45] SPEAKER_01
+    What does the history tell you about what the Fed did right? And what it did wrong?
+    Obviously, Bernanke in 1986 wrote a paper that said the Fed over-responded from the
+    70s and the 80s and made the recession worse. At the same time, you just threw a
+    period of time here where you sort of ignored what you thought was a transitory
+    increase in prices, and you ended up with higher and persistent inflation.
+
+[00:03:08] SPEAKER_02
+    Yeah, I mean, in the 70s, people forget it wasn't a one-time oil shock. It was a
+    sequence of oil shocks. So, you know, if you get a bunch of one-off things, it
+    starts looking permanent. It doesn't look like a temporary, you know, just a few
+    one-off things. But in responding to all that in the 70s, everybody kind of realized
+    that maybe this was a mistake, and you have to look through this stuff. And that
+    became pretty much central bank wisdom from the 80s on. These kind of oil price
+    things, they go up, they come back down, and you don't respond to them. I always
+    want to point out that something where the oil goes up and then it comes down is
+    very different than oil goes up and then stays there for a long time. That's where
+    you get back to this issue where it bleeds through back into core inflation. And
+    then you do have it. You have to kind of respond. You can't just look through it. So
+    that's one of the critical things that I started thinking about. This inflation
+    problem may be worse than I think it is if this continues. Now, we'll wait and see.
+    We don't know where this is going to go. But we have to sort of think maybe caution
+    is warranted. And it brings me back to one of the last points I wanted to make. In
+    March of 22, before we were going to lift off the zero lower bound in March of 22,
+    and I had been advocating that we should go off. By 50, get off, immediately raise
+    rates by 50 basis points after that, Russia invades Ukraine and everybody was it's
+    kind of the same boat is here. You know, caution is warranted, so don't do anything
+    right now. And that's the same approach I took this time. It doesn't mean that I'm
+    going to stay put for the rest of the year. I just want to wait and see where this
+    goes. And if things go reasonably well and the labor market continues to be weak, I
+    would start advocating again. For cutting the policy rate later this year.
+
+[00:04:51] SPEAKER_01
+    Walk me through the horizon of different policy outcomes that you think chair
+    acknowledged that there was a discussion at the meeting of rate hikes. Where do you
+    stand on that possibility?
+
+[00:05:03] SPEAKER_02
+    Well, I think if people are worried, I'm not speaking for any of my colleagues, just
+    laying out some theoretical points. If you think inflation inflation, say, in
+    December of 2024 was headline, PC was 2.8. It. Is 2.8 roughly now. So there's like
+    no change in inflation in all that time. And if you're worried about it going up
+    from here, then there's a sense in which people said, look, we've got to raise rates
+    to get inflation back down and under control. I have taken the view that if it was
+    2.8 in December of 24 and 2.8 now, it's not structural because if it was structural
+    and you believe tariffs were being passed through by 50 to 100 basis points, then
+    inflation should be running three and a half to four, not 2.8. So if it's if the
+    tariffs had any pass through effect, then structural had to come down to maintain
+    2.8.
+
+[00:05:59] SPEAKER_01
+    Hope people get that math. It's pretty interesting, right? It's it's you
+
+[00:06:02] SPEAKER_02
+    are we are making progress
+
+[00:06:05] SPEAKER_01
+    to one from tariffs. Yep. You had to a you are to eight. So therefore, it should be
+    three, five, four had to go down in there. So it didn't go down. So you think that
+    that the structural inflation rate is probably more like two, right?
+
+[00:06:15] SPEAKER_02
+    It's getting closer to two. That's why I think once you get past the. Tariffs and
+    maybe the second quarter, you're going to see inflation come back down for just this
+    reason. Once the tariff effects wash through, then all that's left is whatever
+    structural change. Now, if you think it's going to go bouncing way back up, but I
+    don't think there's a need for rate hikes because of this kind of math argument I
+    was just giving you that, yeah, we're not seeing any progress, but that's because
+    tariffs are pushing it up while structural stuff is bringing it down. And on that
+    stage, you and I have.

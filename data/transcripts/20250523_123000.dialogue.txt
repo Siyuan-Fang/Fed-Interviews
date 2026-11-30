@@ -1,0 +1,259 @@
+# 20250523_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 35 turns
+# audio 00:15:03 | processed in 67s (13.6x real time)
+# generated 2026-08-14T00:53:10+08:00
+
+[00:00:00] SPEAKER_01
+    We are joined this morning by Chicago Fed President Austin Goolsby. Austin, good
+    morning. Such is the world we live in that what I thought was the news I was going
+    to ask you about has changed in the last hour to be different news I'm going to ask
+    you about. And I want to start directly with two tariff announcements from the
+    president, one that appears to be directed at Apple, another 50% tariffs on the EU.
+    And I'm just wondering how you as a policymaker react to this kind of changing
+    environment when it comes to big economic declarations from the White House.
+
+[00:00:33] SPEAKER_04
+    Well, you know, we had the big Fed listens event last week at the Chicago Fed and a
+    whole bunch of folks from the district came in to talk about the economy and that
+    sort of the two common themes were number one, they hate inflation. And number two,
+    they want some consistency. The CEO of a construction company said for them, we're
+    now in a put your pencils down moment where they just have to wait if every week or
+    every month or every day there's going to be a new major announcement, they just
+    can't take action until some of those things are resolved. So it's not surprising
+    that's the environment that we have been in, but it does just heighten the amount
+    of, it's more than uncertainty, it's the non-consistency that for bigger decisions,
+    the businesses are saying that they need to have some idea that it's going to be a
+    constant that they can count on when making the investment.
+
+[00:01:33] SPEAKER_01
+    So the uncertainty is one thing. What about what's being discussed? For example, a
+    50% tariff on imports from the European Union. Is that a big enough thing to be a
+    macro factor to affect policy?
+
+[00:01:47] SPEAKER_04
+    That sounds like, I mean, to go to 10% was going to be the highest tariff rate that
+    we had on the world in 90 years to go to 50%. 50% is a completely different order of
+    magnitude. Now, at the FedListens event, and when I'm out in the district here, the
+    Chicago district covering the Midwest is the most export and import trade tariff
+    exposed district of all, including four of the top seven highest exposure states. As
+    they look at tariff rates that are that high, that would be really scary. It's scary
+    for the supply chain, but there was at this event an expression that maybe this is
+    just a stepping stone and that on the back end of this thing, we could get some new
+    deals, we could open up some new markets. Maybe this won't happen. But if every few
+    weeks we're going to get new and larger tariffs, there was a lot of anxiety that
+    it's going to disrupt the supply chain and kind of take us back to an environment of
+    rising costs. Like the ones we experienced in 21, 22, or even with the supply
+    disruptions of 2020.
+
+[00:03:08] SPEAKER_01
+    So not to be too reductive about it, Austin, but what does it mean for policy for
+    you when it comes to, am I willing to cut? Am I willing to hike? Do I need to stay
+    the same? How do you put all of this into the hopper and come up with essentially
+    what is a binary decision for you?
+
+[00:03:25] SPEAKER_04
+    If they did the sort of two parts in the short run. We got to just wait for the dust
+    to come out of the air. If you throw a lot of dust in the air, everything's always
+    on the table. But I feel like the bar for me is a little higher for action in any
+    direction while we're waiting to get some clarity. And then over the longer run, if
+    they're putting in place tariffs that have a stagflationary impact, which is to say
+    they slowed down output by raising the cost of production. Why? Well, also raising
+    prices, then that's the central bank's worst situation. That is a stagflationary
+    where both sides of the legal mandate get worse at the same time. So I think we'll
+    have to see how big the impacts on prices are. I know people hate inflation, and
+    they've expressed that many times.
+
+[00:04:23] SPEAKER_03
+    Austin, a put your pencil down moment. The latest put your pencil down moment. I
+    would think that. I think that's going to be a big hit. I think that's going to be a
+    big hit. I think that the pencils might have already been down from what has
+    happened since April 2nd, whenever it was. And my question was, I don't know whether
+    we've seen the negative effects front and center from what you would have expected
+    at that point. And I'm wondering.
+
+[00:04:48] SPEAKER_04
+    I think that's an interesting observation. And it kind of goes to the, I've said on
+    this program before, remember, imported goods are only 11% of GDP. the United
+    States. So there is a sense in which if we don't go wild, if it doesn't jump out of
+    its 11% lane, it could be like 2018 where we had tariffs. They impacted the directly
+    affected industries, but they didn't have a big macro effect. I just wonder, is it
+    still coming or could this cause it?
+
+[00:05:20] SPEAKER_03
+    Where is it? Is it still coming? Are we vulnerable to more shock that would
+    definitely put us there or is it going to keep the economy just keep on going?
+
+[00:05:32] SPEAKER_04
+    Yeah, I hope it just keeps on going and that we come back in a few months and say,
+    hey, it was only stayed in its 11% lane. It didn't have that big of an impact. My
+    only fear here, I should say, I shouldn't say my only fear. A fear here is,
+    remember, the data come out with a lag. The price data come out with a one month
+    lag. The GDP data come out with a one quarter lag. And so something might have
+    already happened. And it's like watching the watching last night's game on a replay
+    the next day. If you already know the outcome, you're not feeling that great about
+    it as it's going along. So if we get multiple months like the last month where
+    inflation is not accelerating, then I would definitely feel a lot better about it.
+
+[00:06:24] SPEAKER_00
+    Hey, Austin, all of this. Happening this morning. So we've completely changed the
+    focus of what we would have been asking you about. Yields are down slightly this
+    morning, but those higher yields that we've been watching all week, I just wonder
+    how big of a concern that is for you, how big of a concern it is for the business
+    leaders that you've talked to along these lines. If rates are going higher,
+    regardless of what the Fed decides to do or not do, what you think about losing
+    control of the long end of the curve and what you think about what that means for
+    the economy?
+
+[00:06:56] SPEAKER_04
+    Yeah, each of those is critically important. Now, the market determines the long
+    rate conditions. As you say, the Fed, we're we're setting the fed funds rate. We're
+    looking at the short end. The long end are the conditions in the economy. And those
+    can be those can be causes or those can be symptoms to the extent that the the
+    conditions are getting tighter on the long end. That does affect. Investment
+    decisions, consumer durable purchases pretty directly. So we would we would I would
+    think want to factor that in in the is there going to be slowdown? At the same time,
+    if we're going to get a big fiscal stimulus that's pushing back the other way in the
+    short run, we have to weigh off considerations like that, too.
+
+[00:07:50] SPEAKER_01
+    That's what I meant, Austin, when I started off about what news I was going to ask
+    you about, because I was going to ask you about the fiscal side. What is your take,
+    though? And I think this is it's in a couple of dimensions here. The first is you
+    just responded to, which is the the fiscal impulse, the stimulus that might be
+    coming from this bill. The other, though, looks to be a financial stability question
+    about the ability of the U.S. to finance this. How do you approach both of those
+    questions?
+
+[00:08:16] SPEAKER_04
+    Yeah, look, those are both important when you're when once you become a sworn member
+    of the Fed, you're out of the fiscal policy business. So I'm not expressing
+    Congress, the president can pass whatever. Tax policies, spending policies, fiscal
+    side that they want. Our job is to look at anything that affects prices or
+    employment. The law tells us that's our that's our dual mandate on financial
+    stability. I do think that there's so far been a bit overblown in the discussions of
+    whether the market accepts that these are historically pretty normal interest rates.
+    You would think that if there was truly a crisis of confidence. In the U.S. as
+    fiscal agent, that the rates would be well higher than than where they are now. The
+    fact that they're moving in a in a direction, it's best to take a long view that
+    they're going up. But we've seen a lot of movement both up and down over the last
+    year, year and a half. So I don't think we should overreact to that. This the fiscal
+    impulse, what does it mean for GDP growth? If that's going to be determined by,
+    well, how big is it and what's what's going to be in the bill? And so we're not
+    political prognosticators either at the Fed. So I don't know exactly what what's
+    going to let me just follow up on that real quick.
+
+[00:09:42] SPEAKER_01
+    So, Austin, we have this same question and you've been given the same answer for
+    like six months now. You had was it the right answer?
+
+[00:09:52] SPEAKER_04
+    It probably was
+
+[00:09:53] SPEAKER_01
+    the right answer. Well, it's far enough. I mean, in the future that you have a lot
+    of fudge factor in there in that there were two cuts that were put together by the
+    committee, that the average of the committee, the median of the committee when it
+    comes to rate cuts this year. Where do you stand on that? And how does all of this
+    stuff we talked about changing fiscal policy, changing tariffs, the uncertainty of
+    whether or not the tariffs are showing up in the data? Where does all that put you
+    on your outlook for rates?
+
+[00:10:23] SPEAKER_04
+    I say that, you know, I don't like. Even mildly tying our hands at the next meeting,
+    much less over six, eight, 10 meetings from now. That said, as we went into April
+    2nd, I believed that we're at pretty stable, full employment, that inflation was on
+    path back to 2 percent. And if we could do those, I thought that over the next 12 to
+    18 months, rates could come down toward a fair amount toward where. The where the
+    let's call it the dot plot was saying rates would settle, which was a fair bit below
+    where rates are right now. I probably got to modify. So now it's 10 to 16 months
+    from now. But I still feel like if we can clear the dust out of there, that the
+    underneath the economy still has that strength that it had going into April 2nd. And
+    if Joe's scenario played out, that it wasn't that the tariffs and the uncertainty
+    were not. Not a threat to increase inflation. I'm still underneath hopeful that we
+    can get back to that to that environment and 10 to 16 months from now, rates could
+    be a fair bit below where they are today.
+
+[00:11:39] SPEAKER_01
+    I'm glad you modified that option because I'm going to have to modify it for you if
+    you didn't go down from 12 to 18.
+
+[00:11:45] SPEAKER_02
+    Hey, Austin, I know you talked about sort of political project prognosticating, but
+    let me ask you, this is a political question, but it relates directly to what you do
+    and who you are, which is the. Supreme Court yesterday appeared to insulate you and
+    your brethren, if you will, from being able to be fired by this administration and
+    in any administration. Supreme Court effectively saying that board members would
+    have a greater protection against being fired by the president than members of
+    agency leaders, in which case Trump has done that to other agencies. What was your
+    reaction? Was there any conversation inside the Fed about that yesterday?
+
+[00:12:22] SPEAKER_04
+    Look, I'm not a legal scholar and we, the Chicago Fed. We weren't party to this
+    lawsuit. You know my views. They are unanimous, pretty close among economists that
+    Fed independence and central bank independence from political interference is
+    critically important if you want to prevent inflation from coming back. So other
+    than just being gratified that it looked like the Supreme Court acknowledged the
+    importance of Fed independence, I don't I don't have much.
+
+[00:12:50] SPEAKER_02
+    I got a real different question, though. If, in fact, J-PAL would be replaced. I
+    mean, that's just the. Truth. But next year, how much do you think that will change
+    the way you and your colleagues do their jobs?
+
+[00:13:05] SPEAKER_04
+    I don't know. He's J-PAL is the only chair that I've served under. If you look
+    through the list of Fed chairs, it's a pretty distinguished list. So if they pick
+    somebody who's smart and and who embraces, you know, the Fed's dual mandate, I don't
+    think it would change the way. The way we do business that much. But it's pure
+    speculation.
+
+[00:13:31] SPEAKER_03
+    Austin, I was going to say, yeah, you're going to fire me. I make my day. I mean,
+    it's a hard job you have. I'm not sure, you know, it's like, I don't know, is that a
+    relief? You can't be fired or is it? But then I was saying, yeah, I don't know.
+
+[00:13:41] SPEAKER_04
+    Condolences, Joe, I thought you were going to I thought you were going to celebrate
+    in the vanquishing of your enemies. They're ending the penny and we're not going to
+    have the penny. And I don't
+
+[00:13:50] SPEAKER_03
+    like those pennies. It costs more to make. I do pick them up if their heads know
+    what I was then going to say. Is you've been very good for the Fed, I think, but
+    even more so, the Fed has been really good for you in terms of we used to make great
+    to say these terrible fiscal policies. You'll never get the three percent. I, I
+    can't win my tacos back now because you can't make a bet on what fiscal policies are
+    not allowed to bet.
+
+[00:14:18] SPEAKER_04
+    And I'm and I'm not allowed to take free gifts. But you still owe me, you know, in
+    your heart, you still owe me, you know, pushing.
+
+[00:14:25] SPEAKER_03
+    No. You're not allowed to take free gifts. You're not allowed to take free gifts. I
+    mean, you're you're a man. I'm out.
+
+[00:14:30] SPEAKER_04
+    I joined the Night's Watch and I'm out of the fiscal policy business.
+
+[00:14:35] SPEAKER_03
+    Wow. The night from Game of Thrones. Game of Thrones. That's right. That's right. I
+    thought that was nice, though, that you've been really good for the Fed, the Fed.
+    But it's been good for you, too. I think.
+
+[00:14:45] SPEAKER_04
+    Is that a compliment?
+
+[00:14:46] SPEAKER_03
+    I appreciate the thought, Joe.
+
+[00:14:47] SPEAKER_04
+    Yeah, I could. I'm going to take it as one, even if it wasn't taken to go off.
+
+[00:14:52] SPEAKER_01
+    Don't go any further than that. Because I will.
+
+[00:14:54] SPEAKER_00
+    I will find out what he really means. Yeah. I call you president. I call you
+    president. Thank you very much, Steve. Pleasure. Thank you very much. We truly
+    appreciate it.

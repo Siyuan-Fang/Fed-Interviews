@@ -1,0 +1,249 @@
+# 20250819_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 34 turns
+# audio 00:12:51 | processed in 67s (11.6x real time)
+# generated 2026-11-30T10:23:07+08:00
+
+[00:00:00] SPEAKER_00
+    Bloomberg Audio Studios. Podcasts. Radio. News.
+
+[00:00:05] SPEAKER_01
+    Well, good morning to you and to everyone around the world who's watching and
+    listening on Bloomberg Television and Radio. I am with Michelle Bowman. She is the
+    Vice Chairman for Supervision at the Federal Reserve Board, and we thank you for
+    joining us here. Most people know Michelle Bowman lately as one of the dissenters at
+    the last meeting. You talked last weekend about the fact that you haven't really
+    changed your views, so there's not much to add in that, I guess.
+
+[00:00:33] SPEAKER_00
+    Nope. The story's out there, and I haven't changed my views.
+
+[00:00:36] SPEAKER_01
+    Well, the real reason we wanted to talk to you, of course, is because of your
+    regulatory job. First, can you give us a little feel for how it fits into the
+    overall Fed structure? I think most people, unless you're in banking, pay much more
+    attention to the monetary policy activity.
+
+[00:00:54] SPEAKER_00
+    So the role for Vice Chair for Supervision was created in the Dodd-Frank statute
+    after the financial crisis of the aughts. And I'm the third person to serve in this
+    role, and so we're moving forward with a number of different opportunities. And this
+    person in this chair oversees the supervision and regulation of the banking system,
+    essentially.
+
+[00:01:19] SPEAKER_01
+    And here you're going to be talking to the Blockchain Conference about debanking.
+    How big a problem is that?
+
+[00:01:27] SPEAKER_00
+    Well, I think it's important to understand that the president issued an executive
+    order because it is a problem in the banking system. And one of the first things
+    that I did in assuming this role was to rescind all of our guidance and to change
+    our supervisory materials that referenced reputational risks so that we could ensure
+    that the Federal Reserve is no longer including that in our examinations or in our
+    supervisory activities to ensure that the banks can then... Banks can have as
+    customers anyone that they choose to, that's engaged in legal activity, and they
+    can't discriminate against them based on their business model, their political
+    views, or otherwise. Well, is that a widespread issue? I mean, how do you stamp it
+    out? Well, I think it's difficult because all of that happens under the cloak of
+    confidential supervisory information. But as long as our examination teams and our
+    policymakers are focusing on ensuring that reputational risk, and that's what we're
+    trying to do, and that's what we're trying to do, and that's what we're trying to
+    do, and that's what we're trying to do, and that's what we're trying to do, and
+    debanking is not a part of the banking system going forward, then I think that's the
+    way that we'll work to achieve that. I also spend a lot of time speaking with
+    bankers and with people within the economy, so hopefully if it is happening, someone
+    will let me know and we can try to address it if we hear about it again.
+
+[00:02:42] SPEAKER_01
+    Well, there are some areas, obviously you talk about legalities and the question of
+    whether marijuana dealers can be banked or not is kind of, a difficult one, but you
+    have something like the crypto industry where reputational risk might come in, and
+    you've had a lot of failures there, so what do you tell your bank examiners?
+
+[00:03:04] SPEAKER_00
+    So what we're doing now is we've disbanded our novel supervision group, so it was
+    created two years ago to focus on these kinds of activities, innovation and the
+    integration of digital assets into the banking system. So what we're doing is we're
+    taking the learnings that we had from that group, and we're integrating it back into
+    our reserve bank examination teams, so that they understand that as Congress
+    overwhelmingly supported the passage of the Genius Act, these are very, very
+    acceptable activities and they're of course legal, because we're working on
+    developing frameworks that will allow for digital assets to exist, both inside and
+    outside the banking system in a way that is unquestionably allowable activity.
+
+[00:03:47] SPEAKER_01
+    There are also complaints, or Elizabeth Warren has made some, that banks might have
+    locked out, that banks might have locked out, customers because of overdraft fees or
+    religious affiliation or political beliefs. Are you adjusting those as well?
+
+[00:04:00] SPEAKER_00
+    Well, that's all a part of the president's executive order, and certainly will be
+    included in any debanking oversight that we might do, is to ensure that anyone who's
+    entitled or eligible for a banking account will have access to banking services.
+
+[00:04:18] SPEAKER_01
+    Now, I know you're moving forward on the enhanced supplementary leverage ratio, but
+    have you decided yet on a final rule?
+
+[00:04:24] SPEAKER_00
+    Well, we've published an initial one. That was one of the first things that I did as
+    the vice chair for supervision, was to work with my interagency colleagues to
+    publish and put forward this proposal on the supplemental leverage ratio. That's
+    just one component of our capital framework, though, and we're working on all four
+    pillars of that framework with the stress capital buffer, the G-sub surcharge, the
+    Basel III proposal, and then the supplemental leverage ratio proposal as well.
+
+[00:04:51] SPEAKER_01
+    Well, I guess my question gets to, the timing of when it might come into effect.
+
+[00:04:56] SPEAKER_00
+    So we've already published it. We're waiting for the comment period to lapse, and
+    then we'll move forward with finalizing that proposal. But hopefully it will be in a
+    comprehensive way with the other three pillars of our capital system, so capital
+    framework, so that we understand how each one of them builds to the right
+    calibration of capital within the banking system.
+
+[00:05:18] SPEAKER_01
+    And as set up now, you're looking to carve out treasuries, other assets that are
+    risk-free or almost so?
+
+[00:05:26] SPEAKER_00
+    So the way that our proposal works is that it doesn't carve out any particular type
+    of asset. So the purpose of the way that we've drafted the supplemental leverage
+    ratio is to ensure that it works as it was intended, which is to be a backstop
+    instead of a binding constraint. And what we've found over the past few years is
+    that it's served in cases where there's been a lot of activity in the Treasury
+    markets, as a binding constraint. So we wanted to make sure that banks have the
+    ability to allocate capital in ways that are helpful and productive for them, and
+    that we're not disincentivizing activities that would allow them to intermediate the
+    Treasury markets appropriately.
+
+[00:06:08] SPEAKER_01
+    There are a lot of issues out there, so I want to keep moving on through them while
+    we've got you here. Large financial institution rating system, the Bank Policy
+    Institute, the American Bankers Association, are behind now your efforts to make
+    changes in that. Where is that and what are we likely to see?
+
+[00:06:25] SPEAKER_00
+    So we've published that proposal as well. That's just a Fed-only proposal. But as a
+    part of reviewing all of our ratings frameworks, we're also reviewing the CAMELS
+    framework. So this is just one part of an overall effort to make sure that our
+    rating systems are rationalized and that they're based and grounded in material
+    financial risks, and that they're not overweighting something that may not be a
+    material financial risk. They're all important. They're important components, but we
+    want to make sure that we're not downgrading without taking into account if there
+    are deficiencies in material financial conditions. So the large bank framework
+    proposal that we've put forward for the ratings proposal, originally it was
+    designed, there are three buckets of, there's capital, liquidity, and then
+    governance and controls. The way that it was initially designed is that a deficiency
+    in any one of those three categories would downgrade a bank in its conditions. So
+    that's one of the things that we're working on. So that's one of the things that
+    we're working on. So that's one of the things that we're working on. So that's one
+    of the things that we're working on. So now this proposal would require two
+    deficiencies, one in two different buckets, so that we're not relying on one that
+    might not be a material financial risk to downgrade a bank's condition overall.
+
+[00:07:37] SPEAKER_01
+    Yet another one that's hanging out there is the Basel III implementation. Right.
+    Where are you on that? I know that basically the Fed is looking to redo what had
+    been proposed.
+
+[00:07:49] SPEAKER_00
+    Well, I think what we're looking at doing is going back to the original Basel
+    agreement from 2017 to make sure that we're hewing closely to what that agreement
+    included. We've also seen that every other jurisdiction around the world that's
+    subject to the Basel requirements has already published their requirements. So we
+    want to make sure that we understand what those requirements are as we're looking to
+    frame our own proposal.
+
+[00:08:13] SPEAKER_01
+    What's the timing on that, do you think?
+
+[00:08:16] SPEAKER_00
+    So as we're looking at all four of these pieces of capital in a comprehensive way,
+    we want to make sure that we have a good, we have proposals out that help us
+    understand how they'll all work together because we have overlapping, duplicative
+    and sometimes conflicting requirements within the existing capital framework. So
+    Basel III will probably be the last one that we propose or re-propose, essentially.
+    And we'll hope to have all of these initial proposals out early next year.
+
+[00:08:43] SPEAKER_01
+    Back to where we started with crypto. You're looking at new global standards on bank
+    crypto exposures that are supposed to come in into effect at the beginning of the
+    year. What do you anticipate there?
+
+[00:08:56] SPEAKER_00
+    So those are international standards and the U.S. is taking a different look.
+    Obviously, Congress has spoken on how they see permissibility or allowable activity.
+    And we want to make sure that what we're doing is appropriate for the United States.
+
+[00:09:11] SPEAKER_01
+    Well, how does the timing fit with the international rules coming into effect?
+    Timing of what the Fed and the other regulators in the U.S. want to be telling
+    banks?
+
+[00:09:21] SPEAKER_00
+    Well, I think. I sit on the GHS, which is the Heads of Supervision Committee for the
+    Basel Committee. And these are conversations that we'll be having going forward for
+    the rest of the year. And, you know, I think time will tell.
+
+[00:09:36] SPEAKER_01
+    We'll have you back and get the update on that. I did want to ask about the way the
+    policy system works. We have three regulators in the U.S. Most other countries have
+    maybe one. Right. And we shift the people in charge of it. As you mentioned, you're
+    the third one here. And Michael Barr, your predecessor, had much more comprehensive
+    Basel III proposal. We're going to have a new Fed chair in June of next year. Will
+    all this change again?
+
+[00:10:12] SPEAKER_00
+    Oh, I wouldn't think so. Obviously, our board has to approve anything that we put
+    forward as a regulatory proposal. So anything that we move forward will be brought
+    to the table. broadly supported by the members of the board that are that are
+    present at that time.
+
+[00:10:26] SPEAKER_01
+    You've been on the Fed for quite a while now. Almost seven years. Almost seven years
+    and now you're in the supervisory role that you're really well qualified for. Thank
+    you. You know you've been mentioned as a potential Fed chair but do you prefer the
+    supervisory and regulatory side?
+
+[00:10:42] SPEAKER_00
+    Well right now I'm committed to doing the job that I have and we've really hit the
+    ground running with our with our request for information on check fraud and other
+    payments fraud with the SLR proposal that we just put out the LFI rating system.
+    We're taking a really hard look at our supervisory components and across our reserve
+    banks as well as at the board to ensure that we're focused on material financial
+    risk. So I have a big agenda. We're moving through it quickly. Obviously we need to
+    get the the capital proposals completed in the near future but you know I I'm really
+    focused on the job that I'm doing and I'm grateful to the president for appointing
+    me and the Senate for confirming me to this role. So that's what I'm focused on
+    right now.
+
+[00:11:25] SPEAKER_01
+    Well some Republicans on Capitol Hill have suggested that we should change this
+    three-headed regulatory system and maybe take regulation away from the Fed. What are
+    you telling them and what do you think the odds of something like that happening
+    are?
+
+[00:11:40] SPEAKER_00
+    Well I think the most important part is to remember that we have we have a banking
+    system that's a dual banking system. So we have national banks and we have state
+    chartered banks and the FDIC and the Federal Reserve oversee those state chartered
+    banks together with the state banking commissions. So I think it's important that we
+    maintain the the ability to oversee both the state chartered banks and the and the
+    OCC with the national banks and that we have a rational framework that is very
+    similar for all of those banks going forward. So there's not arbitrage between the
+    three regulators. But Congress is obviously responsible for making sure that we have
+    a balanced system and that we're not making any changes to that system. So you know
+    I'll be working closely with them to ensure that they understand what we're focused
+    on and what we're doing that's supportive of the efforts of all of the agencies
+    together.
+
+[00:12:27] SPEAKER_01
+    So you come out to Jackson but you also go up to Capitol Hill a lot. I spent some
+    time on Capitol Hill absolutely. Nikki Bowman thank you very much for joining us
+    today. The vice chair for supervision at the Federal Reserve Board. We're here in
+    Teton Village Wyoming and we'll send it back to you in New York. All right. Mike
+    McKee thanks very much. Thank you. Thank you. Thank you. Thank you. Thank you. Thank
+    you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you so
+    much for that Bloomberg's Michael McKee and Fed Governor Michelle Bowman.

@@ -1,0 +1,139 @@
+# 20230203_193000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 18 turns
+# audio 00:07:16 | processed in 38s (11.4x real time)
+# generated 2026-11-30T10:01:10+08:00
+
+[00:00:00] SPEAKER_00
+    Let's get right to Edward Lawrence, who kicks off our exclusive interview with
+    Federal Reserve Bank of San Francisco President Mary Daly. Edward.
+
+[00:00:08] SPEAKER_02
+    Yeah, thanks, Charles. I know we're all excited about this. A very special guest, as
+    you mentioned, the San Francisco Federal Reserve President Mary Daly. I want to
+    thank you first for being here, but I also want to jump into this right away, if you
+    don't mind, the jobs report. The jobs report came in today very hot. Does this
+    solidify in your mind that we'll need another 25 basis point hike in March? What do
+    you think?
+
+[00:00:30] SPEAKER_01
+    Well, first, thank you for having me. And second, the number today on the jobs
+    report was a wow number. But the trend was not surprising. We knew that the labor
+    market was strong, has been strong, despite the fact that the economy overall has
+    been slowing. And so right now, I see the December SEP that we had in our last
+    meeting back for the 2022 as being a good indicator of where policy is at least
+    heading. But I'm prepared to do more than that if more is needed.
+
+[00:00:59] SPEAKER_02
+    And that was 5.1 percent. That would indicate maybe two more rate hikes this year.
+    And then are you looking for a pause midyear?
+
+[00:01:07] SPEAKER_01
+    You know, it's really too early to talk about even what we'll do meeting by meeting.
+    This was one report, but we have many data points coming in before the next time we
+    get together. And I think that right now, the most important thing to convey to
+    listeners is that the direction of policy is for additional tightening and then
+    holding that restrictive stance for some time. But how we get there, the tactics.
+    The meeting by meeting decisions really have to be data dependent. That's what
+    prudent and optimal policy means.
+
+[00:01:36] SPEAKER_02
+    So how long do you think that we need to see these elevated rates in order for you
+    to say, OK, inflation, we've conquered inflation?
+
+[00:01:45] SPEAKER_01
+    Well, really, it depends on inflation. And right now, my outlook for inflation is
+    for it to continue to come down. But if you think about getting to 2 percent, that's
+    likely to take longer than just this next year. And so we really will have to be in
+    a restrictive stance of policy. Until we truly understand and believe that inflation
+    will come squarely back down to our 2 percent target. That's what Americans are
+    depending on. And that's what the Fed is united and resolute in providing.
+
+[00:02:12] SPEAKER_02
+    So in your mind, inflation has peaked. How about core inflation? You know, the
+    Federal Reserve chairman was concerned about core inflation possibly moving
+    sideways. Do you think both of those have peaked?
+
+[00:02:24] SPEAKER_01
+    I think it's far too early to declare victory and even think about peaking. We're in
+    the early stages. You see the data in many sectors is volatile. We have China
+    reopening. I think we just have to be thoughtful and look at the data, look at the
+    information and be cautious about declaring a victory or even a peak earlier than
+    we've seen real evidence that we're there yet. So my mind is 100 percent on bringing
+    inflation back down to 2 percent over time. And right now I see some positive signs,
+    but far from a victory.
+
+[00:02:55] SPEAKER_02
+    Yeah, I want to get this one last topic. I know Charles is itching to get in here,
+    too. You know, we're seeing layoffs in the tech sector now and they're seeping, it
+    seems, into other sectors. You're hearing some retail layoffs. Are you concerned now
+    that these layoffs are going to become more widespread?
+
+[00:03:12] SPEAKER_01
+    You know, there are you have seen high profile announcements of layoffs and the as
+    firms rebalance to bring their payrolls back in line with their activities. But what
+    I'm seeing is a strong labor market, just a really strong labor market, not just in
+    the number of jobs being created, but across a wide range. That's why I think the
+    economy is absorbing these rebalancings and continuing to be resilient. The number
+    one surprise coming out of the pandemic, I think, to everyone has been the
+    resiliency of the American economy. People want to be out there. They want to invest
+    in their business. They want to work. And we're seeing that payoff in the kinds of
+    things that we saw today.
+
+[00:03:53] SPEAKER_02
+    Yeah, Mary, stay right there. Charles, I know you're itching to get in there about
+    this. What do you see?
+
+[00:03:59] SPEAKER_00
+    Yeah, I just want to, you've covered the more immediate things. President Daley, I
+    was, that speech that Chair Powell gave in Stockholm, I thought was fascinating. And
+    where he gave it, why he gave it, and the notion of the Federal Reserve sticking to
+    its knitting. And what I'm concerned, not necessarily concerned about wondering,
+    could the Fed, under a different chairperson, change their goals, change their
+    mandates, so to speak? Because there was a time, and I felt maybe you and others
+    were pushing for more of an active role. We look at the Beige Book now, and we hear
+    from certain areas what the community is thinking. Could the Fed actually expand its
+    role and have more of a social activist kind of role in the future?
+
+[00:04:45] SPEAKER_01
+    Oh, not at all. I mean, I am completely aligned with Chair Powell's remarks. I've
+    given speeches saying similar things. You know, I think that it's easy sometimes to
+    maybe, this is why our responsibility. It can be easy to misunderstand when we say
+    we're going to study the distributional impacts of our policy, to think that we're
+    in a different space than we should be. But our work always comes back down to the
+    core responsibilities that Congress gave us. Stable, sound financial system, stable,
+    dependable payment system, and the dual mandate goals of price stability and full
+    employment. And literally everything we do is aligned on that. And that's been true
+    since 1913 when we were formed. Including community perspectives in our Beige Book
+    is really about recognizing that every American should have some voice to officials
+    who are doing things. Our work is for the American people, and we want to make sure
+    that we understand how workers are feeling when inflation is high, how people in
+    communities are feeling when inflation is high, because that's as important as
+    understanding how businesses feel. So I get out regularly to the nine states in my
+    district, and I talk to as many people as possible. For just that reason. I see that
+    as our job.
+
+[00:06:00] SPEAKER_00
+    Your dual mandate, though, it seems to be clashing. Because in order to bring
+    inflation down, unemployment or jobs market has to deteriorate somewhat. Should
+    there just be one mandate like other central banks around the country? Because while
+    inflation does hurt everyone, and we know that Chair Powell goes out of his way
+    before the FOMC Q&A and to wrap it up to say we know inflation is hurting you,
+    losing a job hurts, too.
+
+[00:06:27] SPEAKER_01
+    Absolutely. That's why we've been determined. I work every day to make this
+    transition to lower inflation as smooth as possible so that people have two things
+    simultaneously. A dependable price level, low and stable prices, and a job. Those
+    are the goals. I don't think of them as in tradeoff or conflict. I think of them as
+    supporting what everybody wants, which is stable employment, good earnings, and the
+    idea that you can go to the store each month and not afford less than you afford at
+    the month. So I see this as complimentary, not in conflict.
+
+[00:07:02] SPEAKER_00
+    President Mary Daly, fantastic. We appreciate it. Edward, great stuff. We have to
+    leave it there. We really do appreciate you coming on Fox Business, and thank you so
+    much. Those are great answers. I learned a lot. Thank you so much. Really appreciate
+    the time. Thank you.
+
+[00:07:16] SPEAKER_01
+    I appreciate the time.

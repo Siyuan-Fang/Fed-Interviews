@@ -1,0 +1,222 @@
+# 20220414_124500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 22 turns
+# audio 00:11:45 | processed in 63s (11.2x real time)
+# generated 2026-08-13T23:21:48+08:00
+
+[00:00:00] SPEAKER_01
+    We just got retail sales numbers. Inflation boosted sales up half a percent. What's
+    your take on, I know you've looked a little bit at the numbers on this, are we
+    seeing any decline in demand?
+
+[00:00:13] SPEAKER_00
+    Well, first of all, it's great to be here in person, Mike. It's nice to be able to
+    do this today. You know, we are seeing, I think, some signs, early signs, that
+    consumers are shifting their purchasing patterns coming out of the pandemic away
+    from all the purchases of goods over the past few years and more to services. I
+    won't respond too much to one month of data, but I do think that's a pattern I'm
+    expecting to see continue during the year. And I think it's a very important part of
+    this story is to see consumers, as we get past the pandemic, be able to move back to
+    more normal patterns of spending. So we'll have to watch that data carefully, but
+    that is a trend I am looking to see this year.
+
+[00:00:55] SPEAKER_01
+    Well, it's been interesting over the last week or so, a number of your colleagues
+    have seemed more concerned about the pace of inflation and have suggested they're
+    changing their mind about how quickly you should do that. Are you still believing
+    that you can do this at a measured slow pace?
+
+[00:01:12] SPEAKER_00
+    Well, I don't think we're going to do our policy adjustment at a measured slow pace,
+    for sure. I do think we need, with very high inflation, we need to really focus on
+    bringing inflation down to our 2% longer run goal and to do that over the next few
+    years. So that is the number one focus. And I say that because the economy is
+    strong. The labor market is basically back to close to where it was before the
+    pandemic with the unemployment rate around 3.5% and other indicators showing that we
+    have very strong demand for labor. So I do think from a monetary policy point of
+    view, it does make sense for us to move expeditiously towards more normal levels of
+    the federal funds rate and also to move forward on our balance sheet reduction
+    plans.
+
+[00:01:56] SPEAKER_01
+    If there was one phrase that sort of sums up where your colleagues are, it's get to
+    neutral by the end of the year. Would you be on board with that?
+
+[00:02:03] SPEAKER_00
+    I do think we need to get back to a more neutral and normal level of the federal
+    funds rate, whether it's at the end of the year or exactly when that happens will
+    depend on the data. We will continue to be data dependent. But given where the
+    economy is, and especially given where inflation is, we really do need to reverse
+    the policy actions that we put into place back in March of 2020, move that forward
+    and move the federal funds target to neutral. And again, whether it's at the end of
+    the year or exactly when that happens, we'll depend on the data. But given where the
+    economy is, and especially given where inflation is, we really do need to reverse
+    the policy actions that we put into place back in March of 2020, move that forward
+    and move the federal funds target to neutral. And again, whether it's at the end of
+    the year or exactly when that happens, we'll depend on the data. But given where the
+    economy is, and especially given where inflation is, You know, by the end of the
+    year or exactly when it happens, I think that that will depend on the path of the
+    economy. But, yes, I agree with that.
+
+[00:02:37] SPEAKER_01
+    So 50 basis points on May 4th?
+
+[00:02:39] SPEAKER_00
+    Well, that's not a decision we made yet, but I do think that— Well, you can make it
+    right now. That's not a decision we made yet, Mike. But I think that's a reasonable
+    option. I think that for us, because federal funds rate is very low, we do need to
+    move policy back to more neutral levels later this year, through this year. And I
+    think that's a very reasonable option.
+
+[00:03:02] SPEAKER_01
+    Speaking of neutral, what do you think neutral is these days? You were sort of the
+    guy who invented, along with the late Tom Laubach, the R-star concept measurement,
+    and that's the key indicator for what neutral might be.
+
+[00:03:16] SPEAKER_00
+    So it's hard to know. I always start any question on the neutral interest rate with
+    it's an uncertain thing. It's something we don't measure directly. We have to infer
+    it from other indicators. Coming into the pandemic, our estimates— Most estimates of
+    neutral were quite low, and I think that's consistent with my colleagues, the FOMC's
+    view, that a normal, nominal federal funds rate is probably around 2.5%. So I think
+    about, well, where is it today? The economy is being pushed around to supply and
+    demand dramatically by the pandemic. Obviously, the invasion of Ukraine and other
+    factors are moving the economy around. But then I go back to, what are the longer-
+    run drivers of a neutral rate? And economists. I think have studied this pretty
+    carefully. They've identified demographics, productivity growth, global demand for
+    the safe assets like the U.S. dollar. I don't think those have fundamentally changed
+    since before the pandemic. So I guess my baseline assumption is a neutral, nominal
+    federal funds rate in the long run is probably still in the very low 2% to 2.5%
+    range. I don't think that's changed. But, again, we have to have an open mind and
+    see how we can follow the data.
+
+[00:04:26] SPEAKER_01
+    How far above that do you think you might have to go to bring inflation?
+
+[00:04:29] SPEAKER_00
+    I think that's a really important question as we get back to neutral, nominal
+    neutral levels, that we have to, I think, do two things. One is we have to keep
+    focused on real interest rates. So it's not just a nominal interest rate of the
+    federal funds rate, but where is inflation? So I do think that we will need to get
+    real interest rates, meaning nominal interest rates adjusted for inflation or
+    expected inflation, back to more normal levels by next year. And we may need to go a
+    little bit above that depending on where inflation is. I think the economy right now
+    has a lot of good momentum. I think the economy can withstand neutral or real
+    interest rates or at neutral or a bit above. But those decisions will be made in the
+    future depending on how the economy evolves.
+
+[00:05:20] SPEAKER_01
+    Well, where is inflation these days? The general consensus of analysts coming out of
+    the CPI report this week was inflation has peaked.
+
+[00:05:27] SPEAKER_00
+    Well, I'm not going to make a prediction. I'm just going to say that I'm not going
+    to say anything about whether inflation has peaked because clearly food and energy
+    prices have been quite volatile and affected by the situation in Ukraine. So and we,
+    you know, the oil prices could go back up. They're volatile. So I don't know about
+    peaking. I do think that my view is with monetary policy reducing, you know, the
+    imbalance between supply and demand in the economy. That's by bringing interest
+    rates back to more normal levels. That's going to bring demand in the economy back
+    to normal. Closer to supply with some of the supply chain issues gradually being
+    resolved and also this rebalancing between goods and services. I do think that the
+    underlying trend in inflation is probably going to peak soon, hopefully, and start
+    coming down later in this year.
+
+[00:06:14] SPEAKER_01
+    The BlackRock analysts, world's largest asset manager, say that you can't raise
+    rates high enough to bring inflation down to 2 percent in the short run without an
+    unacceptable level of unemployment. The BlackRock analysts, world's largest asset
+    manager, say that you can't raise rates high enough to bring inflation down to 2
+    percent in the short run without an unacceptable level of unemployment. How high are
+    you willing to go on unemployment? They also suggest you may just learn to live with
+    3 percent inflation instead of 2.
+
+[00:06:36] SPEAKER_00
+    Well, I'll start with the last part. I don't agree with that. We have a 2 percent
+    longer run goal. We we've discussed that thoroughly. That is our long run goal. And
+    that's what we're going to stay with. So we're going to get inflation back to 2
+    percent in terms of the unemployment and the risks there. Clearly, this is a period
+    of great uncertainty. This is a challenging circumstance. This is a challenging
+    circumstance. This is a challenging circumstance. This is a challenging
+    circumstance. This is a challenging circumstance. This is a challenging
+    circumstance. And we're going to have to conduct monetary policy, bringing inflation
+    down while trying to keep the economy, the labor market strong. I think we have a
+    couple of advantages over previous episodes. So one is where is the economy the
+    strongest? Where are we seeing the kind of demand exceeding supply? It's really in
+    the interest-sensitive sectors. It's in durable goods, in autos, in housing. And so
+    as we brought up expectations of interest rates, as yields have moved up, mortgage
+    rates have come up, that's going to help bring down that excess demand. So I think
+    that our monetary policy tool this time of interest rates is actually really well-
+    suited for the imbalance we have in the economy. So I think that's an important
+    point to remember. The second is we have a very unique situation with the demand for
+    labor obviously much stronger than the supply. So the goal here would be to reduce
+    that excess demand. We see it in the record number of job openings, for example.
+    Let's get the number of job openings down to a level that's consistent with the
+    demand. It's consistent with maximum employment. So I don't think we have to
+    decrease employment or raise unemployment so much. It's just take the froth, if you
+    will, out of the economy and get in on a more sustainable basis.
+
+[00:08:08] SPEAKER_01
+    So you disagree with your predecessor at the New York Fed, Bill Dudley, who said you
+    can't achieve a soft landing.
+
+[00:08:14] SPEAKER_00
+    I think we can achieve a soft landing. I think this is a unique set of
+    circumstances, as we talked about with the pandemic and with the Russian invasion.
+    Ukraine creates a unique set of circumstances. Well, it's not going to be easy. I'm
+    not going to pretend this is easy. There's a monetary policy in this type of
+    situation. Everything goes exactly according to plan. But I think we are in a good
+    place with monetary policy. We've seen a dramatic, significant movement in yields
+    and financial conditions over the past several months. And that's already
+    positioning, I think, policy well to get supply and demand back into balance and to
+    set us up for bringing inflation down over the next couple of years.
+
+[00:08:53] SPEAKER_01
+    I have to ask you about the balance sheet. Obviously, you're going to make that
+    decision. Lael Brainard suggested you announce it in May and it starts in June. Is
+    that your anticipation?
+
+[00:09:04] SPEAKER_00
+    Well, again, not a decision we made, but that is what I would expect. I think we
+    should get the balance sheet reduction process underway. We've set out the
+    principles around that. Those are, I think, really important. And we worked hard on
+    coming up with a good plan for that. So, yes, if we do make the decision at the May
+    meeting, technically, that process of reduction would start at the beginning of
+    June. But it would obviously continue for quite some time as we get the balance
+    sheet down, too.
+
+[00:09:31] SPEAKER_01
+    Two quick follows on that. One, what is your estimate of the impact on rates from
+    reducing the balance sheet? And two, what would trigger sales of mortgage-backed
+    securities? You said you might do that.
+
+[00:09:44] SPEAKER_00
+    Yeah, so this question about how do you convert a balance sheet reduction into a,
+    like, how big of a change in the federal funds target is that equal to? I think it's
+    really hard. I think the way I think to calculate that kind of number, given all the
+    uncertainty and given that the balance sheet policies affect the economy in
+    different ways than normal, say, moving the federal funds target. The way I think
+    about it is that as we reduce the balance sheet, as we've announced doing that,
+    you're seeing basically upward pressure on longer-term interest rates and the term
+    premium. And we're seeing that in the data. If you look at five-year, five-year-
+    forward rates and the Treasury yield curve, look at the 10-year rates. Clearly,
+    we've seen over the past several months movements up in those rates, which I think
+    reflect the market's expectation that we're going to conduct the balance sheet
+    reduction. So I see that as primarily the channel by which it affects things. It
+    raises mortgage rates. It affects longer-term yields, which affects borrowing costs.
+    So we're seeing that happen. I think a lot of it has happened because it's through
+    the expectation of our future action. That's in parallel, obviously, with our short
+    rate, the path of federal funds rate, which is also removing monetary costs. So
+    we're seeing that happen. It's also removing monetary accommodations. So an
+    important point here, I think, is both of these are happening at the same time.
+    Financial conditions are being adjusted pretty significantly with both of these
+    tools. In terms of MBS sales right now, you know, the first part of the plan is
+    really doesn't incorporate sales. It's really about letting the balance sheet fall
+    kind of organically or be reduced through an organic process. And I think that's
+    where we need to be focused. So to me, the first statement is, you know, we need to
+    be focused. I think we need to be focused on the balance sheet. I think the first
+    step, I think, is really getting the size of the balance sheet down. There is this
+    longer-term issue. We also want to get the composition of the balance sheet to be
+    primarily treasuries. So I see further down the road, once we've got the balance
+    sheet reduction well underway, is a time that we can contemplate, well, do we want
+    to add to the mix some sales to really get the long-run composition right? But
+    that's not a decision for now.

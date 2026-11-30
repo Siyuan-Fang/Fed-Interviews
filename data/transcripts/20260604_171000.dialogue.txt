@@ -1,0 +1,286 @@
+# 20260604_171000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 18 turns
+# audio 00:18:01 | processed in 99s (10.9x real time)
+# generated 2026-11-30T11:14:45+08:00
+
+[00:00:00] SPEAKER_01
+    And following straight on from Daniela, it is so fascinating to see how she thinks
+    about already whether there's data showing the labor force displacement. She talked
+    about it being overseas. She really talked about how we're thinking of purpose. So I
+    give you the two choices. A choice of abundance and utopia or one of existential
+    crisis and risk. Where does Mary Daly or where does the San Francisco Fed sit on
+    where the economy is? Utopia or demise through AI?
+
+[00:00:29] SPEAKER_00
+    Well, like most things in the world, neither of the extremes are usually useful as
+    good descriptors of where we're likely to end up. So I think ultimately the future
+    that we create is our decision. Technology doesn't make choices. It's a tool and is
+    a powerful tool. But we need to make the choice of where we want to be. And I think
+    they touched on it in the last panel. Daniela talked about that, about how you have
+    to think about what do you want this to do for you and what do you want a life that
+    comes from it. And that's where we are. So I'm enthused. I'm enthusiastic about what
+    the models and tools can do. But I do believe strongly that we all need to
+    appreciate what we need to do with it and how we need to help everyone come along.
+    Otherwise, the world of the doomsayers versus the enthusiasts gets determined by
+    things outside of us. And really, we want to harness it. I always tell people,
+    technology can harness you or you can harness technology. I think we should be in
+    the driver's seat and not the passenger seat here.
+
+[00:01:25] SPEAKER_01
+    So when you're thinking about the driver's seat of how can you get the closest data,
+    whether it be macro, whether it be anecdotal, so what is actually happening, how
+    people are harnessing it or not, where are you turning to?
+
+[00:01:37] SPEAKER_00
+    I'm really turning to businesses and asking them, what are you doing? And not the
+    technology businesses, the businesses that are going to determine whether this is as
+    transformative as many think it will be or whether it's just a cost-effective play
+    that makes you better at doing. They were past jobs, but you're not going to be
+    creating new opportunities. And I'm already seeing very clear signs that businesses
+    are asking, not the question of how can I use it to simply do things faster, better,
+    cheaper, but how can I do things differently? What did I never think I could do in
+    my business that now I have the capacity to consider? And one of the CEOs we talked
+    to said, we thought we were going to be thinking about costs, and now we're thinking
+    about revenue. And I said, well, tell me more of what that means. He said, we
+    thought we were a business that did this, and now we know we can be a business that
+    does this. And we can bring our design. We don't have to go and get designs to do
+    our machine tooling. We can build our designs because we can use model-assisted
+    work, and we can change how we think about agriculture to make it have better yields
+    and less disease and, importantly, bring prices down for consumers should all of
+    that come through. So it's one of these things where I see people tapping. They're
+    tackling the technology that they thought they needed to learn to keep up, and now
+    they're thinking about, how do I use it to grow? That's what we do.
+
+[00:03:02] SPEAKER_01
+    I just want to bring that chart back again because I don't know if the audience –
+    and this is where Mary Daly is so fascinating because she reads the data, but she
+    also wants to hear from you. So please send us your audiences' questions. I want to
+    be seeing them and integrating them with our conversation. But look at this, the
+    adoption rate that we've seen by sector, of course, information, ITs out front, the
+    professional services. Look at poor old government. But I'm sure in many ways that's
+    because you're restricted. There is – there are governance more in place on
+    government use and adoption. How is the San Francisco Fed using AI and these tools?
+
+[00:03:36] SPEAKER_00
+    You know, the Federal Reserve is taking a system approach because we are part of a
+    Federal Reserve system, and so we've really worked hard. All the way back when
+    CHATGPT first came out, you know, the first thing we have to do is say you're not
+    allowed to use these technologies to do your work because we're in a confidential
+    environment. Mm-hmm. We're not allowed to bring fences. I know all the private
+    sector companies started thinking about that. But then we quickly realized that it's
+    an important tool. For the whole time I've worked at the Fed, which is longer than I
+    now talk about anymore, but it really – my whole career, it's really been about
+    being not the first out there taking risks, but the next out there being thoughtful
+    about how technologies could be used elsewhere because we have to study the economy.
+    We have to know how financial institutions could use them. But we're also, you know,
+    really committed. We're really committed to being good fiduciary stewards of public
+    funds. So we want to be using technologies that can make work more efficient, more
+    effective, more resilient. But we're recognizing constantly, even though you're
+    right, we are regulated, but we're also self-regulating in this way. We are
+    fiduciary stewards of public funds, but also fiduciary stewards of public trust. So
+    we're always balancing how do we continue to modernize while we're making sure we're
+    safe and we're sound and we're doing our work well. With a human in the loop. That's
+    what we always think about. Humans got to be in the loop.
+
+[00:04:56] SPEAKER_01
+    Well, then for us humans who are wondering how we bring it more into our personal
+    life, into our professional lives, but how we bring others along, what are you
+    seeing in adoption rates within those that you work with? Not just those that you're
+    going out and talking to. How are you seeing your own colleagues feeling empowered
+    to use it or feeling totally distrustful of it?
+
+[00:05:14] SPEAKER_00
+    You know, well, we've been on this journey for a while. We, you know, all the way
+    back starting in 2023 and thinking about this in San Francisco. You know, we were
+    we've got lots of ambassadors for this. But on any growth curve or maturity curve,
+    there's the early adopters, the enthusiasts. I'm probably one of those. I'm using
+    all the models I can get on my private device thinking about how I can do practice.
+    You know, can I run my equations that I've written down much faster? Can I estimate
+    models better? Can they code faster? All of this type of thing. But the important
+    thing is we quickly built a sandbox in the Fed where we can do these things safely.
+    And people can practice. Well, that means that it's not just the leaders who are
+    using it and saying you must use it or you should use it. It's actually ground up as
+    well. And so there's the enthusiast, the early adopters. And then you bring the
+    others along. And I would say that we have and I feel proud of this at the system
+    level. We have taken this as it's the individual's responsibility to invest in him
+    or herself. But it's also the organization's responsibility to make sure we're
+    transparent. We're not just training the workplace that's ready for tomorrow, not
+    just the workplace that's ready for yesterday. And so thinking about how we
+    enterprise train people on these tools in a safe and sound way, making good
+    judgments. It's also, you know, you don't need generative AI for every single task.
+    We've long been using machine learning and robotic process automation. You can use
+    older technologies like those, which seemed new and cool before. You can use those
+    older technologies to do your work. And so I think it's just a matter of helping
+    people in our organization. We've got widespread adoption at this point, helping
+    people understand that when you get down to it, it's not just about learning a tool.
+    It's about seeing how it can benefit you. And one of the ways we think that we can
+    change business processes is have people who are actually in the work innovate
+    within that space. But do it in a safe and sound way by having a group of people
+    take a look at that and say, do we want to take this to scale across the enterprise?
+    Yeah. And I think that's the other way to do it. And that's what we're trying to do.
+    It's not saying, well, isn't this just a one-off thing that was nice to experiment
+    but it's not going to give ROI?
+
+[00:07:26] SPEAKER_01
+    Well, ROI is so front and center, has been for the last couple of years. And still
+    we're waiting for that tangible data that shows that productivity is really at an
+    inflection point. And from your perspective, is it about the reskilling, the
+    training, from a government perspective, a public perspective, a private, me as an
+    individual perspective, that's holding us back?
+
+[00:07:48] SPEAKER_00
+    Why haven't we seen it in the data? know is that there's, you know, this famous
+    phrase that productivity growth is everywhere except in the data. The data itself at
+    the aggregate level that we collect, that's a true thing that was said by Robert
+    Solow. You know, it's just like this is important because it always happens where
+    the productivity growth is starting to take place, the productivity gains. But in
+    order for that to get to the aggregate level, it has to be across a wide group of
+    individuals and firms. So we are seeing evidence in particular firms, in particular
+    sectors where you're already seeing those gains. But we haven't seen it at scale yet
+    in part because if you think back to, I'm going to use a historical example. They're
+    not perfect guides, but I think it's useful. Think of electrification. We had
+    electricity for a long time before we got the rapid productivity growth that came
+    from electrification. The change wasn't that we knew how to use electricity. We had
+    that. The change was that instead of just putting the electric motor at the end of a
+    factory line that, you know, it's going to be, you know, a conversation that was
+    once powered by steam where you save costs for energy, but the line looks identical.
+    The unit drive came in and they could make machines with specific motors for
+    themselves and they could rearrange the factory anytime they wanted and then
+    transformative things happen. What's the key? It's business process change that
+    generates sustained productivity gains and firms are just at the early stages of
+    interrogating, learning the technology, using how do i change my business so it
+    doesn't actually look the way it once did for that you need workforce you need
+    investment you need learning and then of course as daniella mentioned the models are
+    changing so quickly the capabilities that most of the firms we talk to don't want to
+    just take one thing and say that's our new because they know six months one week
+    from now things can be totally different i mean what hasn't changed and has been
+    relentless for a couple of years it's just been the wall of money coming into the ai
+    picks and shovels the infrastructure build out is that showing up in an inflationary
+    pressure perspective we keep talking about bottlenecks about memory prices how is
+    that affecting from a macro perspective so we haven't seen those particular things
+    certainly that's a concern if you go to particular places where data centers are
+    being built you can get information about how it's harder to get construction
+    workers because they're all being moved there or there's a demand for construction
+    workers that might outstrip but for the construction workers it's a boom right this
+    is a good thing and of course we need more pipeful and energy efficient
+    infrastructure so that's one of the top three things we should be fitters and
+    welders and all the things that we thought for a long time we didn't need. Now we
+    know we do need them. And community colleges in particular are training a lot more
+    people to do those types of jobs. But we haven't seen that drive the inflation
+    numbers that everyone's worried about. You know, the number one concern when we talk
+    to people in communities, you can see it in the Gallup surveys, et cetera, is
+    inflation. But inflation is really being driven by just the ongoing. We're trying to
+    get inflation down to two percent, of course. But then we have the tariffs, and
+    those are rolling through and hopefully rolling off. You know, the effects of the
+    tariffs rolling through and rolling off by the end of the year. But then we have the
+    oil prices, which are pushing up overall energy costs and, of course, food prices as
+    well. So those are the things people seem much more worried about than the data
+    centers. It certainly has caused some supply gaps between the things that power
+    electric plants, the chips, et cetera. But I don't think that's really the main
+    driver in any way of inflation right now.
+
+[00:11:13] SPEAKER_01
+    But of course, your mandate remains. Steady prices. It remains financial stability.
+    And we've got a great audience question here saying, you know, how do you think in
+    the longer term AI will infect your mandate?
+
+[00:11:25] SPEAKER_00
+    You know, I don't think of it as affecting our mandates. Our mandates are given to
+    us by Congress. And so let me just say they're full employment and price stability.
+    And those are always affected by how the economy grows, how fast it can grow, what
+    the underlying aspects of it. And so what many people are wondering right now, in
+    that particular mandate it calls, is, in the next year, will AI itself affect our
+    specific decisions that we're making as we navigate this? And I say, you always are
+    thinking about what the potential of the economy is. But we also, if you're a
+    policymaker, you have to think about what's really happening today. And there it's
+    oil prices and other things. And then there could be this idea that maybe the job
+    market won't be as robust as it's been in the past because AI will do so much. So
+    far, we have seen a lot of growth in the oil market. And we're seeing a lot of
+    growth in the economy. But we also have seen mostly AI, generative AI, being used to
+    augment workforce rather than replace workforce. Now, it is absolutely true that if
+    you're going to take, if coding is easier, you won't need as many coders. But what
+    we're hearing from firms that use coders is they're hiring new coders, new types of
+    coders. So net hiring is going up or hasn't fallen very much. It's just the people,
+    the skills you need are different. And so the research that we're seeing, the
+    research that we're seeing, the research that we're seeing, the responsibility for
+    all of us is to think, how do we provide training for people so that we, and it's
+    not going to be like any one component. You're going to have to have individuals
+    saying, I want to invest in myself and learn these new skills. Companies saying,
+    well, how do we mobilize our workforce by providing training? And the public sector
+    asking, what do we need for our nation? And I think those three things together,
+    individual, private, and public together thinking about what's our journey forward
+    as we make sure this workforce is ready. And that anyone who used to do this job and
+    now has to do these kinds of things can prepare themselves to do those.
+
+[00:13:21] SPEAKER_01
+    Dare I push us into the 5, 10-year landscape? And what we're hearing from your new
+    Fed chair, Mr. Walsh, is that maybe it could be deflationary in the longer term. It
+    could be, absolutely. Are you abiding by that, you think?
+
+[00:13:32] SPEAKER_00
+    Yeah, I think, you know, one of the things that's true about technologies is when
+    you invest in them, they, you know, that can, the investment comes first, right? You
+    have to invest in the capital, the infrastructure, the technology. And then you
+    invest in the people so that they're ready. And investments often compete for
+    resources. That is the early part. Then the next stage is where do you start to get
+    the gains? But if it is transformative as some of the other technologies have been
+    that we call transformative in our history, then you absolutely start seeing
+    productivity gains. And that means the pie grows faster and we can, things can fall
+    in value. It can fall in prices and inflation can, it can be deflationary. And the
+    timing is really what matters. So, you know, you talked about the 5 and 10-year
+    landscape. We're talking about the, you know, 12-month landscape when we're thinking
+    about policy decisions we have to think about today. And then we're thinking about
+    the 5 and 10 of where we're heading. And you go back to the periods in history where
+    the Fed has had to grapple with these technological changes. I started at the Fed in
+    the mid-90s when we were grappling with how much would computerization, the
+    Internet, create opportunities to hold prices back. And so those are the kinds of
+    things that we are doing right now. But I don't think that's the pressing issue
+    today. Today, you know, inflation is above target for different reasons. But going
+    forward, we definitely have to think about this.
+
+[00:15:01] SPEAKER_01
+    In the news, unfortunately, we're thinking about the next day or the next week. This
+    time next week, we know that SpaceX is going to be pricing. We've got a wall of like
+    money desperately trying to come into these public companies. And we've got to think
+    about it. And so I think that's kind of the COMPANIES, WE HAVE ASSETS AT NEAR RECORD
+    HIGHS IF NOT AT THEM. IS THAT EVER A CAUSE OF CONCERN FOR YOU OR THE FED?
+
+[00:15:22] SPEAKER_00
+    WE CERTAINLY, THE FEDERAL RESERVE SYSTEM, YOU CAN SEE THAT WE RELEASE TWICE A YEAR
+    OUR QUANTITATIVE SURVEILLANCE SUMMARY, BUT ESSENTIALLY WE ARE ALWAYS WATCHING
+    FINANCIAL STABILITY ISSUES. BUT WE ARE ASKING THESE QUESTIONS. THIS IS A QUESTION I
+    ASK. WHAT IS THE VALUE OF THE WORK BEING DONE BEHIND THAT? AND I THINK IT'S REALLY
+    HARD TO TRACE BACK AND SAY THAT THE TECHNOLOGIES THAT PEOPLE ARE INVESTING IN AREN'T
+    VALUABLE. WE SEE THEM IN YOUR PERSONAL LIFE. I'M SURE ALL OF YOU, IF YOU'RE AT A
+    TECH CONFERENCE, ARE USING AI, YOU KNOW, FOR YOUR PERSONAL LIFE AND YOUR BUSINESS,
+    ET CETERA, JUST THINKING ABOUT IT. AND THE MORE YOU USE IT AND THE RATE OF CHANGE
+    YOU SEE IT MAKING, THE MORE YOU RECOGNIZE THERE'S A POSSIBILITY. SO I THINK THERE'S
+    THERE THERE, RIGHT? WILL THERE, IS THERE, IS THERE POTENTIALLY SOME, YOU KNOW,
+    CHANGE? BUBBLE? I DON'T USE, THERE'S TWO WORDS I DON'T USE AND I'M NOT SAYING THEM,
+    BUT ONE OF THEM IS THAT WORD.
+
+[00:16:22] SPEAKER_01
+    WHAT'S THE OTHER?
+
+[00:16:23] SPEAKER_00
+    IT STARTS WITH AN R. AND SO, BUT SERIOUSLY, WE DON'T TALK ABOUT THESE THINGS. NO, IN
+    ALL SERIOUSNESS, I THINK THAT IT'S, YOU KNOW, THINK ABOUT THE CONVERSATIONS WE'RE
+    HAVING AND A LOT OF TIMES YOU SEE, YOU HEAR CONVERSATIONS ABOUT AI IS GOING TO SAVE
+    EVERYTHING. NOTHING ELSE WILL EVER BE BAD AGAIN BECAUSE WE HAVE AI. AND ON THE OTHER
+    SIDE OF IT, YOU HEAR AI IS GOING TO DESTROY EVERYTHING. YOU ALSO HEAR THAT, OH, MY
+    GOSH, IT'S A B WORD. OH, MY GOSH, IT COULD CAUSE THIS WORD. NOBODY WILL WORK. AND I
+    JUST WOULD CAUTION ALL OF US FROM STAYING AT THESE EXTREMES BECAUSE THE HARD WORK,
+    THE WORK THAT IS GOING TO DETERMINE WHAT OUR FUTURE LOOKS LIKE WITH THIS TECHNOLOGY
+    IS ALL IN THE MIDDLE. IT IS NOWHERE IN THEIR EXTREMES. IT'S ABOUT THINKING, OKAY, IF
+    WE USE THIS AND THESE PEOPLE DON'T DO THESE JOBS ANYMORE, WHAT DO THEY DO? AND IF
+    YOU LOOK BACK ON HISTORY AND YOU WONDER WHY DID TECHNOLOGIES HAVE A NEGATIVE OUTCOME
+    ON SOCIETY WHEN OVER TIME THEY HAD A POSITIVE OUTCOME, ELECTRIFICATION, IT'S OFTEN
+    BECAUSE THE PEOPLE WHO WERE BEING DISPLACED DIDN'T HAVE AN OPPORTUNITY TO GRAB
+    ANOTHER RUNG. AND I THINK IT'S REALLY INCUMBENT ON ALL OF US TO THINK HOW DO YOU
+    HAVE, HOW DO YOU ENABLE OPPORTUNITIES SO PEOPLE CAN GRAB ANOTHER RUNG AND HOW DO YOU
+    HARNESS THE TECHNOLOGY SO IT CAN DO WORK THROUGH THE TECHNOLOGY THAT WE HAVEN'T BEEN
+    ABLE TO DO OR THINKING WE HAVEN'T BEEN ABLE TO DO. AND EVERY WEEK YOU OPEN THE NEWS
+    AND YOU SEE ANOTHER THING THAT A.I. HAS DONE FOR US THAT HAS MADE OUR LIVES
+    POTENTIALLY BETTER. SO LET'S NOT LOSE SIGHT OF THAT WHILE WE ALSO DON'T LOSE SIGHT
+    OF WHAT HAS TO BE DONE BY ALL OF US IN ORDER TO MAKE SURE THIS IS A POSITIVE RATHER
+    THAN A NEGATIVE EXPERIENCE.

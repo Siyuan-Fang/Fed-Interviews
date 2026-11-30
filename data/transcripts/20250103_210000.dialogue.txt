@@ -1,0 +1,187 @@
+# 20250103_210000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 23 turns
+# audio 00:10:32 | processed in 44s (14.2x real time)
+# generated 2026-08-14T00:30:57+08:00
+
+[00:00:00] SPEAKER_00
+    Let's bring in Fed Governor Adriana Kugler, along with our own Steve Leisman. Steve,
+    take it away.
+
+[00:00:06] SPEAKER_01
+    Hey, Jonathan. Thanks very much. I am here in San Francisco at the annual meeting of
+    the American Economic Association, where something like 5,000 economists are
+    descending on this city. I don't think they can set it straight, but in any event,
+    they'll try. Thank you for joining us, Governor Kugler.
+
+[00:00:20] SPEAKER_02
+    Thank you so much, Steve, and Happy New Year to you.
+
+[00:00:22] SPEAKER_01
+    Thank you very much. I want to start with an area of expertise that you've had over
+    the decades, I guess, which is as a labor economist. One of the things that
+    motivated the idea of rate cuts beginning in the summer of 2024, which is now last
+    year, was the concern about weakness in the labor market. Do you see weakness in the
+    labor market? Does it cause you concern? It seems like, once again, we have another
+    strengthening going on.
+
+[00:00:48] SPEAKER_02
+    Yeah, absolutely. So let me start by saying that we're ending, or the economy is
+    ending the year in a good place. The economy is resilient. The economy is growing.
+    It's growing at a good pace. It's projected to grow at 2.5% this year. It grew at
+    more than 3% last year. This inflation has been happening, so it came down from 7.2%
+    to now 2.4% in terms of the headline number, in terms of core PCE. It has come down
+    by about half, from 5.6% to 2.8%. In terms of the labor market, that has been
+    something that has helped to get to that place. The labor market remains resilient.
+    Certainly, the labor market, as you well remember, back in 21, 22, right after the
+    pandemic, was extremely tight. A lot of people left the labor market. There were
+    excess retirements. People left in the prime age group to go and take care of their
+    children because they had to make choices. So all of that created a lot of
+    tightness. And you remember the period, the so-called period of the great recession.
+    So quits were very high, but job creation and job vacancy rates were very high. And
+    the vacancy to unemployment rate was basically a 2-to-1, two vacancies for one
+    worker. Businesses were having a really hard time getting workers. So where are we
+    now? Fast forward, right? The labor market has been cooling, and it has been cooling
+    gradually. That has been very good. In a sense, it's been easier now for businesses
+    to hire, but workers are also... Experiencing an increase in real wages. So that all
+    has helped. So where are we now? Real wages are still up. That's a good thing. At
+    about 1.6%, 1.7%. The unemployment rate has come up a little bit, has stepped up.
+
+[00:02:45] SPEAKER_01
+    Well, I was going to ask you about that because there is the SOM rule, and that
+    seems like it's already beyond that in terms of how much the unemployment rate...
+
+[00:02:52] SPEAKER_02
+    No, it has not kicked in, actually. I mean, that's a statistical regularity, but it
+    has not actually quite kicked in. It's close. I'm concerned about a recession when
+    it comes to... No, I think the key, again, is that this has been gradual. The
+    unemployment rate has been increasing gradually. It came from about 3.4% back in
+    April 2023, which was the lowest rate since 1969. It increased to about 3.7% in the
+    fall of 2023. It's now at 4.2%, which is still very much within what we consider
+    historically low. Right? So it's still at low levels. Of course, we're watching
+    closely, and that was part of the reason why we decided to decrease our rates in the
+    fall.
+
+[00:03:38] SPEAKER_01
+    But have you cut them enough now to a situation where you're no longer concerned
+    about weakness in the job market?
+
+[00:03:44] SPEAKER_02
+    I think we're seeing that it's a stable situation, that the labor market is
+    resilient, that the labor market has rebalanced. We want to keep it at that level.
+    That's what we want. And we feel it's staying resilient. Unemployment rate is not
+    increasing rapidly like it has increased in prior recessions.
+
+[00:04:05] SPEAKER_01
+    Now, one of the things you've talked a lot about, and I've talked about it for 20
+    years, is productivity. And it is stronger now, more efficient, the economy being
+    more efficient. What does that do to monetary policy? Does it mean the economy can
+    run hotter for longer? But does it also mean that you need to have a higher funds
+    rate because of that?
+
+[00:04:27] SPEAKER_02
+    Yeah, that's a great point. I think, you know, productivity is one of those supply
+    shocks, together with population growth and the supply of labor going. Those two
+    shocks have really helped us to achieve this situation that I mentioned at the
+    beginning of having a healthy economy together with quite a lot of disinflation. It
+    allows the economy, as you just said, to run a little hotter, right? It means that
+    we can reduce prices while at the same time, expanding economic activity. That's
+    exactly what productivity growth means. And I've been a productivity optimist now
+    for more than a year. And as it turns out, in September 2024, the BEA revised its
+    national accounts and decided to... Yes, exactly. So that's exactly what we're
+    seeing. And I would say there are a few reasons for that. One is business formation.
+    Business formation has been unprecedented. And that really helps increase
+    productivity. The second one is a lot of these new businesses coming to the tech
+    sector. And the third one is that there has been a lot of sectoral reallocation.
+    Some of that which happened earlier during the great resignation, but it has
+    continued. Right fitting of the
+
+[00:05:44] SPEAKER_01
+    employer with the right employee. But let's talk about some changes that might be
+    coming on the way. Ideas like tariffs and immigration. Do they work against this
+    productivity that you're optimistic about?
+
+[00:05:55] SPEAKER_02
+    So I'm not going to comment, as you know. We don't have a poor view. We're
+    immigration and tariff policy. So we don't comment on those policies. But, of
+    course, we're policy makers and we're forward looking. So we consider a wide range
+    of possible scenarios that may be coming forward. We don't know exactly what those
+    scenarios will be, what the actual implementation of those policies will be. So,
+    yes, immigration has been helpful so far in helping us to rebalance the labor
+    market, generate wage moderation. In turn, generate moderation in services
+    inflation. That's what we know so far. What is going to happen forward? We don't
+    know. Immigration has been slowing down in the second half of twenty twenty four. It
+    could continue to slow down. We don't know. We don't know by how much. And that's to
+    be seen.
+
+[00:06:46] SPEAKER_01
+    Fed Chair Powell at the last press conference said there were three types of Fed
+    officials. One type incorporated coming policies from the Trump administration in
+    their in their forecasts. Another type didn't. And a third didn't. So what does that
+    one say?
+
+[00:07:01] SPEAKER_02
+    Which one are you? So I as I said, there is a wide range of views within the FOMC
+    and I think everyone is considering these wide set of plausible scenarios that could
+    be coming our way. There's so many things, as I mentioned, in immigration, in terms
+    of the magnitude of this slowdown in immigration, in terms of tariffs, that effect
+    that we may expect tariffs to have on prices or an output unemployment. But the fact
+    that it could be coming forward is that it is a very big thing. But I think that
+    there is a very big question. And I think the issue of the equal tax payment or dual
+    mandate is even more uncertain. I would say it will depend, for example, on the
+    permanence of the tariffs. It may depend on whether there is retaliation or not.
+    Right. It may depend on whether the tariffs are imposed on a small set of countries
+    or a wider set of countries in terms of whether you can substitute from other
+    imports from other countries. It may depend on whether final goods are intermediate
+    goods or tax. And then, you know, even. Intermediate. Intermediate. Intermediate.
+    Intermediate. goods or tax. It could be that it's passed through to supply chain
+    networks. So there is a wide set of scenarios. And I think everybody's concerned
+    that wide set of scenarios.
+
+[00:08:09] SPEAKER_01
+    I have two more things I have to ask you about. First is inflation. It's been kind
+    of stagnant for like five months. You haven't made much improvement. How much
+    concern do you have over the stack as the improvement stalled?
+
+[00:08:20] SPEAKER_02
+    Yeah, I think we're all looking closely at this. I have to say we saw that in the
+    first quarter of 2024, there was that bump. Right. And now we're seeing a bump
+    again, September, October, November looked a little better. But we're seeing
+    potentially that we're traveling another bump. And we want to make sure that that is
+    indeed just a bump and not something more permanent. I would say part of the reason
+    why we saw that bump is because non-market prices accounted for much of that
+    increase. And those are imputed prices. Right. Those are not prices that are non-
+    market.
+
+[00:08:57] SPEAKER_01
+    Just FYI, folks at home, Fed Governor Kugler was the former chief economist for the
+    Labor Department. So you know this stuff like the back of your hand.
+
+[00:09:04] SPEAKER_02
+    Absolutely. CPI data, all the labor data. That's my cup of tea.
+
+[00:09:08] SPEAKER_01
+    So before I let you go, the market has priced in the following for the Fed this
+    year. It's pretty sure about 125 basis point rate cut and can't really make up its
+    mind about a second one. How well does that comport with your view of where rates
+    are going to be this year?
+
+[00:09:25] SPEAKER_02
+    Again, we are... We are data dependent and we're data trend dependent. And on top of
+    that, of course, we have to be forward looking to see what actually happens in terms
+    of any potential policy changes. So, you know, one thing is what we wrote in
+    December. Another thing will be what we write at the end of January and what we will
+    write in the next SEP, which comes in March.
+
+[00:09:49] SPEAKER_01
+    But you don't think the market is off base in its view or is close to your view? How
+    would you characterize it relative to your view?
+
+[00:09:55] SPEAKER_02
+    I would say... I would say, you know, the mean came down from 100 basis points in
+    2025 to 50 basis points. And so there is a view that we can take our time to slow
+    down maybe the pace to be more gradual precisely because of what you just mentioned,
+    for example, that bump that we saw at the end of the year until we see that that
+    gets resolved. If, on the other hand, unemployment for some reason doesn't continue
+    to be as resilient, we would be ready to act. We would be ready to act in a
+    different direction. So it's, you know, we're always responding and seeing what is
+    happening in front of us.

@@ -1,0 +1,367 @@
+# 20260625_180000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 63 turns
+# audio 00:18:06 | processed in 85s (12.8x real time)
+# generated 2026-11-30T11:16:10+08:00
+
+[00:00:00] SPEAKER_01
+    Joining us now at the CBO in Chicago is Chicago Fed President, Austin Goolsbee.
+
+[00:00:04] SPEAKER_02
+    Austin, great to see you. Great to see you. Welcome to the greatest city in the
+    world, city of big brains and broad shoulders.
+
+[00:00:10] SPEAKER_01
+    Well, the big brains are yours. Broad shoulders may be mine. I have no idea. These
+    are pads, by the way. Austin, thanks for joining us. Okay, so it's been a weird
+    couple weeks because the price of oil was over $100. Now it's at $70. It goes into
+    so many things that go into the inflation that you and your team watch so closely.
+    How hard is it for you and your team to get a read on inflation right now?
+
+[00:00:36] SPEAKER_02
+    It's hard to get the through line, for sure. And not just at the Chicago Fed.
+    Everybody sees that. People trading the futures. They're trying to figure out what's
+    the through line on inflation, how persistent, how temporary are these hikes that
+    we've seen. The Fed, as you know, has an inflation target of 2%. We've been above
+    that number. For five straight years.
+
+[00:01:01] SPEAKER_01
+    I know you went to MIT, but four is not two. Four is not two. Do I need to
+
+[00:01:05] SPEAKER_02
+    tell you that? Four is not two. And so the question, we've had periods where we were
+    making progress. Then we kind of stalled out on the progress. Lately, it's been
+    going the wrong way. But some of the going the wrong way is driven by what we hope
+    to be temporary events, wars, tariffs. Yes. These are things that are supposed to be
+    one and done. And then you would see the inflation going away. It's been a little
+    more disturbing on the services side because that's not real. That elevated
+    inflation is not coming from tariffs. It's not coming from oil prices. So I think
+    we've got to keep watching these numbers. It wasn't all negative in this inflation
+    report. You have seen now. A little bit of improvement on the services inflation.
+    And I've been identifying that as something that we would want to see. But right
+    now, as between the two sides of the Fed's mandate, the inflation side and the job
+    market side, clearly the problem is on the inflation side.
+
+[00:02:18] SPEAKER_00
+    How different was last week's Fed meeting from what you were accustomed to? And to
+    have the former chair at the table.
+
+[00:02:25] SPEAKER_02
+    And the former chair is at the table. Now, as you know, it's very... It's a very
+    secretive hush-hush. So I'm not saying what anything was said. I worked pretty
+    closely with now-chairman Warsh back in the financial crisis, 2009, 2010, 2011. I
+    thought he comes in with new ideas. He's a serious guy. You saw in the press
+    conference that he comes with a different style. Well, that statement.
+
+[00:02:54] SPEAKER_00
+    I mean, that statement was like one paragraph long.
+
+[00:02:57] SPEAKER_02
+    The statement was sincere. LinkedIn to the point. Do you like that? Look, as I've
+    said, before I was ever at the Fed and since I've been at the Fed, I've been uneasy
+    with the use of forward guidance and speculating about the future of rates on a
+    routine basis. I understand. I don't know that I hate the dot plots. I definitely
+    don't like us committing three years ahead forecasts of what we think it's going to
+    do. But you didn't have states.
+
+[00:03:29] SPEAKER_01
+    I mean, Kevin Warsh was the abstainer. He said that in the press conference. He said
+    they were 18 and 19. I was the guy that didn't do it. So you obviously submitted
+    your forward guidance. But you would be in favor of that. That's the system we have.
+    But you would be in favor of that going away.
+
+[00:03:44] SPEAKER_02
+    I don't want to get. The chairman has organized a communications task force that's
+    going to think through what all the options are. I welcome that thinking. We should
+    constantly. I described it a little bit as a caffeine cleanse, that even if you
+    think that there are uses for forward guidance, it behooves you to every once in a
+    while not drink three cups of coffee every day so that when you really need it, it's
+    more effective.
+
+[00:04:15] SPEAKER_00
+    I think about three kind of tools of Fed policy right now. In a way, there's
+    obviously what you do on rates. There's the balance sheet. And in some ways, there's
+    this financial deregulation piece. Can you talk about how important each of those
+    are right now? Or do you think the fed funds rate remains the focus?
+
+[00:04:32] SPEAKER_02
+    I think in my mind, I'm not allowed to speak for the committee or for anybody else.
+    But in my mind, the rate decision is the fundamentally the monetary policy decision.
+    And the law tells us that we're supposed to be trying to maximize employment and
+    stabilize prices when we're setting the rate. The balance sheet in emergencies, like
+    the origins of QE, was used as monetary policy. But I tend. I tend to think of the
+    balance sheet not as a monetary policy decision. And financial regulation, we out in
+    the heartland at the reserve banks, we don't set the financial regulation policy. We
+    just do the supervision.
+
+[00:05:13] SPEAKER_00
+    But do you think we need bigger buyers of treasuries to get long-term rates down?
+    And if the Fed changes some ratios to kind of, you know, is that a consideration?
+
+[00:05:23] SPEAKER_02
+    As I say, we want well-functioning markets, especially treasuries. We want well-
+    functioning markets. I don't think of the balance sheet decisions as a predominantly
+    monetary policy decision. I think the rates is really bad.
+
+[00:05:35] SPEAKER_01
+    Do you think the stock market at record highs is inflationary?
+
+[00:05:41] SPEAKER_02
+    I thought you were going to say, do you think the stock market is overvalued? I
+    would be like, there's no way I've waited on that.
+
+[00:05:46] SPEAKER_01
+    Hey, by the way, do you think the stock market is overvalued? Because I'm going to
+    tell you something. Is it inflationary? Hold on. If you answer that question, the
+    people right behind us would go crazy and the phones would start ringing and people
+    would be screaming. You know, Alan Greene's fans. Maybe we should ask him. Alan
+    Greene's fans. Alan Greene's fans. Alan Greene's fans. Alan Greene's fans. Alan
+    Greene's fans. Alan Greene's fans. The stock market overvalued.
+
+[00:05:59] SPEAKER_02
+    They would ask Alan Greene's fans, what's going to happen with rates? And he'd say,
+    can I tell you something off the record? Yes. No comment. So is the stock market
+    being what it is, inflationary? You want to get what's cause and what's effect
+    right. But I've highlighted in a world where there are potentially big productivity
+    gains to come in the future from AI, from technology, if that gets factored into
+    valuations today, and if people start spending out of these future bounties today,
+    they see, oh, I was in on the latest IPO, and now I'm really rich, and I'm going to
+    buy a bigger house, and that drives up house prices. That's happening. That's
+    actually occurring. That is somewhat happening. It wasn't a BS question I asked. It
+    wasn't. I didn't say it was. I just used my initials in vain, by the way. It's
+    happening. It's happening. It's happening. It's happening. It's happening. It's not
+    a BS. It's broad shoulders. It's broad shoulders. Thank you. That's a BS. But if the
+    more we see pulling forward activity into the present that's counting on future
+    gains, that makes me a little nervous that you could see inflationary overheating in
+    the here and now because it hasn't. Those bounties of productivity growth have not
+    arrived yet.
+
+[00:07:20] SPEAKER_01
+    But there's nothing you can do about that unless you guys decided to bring the stock
+    market down.
+
+[00:07:24] SPEAKER_02
+    Yes. Our motto here, you're in Chi-town. There's no bad weather. There's only bad
+    clothing. Okay. At the Chicago Fed, you tell us the conditions and we'll pick the
+    right jacket. And there are a lot of things in the market that we just we have to
+    deal with. We can't. We don't control it. We can't pump oil at the Fed. We can't
+    address some of these factors. But we do have to adjust to that.
+
+[00:07:51] SPEAKER_00
+    So going back to the heart of the matter, which is the fed funds rate, and you
+    mentioned the inflation report. You're looking at services. And maybe seeing some
+    signs of better news there, if we can put it that way. How much more do you need to
+    see? A lot. And we talked to Rick Santelli and he said we're probably two CPI
+    reports from being able to see the effects of what's going on with oil now. Really
+    more to flow through. Talk more about that.
+
+[00:08:16] SPEAKER_02
+    You never want to count on one report. As I always say, one month is no months. So
+    we're seeing some glimmers of hope on the services side. But I don't want to make
+    too much out of it. It's still well higher than where it needs to be, even on
+    services.
+
+[00:08:37] SPEAKER_02
+    Even if they waved a magic wand, the war ended today. Everything went back to
+    geopolitically what it was before. My understanding is that it will still be a fair
+    bit of time before they can get everything stood back up. Some things are blown.
+    Some things are blown up and they've got to rebuild. So realistically, it feels like
+    there will be some lag. We're used to thinking about core inflation, excluding
+    energy, excluding food prices, which, as I say, my mom goes crazy. What do you mean
+    you're ignoring food and energy prices? Well, your mom
+
+[00:09:19] SPEAKER_01
+    is a genius.
+
+[00:09:20] SPEAKER_02
+    The reason we do that. She's a genius. My mom is a genius, but for a different
+    reason just than this. The reason we do that is because they're extremely volatile.
+    So there is a component that oil prices have been way up. They may go down rapidly,
+    hopefully. If we look at core inflation, it's still well too high and it's trending
+    the wrong way. And we've got to see improvement on that.
+
+[00:09:47] SPEAKER_01
+    Well, I guess to follow up on Kelly's question, how long does Austin Goolsbee, I
+    know you can't speak for the rest of the Fed, have to wait to see? How long would it
+    be before you say, OK, this is the new normal or it's going to go back to the
+    previous normal?
+
+[00:10:02] SPEAKER_02
+    It depends what it said, what the data say. But the data is lagging. It's backdated.
+    We just had this. We just had this description that Chairman Warsh has come in. And
+    I told you I'm sympathetic to the argument that he has made publicly. Let's stop
+    speculating so much about the future of rate path. But now you're basically. You're
+    basically saying, let's speculate about what it means for the stuff you do matters
+    for the we have to get the data, the stuff we have to get to there.
+
+[00:10:34] SPEAKER_01
+    But the stuff you guys do affects what happens in the future. I don't dispute the
+    rates you said. Yes, correct. Matter to financial conditions. Months, quarters,
+    years out.
+
+[00:10:44] SPEAKER_02
+    They do. That's definitely true. So you're de facto
+
+[00:10:47] SPEAKER_01
+    thinking about the future.
+
+[00:10:48] SPEAKER_02
+    We have to think about the path and get the through line right. I totally agree. And
+    that's not a one. One. It's not a through line if you just get one month. But even
+    just the core CPI inflation, if you just looked at that, just that top line number
+    itself is not enough. If you had a top line number of three point five and where it
+    was coming was heavily from an acceleration of inflation in services, that would
+    make me much more nervous that it was going to be persistent than if what you were
+    saying. The other thing you were saying was a spike in goods that are associated
+    with oil markets, because then you would say, hey, I got it. I got a sense that if
+    they can resolve the geopolitical tension, then that that inflation could come down
+    in the near term.
+
+[00:11:41] SPEAKER_00
+    Does that mean the labor market is a tell services inflation usually comes from the
+    labor market a little bit more. Interesting
+
+[00:11:48] SPEAKER_02
+    idea. The labor market is even more than a tell in that it's in our mandate. We have
+    to buy law. pay attention to the labor market and maximize employment. The way it's
+    not a tell and that I often caution people is wages are stickier than prices in the
+    economist language. They move slower than prices. So when things happen, prices go
+    up, then wages go up, then inflation comes down, then wages come down. Wages are not
+    a great leading indicator for inflation. And just be a little careful for the people
+    saying wage growth is moderated. So therefore, there can't be a rise in inflation.
+    That's not true at all. Inflation could go up before the tail wagging the dog.
+
+[00:12:36] SPEAKER_00
+    Was it more of a family fight? Was it more animated? And was there more back and
+    forth than usual? Was there more challenging?
+
+[00:12:46] SPEAKER_02
+    I'm not going to characterize a secret meeting. It's like the situation where you
+    got to leave your phones out of there. The shades come down. Nobody can see in the
+    room. I enjoyed very much my time. And I felt a bit like Foxhole Buddy with the
+    chairman through the financial crisis in 2009, 10, 11. I saw him in a moment of very
+    high stress for everybody, for here and the world and economists. And he was very
+    level headed at that time.
+
+[00:13:15] SPEAKER_00
+    Is there going to are we going to hear less from you? That's not
+
+[00:13:17] SPEAKER_02
+    a fight. That's not a family fight.
+
+[00:13:19] SPEAKER_00
+    Is Fed speak a thing that will get less of going? Was there is there any kind of
+    important? Do you want to know what I don't like about the future of the rate path?
+    Well, I'm not a fan of speculating about
+
+[00:13:27] SPEAKER_02
+    the future of the rate path. Is there a complicit understanding about that or is it
+    still status quo? I told you and whenever we're on, I don't like speculating about
+    the future of rate paths. And to the extent that we're trying that the chairman is
+    trying to tone down speculation about rates in public, I totally.
+
+[00:13:49] SPEAKER_01
+    How about the future of mandates? And you reference labor mandates, mandates. Now
+    move slowly. I thought you were Mr. Unfunded Mandates. You and I hanging out at the
+    Brea Mall. Are these unfunded mandates? You're the only central bank in the world,
+    major central bank, that still has the dual mandate with jobs. Almost everybody is
+    inflation-only based, right?
+
+[00:14:08] SPEAKER_02
+    I don't know. Bank of Japan, Bank of England, ECB, the big ones.
+
+[00:14:11] SPEAKER_01
+    Yes. Should we kill the labor mandate out of the Federal Reserve's edict?
+
+[00:14:19] SPEAKER_02
+    I don't think. A, I mostly am let's follow the law. Now, this is a question, should
+    we change the law? Yes. But right now, the law is the law. If you can vote, would
+    you change it? I personally, I think that the central bank must respect how the
+    economy is doing as well as maintaining price stability. Even in cases like the ECB,
+    where it's an inflation mandate, there is language that ties their commitment to
+    price stability, as well to how the economy is doing. And they certainly, when
+    they're making their decisions, they're thinking about it.
+
+[00:14:58] SPEAKER_01
+    I was half incorrect.
+
+[00:14:59] SPEAKER_02
+    No, I think your point is, and Warsh is pushing it. You were half correct. I got a B
+    minus?
+
+[00:15:04] SPEAKER_00
+    So if we, could we see less, would we ever get to a point, especially in memory of
+    Greenspan's passing, where we remember that he was the one who began making the Fed,
+    in his own way, more of an event for markets. Do you think that Warsh is going to
+    try to pull back even more? More on what's in the statement, how much information is
+    passed along? And if, if markets become more volatile as a result, would that be
+    perceived as a net benefit? In other words, is that what we need at a time like
+    this, when there's frothy markets and everyone thinks like a certain Fed and we kind
+    of want the opposite?
+
+[00:15:38] SPEAKER_02
+    I'm not going to speak for, for the chairman. I've told you, I'm an admirer of his.
+    And the last statement we put out, I applauded, let's streamline, let's take some
+    forward guidance out of there. Let's not speculate about the rate. I think it's
+    healthy that we have those resets. What's to come in the future? We will all, we
+    will all see.
+
+[00:15:59] SPEAKER_00
+    Can I ask you one more quick? I know, I know we have to go, but this is so important
+    now. We all say, well, we've got to look to the data and to the market. But what
+    does that mean? When we ask, people say, well, the data is backwards looking. So you
+    look to the markets. But what in the markets do you look at for signals about
+    monetary policy? I was getting nervous.
+
+[00:16:15] SPEAKER_02
+    I was like, you're a CNBC anchor. You're asking me, what does it mean to look at the
+    data?
+
+[00:16:20] SPEAKER_00
+    What? Yeah. What's on your dashboard?
+
+[00:16:24] SPEAKER_02
+    I never aspired to be a hawk or a dove or a bird of any kind. I only ever wanted to
+    be one of the data dogs. And one of the key rules of the data dogs is sniff every
+    datum that hits the floor because it might be food. So I try to get a full
+    portfolio, especially in moments when, take the labor market. Historically, the
+    headline jobs created for the month was the best number. But when you have question
+    marks around any one number from population growth, immigration, et cetera, you're
+    best off. Go get four or five different numbers, the hiring rate, the unemployment
+    rate, the vacancy rate, the layoff rate, and make a dashboard. That's how I do it.
+
+[00:17:08] SPEAKER_00
+    But you're looking more at the data than you are looking at financial markets. In
+    other words, you could be looking at forwards.
+
+[00:17:12] SPEAKER_02
+    I'm going to look at both. Inflation expectations, for example. We have various
+    market measures that supplement survey measures. To me, those are important.
+
+[00:17:24] SPEAKER_01
+    I think we got the Goolsbee pop, the market. Isn't it weird that these people behind
+    us, everything you say, they're going to listen to every single word that you utter.
+    What do you think of this guy? What do we think of me?
+
+[00:17:37] SPEAKER_00
+    What do we think of him? What do we think of him? We like this guy.
+
+[00:17:41] SPEAKER_01
+    What do you want, Fed raise rates or lower rates? They don't care. They're like, we
+    don't care. They'll make money both ways.
+
+[00:17:48] SPEAKER_00
+    Both. They want both. They want both. They want both. You want just volatility.
+    Both. That's a good answer.
+
+[00:17:52] SPEAKER_01
+    They want both for the same reason. Yeah. They're going to make money both ways.
+
+[00:17:57] SPEAKER_00
+    Volatility is better for this business. Austin, thank you so much for making the
+    time. Great to see you guys.
+
+[00:18:01] SPEAKER_02
+    And it's good that you came out here.
+
+[00:18:02] SPEAKER_00
+    Really appreciate it. Austin Goolsbee, president of the Chicago Fed.

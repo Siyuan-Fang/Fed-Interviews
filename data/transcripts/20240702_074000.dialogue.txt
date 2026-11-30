@@ -1,0 +1,162 @@
+# 20240702_074000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 22 turns
+# audio 00:08:56 | processed in 40s (13.4x real time)
+# generated 2026-08-14T00:08:10+08:00
+
+[00:00:00] SPEAKER_01
+    There's a lot going on in the world right now, and the focus is firmly, of course,
+    on Europe, but more importantly, on the Fed. Now, there are a number of outside
+    economists, including Mohamed El-Erian, that have suggested that the Fed should get
+    on with cutting interest rates, and this is risk, risk perception. Is there too much
+    danger in waiting for too long to cut?
+
+[00:00:19] SPEAKER_00
+    Look, there's a danger from waiting, and there's a danger from making wrong moves.
+    The basic function of the central bank and what the Fed's got to decide is we move
+    to a quite restrictive posture. We raise the rates a great deal in a short period of
+    time, and we've been holding it there. We got to this rate when inflation was over
+    4%, and inflation's now down close to 2.5%. So if you sit with the rate somewhere
+    while you're waiting, you're going to have to wait. If inflation goes down, you're
+    tightening, and the reason that you would want to tighten is if you think you're not
+    on path to 2%. If you're on path to 2%, you've got to take seriously that the U.S.
+    central bank's got a dual mandate. So if employment starts falling apart or the
+    economy begins to weaken, which you've seen some warning signs, you've got to
+    balance that off with how much progress you're making on the balance. So if you're
+    on path to 2%, you've got to take seriously that the U.S. central bank's got a dual
+    mandate. So if employment starts falling apart or the economy begins to weaken,
+    which you've seen some warning signs, you've got to balance that off with how much
+    progress you're making on the price front.
+
+[00:01:19] SPEAKER_01
+    So how worried are you about the unemployment rate, but with the jobs slowing down?
+
+[00:01:24] SPEAKER_00
+    I mean, the unemployment rate is still quite low, but it has been rising. And if you
+    look at quit rates, if you look at the ratio of vacancies to the number of
+    unemployed workers and various conventional measures of the job market, they're
+    cooling, but they're at a level which is still pretty strong. That's kind of what
+    we've been trying to focus on. Now, I think if you look at the second half of last
+    year, in the U.S., we had seven straight months of excellent inflation. We hit a
+    bump in the road in January of this year, but now we've gotten a string of improved
+    inflation readings. If we get more like what we have just seen, to me, that feels
+    like the path to 2%.
+
+[00:02:16] SPEAKER_01
+    But so, you know, what point would you want to cut right now? I mean, how do you
+    calibrate that?
+
+[00:02:24] SPEAKER_00
+    You need to calibrate that. That's the right way to say it. It's not a formula that
+    says, hey, well, last month, this is what happened. Therefore, let's change the
+    monetary policy. You've got to take it in totality. As I say, we've been
+    restrictive. If you look at the real federal funds rate of just interest rate minus
+    inflation, it's as high as it's been in decades. And the only reason that we've been
+    restrictive is because we've been restrictive. And the only reason that you would
+    want to be that distinctively restrictive is if you think that the inflation is not
+    coming back to 2%. If you get months that are like the second half of last year or
+    like what we've seen now here for a bit of a string, then I feel we're on path to
+    2%. And you return, if that's returning to normal, the rate structure returned to
+    normal, too.
+
+[00:03:14] SPEAKER_01
+    So what does your June dot look like?
+
+[00:03:19] SPEAKER_00
+    We're going to try and tie in our tie in our hands even partially. So it's going to
+    depend on the data. It depends also on the composition. If you look at inflation in
+    the Fed's dual mandate, we've been doing great on the employment side, and we have
+    done far less great on the inflation side. But now inflation is coming down. So we
+    got to think about both sides. Within inflation, goods inflation has looked all the
+    way down. But in addition to that, you're back almost back to what it was pre covid.
+    Services inflation improving, getting closer. And the thing that's been the toughest
+    puzzle in the US has been why housing inflation hasn't come down. The way they
+    measure the inflation in Europe is different. By the European measure, the US would
+    already be at 2%. But we're still grappling with this housing issue.
+
+[00:04:15] SPEAKER_01
+    LOLISTIC INFRASTRUCTURE MORE 가장 MARK I find O find MORE T F I V ONE you would cut
+    then sooner rather than later.
+
+[00:04:20] SPEAKER_00
+    Well like I say I don't like tie in our hand. We're still going to get a lot of data
+    between now and the next meeting and certainly between now and the rest of this
+    year. But the question of how restrictive the Fed wants to be when we're at a pretty
+    historically restrictive position depends on what happens to inflation. And if you
+    just hold the race where they are while inflation comes down you're tightening. And
+    so you should you should do that by decision not by default.
+
+[00:04:49] SPEAKER_01
+    When you look at unemployment so it's around 4 percent at the moment. If it slows
+    down a little bit more. Is there a danger if it actually rise a bit more. Is there a
+    danger that suddenly it kind of gets out of control. There is
+
+[00:05:00] SPEAKER_00
+    a day. Look the historical business cycle pattern as you know is that there's not
+    slow deteriorations. What we have seen so far is very unusual. Usually as they
+    describe unemployment goes up like a rocket and comes down like a feather. And so
+    that's on everyone's mind that there are some warning signs in the job.
+
+[00:05:24] SPEAKER_01
+    But is this time different or is this a real concern of yours.
+
+[00:05:29] SPEAKER_00
+    Probably some of both. I mean I would say a job of central bankers to be concerned
+    and worried about everything. So we have to take that seriously. That said the
+    unemployment rate is still very low. But by historic terms the job market is still
+    quite strong. It's just been some warning signs. And as inflation comes down we got
+    to keep our eye on the other side of the mandate. If you remain restrictive for too
+    long that that's going to be a problem.
+
+[00:06:00] SPEAKER_01
+    I know you don't want to tie your hands into into calling a cutter or a went. But
+    when the Fed starts cutting is it going to be a cycle of cuts like we've seen in the
+    past. Or is it is a cycle different.
+
+[00:06:11] SPEAKER_00
+    It depends what happens with the data. This has been a very unusual business cycle.
+    Public recovery now in the job market looks unusual. So I don't I don't I don't like
+    to predict for the next meeting much less. Well what would happen in multiple
+    meetings after that. I just think we just have to see what happens.
+
+[00:06:35] SPEAKER_01
+    But do you think the market needs to be guided. I mean the markets have been all
+    over the place in pricing cuts and then not cuts. I mean some even looking at
+    possible rate hikes.
+
+[00:06:45] SPEAKER_00
+    Look the market does what it does and the central bank does what it does. And I was
+    a Paul Volcker was my mentor and he had this phrase. Our job is to act and their job
+    is to react. And let's not get the order mixed up. So the market is presumptuous.
+    It's not for the central bank to give guidance to the market. The market is trying
+    to figure it out. They have a tendency to run one way run the other way. And you've
+    seen that with announcements of the summary of economic projections for example. If
+    the median dot says there will be three cuts. Last December they said well that must
+    mean seven cuts. You know and then that volatility has a way of smoothing itself out
+    as they learn about reality.
+
+[00:07:31] SPEAKER_01
+    So it seems that a lot of the data is also politicized. When you look at consumer
+    sentiment because we're an election year in the U.S. is it difficult to take. Are
+    you confident that the consumer sentiment that you're seeing is the correct one.
+
+[00:07:44] SPEAKER_00
+    Because not really. You know the Fed the law. It orders the Fed to look at the
+    actual numbers employment and stabilization of prices. We've always used consumer
+    sentiment and wanted to check that data because it was a good indicator of consumer
+    spending and part of the call it politicization whatever you want to call it that
+    this real divergence in the in the consumer sentiment data is that it's become a
+    horrible predictor of actual spending behavior. So I think that's a good indicator.
+    That's at least for me that's made me a little cautious of concluding too much from
+    from what comes out.
+
+[00:08:24] SPEAKER_01
+    So what does that mean that you're putting more emphasis. We have a jobs report on
+    Friday.
+
+[00:08:27] SPEAKER_00
+    Yeah I put a lot of emphasis on the jobs reports on on for sure all the measures of
+    inflation both the official measures and we now have such a wide expanse of private
+    sector information that we can get in real time about prices. And I'm in the Chicago
+    district is the heart of the midwest. We talked to business people. We talked to
+    community leaders. We're trying to get real time information. I put a lot of weight
+    on that too.

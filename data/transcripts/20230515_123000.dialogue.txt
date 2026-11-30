@@ -1,0 +1,95 @@
+# 20230515_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 8 turns
+# audio 00:06:22 | processed in 22s (17.1x real time)
+# generated 2026-08-13T23:32:05+08:00
+
+[00:00:00] SPEAKER_01
+    Yes, and thank you for reminding me to call him President because, of course, we
+    knew him as Austin or as Goolsbee or as a whole bunch of other names, some of which
+    we said to his face, others not. Thank you for joining us, President Goolsbee. Great
+    to see you again. Okay, so I want to start off right away with some of the great
+    language used in your last speech. And I think you forgot that you were President of
+    the Fed because you said that the banking issue, the credit issue, was the big hairy
+    elephant in the room. That was in your speech. It was more technical. Okay, right.
+    Okay, so I don't know that much, but I think when you have a big hairy elephant in
+    the room, one of the things you may want to do is not make him or her angrier than
+    he or she already is. Fair. And yet you raised rates again. Was that something of a
+    contradiction, a warning in your speech about banking conditions and the potential
+    impact on the economy, and yet you voting and supporting another rate hike at the
+    last meeting?
+
+[00:00:51] SPEAKER_00
+    I didn't feel that it was a contradiction because the main point of that speech was
+    when you have these big. Times of uncertainty, let's be prudent and patient and
+    watch a lot more data than we normally do. And at the meeting in which we were
+    confronting the banking issue, we scaled down our forecast of what was going to
+    happen. And in the six week time period before that next meeting, you had not really
+    it hadn't shown up in the data yet. So staying on the plan that we had outlined when
+    we knew about the crisis beginning or the financial stress beginning, I felt that
+    that was appropriate. And now we're continuing watching that data. We still got a
+    few weeks before for the next meeting, but watching the credit stresses, watching
+    the craziness over the debt ceiling and watching what's happening in the labor
+    market and the prices. I think we've got to do that. I didn't feel that it was
+    contradictory.
+
+[00:02:01] SPEAKER_01
+    So somewhat less colorfully, you said the times of financial stress are times for
+    prudence and patience when it comes to monetary policy. What does that mean for the
+    for the meetings in the months ahead?
+
+[00:02:12] SPEAKER_00
+    Well, you know, I'm not a big fan of tying ourselves in before we get the data of
+    what does that mean for when what raise and how many basis points. But I think it
+    basically means monitoring more. More than just your normal data sets that you got
+    to be attuned to a bunch of measures of credit and and how tight they are to figure
+    out whether the credit is kind of doing the tightening work of monetary policy
+    independent of the of the monetary policy and the prudence and patience is you got
+    to you got to look through the waggles. You know that at moments like this, you
+    don't want to land the plane nose down. And we've raised the rates 500%. Our basis
+    points over a year and a lot of the impact of that is still in the pipeline coming,
+    coming. That's a mixing of metaphors. But I get it. But that's what I said.
+
+[00:03:08] SPEAKER_01
+    So tell me right now, would you call what's happening a banking crisis? Is it
+    banking turmoil? And is banking and it's kind of picking up on a question that Joe
+    asked Raphael Bostic, the Atlanta Fed president. Is there a measurable amount of
+    tightening 50, 75, 100 basis points? That's going to. Come from this banking turmoil
+    or what you call it?
+
+[00:03:30] SPEAKER_00
+    I mean, those are two different things. And you started by tell me now. I was like,
+    well, that's kind of demanding there, Steve. But you meant right now. Tell me, is
+    that a banking crisis? It doesn't feel like 2008 type of crisis if you want to
+    interpret it that way. But it definitely feels like a financial stress in in some
+    parts of the of the financial sector historically, which is all we have to look at.
+    When you have stresses like that, it leads to measurable tightening that the the
+    sluice survey that the Fed puts out. Senior loan officer survey. Senior loan
+    officer's opinion survey was already tightening before before this banking stress
+    began. And everything that you hear from the bank officials says we're raising our
+    standards. We're going to conserve our capital. So the impact of that, I think, is
+    still to be seen. What does that mean in terms of how many basis points equivalent
+    of the federal funds rate? It's different than the federal funds rate. So it's not
+    exactly the same. You could ask what what's the equivalent impact on GDP growth? And
+    I don't think it's small. I think for a short increase in the federal funds rate,
+    you've seen estimates that. Go from twenty five basis points to one hundred and
+    fifty basis points and everywhere in between. But that's why I do think we got to we
+    just need to take that into account. And the only way to do that is sit and watch
+    it.
+
+[00:05:13] SPEAKER_01
+    So you feel like you're kind of done at this level and this is a hike, you know, I
+    can hold the zone right here.
+
+[00:05:19] SPEAKER_00
+    Like I say, I'm not when we have weeks to go before the meeting and a whole bunch of
+    data still coming in. I don't think you can say this is I can hold or I'm for. Of.
+    This or that. But do you have a bias? I think that's about do you have a bias to
+    there's still a lot of the impact of the five hundred basis points we did in the
+    last year that's still to come. And you add on that, that they're tight credit
+    conditions. And and I think we should be extra mindful, not we want to be sure it's
+    to the extent possible. Get inflation back to the correct. Path, the target path
+    without starting a recession. That's, of course, the goal. And you've seen a cooling
+    in the labor market. You've seen the vacancies to unemployment rate, which is a
+    measure that a lot of folks you've seen that coming down, but it's still high. And
+    it's like the inflation, the inflation is improving, but it's not improving that
+    rapidly. And so we just got a balancing act.

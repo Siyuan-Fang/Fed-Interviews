@@ -1,0 +1,173 @@
+# 20260529_114500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 27 turns
+# audio 00:07:47 | processed in 47s (9.9x real time)
+# generated 2026-11-30T11:11:57+08:00
+
+[00:00:00] SPEAKER_00
+    Welcome back. Well, for some time, investors believed that newly sworn in Fed
+    Chairman Kevin Warsh would cut interest rates, but that sentiment is changing. And
+    now, as inflation data remains above the Fed's 2% target, talk of interest rate
+    hikes are now on the table. JPMorgan Chase CEO Jamie Dimon telling me he thinks a
+    rate hike could happen this year, as did Jeffrey Gundlach recently on this program.
+    Join me now in a Fox Business exclusive is the president of the San Francisco
+    Federal Reserve Bank, Madam President, great to have you this morning. Thank you so
+    much for being here. Thank you, and welcome to California. Thank you so much. So
+    what's your thinking on this? All of a sudden, sentiment has changed, right, from a
+    rate cut coming to maybe a rate hike. How do you see things?
+
+[00:00:42] SPEAKER_01
+    You know, I see that there's no urgency to make an adjustment. Policy is in a good
+    place. We can respond as we learn more about the economy, but there's a lot of
+    uncertainty. When does the conflict in Iran end? When do oil prices come back?
+    Futures markets still think they're coming back, and that's a good thing.
+
+[00:00:57] SPEAKER_00
+    I mean, when you look at where we are with regard to inflation, do you find that it
+    could, in fact, reverse quickly like the president is expecting on the other side of
+    this conflict?
+
+[00:01:07] SPEAKER_01
+    You know, it's really early to tell, and I think that's the important thing. We need
+    to collect more information. But if you look at futures markets on oil prices, they
+    do expect oil prices to come back down when the conflict ends. And so our businesses
+    are telling us that they feel comfortable with where we are right now, that it's all
+    about when the conflict ends.
+
+[00:01:27] SPEAKER_00
+    Yeah, I mean, when we spoke with Secretary Trump, he said, look, you look at the
+    futures market three months out, six months out, nine months out. It's all
+    expectations of lower, lower oil. Exactly. And that's what
+
+[00:01:38] SPEAKER_01
+    businesses are counting on. And, you know, Americans want lower prices at the pump
+    and lower food prices, but they also recognize it depends on the war in Iran.
+
+[00:01:46] SPEAKER_00
+    Yeah, for sure. All right. You've got a new chairman of the Federal Reserve. How
+    does that change things? Tell me about Kevin Walsh and your expectations.
+
+[00:01:54] SPEAKER_01
+    Well, I expect him to be this. He'll be the fifth chair I've worked with, and all
+    chairs come in. They have the same commitment to the American people, to our
+    congressionally mandated goals. He's talked about wanting to have family fights. I
+    think that's just good public service, having debates and vigorous debates to do our
+    very best collectively for the American people.
+
+[00:02:14] SPEAKER_00
+    Yeah, you're right. He said family fights, and I thought that was apropos. It was
+    apropos, right? You've got lots of different sentiments on the Fed board. How do you
+    think the board members, the governors around the table are going to view Kevin
+    Walsh?
+
+[00:02:26] SPEAKER_01
+    I think all of us are going to come into the same thing, close the doors to the OMC,
+    meet and have the vigorous debates we always have, and come away with the idea of
+    what our policy rate should be now, and also keep our eyes open on the future. And I
+    think that sentiment never changes. Once you walk through the door, your only focus
+    is the American people and our congressionally mandated goals. That's all we talk
+    about.
+
+[00:02:51] SPEAKER_00
+    How would you assess the economy today? Give us your expectations and assessment of
+    the macro story today.
+
+[00:03:00] SPEAKER_01
+    Thanks, Bill. CEOs, businesses I talk to, cautiously optimistic. You see the spirit
+    out there of spending and American people, businesses are out there. They're
+    interested in using technology to do better and do things more effectively. They're
+    also hiring when they need workers, and they have plenty of workers to hire from,
+    and that's a good thing. It's a little harder for Americans to get jobs quickly, but
+    they're still getting jobs. Right now, it's all about restoring price stability and
+    doing that without taking the momentum from the economy or the labor market.
+
+[00:03:33] SPEAKER_00
+    Well, you're in this region here in San Francisco and beyond that is in the middle
+    of all of the excitement about spending on AI and the data center build-out. How
+    does that change your outlook, or how does that impact how you see things?
+
+[00:03:47] SPEAKER_01
+    Well, you know, I have the nine western states, so I fly west of the Rockies, and I
+    can feel the spirit people are investing. And it's not just on the coastal states.
+    It's not simply in California. I THINK THAT'S THE SPIRIT OF WHAT'S GOING TO HAPPEN
+    FOR THE NEXT FIVE YEARS. I THINK IT'S IN IDAHO, NEVADA, ARIZONA. IT'S JUST PEOPLE
+    ARE OUT THERE. THEY'RE SPENDING. UTAH, BUILDINGS EVERYWHERE. THERE'S A CRANE ON
+    EVERY BLOCK. AND I THINK THAT'S THE SPIRIT OF WHAT IS GOING TO HAPPEN FOR THE NEXT
+    FIVE YEARS.
+
+[00:04:18] SPEAKER_00
+    THEY'RE NOT THINKING WE'RE IN A DOWNTURN. THEY'RE THINKING WE'RE IN AN UPSWING. NO,
+    BUT LOOK AT THESE NUMBERS. THEY'RE MIND-BOGGLING WHEN YOU CONSIDER THE FACT THAT THE
+    ECONOMY IS
+
+[00:04:28] SPEAKER_01
+    GOING TO BE A TRANSFORMATION OF THE ECONOMY. WHAT DO YOU THINK ABOUT THAT? WHAT DO
+    YOU THINK ABOUT THAT? IT'S ONLY A BUBBLE, AND THIS IS THE THING THAT PEOPLE MISS.
+    IT'S ONLY A BUBBLE IF AI DOESN'T DELIVER. BUT WE HAVE A LOT OF PROMISE IN AI AND
+    THERE'S A LOT OF GROWTH. SO RIGHT NOW IT'S ABOUT SEEING WHERE IT CAN BE USED TO
+    TRANSFORM THE ECONOMY. BUSINESSES OF ALL TYPES, NOT JUST TECHNOLOGY BUSINESSES, HAVE
+    TO USE IT. AND I SEE THEM TRYING RIGHT NOW AND THEN WE HAVE TO WAIT FOR A LITTLE BIT
+    LATER TO SEE IF IT'S GOING TO BE USED TO TRANSFORM THE ECONOMY. AND I SEE THEIR
+    INVESTMENT. THEY'RE ACTUALLY MAKING THINGS IN INDUSTRIES, MANUFACTURING, ET CETERA,
+    BETTER. JUST TOWARD A ROBOTICS COMPANY THAT DOES PACKAGING, REALLY, REALLY
+    INTERESTING HOW THEY'RE TRANSFORMING WHAT'S POSSIBLE IN WAREHOUSING AND
+    DISTRIBUTION.
+
+[00:05:14] SPEAKER_00
+    AND IMPORTANTLY, SAVING BACKBREAKING WORK THAT AMERICANS DON'T WANT TO DO SO THAT
+    AMERICANS HAVE MORE TIME TO DO THE THINGS THAT ARE IMPORTANT. YEAH, FOR SURE. I
+    THINK IT'S IMPORTANT TO SEE WHAT'S GOING ON IN THE ECONOMY. I THINK IT'S IMPORTANT
+    TO SEE WHAT'S GOING ON IN THE ECONOMY. YOU CALL THIS A NEW REVOLUTION, RIGHT, AN
+    INDUSTRIAL REVOLUTION.
+
+[00:05:32] SPEAKER_01
+    IS THAT THE WAY YOU SEE IT? IS THAT AS GAME-CHANGING AS THE WAY YOU SEE IT? IT
+    CERTAINLY HAS THE INGREDIENTS, BUT, YOU KNOW, I DON'T LIKE TO BE AN ENTHUSIAST
+    WITHOUT EVIDENCE, AND SO LET'S LOOK FOR THE EVIDENCE.
+
+[00:05:43] SPEAKER_00
+    BUT IT CERTAINLY FEELS LIKE THIS IS TRANSFORMATIVE, AND NOW WE JUST HAVE TO SEE IF
+    THOSE FEELINGS PAY OFF INTO REAL ENVIRONMENTAL EFFORTS. I MEAN, DO YOU THINK
+    INFLATION HAS GOTTEN AWAY FROM YOUR TARGET OF 2%?
+
+[00:05:55] SPEAKER_01
+    IT'S BEEN AWAY FROM OUR TARGET, EXACTLY. FOR A WHILE. FOR A WHILE.
+
+[00:05:59] SPEAKER_00
+    SO WHAT WOULD BE THE LEVEL THAT YOU WOULD SAY, OKAY, POLICY NEEDS TO CHANGE?
+
+[00:06:02] SPEAKER_01
+    YOU KNOW, I THINK IT'S MORE ABOUT THE LEVEL AND MORE ABOUT THE DIRECTION OF CHANGE.
+    IF WE THINK THAT INFLATION IS GOING TO CONSISTENTLY GO UP, THEN WE DEFINITELY HAVE
+    TO GET AHEAD OF THAT. BUT IF WE THINK THAT IT'S GOING TO MOVE THROUGH, IT'S RELATED
+    TO OIL PRICES AND OIL PRICES ARE GOING TO COME DOWN, AS THE FUTURES MARKET SUGGESTS,
+    WELL, THEN YOU HAVE TO DO LESS. SO IT REALLY IS ABOUT LOOKING NOT AT TODAY OR
+    BACKWARD-LOOKING INFORMATION, BUT LOOKING TOMORROW AND WHAT'S GOING TO HAPPEN GOING
+    FORWARD. SO FOR THAT, WE NEED TO KNOW WHEN THE WAR ENDS AND HOW OIL PRICES BEHAVE
+    AFTERWARDS. YEAH, BECAUSE OIL HAS BEEN REALLY FILTERING THROUGH THE ECONOMY.
+
+[00:06:37] SPEAKER_00
+    IT HAS BEEN. WE SAW THAT IN THE NUMBERS. AND SO YOU SAID YOU WOULD WANT TO SEE MORE
+    INFORMATION. WHAT INFORMATION SPECIFICALLY DO YOU WANT TO SEE?
+
+[00:06:46] SPEAKER_01
+    WELL, THERE'S TWO PIECES OF INFORMATION THAT ARE REALLY GOING TO BE IMPORTANT, IS
+    HOW LONG DOES THE CONFLICT LAST AND DO OIL PRICES REMAIN ELEVATED? RIGHT NOW, AS YOU
+    MENTIONED, FUTURES PRICES LOOK GOOD ON OIL, BUT AT SOME POINT, IF THOSE START TO
+    DRIFT UP BECAUSE THE CONFLICT HAS PERSISTED, WELL, THEN THAT WOULD CHANGE MY MIND ON
+    THE OUTLOOK FOR THE ECONOMY IN TERMS OF INFLATION. THE OTHER THING I WOULD WANT TO
+    SEE IS HOW MUCH DOES IT SPREAD TO OTHER THINGS? WELL, WE'RE NOT SEEING A LOT OF PASS
+    THROUGH OF COSTS ONTO CONSUMERS EXCEPT IN SPECIFIC INDUSTRIES WHERE FUEL IS A BIG
+    COMPONENT OF THE OVERALL BUSINESS. SO IF IT STARTS TO SPREAD, WELL, THEN THAT WOULD
+    BE SOMETHING TO WATCH.
+
+[00:07:26] SPEAKER_00
+    HAVE YOU HAD A MEETING WITH KEVIN WUSH YET OR IS THIS UPCOMING MEETING GOING TO BE
+    THE FIRST TIME?
+
+[00:07:30] SPEAKER_01
+    WELL, I THINK WE'RE ALL COLLECTIVELY MEETING WITH CHAIR WASH IN JUST A FEW WEEKS, SO
+    WE'RE LOOKING FORWARD TO THAT. THAT IS GREAT. PRESIDENT DALEY, ALWAYS A PLEASURE TO
+    SEE YOU. A COMPLETE PLEASURE. THANK YOU. THANK YOU SO MUCH.
+
+[00:07:40] SPEAKER_00
+    Mary Daly HERE. WE'LL BE RIGHT BACK. STAY WITH US.

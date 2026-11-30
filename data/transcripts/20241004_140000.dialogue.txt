@@ -1,0 +1,173 @@
+# 20241004_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 19 turns
+# audio 00:12:49 | processed in 58s (13.2x real time)
+# generated 2026-08-14T00:17:09+08:00
+
+[00:00:00] SPEAKER_01
+    Good morning, Austin. Thank you for being with us. And you know, you know where I
+    got to go first. You're the one that said we need to cut significantly in the future
+    in order to keep the unemployment rate from rising. Do you still feel that way after
+    the unemployment rate fell? And if it was rounded down by two hundredths of a
+    percentage point, it would have been 4%.
+
+[00:00:24] SPEAKER_00
+    Yeah, look, my statement was about over the next year. And what's the long arc? This
+    job number today and the whole report is a superb report. You really couldn't ask
+    realistically for a better report for the economy, coupled with the finding out that
+    the port strike is not going to be an extended matter and that at least for months
+    this is not going to be an issue. Those are two pieces of very good news for the
+    economy. I still think as a central bank, you don't want to react to too much to one
+    month's report, but the revisions of the previous months upward in jobs growth and
+    the unemployment rate coming down, if we get more reports like this, I'm going to
+    feel a lot more confident that we are in fact settling in at full employment.
+
+[00:01:17] SPEAKER_01
+    I know this has only been out now for a little more than an hour. Has your staff or
+    you looked into it enough to try to figure out why the report was so good?
+
+[00:01:29] SPEAKER_00
+    Well, I mean, you're getting a lot of of the estimates of GDP growth still
+    continuing to suggest that growth remains robust. So I think the first thing about
+    job growth is that it's tied to how the economy is doing. So if you get strong
+    reports, that's likely to be correlated with strong GDP growth. As I say, we've got
+    some cross currents and we need to take the longer arc we've had. We had previous to
+    this one, two disappointing numbers. Now we have a superb number and we need to keep
+    monitoring it. If we get more reports like this, as I say, I think we should have
+    more confidence that we are in fact settling in at the landing spot that we want
+    from a dual mandate perspective. Inflation has been coming in right around 2%. If
+    the unemployment rate is going to settle down something just over four, that's we
+    you would love to freeze frame that and and put the picture on the wall.
+
+[00:02:38] SPEAKER_01
+    Does this perhaps change the emphasis a little bit for the open market committee?
+    Jay Powell saying at his last news conference that the risks to inflation and to
+    employment are about balanced, but we're more worried about employment. Do you have
+    to add more weight on the inflation side now?
+
+[00:02:59] SPEAKER_00
+    I don't know. I agreed absolutely with what Chair Powell said. At the press
+    conference that we we went through a period where getting inflation down from its
+    extreme highs was the order of the day. That was really almost the sole focus. And
+    now when we had two disappointing jobs numbers, it made clear we're in a balanced
+    environment with balanced risks that we got a superb number. I'm extremely happy
+    with. But I give a big hand to Jay Powell. Let's not lose sight of what's the longer
+    thread over the next year. If you look at the formulate the a large majority of the
+    committee feels that conditions They're gonna improve on on inflation that we're
+    going to keep getting closer to 2% target that the unemployment rate is going to
+    stabilize and full employment. 12 to 18 months. And that seems quite appropriate.
+    You know, if you are in a good spot on the dual mandate, that inflation and
+    unemployment are where you want them, you just got to be careful keeping the rates
+    as restrictive as they are, so far above where committee members think they need to
+    settle. If you're not careful about that, you will lose the freeze frame that you
+    want on either inflation or on employment. And if you look at expectations, there
+    are some signs that inflation might undershoot the 2% target. And we want to be
+    mindful of that, too.
+
+[00:04:55] SPEAKER_01
+    Well, let me ask you, if you're looking at inflation that might undershoot the
+    target, are you, you think you're too restrictive, but yet we're seeing growth of
+    3.1%, according to the now casters, and we're seeing a 254,000 jobs print. Are we
+    really that restrictive?
+
+[00:05:16] SPEAKER_00
+    Well, you have cross currents. That's what I'm trying to emphasize. There are pieces
+    of strong data, and then there are pieces of weakness. And if you just look at the
+    inflation rate, you're going to see that there's a lot of growth. Look at the dot
+    plots. Where does the committee feel that it will be appropriate for rates to
+    settle? It's a long way below where it is now, if you think of that as what the
+    r-star neutral rates would be. So that is the sense in which over a long period, we
+    need to get what's the through line, and we need to try to maintain conditions very
+    much like what they are now. So if we get more reports where GDP is strong, and the
+    unemployment rate is staying in the 4.1 range, or even going down, then we're going
+    to have a lot more confidence that we're hitting the target that we want.
+
+[00:06:09] SPEAKER_01
+    Well, do you think the neutral rate is higher now? Where would you put it, given the
+    strength of the economy that we see?
+
+[00:06:17] SPEAKER_00
+    It's hard to say exactly what it is. I think it is definitely higher in my mind than
+    the zero where we were for a lot of years. Before COVID. If you just kind of look at
+    those dot plots, the settling down range, the bulk of it looks to be kind of in the
+    two and a half to three and a half sort of range. We're still a ways off from having
+    to sort that out, I guess I would say. If you're at five, and people think you're
+    going to end up between two and a half and three and a half, you have both. You have
+    both time and runway to figure out where the settling point is.
+
+[00:07:02] SPEAKER_01
+    Well, the narrative coming into today was that companies weren't firing people, but
+    they weren't hiring people either. And obviously, that was not correct in the last
+    month. What are you hearing from companies in your district about their employment
+    plans?
+
+[00:07:18] SPEAKER_00
+    A lot of the, we have 30, 35 different business roundtables throughout the year
+    where we go and contact executives. Community leaders, community development,
+    financial institutions. And we ask, what is the experience on the ground? And we
+    have a lot of business contacts. Mostly what I have heard has been of the more of
+    the same steady, not going down, but not really accelerating. So it'll be
+    interesting to see as we come through to the end of the year here, if the GDPNow
+    casts are correct, that growth is going to be higher than trend, let's call it
+    higher than expected. Will we start to see that reflected in the comments for the
+    Beige Book and others? The one thing is we're more intensive in manufacturing here
+    in the Midwest. And there is, as you know, a bit of a shift back of consumer
+    spending towards services and away from physical goods as we fully come out of the
+    pandemic. So that weighs down. And I think that's going to be a big part of the
+    economic activity, a little bit in the manufacturing sectors. But you've mostly been
+    hearing steady as she goes, not reacceleration and not a real drop off.
+
+[00:08:41] SPEAKER_01
+    Well, then, if it were up to you, I know you're not a voter this year, you will be
+    next year. Does this report change the idea of how much the Fed might want to cut in
+    November? And is it possible we get another report that's good, if it's not this
+    good, that you just stay on hold?
+
+[00:09:04] SPEAKER_00
+    You know, I don't like pre-committing before we've had the discussions at the
+    meetings for what the rate should be. Over the longer run, which is what a central
+    bank, the hardest thing the central bank has to do is get the timing exactly right
+    when there are moments of transition. So this isn't an easy process. There's
+    definitely an art to it. If we get more reports like this, and I'm going to have
+    more confidence, that we are settling in at a full employment, low inflation kind of
+    a baseline. If you take the broad job market, I don't want us to overreact to one
+    month's report. We've seen if you take vacancies to unemployment ratios, if you take
+    the hiring rate, the quit rate, a series of labor market indicators, they suggest
+    the job market has been cooling. But the level is quite favorable. And if we can
+    settle in at this level and things not get worse, that would be a very, very
+    comfortable outcome.
+
+[00:10:13] SPEAKER_01
+    Well, right now we're looking at, as you mentioned, somewhere between 150, 200 basis
+    points of additional reduction in the Fed funds rate by the end of next year. Do you
+    think that if we settle in, as you say, that would be significantly less?
+
+[00:10:33] SPEAKER_00
+    We have improving jobs numbers and GDP growth of 3% from now till whatever. I think
+    the first thing we'd start doing is say, is the rapid productivity growth that we've
+    observed for the last year and a half, are we in a new period like what we saw in
+    the mid-90s? And if so, we're going to have to recalibrate what is expected
+    potential growth. If we get, yeah, go ahead. You want more on that? Well, I was
+    going to say what the ultimate R-star neutral rate that we're going to settle down
+    at depends a lot on what you think that potential growth rate is. So if productivity
+    growth keeps booming like this, that does imply a faster growth rate. I think that
+    does imply just in the economics that there would be a higher R-star. But in a way
+    that would be the glorious version. It's only because the economy can handle it.
+
+[00:11:39] SPEAKER_01
+    All right. Let me ask you one last question here. Did we hit a soft landing?
+
+[00:11:46] SPEAKER_00
+    Well, you know the the the problem with the analogy of the soft landing is that it
+    connotes stopping the economy never stops. So there's never, there's never a mission
+    accomplished, thw- we hit what I called the Golden Path already in 2023, which was
+    we got inflation down substantially. substantially, almost as much as it has ever
+    fallen in a single year without having a recession. That's basically never been done
+    before. If now what we're going to be able to do, if we could keep unemployment in
+    this between 4% and 4.5% with inflation hovering around the 2% target, that's
+    exactly what the intention has been all along for the Fed. And everybody should be
+    happy if we can pull that off.
+
+[00:12:37] SPEAKER_01
+    All right, our thanks to Austin Goolsby. He's the president of the Federal Reserve
+    Bank of Chicago. We'll see on November 7th what the Fed does next. Next employment
+    report is November 1st.

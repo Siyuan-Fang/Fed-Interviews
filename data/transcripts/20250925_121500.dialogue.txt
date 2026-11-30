@@ -1,0 +1,222 @@
+# 20250925_121500 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 18 turns
+# audio 00:12:03 | processed in 50s (14.4x real time)
+# generated 2026-08-14T01:08:23+08:00
+
+[00:00:00] SPEAKER_00
+    Governor, welcome to the program, sir. We've got tons of time to talk about what's
+    going to happen next, your thoughts on the labor market, the balance of risk, the
+    broader economy. I actually wanted to lead the conversation with this one. Governor,
+    what was your experience like? I'm sure this was unexpected 12 months ago. What was
+    it like walking into the room and was it different to what you expected? Good
+    morning and
+
+[00:00:21] SPEAKER_01
+    thanks for having me. It's great to see you again. Look, you know, walking into the
+    room, you know, I had had a good briefing ahead of time about what the meeting would
+    what the meeting would be like. And so that was very helpful. But I will say that
+    everyone was extremely friendly and welcoming and kind and collegial. And I really
+    appreciated that. And, you know, it's important to understand that the FOMC is a
+    body, the Federal Open Market Committee is a body that makes decisions by arguing on
+    the merits of the economics and the economics and the merits of policy. And that's
+    how it was. And everyone was very collegial in airing their views. And I, the same.
+    And that's how it was. And that's how it will continue to be. You know, we make
+    policy, as the chairman said last week, by persuasion. And so I will continue to try
+    to lay out my views and make the case as best as I can.
+
+[00:01:07] SPEAKER_00
+    Governor, I sense you got the opportunity to articulate your argument. Just how much
+    daylight did you sense was there was between you and everyone else on the committee?
+
+[00:01:16] SPEAKER_01
+    Well, I mean, you know, it's sort of funny if you look at the dots in the summary of
+    economic projections, you know, obviously there's a divergence between my my
+    projection for appropriate policy for 2025 versus where the weight of everyone else
+    is. But if you look at next year and the year after, you know, I'm sure I'm still on
+    the low end. But, you know, there's not really that much daylight between all the
+    rest of the dots and myself and following year. So it's really just about the speed
+    with which we come down to what's closer to neutral.
+
+[00:01:45] SPEAKER_00
+    Well, let's get into the neutral argument. I think that's what separates you from a
+    lot of people. So you've got it in the mid twos, Governor, and you think we should
+    get there quickly. Can you just build out why you believe that's the case and why we
+    should get there so fast?
+
+[00:02:00] SPEAKER_01
+    You know, I discussed a number of forces which have kicked in over the course of
+    this year and which are, I think, in stark contrast to where they were last year. So
+    I've argued that neutral was higher in the past than it is now and that that neutral
+    was higher for a variety of reasons. But I've highlighted recently fiscal policy,
+    you know, sort of driving up net national borrowing, decreasing net national
+    savings, as well as immigration policy driving what was the biggest positive
+    population growth shock in my lifetime and has now turned into the biggest negative.
+    Population growth shock in my lifetime and in very rapid succession relative to how
+    changes in population growth normally normally occur in the data. And so to me, when
+    you have huge swings in net national savings driven by fiscal policy and you have
+    huge swings in population growth driven by changes to border policy, it would be
+    bizarre for me to think that that wouldn't have implications for the fundamental
+    structure of the economy. It gets reflected through for monetary policy in the
+    neutral rate. So my view is that neutral was higher last year because of these
+    reasons. And so last year, policy was not as tight as a lot of people believed. And
+    now neutral has come down or is in the process of coming down. And now neutral and
+    now policy is more tight than people believe. And this is this has happened
+    recently. You know, these these policies didn't change, you know, sort of overnight.
+    They've been kicking in over the course of the year. And and that means that policy
+    is is is becoming tighter every day as these policies continue to kick in. And my
+    view is not one of the enormous economic pessimism. You know, I don't think the
+    economy is about to crater. I don't think the labor market's about to fall off a
+    cliff. However, the neutral rate is drifting down. And as a result of that, it's
+    incumbent upon policy to adjust in response. And the longer that policy stays
+    excessively, excessively restrictive, the greater the risks to the downside for the
+    economy. If policy stays excessively restrictive for too long, then you do get to in
+    a situation in which you have a meaningful, meaningful increase in unemployment rate
+    and a failure of the employment mandate.
+
+[00:03:58] SPEAKER_00
+    So, Governor, that's the tension, I think, in your view that's worth exploring just
+    a little bit more. On the one hand, you don't think the economy is at risk of
+    breaking down, but you also think we are excessively tight at the moment and getting
+    tighter. There are some people who would say, and we've had this conversation around
+    the table this morning, if we were as tight as you're suggesting, why is the market
+    within one percent of record highs? Why are credit spreads super tight? And why is
+    this economy still doing OK?
+
+[00:04:23] SPEAKER_01
+    Yeah, so that's a perfectly natural thing to ask. Sorry. And let me say let me say
+    two things. One, I don't think that all financial conditions are universally loose
+    like that. In particular, if you look at the housing market, I think it's in quite a
+    different state than sort of some financial markets and sort of security markets. So
+    I don't I don't think that that's necessarily a holistic look at the world of
+    financial conditions in the economy. But even that aside, I think that, you know,
+    people in financial markets tend to focus a lot on monetary policy because interest
+    rates are sort of huge tradable instruments. Right. But there's so much more that
+    goes into determining economic growth and the state of the economy and inflation and
+    employment than monetary policy. And I think that attributing all changes in
+    financial assets to monetary policy can be a mistake. And in particular, that's what
+    I tried to do in my in my speech, you know, was was to draw out some of these some
+    of these effects from non-monetary policies that are affecting the economy and, of
+    course, therefore also financial markets. And so if you have changes in tax policy,
+    right, like significant incentives for investing that lower the effective tax rate
+    on capital, of course, that's going to get reflected into capital assets. If you
+    have significant changes to the regulatory environment where you're removing
+    barriers to operations that companies can make more more cheaply, which, by the way,
+    is is disinflationary and pushes out the applicable cap, then, of course, that's
+    also going to be reflected in asset markets. So I think it's a mistake to conflate
+    the state of financial conditions with monetary policy. They're connected. They're
+    related. They affect each other. But they're not exactly the same thing. And in the
+    speech, I go line by line. through these different items. And the reason why
+    monetary policy doesn't have to react to the hawkish side in response to these into
+    these policy changes is because they push out the supply side of the economy at the
+    same time they push out demand. And so if you're increasing supply and demand at the
+    same time, there's no change to the output gap. And, of course, it's monetary policy
+    job at the end of the day to be balancing the output gap, to be balancing aggregate
+    supply and aggregate demand in the economy. So it doesn't overheat or or underheat.
+
+[00:06:25] SPEAKER_02
+    I think there are a lot of people, Governor Myron, who would agree with you that
+    probably the neutral rate is quite a bit below where we are now. You said even the
+    other Fed governors did seem to agree with that, but not necessarily the speed. And
+    I'm still unclear. Why do you think it is so important to get rates down by 125 or
+    150 basis points more this year if inflation is still running hot and you're not
+    seeing anything alarming in the underlying economy?
+
+[00:06:53] SPEAKER_01
+    Yeah. So this year is merely a function of where the calendar is. So my my view is
+    that policy is quite restrictive. And so I I'd like to adjust quickly to get back to
+    a more neutral area. Right. That just means a series of 50s until you get until you
+    get much closer to zero. The fact that it's this year is just just a function, just
+    a function of the calendar. But again, it comes back to the longer that you stay
+    restrictive, the greater the risks. And let me put it this way. Like it was just a
+    few years ago that we were having endless conversations about declining population
+    growth rates and the whole world becoming Japan in terms of interest rate profiles.
+    Right. Those forces are still real. Those dynamics are still real. They didn't go
+    away. Those channels, you know, the those channels by which population growth
+    affects neutral rates didn't disappear. I would rather react. I would rather act
+    proactively. Right. And sort of we know that we just had the biggest population
+    growth shocks in many people's lifetimes, mine included. Right. I would we know what
+    the consequences of those are economically. I would rather act proactively and lower
+    rates as a result ahead of time rather than wait for some, you know, giant
+    catastrophe to occur because you suddenly wake up and find out that you you are sort
+    of resuming those dynamics. In my mind, if you wait to sort of to see the result of
+    that, you have waited too long and there will be there will have been a potentially
+    quite material downside downside miss to the employment mandate.
+
+[00:08:12] SPEAKER_02
+    A lot of people on the show have been wondering what the reaction mechanism is going
+    to be for a Federal Reserve. This does start to see inflation as transitory once
+    again. The idea that we have been above two percent, the two percent target for the
+    Federal Reserve for fifty three consecutive months for more than four years. If we
+    if there is an upsurge in inflation, how long are you willing to look through that?
+    If you are cutting rates before you say, hold on a second, maybe we need to stop.
+
+[00:08:40] SPEAKER_01
+    Yeah. So I would want to understand why there was an upsurge in inflation and what
+    was driving it. And then sort of think about whether that shock is likely to be
+    persistent or whether the shock is likely to be transitory. And it's the nature.
+    It's the nature of the shock. It's not just as inflation higher for a certain number
+    of months. It's why is it higher or why is it lower? And how long are those and how
+    long are those shocks likely to persist? And if you have a situation in which
+    inflation is much higher because there's sort of, let's say, a very significant
+    expansion in national borrowing that drives up demand, could be driven by fiscal,
+    could be driven by something else. That might be the type of thing that you would
+    expect to be to be more persistent. In my mind, if you have the type of shock that's
+    driven by a, you know, basically one off change to tax rates, right, whether that's
+    a VAT tax or tariffs or anything else, you know, that in my mind, is not the type of
+    shock that would lead you to think that inflation is going to is going to be sticky
+    for a long period of time. And in fact, there's, you know, most central banks around
+    the world, I think actually all of them would sort of, you know, encounter this in a
+    much more direct manner through changes in value added taxes. And they always look
+    through them. You know, they always say, OK, look, the VAT went up or the VAT went
+    down. And that's going to affect the inflation statistics for a period of time. But
+    then we all know that this was basically a fiscally mandated price change. And
+    monetary policy shouldn't respond necessarily to fiscally mandated price changes
+    because that's not indicative of changes to the underlying supply demand balance in
+    the economy, which ultimately drives the type of persistent inflation that the
+    central bank cares about.
+
+[00:10:07] SPEAKER_03
+    Governor Martin, I'd love to get your thoughts a little bit more deeper on housing.
+    This thing Matt Miskin, Neil Dutta have talked a lot on this program about going
+    into next year. Do you think the housing market will weigh on a deceleration of
+    inflation? Is that part of your thesis on inflation coming down?
+
+[00:10:23] SPEAKER_01
+    Yeah, I mean, it explicitly is. I mean, look, you know, supply and demand dominates
+    all things economically, right? And if you're increasing the demand for housing by
+    dramatically increasing population growth without a material increase in the supply
+    of housing at the same time, of course, you are going to get upward pressure on
+    shelter inflation. And then vice versa, if you start decreasing population growth
+    because of a change in border policies without destroying shelter supply or shelter
+    supply keeps expanding at the rate that it has been in previous years, then you get
+    a relative change in shelter inflation once again. So it's just it's it's it's
+    simple. You know, it's simple supply and demand. If we have a material downward
+    population shock because we have negative net migration, that's a net increase in
+    the supply of shelter. And I think that the study that I cited in the speech on
+    Monday, work for Albert says, found that a necessity of one basically that a one
+    percent increase in the in the in the number of immigrant renters leads to a one
+    percentage point change in the rents.
+
+[00:11:25] SPEAKER_03
+    But immigration is short term, right? This is a short term story. Would you be
+    willing to revise up new law? And are you willing to continue for any of the first
+    two or three years? Will you be willing to give up your control if immigration is
+    not
+
+[00:11:33] SPEAKER_01
+    much of a drag? Well, I mean, you know, I have good reason for expecting that the
+    immigration story is going to persist at least for another three and a half years.
+    And I think quite likely potentially after that also. So I'm not convinced that
+    immigration is really a short term story.
+
+[00:11:48] SPEAKER_00
+    Governor, just before you go, because I know you've got to run, have you got a taste
+    for this? Is this a position you'd like to keep beyond the end of this year? Look,
+    you know, I love this country and I'm happy to serve this country. And if I'm not,
+    I'm not going to be able to keep this country. I'm not going to be able to keep this
+    country.
+
+[00:11:56] SPEAKER_01
+    I'm not going to be able to keep this country. I'm not going to be able to keep this
+    country. I'm not going to be able to keep this country. I'm not going to way that
+    I'm asked to do so, but personnel decisions are not decisions that I make.

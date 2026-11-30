@@ -1,0 +1,314 @@
+# 20251219_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 32 turns
+# audio 00:16:38 | processed in 72s (13.8x real time)
+# generated 2026-11-30T10:37:03+08:00
+
+[00:00:00] SPEAKER_01
+    When I would get over to Steve Leisman, he's got a very special guest this morning,
+    a special interview with New York Fed President John Williams. Steve. Andrew, thank
+    you. Yes, I am here at the New York Fed where I've been, we don't know how many
+    years in a row now, but several, with President John Williams for a traditional
+    December holiday interview. Well, welcome back, Steve. Thanks. And John, I was just
+    remarking about how great our teams are who scheduled this months in advance, knew
+    there would be a shutdown, knew when the BLS would open, and knew that yesterday
+    they would release the inflation report, which they, of course. Did not know, but
+    we're lucky here to have you to comment on it. Yesterday, that inflation report came
+    in lower than expected, but it was a little controversial. Give us your takeaway
+    from that report.
+
+[00:00:41] SPEAKER_00
+    Well, a couple of things. I think that, you know, some of the data that we're seeing
+    is actually pretty encouraging in the sense on the CPI news. And I think it
+    represents a continuation of the disinflationary process we've seen. And I feel like
+    it's consistent with what we were or I was expecting. Now, on the headline, though,
+    there were some speculations. There were some special factors, some technical
+    factors that really are related to the fact that they weren't able to collect data
+    in October and not in the first half of November. And because of that, I think the
+    data were distorted in some of the categories, and that pushed down the CPI reading
+    probably by a tenth or so. It's hard to know. We'll get some – when we get the
+    December data, I think we'll get a better reading of how much that distortion had –
+    how big the effect was. But I do think that that was pushed down a bit by these
+    technical factors. So it sort
+
+[00:01:30] SPEAKER_01
+    of dropped down. Because this is a big issue right now. Did your army of economists
+    already crunch the data and figure it was pushed down by a tenth? Is that a running
+    estimate you have? Well, that's just a rough estimate, I'm saying.
+
+[00:01:42] SPEAKER_00
+    But, yes, it is because a couple – the technical factors. One is they only collected
+    data in the second half of November when all the sales are on, and that's going to
+    give you a bit of a downward bias. Also, there was some issues about the rent data
+    and things like that. So it's hard to know. But definitely, I'm – you know, I took –
+    I took some positive signs from some of the categories that weren't as affected by
+    that. But I think that, really, this is just a continuation of the data we've been
+    seeing. And I'm going to wait and collect some more data in the next month or two to
+    get a better reading of that.
+
+[00:02:15] SPEAKER_01
+    Also, from the Department of Being Lucky Rather Than Good, we're two days after the
+    jobs report. Give us your sense of what's happening in the jobs report and your
+    level of concern with the level of payroll growth. Well, I think – And the rise of
+    the unemployment rate.
+
+[00:02:28] SPEAKER_00
+    Right. And, again, I think we have similar stories with the CPI. I think the basic
+    signs from the employment report – again, they didn't have the data – all the data
+    for October, but they did have data for November. I think what we're seeing is, you
+    know, we're seeing steady job gains, especially in the private sector. So that's
+    good news, a continuation of moderate growth. In the unemployment rate, I think
+    that, due to some technical factors, again, because they weren't able to collect the
+    data in October, it probably boosted the unemployment rate in November maybe by a
+    tenth. So I think that, if you think about that, the unemployment rate has edged up
+    to around 4.5%. It's pretty consistent with kind of what I was expecting. Again,
+    we'll get more data in the next few months to see, you know, those technical factors
+    from the government – the effects of the government shutdown. Those will fade away
+    from the data. But my conclusion is the labor reports have been pretty consistent
+    with what we've been seeing, especially with this gradual cooling of the labor
+    market. No signs of a sharp deterioration at all. So put A and B together, the
+    inflation and the employment rate. Did any of it change your outlook
+
+[00:03:30] SPEAKER_01
+    for where – where the interest rates seem to be?
+
+[00:03:32] SPEAKER_00
+    Well, it really – you know, so far, that's just a few data releases. Fortunately,
+    we'll get a lot more data before our next meeting, and, of course, we'll get a lot
+    of data.
+
+[00:03:40] SPEAKER_01
+    Just for the record, you're the one that put out the data-dependent T-shirt. Yes, I
+    did. So it's a fair question.
+
+[00:03:45] SPEAKER_00
+    Yeah. So I do – you know, obviously, I see the data as broadly consistent with the
+    patterns that, you know, I've been seeing, and I think we're consistent with the
+    decision we made to cut interest rates at our last meeting. So I think that, again,
+    it's not – none of this data is changing my view of the outlook. I would take some,
+    you know, positive sign from a little bit lower inflation data. That's what we've
+    been looking for, but nothing that's a game-changer yet. But we'll collect more
+    data, and I think monetary policy is really well-positioned right now to gather more
+    information, see what that's telling us about the economy, the outlook, and the risk
+    to achieving our goals.
+
+[00:04:20] SPEAKER_01
+    So you use that phrase, well-positioned, which is a new operative phrase, at least
+    it's taken by the market, which means you're probably going to take a pause in
+    January. Am I reading that correctly? Is the market reading that correctly? That's
+    the way the market is priced right now.
+
+[00:04:33] SPEAKER_00
+    Well, I never take a pause in my job. I'm always hard at work and collecting the
+    data, analyzing it, looking for all the signs of what's it mean for achieving our
+    employment goal and our price stability goal. So there's no – I don't think of this
+    as a pause or anything like that. I do think the data are telling us that, you know,
+    really we're seeing a gradual movement of, I think, underlying inflation back to 2
+    percent. But we're going to have to watch all of the data as it comes in, see what
+    it tells us. I don't personally sense it. I don't have a sense of urgency to need to
+    act further on monetary policy right now because I think the cuts we've made have
+    positioned us really well. And to really try to – you know, I think one goal here is
+    to stabilize the labor market. I don't want to see the labor market cool too far. I
+    want to see inflation come down to 2 percent without doing undue harm to the labor
+    market. It's a balancing act. But, again, I feel like we've got this in a pretty
+    good place.
+
+[00:05:27] SPEAKER_01
+    John, I don't know the extent to which our viewers know that you're one of the –
+    you're one of the world's experts when it comes to understanding this concept of the
+    neutral rate, the rate the Fed would set to not grow the economy or stimulate the
+    economy or not cause it to contract. In your view, where are we relative to the
+    neutral rate?
+
+[00:05:45] SPEAKER_00
+    Well, the way I think of the neutral rate is in terms of the real or inflation-
+    adjusted interest rate. And so today, based on a forecast of inflation of a little
+    under 2.5 percent for next year, that puts the real interest rate somewhere around 1
+    to 1.25 percent. So that's in the forecast. Sure. That's kind of the – I would say
+    in the range of estimates of neutral that are out there. So I think we have moved
+    toward closer to neutral. My personal view, speaking for myself, is that the neutral
+    rate is probably a little bit below 1 percent. So we're still mildly restrictive in
+    terms of the stance of monetary policy. We still have some room to go ultimately to
+    get back to neutral. But that's not guiding my views on what should we do at a
+    specific meeting. That's more of a conceptual framework to think about it. But
+    clearly, I do think that we've gotten closer to neutral. I still think we're a
+    little bit above. But the question has to be – the follow-up question has to be, do
+    you feel a need for the Fed to remain modestly restrictive? Well, I think right now
+    with inflation still at something like 2.75 percent and we need to get a sustained
+    basis back to 2 percent, I think that modestly or mildly restrictive stance that we
+    now have gotten after the cuts from last year, I think does – is helpful in that
+    regard. But I don't see this as like overly restrictive or very restrictive. This is
+    getting in the vicinity of neutral. John, can you walk us through your outlook for
+    growth? Where do we end this year and what happens next year? Well, where do we end
+    this year is still an open question because we don't have a lot that day. Normally,
+    I wouldn't ask that question that way. I would know. And my view is probably GDP
+    growth for the year as a whole for this year, say, 1.5 to 1.3 percent. So there's a
+    lot going on. But that's slower than the year before. I do see growth picking up
+    next year. I think we've got some pretty meaningful tailwinds to the economy
+    starting with the AI investment boom and all of that activity. Pretty strong
+    financial conditions, especially with the stock market. And also, you know, fiscal
+    policy will provide some boost to growth next year. So I do see growth somewhere
+    around 2.25 percent. And that's a bit above my view of kind of the trend growth rate
+    of the economy.
+
+[00:07:54] SPEAKER_01
+    I'm fascinated, John, by how the AI investment boom, and the prospect of greater
+    productivity, informs your view of where policy should be. And I guess I've been
+    around long enough to remember 1996 when Alan Greenspan took a flyer. And he said,
+    you know what, there's all this investment going on in the economy, and it's got to
+    be for something, and it's going to be productivity. So it allowed the Fed to run
+    the economy a little bit hotter than what it thought it could relative to that. Do
+    you feel that is that informing policy right now for you, this idea that
+    productivity? This idea that productivity could come in, and therefore the economy
+    can run at a higher GDP rate without causing inflation?
+
+[00:08:33] SPEAKER_00
+    Absolutely. I mean, I think that's the, you know, if we have a sustained period of
+    higher productivity, that boosts the growth rate their economy can achieve without
+    creating inflation. And like you said, back in the 90s, those were my formative
+    years in my career, I think it is important to understand those dynamics. And it can
+    be somewhat disinflationary because it's reducing costs for businesses, you know,
+    the higher productivity and all that. We're very kind of aware, and we are, about
+    what's happening with productivity, understanding all the dynamics around that, how
+    it affects supply and demand, and the balance between the two of them. But I do
+    think higher productivity growth is, you know, a very favorable tailwind for the
+    economy and also for achieving our goals. It's one of the reasons I do have some,
+    you know, one of the reasons I expect inflation to come down, underlying inflation
+    to come down next year and the year after, beyond the fact that, you know, some of
+    the effects of the tariffs, the financial weighing and other drivers that should
+    help bring inflation down, you know, the good productivity growth has definitely
+    helped there. It's fascinating, John, but I just want to be clear.
+
+[00:09:35] SPEAKER_01
+    So you're saying that the prospect for greater productivity from AI and other things
+    around the economy is informing your view of policy now and what it can be and where
+    it can go.
+
+[00:09:45] SPEAKER_00
+    Well, what's informing my view now is what we've been seeing, which is actually
+    very, you know, very good productivity growth over the past few years, around 2% or
+    so. So that's already happening, and I think that's going to continue. For some
+    time, you know, I don't have a crystal ball that tells me what productivity will be,
+    but if the AI boom does turn in to a sustained period of productivity growth in the
+    U.S., then I think those are the kind of developments we would expect. I'm not
+    taking that for granted. It is part, though, of kind of my view that we're going to
+    have an economy that's going to grow, you know, have very good growth. It's going to
+    have that with, you know, with inflation coming back to 2% and the unemployment rate
+    coming back down to what I think of as maximum employment.
+
+[00:10:27] SPEAKER_01
+    And you're not being optimistic just because it's Christmastime, right?
+
+[00:10:30] SPEAKER_00
+    Absolutely not. I do feel that we got through 2025. This has been an uncertain year.
+    A lot has happened, and the economy has come through this, and I'm feeling actually
+    pretty good on the base case for the economy. Of course, lots of uncertainties.
+
+[00:10:43] SPEAKER_01
+    We do need to talk about some of that. For example, the idea that AI could lead to
+    substantial job losses. Is that a concern of yours? And how does the Fed respond?
+
+[00:10:52] SPEAKER_00
+    Well, I think what we need to do is understand what's happening in the labor market.
+    Again, it's supply and demand. You know, Steve, those are the two words I always go
+    back to. But it's going to affect clearly the supply side of the economy, but also
+    it's going to affect the demand for labor. I think in AI industries we're seeing, or
+    industries related to building data centers, we're seeing very strong demand for
+    labor in those areas. We're going to see very strong demand for people who use AI,
+    but we are going to see negative effects on those whose jobs, you know, can be
+    replaced through technology. This is the same kind of thing we've seen in the past.
+    I mean, net-net, I do see this as, I do not see this as a cause for structural
+    unemployment or negative effects on the labor market like that, but it will be a
+    period where you're going to see changes in kind of what skills are in demand and
+    how highly they're compensated.
+
+[00:11:41] SPEAKER_01
+    But what about all the investment pouring in? What if it goes bad and it doesn't
+    have those returns? Are you looking at AI as a potential source of systemic risk to
+    the financial system?
+
+[00:11:51] SPEAKER_00
+    I don't see it as a systemic risk to the financial system, although we are very
+    focused on these issues. We're focused on these issues of where is the leverage in
+    the financial system? How is this investment being funded? Those are things that we
+    always study and try to understand as well as we can. I do think that at the end of
+    the day, this is a very fast-moving sector. We're going to have some investments
+    that don't pay off, other investments that pay off, you know, extremely well. And I
+    think that's part of being an innovative, free enterprise economy. I do think
+    there's something real here. There's AI, especially the latest generations of AI,
+    are representing a general-purpose technology that I think will transform how we do
+    a lot of work in the economy, just as technology and the Internet and other things
+    have in the past. Is there excessive exuberance in some of this? Maybe, maybe not.
+    But I think there is a real thing to the economy that will be a positive.
+
+[00:12:47] SPEAKER_01
+    Alan Greenspan, who we've already talked about, had an idea about addressing
+    bubbles. And he said, you don't address them ahead of time, but you're available to
+    clean them up afterwards. Is that your thinking? If there's all of this investment,
+    does it suggest perhaps that rates are too easy or financial conditions are too easy
+    and it's something you should raise the hurdle for these things to cool it off?
+
+[00:13:06] SPEAKER_00
+    Well, I guess these are pretty easy questions. I agree with the comment that you're
+    quoting, you know, former Chairman Greenspan. I think that, you know, you never know
+    how is the market pricing things. Is it high or low? You never know what exactly the
+    future will hold. And we can't know that despite all the research we do and analysis
+    we do. So I think we need to focus on the economy in front of us, achieving our
+    maximum employment price stability goals. And, of course, if there is a, you know,
+    later on the market, say, can adjust to a different reality around AI, then we can,
+    you know, respond to that in terms of achieving our goals. And so I am in the camp
+    of let's not try to anticipate that the market may be getting it wrong or there's
+    investment boom that won't pan out. Let's look at the actual economy in front of us
+    and do the best we can with that.
+
+[00:13:56] SPEAKER_01
+    John, we have to talk about the balance sheet because one of the other things you
+    guys do here at the New York Fed is you basically run the Fed's balance sheet and
+    make sure the funds rate is in line with what the committee has decided where it
+    ought to be. You've recently had some tightness in these funding markets overnight
+    that have caused some concern. And you've also decided that you're going to increase
+    the size of the balance sheet. One opinion piece in the journal today says you're
+    doing QE again and you've lost control of the balance sheet. Are those two things
+    accurate?
+
+[00:14:26] SPEAKER_00
+    I don't agree with either of those. First of all, we're not doing QE. So QE,
+    quantitative easing, is a monetary policy tool or decision to basically bring down
+    longer-term interest rates by buying longer-term Treasury securities or mortgage-
+    backed securities. We're not doing that. We're buying T-bills, short-term
+    securities. And we're doing it to provide reserves to the banking system to meet the
+    demand that the banks in our country that operate here need in order to carry out
+    their business. So we are being led by where is the demand for reserves. We're
+    supplying those reserves as needed in a way that keeps interest rates, as you
+    mentioned, right in the range that the Federal Open Market Committee has set as the
+    fed funds rate for that. So we are obviously not doing QE from my point of view.
+    We're not trying to change the 10-year term premium. Or something like that. We're
+    really just making sure there's appropriate... That would be QE. That would be QE.
+
+[00:15:22] SPEAKER_01
+    John, I want to just make sure that I leave. Apologies to the control room that
+    wants me to wrap up, which I understand. We've been talking for a long time here. It
+    sounds to me like you're a Fed official who, over time, can see rates coming down
+    back towards a lower rate but in no particular hurry to get there because, A, we
+    have holes in the data out there, and, B, you want to see how the economy develops.
+    Does that correctly summarize your view on rates?
+
+[00:15:45] SPEAKER_00
+    I think I do see, eventually, rates coming down lower because as inflation comes
+    down all the way to 2%, we'll need to have an interest rate that's consistent with
+    that. And also, I think we're a little bit above neutral, so I think that eventually
+    we get there. But I think, again, yes, we are in a good position, I think, in
+    balancing our goals. And from my point of view, I want to see how the economy
+    performs, collect more information, especially as we get maybe some cleaner reads on
+    the data.
+
+[00:16:12] SPEAKER_01
+    Your colleague, Governor Waller, said 50 to 100 basis points over no particular
+    time. Is that in line with you? Is that in line
+
+[00:16:18] SPEAKER_00
+    with your thinking? Well, I think there's a range of views. You can look at our
+    economic projections. Yes, right. And there's a range of views, and I think, you
+    know, that's a, you know, I'm not going to opine on his particular view or anything,
+    but I think that, you know, if you think about today, we are, you know, well above
+    eventually getting to a nominal neutral rate when inflation is all the way to 2%.
+    We're not at 2% yet.

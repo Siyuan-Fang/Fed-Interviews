@@ -1,0 +1,218 @@
+# 20230824_151500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 21 turns
+# audio 00:12:51 | processed in 78s (9.9x real time)
+# generated 2026-08-13T23:36:10+08:00
+
+[00:00:04] SPEAKER_01
+    Welcome back to Yahoo Finance Live. I'm Jennifer Schonberger here in Jackson Hole,
+    Wyoming, where members of the Federal Reserve are gathering for their annual
+    economic symposium. Joining me now in an exclusive interview is Susan Collins,
+    President of the Boston Federal Reserve. Susan, thank you so much for joining me.
+    I'm absolutely delighted to be here. It is great to be with you here at Jackson
+    Hole. Tell me, how are you viewing inflation now?
+
+[00:00:28] SPEAKER_00
+    Well, I am seeing some promising signs that the work we've already done is starting
+    to have the desired effects, and I think that there is more to do. And so, I am
+    looking holistically at the wide range of data, and I think at this phase, it's
+    really important for us to be patient and resolute. Okay, so
+
+[00:00:47] SPEAKER_01
+    you say there's more
+
+[00:00:48] SPEAKER_00
+    work to do. How much more work is there to do? Well, I think that it's going to take
+    some time to really be sure that we are seeing this. We have a sustained realignment
+    of demand and supply that is needed in order to bring inflation back on a path that
+    will get back to 2% at a reasonable amount of time. So, you know, until we're
+    actually at each decision point, and we have all the data in hand that we're going
+    to have, I don't think it's helpful to say a preset path. We may need additional
+    increments, and we may be very near a place where we can hold for a substantial
+    amount of time.
+
+[00:01:26] SPEAKER_01
+    So, we're going to get a couple. Okay, so we're going to get a couple more inflation
+    reports between now and the September policy meeting. If we see those reports come
+    in, in line with what we've seen for the past couple of inflation reports, a gradual
+    cooling, if you will, how would you view that? Would you feel comfortable moving
+    into an extended hold in September, or would you want to wait until November to get
+    more information?
+
+[00:01:46] SPEAKER_00
+    So, again, I think it is not helpful for us to try to map out a preset path of where
+    we're going. I think at this stage, even though I know that people would really want
+    to wait until November to get more information, I don't think it's helpful for us to
+    try to map out a preset path of where we're going. Okay, so we welcome some very
+    clear signal about exactly what we're going to do and when. But I think what's
+    really important right now is that at each decision point, we look at the breadth of
+    data holistically. It's a time when extracting the signal from the data is quite
+    complicated because some of the data are getting revised, because some of the data,
+    the monthly data, are quite noisy. And so I do think it's extremely likely that we
+    will need to hold for a substantial amount of time. But exactly where the peak is. I
+    would would not signal right at this point we may be near but we made we may need to
+    increase a little bit further okay you said it could be possible multiple increments
+    right so I'm curious I know I'm saying I think there are things on the table so I
+    have said that we may be near we could even be at a place where we would hold but
+    certainly additional increments are possible and we need to look holistically and be
+    really patient right now and not try to get ahead of what the data will tell us as
+    it unfolds I know you look at core inflation you don't look at headline because food
+    and energy prices look at all of it I look at all of it so then to your point you
+    know gas prices energy prices have really leapt over the past month and I'm
+    wondering whether there's concern about that creeping back into core and keeping
+    that elevated if we were to see that continue to go up and keep that up and keep
+    that up and keep that continue to go up and keep that up and keep that up and keep
+    that up and keep that up and keep that up and keep that up and keep that up and keep
+    that up and keep that up and keep that up and keep that up and keep that up and keep
+    that up and continue many economists expect that to show up in the next inflation
+    reports on the headline number perhaps not in core but how would you view that how
+    do you do that so that's part of the reason why I think being patient and looking at
+    broader patterns recognizing that the inflation numbers in particular the numbers
+    for food for energy have been quite volatile they've been up they've been down
+    recently we've seen some declines overall on goods price inflation which has been
+    helpful but some of them could go back up as you say we've started to to see some of
+    the decline in rents come through in shelter inflation. I'm particularly focused on
+    the non-shelter services, which is a place where I have not seen as much progress as
+    I hope to see, which is part of that patience again. Of course.
+
+[00:04:10] SPEAKER_01
+    I want to ask you about long-term treasury yields. We have really seen those surge
+    to near 15-year highs. How are you viewing them in the context of setting monetary
+    policy?
+
+[00:04:21] SPEAKER_00
+    In some ways, is the bond market doing your work for you? Well, I think it all works
+    together. And as part of looking at patterns and looking holistically, that
+    absolutely fits in. So I think it's helpful that the higher, longer rates are
+    consistent with an understanding that this is going to take some time. And so I see
+    that as positive of the direction that we're moving in. And I also want to say, I've
+    said for a long time that I'm realistic, but I'm not. optimistic that we can bring
+    inflation back to 2% in a reasonable amount of time. There are reasons for that
+    optimism, and there are also a number of different risks. And I think what we've
+    seen is reasons to believe that that pathway has gotten wider.
+
+[00:05:04] SPEAKER_01
+    You said, obviously, the Fed has said you're looking to raise rates to a certain
+    level and then hold for some time. I know it's difficult to say, based on the data,
+    how long that will be. But is this something that you're viewing towards holding
+    through the middle of next year or more towards the end fourth quarter of next year?
+
+[00:05:22] SPEAKER_00
+    The last SEP, the Summary of Economic Projections, that was a couple of months ago,
+    and we'll have another one in September. That had, by the end of 2024, some decline
+    in rates. Exactly what the timing of that would be, I think, as part of my kind of
+    holistic, patient outlook, would be premature to give too concrete a signal. But I
+    think it's going to take some time, and people should... Not be surprised about
+    that. So we're going to be at a five handle for some time. We are going to be at a
+    place where rates are restrictive. And again, trying to engineer that orderly
+    slowdown of demand to rebalance demand and supply in our economy, which has been one
+    of the things... And the data that we've seen on growth is closer to trend. We
+    haven't really seen that slowdown yet. And that's one of the things that I'd be
+    looking for, that orderly slowdown. Okay.
+
+[00:06:20] SPEAKER_01
+    So to your point on the orderly slowdown, as you look to hold rates for some time at
+    certain levels, as inflation gradually falls, how will you determine whether the
+    policy rate has become overly restrictive and needs to be trimmed?
+
+[00:06:34] SPEAKER_00
+    Yeah. So it's absolutely true that if you're holding rates at a certain nominal
+    level and the inflation rates come down, that means your policy is getting more
+    restrictive over time. And that is very important to recognize and would certainly
+    factor in to my thinking about... Yeah. ...the time at which we would start to bring
+    rates down. So, you know, I do think that that is part of the broader kind of
+    holistic mix.
+
+[00:06:57] SPEAKER_01
+    I want to ask you about housing, because we're seeing mortgage rates now above 7%.
+    We really haven't seen much of a reset in the housing market that perhaps people
+    would have thought given the 11 rate hikes that we've seen. But now that mortgage
+    rates are at these levels, do you think we'll finally see a reset or is inventory
+    just too low and that puts a... Or too... You know... Yeah. Yeah. Yeah. Too low and
+    that puts a floor underneath the housing market.
+
+[00:07:20] SPEAKER_00
+    So housing is really important. You know, as I... I spend time visiting throughout
+    the First District, which is New England, and housing is typically the first thing
+    that I hear about. It is a real challenge for a variety of households, as you know,
+    and also for employers in terms of being able to hire. So the housing challenges
+    that we have seen arise from a variety of things and took time. It's going to take
+    time for us to get to a place where... Mm-hmm. ...there's, you know, more affordable
+    housing, where housing prices are, you know, not as challenging for many. So you're
+    right, for new housing, those sales are quite robust, which suggests that people are
+    managing with the higher mortgage rates. And the inventory is extremely low. And
+    that's true in rural areas as well as urban areas for a variety of reasons, some of
+    which have to do with the pandemic. And the low rates, which are causing many people
+    in not to putting their homes on the market. So that's going to take a bit of time
+    to unwind. And addressing the broader housing challenges is going to take many
+    different groups across our economy, you know, state and local governments, firms,
+    private sector. It's going to take all of them working together, and it's going to
+    take time to address.
+
+[00:08:36] SPEAKER_01
+    Switching gears, I want to ask you about women in the economy. Saturday is actually
+    Women's Equality Day, the anniversary of the 19th Amendment, women's right to vote.
+    When you look at the labor market, participation rate for women is at a record high.
+    It is. Yet if we look at wages, women who are in full-time positions only making 83
+    cents on the dollar compared with men, according to the BLS. How do we close that
+    gap?
+
+[00:09:02] SPEAKER_00
+    So the gap in men and women's wages, that's longstanding. There was a period where
+    it was closing, and it does seem to have stalled out. And there certainly is a lot
+    of research by economists trying to understand the dimensions and a lot of factors
+    in that. You know, I look at wages in aggregate, and what we've seen recently is men
+    and women's wages have been increasing, and women's wages have been increasing
+    commensurate with men's, but that's not going to close the gap. We would need a
+    faster increase. There are a variety of things that we look at at the Fed that could
+    be part of that. For example, lack of affordable, available quality childcare.
+    Right. Right. That's a huge issue. It's something that we have quite a bit of
+    research and have looked at over time. And it's one of the things that is an
+    impediment, particularly for mothers, particularly for parents more generally. And
+    addressing that over time, which again is going to take many across the economy
+    working together, could help in terms of adjusting that gap. But I think there are a
+    variety of different factors, and it is a longstanding gap between male and female.
+    Right, right. And we're seeing changes in income in thende and female wages. Even
+    when you adjust for differences in education and across occupations. So then, what
+    do we do about this? And like you said, this is a longstanding issue. Is this really
+    something for Congress to take on, to legislate? But does the private sector
+    actually have a role here as well? Is there a public private sector solution? So
+    what I would say is it's not fundamentally a Federal Reserve kind of policy issue.
+    It is one that I do think is more competitive and, do think is something that,
+    because it has so many dimensions and it's societal, would take many groups working
+    together to address.
+
+[00:10:52] SPEAKER_01
+    And how do you think this is all impacting the economy?
+
+[00:10:56] SPEAKER_00
+    You know, these things all work together. As you stated at the beginning, prime-age
+    women's labor force participation really increased dramatically despite the
+    challenges with child care. Some of that, from my perspective, is related to the
+    challenges that inflation has caused. And one of the reasons that we've been focused
+    and so resolute in our work to bring inflation back down to 2 percent, to price
+    stability, as our congressional mandate says. And so they all do work together and
+    certainly relate to the work that the Fed is doing. I think of our commitment as the
+    real mission of the Federal Reserve is a vibrant, inclusive economy that works
+    together. It works for everybody. That certainly includes women as well as men. And
+    that there are some impediments to full participation that, you know, impede some of
+    that. And so there's a range of different things we do, such as the work on child
+    care, such as being a nonpartisan resource that can bring people together, help us
+    better understand and find ways to address these challenges collectively.
+
+[00:12:00] SPEAKER_01
+    And before we wrap up, we've been talking about how resilient the economy has been.
+    Do you think we're in an era now? Where we're going to see higher interest rates for
+    some time and the economy is going to continue to perform strongly and that the job
+    market will also remain strong? Something more akin to the 90s?
+
+[00:12:20] SPEAKER_00
+    Well, certainly what I hope to see is an orderly realignment that brings us back to
+    price stability and would really provide a low, stable price environment for the
+    kind of robust, vibrant economy that we have there, where real wages were growing
+    and many different groups across the economy were benefiting. I very much look
+    forward to getting back to that type of environment. And that's really one of the
+    key motivators for the work we're doing to bring inflation back down.
+
+[00:12:46] SPEAKER_01
+    All right. President Collins, thank you so much for your insight. It's so
+    appreciated. Hope to talk with you again soon. Absolutely. Thank you.

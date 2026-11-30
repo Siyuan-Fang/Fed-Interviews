@@ -1,0 +1,233 @@
+# 20241115_190500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 23 turns
+# audio 00:15:47 | processed in 83s (11.4x real time)
+# generated 2026-08-14T00:21:30+08:00
+
+[00:00:00] SPEAKER_00
+    You're the miracle of modern telecommunications. I'm in Boston where I did talk with
+    Susan Collins earlier today and Austin is in Chicago where he is making some of the
+    media rounds. Austin, thanks for joining us today. You saw, you heard. I'm glad to
+    get you out here to Chicago. Exactly. But you just heard them say that the markets
+    are down today. There's a little bit of disappointment because there's a feeling
+    that with reasonably strong inflation and kind of strong economy and mixed news on
+    the labor markets that the Fed might take a Santa pause, take a pause in December.
+    Do you want to make everybody happy and tell them that that's not going to happen?
+
+[00:00:39] SPEAKER_01
+    Look, you know, my thing is, A, I'm only allowed to speak for myself, not for
+    anybody. I'm only allowed to speak for anybody else on the committee or for the
+    committee as a whole. And B, I don't like tying our hands. We're going to still get
+    a lot of information and data before the next meeting when we have to decide that.
+    And we're going to get to discuss amongst ourselves and I'm going to hear the views
+    of other folks on the committee. I know the markets business model is to react
+    immediately and in the most extreme terms to rumors. And that's not the Fed
+    timetable. What we need to do as a central bank, I think, is focus on the through
+    line. And the through line has been substantial decrease in the inflation rate from
+    its highs. The job market cooling to something like full employment, where if it
+    stayed right where it was, that would be that would be a perfectly fine, steady
+    state outcome. And to do that and hold it in that kind of position, I think, is a
+    very, very important thing. I think we're going to be looking at rates coming down
+    over the next year along the lines of what the dot plot said. So I still think we
+    have a long way to go down with rates. How fast that happens. You saw Chair Powell
+    saying that there's nothing that says it has to be immediate. And I'm comfortable
+    personally that as there's some dispute about what is the neutral rate at which
+    we're going to settle down. If there's disagreement about that, that we don't just
+    charge right to it, that we slow the pace as we get toward it. But again, this is
+    playing out over a longer period, I think.
+
+[00:02:27] SPEAKER_00
+    Well, everybody came out of the last meeting. Everybody on Wall Street came out of
+    the last meeting, figuring that the December meeting was a sure thing for another
+    rate cut. Have you seen anything in the data we got this past week that seems to
+    have upset people on Wall Street that would cause you to think there should be a
+    pause? Or are you still fairly confident that it's a necessary and a possible move?
+
+[00:02:53] SPEAKER_01
+    Well, the second part of that, I always think you've seen the table. It's a huge
+    table. Everything's always on the table. There are no guarantees and there shouldn't
+    be. We should be watching the conditions. I'm not going to try to put my head into
+    how dangerous is it to try to put your head into what the market is thinking. I've
+    really just got to focus on what I'm thinking. Well, what is Austin thinking? In the
+    job market, conflicting crosswinds, let's call it. We had a disappointing month. We
+    had two stronger-than-expected months. Then we had a hurricane-and-strike-noise-
+    affected month that was well below what was expected. We just need to see through
+    that and try to figure out where we are in the job market. A lot of the other
+    measures, if you take the unemployment rate, if you take some of the ratios like
+    vacancies to the number of unemployed workers, they're pointing to stabilization at
+    something like full employment. That would be great. The inflation numbers have to
+    keep improving. I believe that we have set out a path to 2%. If we started to see
+    reversal of that, then we're going to be back into the phase where we've got to
+    figure out, is this a bump? Is this a bump in the road like it was in January of
+    this year? Or is this through-line continuing? Is that what you're seeing right now?
+    I don't think that a lot changed in the last couple weeks on that.
+
+[00:04:23] SPEAKER_00
+    Is that what you're seeing now with inflation as a bump in the road, the CPI, PPI,
+    and what the nerds have figured out for PCE coming up?
+
+[00:04:32] SPEAKER_01
+    Well, I love those nerds. A bunch of those nerds work at Chicago Fed. It's a little
+    higher on a monthly basis than the target. If that was extended, that's too high.
+    The inflation target's 2%. We're going to get inflation at 2%. If it's coming in at
+    3%, it has to come down. Now, that said, absolutely don't make too much out of any
+    one month's number, especially on inflation. There's a lot of volatility of that
+    series, and we've had many months in a row that the through-line on inflation, in my
+    view, is it's come way down. It's going to come down. It's going to keep coming
+    down. I have some confidence that if you break out the components, you're starting
+    to finally see progress on the housing side. We've had a bit of a bump-slash-blip
+    where goods inflation has gone back up above zero, where pre-COVID it was mild
+    deflation. So I still think you can see some progress on that, and we'll keep an eye
+    on the services.
+
+[00:05:37] SPEAKER_00
+    This morning, you were quoted as saying, by this time next year, we'll see interest
+    rates far below, where they are today. What does far below mean? Is your view of
+    neutral significantly lower than we are now?
+
+[00:05:51] SPEAKER_01
+    It's significantly lower than where we are now, definitely. I mean, I don't think
+    it's a secret. If you take the dot plot SEPs, it looked like a pretty wide consensus
+    among the members of the committee where they're asked individually, we don't debate
+    those points, that almost everyone views that the long-run, meddling rate of
+    interest rates is somewhere well below where it is today. So that's why I say, as
+    long as we're staying on this path that we've been on, I view that interest rates
+    need to come down a fair amount over the next 12 to 18 months.
+
+[00:06:30] SPEAKER_00
+    But given the growth rate, Atlanta Fed GDPNow out today, 2.6%, and what we've seen
+    the rest of this year, it's been stronger than anticipated. Inflation's a little
+    higher. Inflation's a little higher. Inflation's a little higher. Inflation's a
+    little higher. Inflation's a little higher than anticipated. Unemployment a little
+    lower than anticipated. Is it worth keeping your foot on the brake a little longer
+    to try to ensure you get to that target you want?
+
+[00:06:53] SPEAKER_01
+    I mean, it's for sure keeping an eye on those conditions. If you thought the
+    economy's overheating and that we're getting off the through line of improvement and
+    going to an overheated posture, the Fed has to, we committed, we're going to get
+    inflation back to 2%. Now, I think, the question mark to remember on all of this is,
+    we've had very robust productivity growth now for a year plus. And if productivity
+    growth is higher than trend, as it has been, and that continues, then you got to be
+    a little careful over-indexing on the growth rate of GDP as an indicator of whether
+    the economy's overheating. Because if productivity is rising, you can have faster
+    growth without generating more inflation.
+
+[00:07:45] SPEAKER_00
+    I know there's some topics that Fed officials don't like to talk about, including
+    the state of the Chicago Bears these days, but we have a new administration coming.
+
+[00:07:53] SPEAKER_01
+    That's cold. You're not even here. You're over there in Boston staying this year.
+    I'm going to get you, Mike.
+
+[00:08:00] SPEAKER_00
+    We have a new administration coming in, and obviously it's going to bring in some
+    new fiscal programs. I realize you don't have details, you can't model them, you're
+    not sure, but could you basically say that whatever kind of SEP we get in December,
+    the Summary of Economic Projections, whatever kind of dot plot, we shouldn't put too
+    much emphasis on it because it could easily change when the new administration takes
+    over.
+
+[00:08:31] SPEAKER_01
+    Maybe. I don't totally know how to answer that. I thought Chair Powell at the press
+    conference had a lovely phrase that, when it comes to policy, we don't speculate,
+    it's not our job to try to make predictions about who's going to win elections or
+    what are they going to do. Our job is to follow the dual mandate, maximize
+    employment, stabilize prices. If policies get enacted that we think are going to
+    affect our mandate, of course we react to those conditions, just like every other
+    conditions, but we're not in the elections business or the anticipation of policy
+    business. We're in the middle of an election,
+
+[00:09:13] SPEAKER_00
+    and we have thestones of that form. Well, you did serve in an administration as
+    chairman of the Council of Economic Advisors. And now you work for the Fed. From
+    your perspective, what should be the relationship between an executive
+    administration and the central bank?
+
+[00:09:32] SPEAKER_01
+    Look, I said before I ever was at the Fed, that Fed independence is important, and
+    that's a close to unanimously held view among economists, because, look around the
+    world and look at times in the united states when a sitting administration can bully
+    the fed or tell the fed what to do or the central bank what to do on interest rates
+    the outcomes are worse inflation is higher the economic growth is lower and that's
+    why everybody thinks that the fed's independence is important and it's an
+    interesting observation i was the chair of the council of economic advisors there
+    are many previous people that worked at the council of economic advisors or in high-
+    level treasury roles who work in the fed because they have public sector experience
+    but the question of fed independence and it's embodied in the Federal Reserve act
+    they try to set it up to be as insulated from elections as possible it's not on the
+    presidential uh election timetable uh for for the turn of the federal government
+    terms there's a composition of the fomc some of which are political appointees some
+    of which are from reserve banks around the country that are not chosen through a
+    political process and that's how it should be if you want to do the best monetary
+    policy i think i guess i i i'm going to ask a question that i sort of asked before
+    but in a different way back a couple of years ago Lael Brainard put forth the
+    proposition that maybe you want to have a slow of policy, taking breaks in between
+    meetings where you might raise or lower interest rates because you have to assess
+    where the economy is.
+
+[00:11:16] SPEAKER_00
+    Because we don't know what's going to happen with fiscal policy and because we're
+    getting a little bit of extra strength in the economy, do you think that that is
+    probably a good idea, that maybe we don't price in regular rate cuts, that you do
+    take some breaks in between?
+
+[00:11:35] SPEAKER_01
+    Well, first, I thought you were about to say, I thought you were going to quote me
+    something you asked me two years ago, and I was going to say I don't remember that.
+    So you asked Vice Chair Brainerd, the Fed's decision-making is not based on the
+    results of elections. Our decision is based on the dual mandate and the assessment
+    of the economic conditions and the outlook. If the outlook is based on the dual
+    mandate and the assessment of the economic conditions, if the outlook is changing,
+    then we can balance and think through what that means for the Fed. But the part of
+    the question that I object to, it's not speculating about fiscal policy. That's not
+    the Fed's role. We're the Midwest. You tell us the weather and we tell you what
+    jacket we're going to put on. But that goes into the economic conditions. And what
+    we do is watch economic conditions. I'm perfectly comfortable personally with the
+    idea that if you look at the dot plot, there is disagreement about what will the
+    ultimate settling rate be of our star, if you want to call it that, or what would it
+    mean to stop being restrictive and start being neutral. And if we're getting closer
+    to the disagreement point, I can understand why you would want to slow down a little
+    bit to try to gauge, is this neutral or are we still restrictive? Because monetary
+    policy has a lag. And I think that's the way we should be managing this question of
+    how slow or how fast to do it.
+
+[00:13:13] SPEAKER_00
+    Well, let me ask you one last question. And that is, you mentioned you're in the
+    Midwest. You can tell us what kind of coat you're wearing. Probably the same as us
+    today. It's cold in Boston. But what are CEOs and consumers telling you out there? I
+    know you're not just looking at past data when you make your decisions. You try to
+    incorporate current views of the economy. So what are you doing? What are the views
+    of the people in your district?
+
+[00:13:36] SPEAKER_01
+    Well, out here in the heartland, you know, at the Reserve Banks, we spend a lot of
+    time going and talking to business leaders and community leaders and consumers and
+    getting more up-to-date measures than just what come out in the official data. A lot
+    of the discussion, and we have a special focus on autos and manufacturing here in
+    the 7th District because we have the most auto production of all the districts by
+    far. Most of the business community are reporting back a steady as she goes kind of
+    a report and that the job market, it's not easy to find people, but it's not the
+    kind of labor shortage, labor scarcity mentality that they had coming out of peak
+    pandemic. On the inflation side, a lot of discussion really complaints on the part
+    of the people that they cannot raise prices as much as they did before. They can't
+    pass on cost increases, fear that there might be some cost increases coming,
+    complications in the supply chain, etc., and that now consumers would not stand for
+    passing those costs on. So all of those don't tell a story to me that's that
+    different from what the data have been showing, which is this steady progress on the
+    inflation front, stabilization on the inflation front, and the fact that we're not
+    going to see a lot of unemployment and steady as she goes, let's try to bring the
+    interest rate down into something like neutral and be a little less restrictive.
+
+[00:15:13] SPEAKER_00
+    You've been in Chicago for a long time, but now you're at the Chicago Fed, which
+    encompasses the city of Detroit. If the Lions win out, is that good enough for you?
+
+[00:15:22] SPEAKER_01
+    That's good enough for me. We got a branch in Detroit. We got a bomb dog in Detroit
+    who sidelights as the bomb dog at the Detroit Lions Stadium. So we're all Lions.
+    That'd be okay. Almost as good as the Bears.
+
+[00:15:38] SPEAKER_00
+    Austin Gillespie, the president of the Chicago Fed and the owner of a bomb dog in
+    Detroit. Thanks for joining us today here on Bloomberg.

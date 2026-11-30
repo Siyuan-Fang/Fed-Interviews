@@ -1,0 +1,673 @@
+# 20180504_164500 -- speaker-attributed dialogue
+# model large-v3 | language en | 6 speakers | 54 turns
+# audio 00:45:30 | processed in 198s (13.8x real time)
+# generated 2026-08-13T23:14:56+08:00
+
+[00:00:00] SPEAKER_05
+    Mr. Dudley was last here just a couple of years ago in conversation with Matthew
+    Winkler, our editor-in-chief emeritus, and since then so much has happened in the
+    world, here in the United States and around the world, and we thought it would be a
+    great time to continue that conversation as the Fed here in New York plays such a
+    crucial role in driving the U.S. economy and indeed making decisions that will help
+    shape the globe. So we thought, let's come back, revisit that conversation, and see
+    where we can take the conversation and look at where we may go in the future. So
+    with that, we're going to have Mr. Dudley and Matt come up to the stage. So let's
+    welcome them.
+
+[00:00:54] SPEAKER_02
+    Thank you, Karen. Thank you, Karen and President Dudley. This being Bloomberg, we
+    couldn't possibly have a conversation without some data compiled by Bloomberg. So
+    first, we need to remind everybody that you, impeccable timing, you become president
+    of the Fed after probably the worst quarter in American history from an economic
+    perspective. The stock market was on its way to losing 50 percent. GDP was
+    plummeting. All the major financial institutions were in some sort of chaos and
+    being propped up. You couldn't have picked a better time to step into a crisis. So
+    congratulations for that. But we thought it was appropriate. Let's go back and see
+    where we were and what kind of recovery we had. And as it turns out, looking at GDP
+    growth out of recession, 1982 to the present, the 2009 rebound was actually the most
+    aggressive since 1982. And you can see that white line there, folks. Unemployment.
+    The unemployment rate declined from its peak 2010 level since the 1980s. And it was,
+    you know, the longest decline in unemployment since the 90s. And you can see that in
+    the orange line here.
+
+[00:02:21] SPEAKER_02
+    The bull market in bonds, 10-year yield below 8 percent during the recovery from
+    recession. And you can see that here in the blue line. Inflation. It declines from a
+    peak 10 percent in 1981 to below 2 percent in the recovery from the last recession.
+    The stock market rally, which is now imposed here. And you can see that this stock
+    market green line, the greatest stock market rally from a recession that we've ever
+    seen, certainly in over 50 years. By way of perspective, it took 22 years to recover
+    the losses from the 1929 crash. Only four years to recover from the 2008 bear
+    market. Interestingly enough, what kind of recovery did we see in the first year the
+    Fed goes to work? And we'll get into that in a minute. The S&P 500's gains was 59
+    percent in the first year of the bull market. And it turned out to be 366 percent
+    from the March 2009 bottom to present. You had many critics because you started on
+    this. Newfangled policy called quantitative easing. You were acquiring myriad
+    assets. Interest rates were at zero. And lots of people led by distinguished
+    academics, bankers, said you were on a ruinous path. You were going to debase the
+    dollar as a reserve currency. You were going to drive up inflation. And we're still
+    waiting for that to happen. But that was the cautionary tale. So far, so good. So
+    far, so good. One of the things we did at Bloomberg at the time to try to keep track
+    of all the things you were doing, and we still have this function, WDCI, which is
+    all the write-downs. And there are two trillion of them that were challenging the
+    Fed. And this table right here shows all of us what that entailed. And it was quite
+    extensive. One of the criticisms was you were hurting savers. And so just for
+    perspective, even if you were in, say, the PIMCO bond fund, at the time, the biggest
+    one, you still beat inflation, even as interest rates were at zero. And if you look
+    right here on this path, you can see not just the Treasury market, Bloomberg-
+    Barkley's Treasury market index, but you can also see the PIMCO fund, and you can
+    see inflation as well. The Yellen-led Fed actually came the closest to meeting the
+    designated inflation target of 2%, more so than any other Fed. U.S. banks
+    outperformed their global peers since 2009. The stock rally, incidentally, followed
+    a credit market rebound, and that's what this data here shows us. And you can see
+    the credit recovered faster than stocks. That's the yellow line here against the
+    white line. And then you can also see the U.S. bank accelerating confidence.
+    Something that was a characteristic of the market that you inherited was something
+    called valuations. Valuate risk, VAR, and it collapsed under the whole series of
+    regulations that the Fed would impose in its capacity. New York Fed would compose as
+    its main regulator, and VAR just diminished to practically insignificance from highs
+    of 90%, say, for J.P. Morgan at the time and other banks. Return to profit of
+    American banks with the stress test, which also, incidentally, was not considered a
+    welcome when it was introduced in 2009 by your predecessor, actually, who conceived
+    it, Timothy Geithner. But the result was that bank profitability followed. Corporate
+    America, if we look at debt ratios, they're probably the lowest ever. So if we were
+    measuring just the health of American companies by debt ratios, it's the lowest,
+    maybe. In any period, and at the same time, volatility under the Fed collapsed. We
+    had record M&A, and finally, we are at the present, and the Fed has introduced
+    something that is very significant, as you well know, and it was because banks got
+    into trouble with something called LIBOR, and as an alternative to LIBOR, and by the
+    way, just so everybody understands what that trouble was. If you look back here at
+    the white line and then the orange line for everybody's benefit, the U.S. dollar
+    three-month LIBOR is the white line, and it's the rate major banks say how much they
+    could borrow from each other for loans, and the OIS overnight index swap rate is the
+    orange line. And look at the gap between them at the height of the financial crisis,
+    and that was part of the problem. The Fed was already saying, here's where money
+    should be, and the market was not behaving as it should. So you introduced this
+    secured overnight financing rate as an alternative, and I think a lot of people in
+    this room and around the world would like to know right now just how committed is
+    the Fed to seeing the secured overnight financing rate adopted, and will it replace
+    LIBOR, which has $200 trillion? Yes. It's a very serious, notional outstanding, and
+    especially in the context of Andrew Bailey, who's the chief executive, Prudential
+    Regulation Authority, he insisted that there's no compulsion to publish LIBOR beyond
+    2021. So welcome to Bloomberg. Thank you very much for being here, and would you
+    please answer the question, please?
+
+[00:08:20] SPEAKER_03
+    Sure. We're absolutely committed to the secured overnight funding rate for a variety
+    of reasons. One, we need a rate that's, what's called a lever-down. We need a lever-
+    down. It's what's called IOSCO compliant. In other words, it's based on actual
+    transactions. The secured overnight funding rate represents the treasury repo
+    market, which is a really deep and liquid market. And so we know that the rate
+    actually reflects transactions in the marketplace, unlike LIBOR, where a lot of the
+    transactions are very few transactions, especially in the longer tenors like three-
+    month LIBOR, which is actually used for basis for many financial contracts. So
+    there's two problems with LIBOR. Number one, not always rooted in transactions. It
+    depends on expert judgment. And as we saw during the LIBOR scandal, that expert
+    judgment creates incentives to manipulate, to cheat, to try to distort the submitted
+    rate. We think the secured overnight funding rate, since it's based on transactions,
+    much less risk of that. The second thing is what you noted. LIBOR is going away.
+    Banks are basically being compelled to continue to submit LIBOR buyouts. And that's
+    not something that they want to do, because they recognize that there's flaws with
+    LIBOR as a reference rate. And so probably at the end of 2021, LIBOR will go away.
+    And we need a rate that all these hundreds of trillions of dollars of contracts can
+    migrate to. And so SOFR is the rate that the ARC, which is a private sector
+    committee thinking about what reference rate can we actually migrate these contracts
+    to, has selected. So I think what we're... We're in the middle of the process, so we
+    now have a very viable reference rate, SOFR. We now have futures on SOFR that just
+    opened up very recently. I think eventually we'll get a term curve for SOFR. And
+    then the heavy lifting will occur, which is actually to move the existing set of
+    contracts that we have today that reference LIBOR onto SOFR. But I think that, you
+    know, our job at the Federal Reserve is to do two things. One, produce a IOSCO
+    compliance reference rate, which we're doing. And two, to make sure that this
+    transition happens in a timely way. Because if LIBOR were just to stop, it would be
+    a disaster. Because most of these contracts actually don't have anything as a
+    fallback rate. They basically say if LIBOR doesn't exist, call your bank for your
+    rate. Well, that's not very feasible. So this is something that's going to be, you
+    know, very much on the agenda of Chairman Powell at the board, Randy Quarles at the
+    board. And Mike... My successor, John Williams at the New York Fed.
+
+[00:10:59] SPEAKER_02
+    So there still is this anxiety, you're probably aware of it, that capital
+    requirements could be increased. And if capital requirements were increased so it is
+    perceived, that could torpedo the participation in this SOFR. So what assurances
+    would you give the market?
+
+[00:11:23] SPEAKER_03
+    I mean, I think that, well, we know that the Treasury is still going to have to
+    issue a lot of treasuries. Treasury securities over the next, you know, 10 years.
+    And in fact, the supply of treasuries is actually going up. So I'm pretty confident
+    there's still going to be a very deep and liquid Treasury repo market as those
+    treasuries need to be financed. So I think there's virtually, you know, no risk of
+    that market going away, unlike LIBOR. So I think this is a market, you know, this
+    rate was selected precisely because of the high degree of confidence that this rate
+    will continue for a very, very long period of time.
+
+[00:11:51] SPEAKER_02
+    So we just shared a brief survey of data showing steady growth. Low inflation,
+    lowest unemployment since 2000 today. Low debt ratios, healthy banks, economists see
+    GDP growth above 2% through 2020, according to economists surveyed by Bloomberg. So
+    do you think we're poised to break the record for the longest expansion?
+
+[00:12:14] SPEAKER_03
+    I wouldn't want to jinx it by making any presumptions. But I think the outlook over
+    the next couple of years is pretty good. I mean, the economy is growing at an above-
+    trend pace. Businesses, as you know. As you noted, seem to be in good shape
+    financially. The household sector is in good shape financially. Household debt has
+    been growing quite slowly during this cycle. We saw today another good, healthy gain
+    in payroll employment. So I'd be surprised if the expansion were to end in the next
+    year or two. Now, there are some clouds that I see over the longer term. One cloud
+    is what's going to happen on trade policy. Are we going to continue with an open
+    trade system or are we going to raise trade barriers and get into a trade war? You
+    know, we go down that. The bad path, then that would obviously create quite a bit of
+    risk for the U.S. economy. And the second thing is fiscal sustainability. You know,
+    the corporate tax reform probably was overdue. But this is a lot of fiscal stimulus
+    late in the cycle, number one. And number two, if you look at the fiscal deficit
+    projections from the Congressional Budget Office, there are budget deficits of 4.5%
+    to 5.5% of GDP over the next decade. That means the debt-to-GDP ratio in the U.S.,
+    which is already high, is going to keep climbing. So I think there are some real
+    fiscal sustainability issues that may ultimately become quite relevant to the U.S.
+    economic outlook down the road.
+
+[00:13:34] SPEAKER_02
+    Since you mentioned it, the stimulus, otherwise known as a very big tax cut.
+
+[00:13:39] SPEAKER_03
+    Well, it's two pieces. There's the tax cut and then there's the increase in the
+    spending caps.
+
+[00:13:42] SPEAKER_02
+    So are you seeing any signs yet of major investment by companies?
+
+[00:13:50] SPEAKER_03
+    Well, I think investment spending has been doing reasonably well. I mean, it's been
+    growing 6% plus. Each of the last two quarters. Are we seeing signs of an
+    acceleration from that pace? Not yet. But I wasn't expecting to be seeing that quite
+    yet. You know, it takes time for businesses to decide to increase investment. They
+    have to actually have projects to invest in. So I think the jury's out. I mean, I
+    think most people are pretty confident that the tax legislation will encourage
+    investment because it basically reduces the statutory corporate tax rate. So
+    corporations will have higher profits because of it. They'll have a lower corporate
+    tax rate, at least for the short term. And it also reduces the user cost of capital
+    significantly because it has 100% expensing for new investments. So it would be
+    shocking if that didn't lead to stronger investment. I think the key question is how
+    much. You know, is investment spending is a couple percent stronger? That probably
+    doesn't have huge implications for, you know, the growth rate of the economy, its
+    potential growth rate over time. But if you get something more powerful than that,
+    then that has implications for how fast the economy can grow over the next few
+    years. So I think it's a good question. Longer term.
+
+[00:14:56] SPEAKER_02
+    The sponsors of the tax cut equated it with rocket fuel for companies investing. Is
+    that?
+
+[00:15:04] SPEAKER_03
+    Well, we'll see. I mean, you know, my own view is if you look at historically,
+    investment spending has really not been that sensitive to the cost of capital. So I
+    think there's definitely going to be a positive effect on investment spending. But I
+    guess I would expect that it'll probably be more modest than really large. So far,
+    we haven't seen really any sign of an acceleration. But, you know, it's early days.
+    So I wouldn't take much evidence from that.
+
+[00:15:27] SPEAKER_02
+    So something that you did achieve in the past six years and especially the last four
+    years was the Fed came closest to meeting this inflation target of 2 percent. I
+    mean, people could say better lucky than smart, but the fact is you go back all the
+    way to Arthur Burns as chairman of the Fed, which is going back a long way. I think
+    you were just beginning to think about being an economist at Goldman Sachs. And I
+    was just beginning to write stories for The Wall Street Journal. So that's a long
+    time ago. So what did the Fed do the past four years that, you know, made the
+    difference?
+
+[00:16:10] SPEAKER_03
+    Well, I think, you know, I think what is important in terms of what the Fed did was
+    twofold. One, we've actually accomplished our mission. Look, I think the confusion
+    about quantitative easing was that people didn't fully.
+
+[00:16:22] SPEAKER_02
+    Coinciding with the.
+
+[00:16:25] SPEAKER_03
+    QE programs, one and two economy cooperated, so we actually had a very steady
+    recovery economy growing. It would have been a lot more volatility.
+
+[00:16:36] SPEAKER_02
+    But even as late, you could say as late as 2012, you know, I was completely, you
+    know, in line or in the financial markets and
+
+[00:16:46] SPEAKER_03
+    creating and rate fixing some people that were graduating from business schools were
+    would be great if we could bring that to the U.S. So you have the most people that I
+    talk to in the markets think that this is all working pretty well. The banks have.
+    That was a change that was essentially overdue. It would be nice if it had happened
+    before the financial crisis. But obviously, you know, banks are going to accept
+    regulation if they don't don't think that they need it. And so you sort of had to
+    have the financial crisis for them to really understand that given their size, given
+    their dependence on wholesale funding, they needed a. A little bit better safety net
+    than what they had before.
+
+[00:17:27] SPEAKER_02
+    So it's a decade later. Do you have any sense that there are any regrets about those
+    investment banks becoming essentially deposit taking institutions in the Fed?
+
+[00:17:38] SPEAKER_03
+    I think you'd have to I think you'd have to ask them. But I think, you know, if you
+    go back to that time, I think that there's a good likelihood at least one of those
+    two doesn't make maybe both of them would not have survived without it was really
+    two things that we did at the time. One one was they became bank holding companies.
+    But two, we also basically said you need to go out and raise capital to demonstrate
+    to the market that you're a viable concern. So if you look if you go back and look
+    at the history, it wasn't just that they became bank holding companies, but it's
+    also they demonstrated to the market that they could actually raise capital. And so
+    those two things in combination, I think, supported confidence. The last thing that
+    happened, of course, was it was the famous stress test in the spring of 2009. And
+    that was very, very significant because. We did a very tough stress test on the
+    banking system. We published a tremendous amount of the results. So they're very
+    transparent. And I remember reading the next day I came into the office. And, you
+    know, the question is, is this can be viewed as credible or not? And a leading hedge
+    fund who looked at our analysis said big headline on their piece. We agree. And then
+    I knew that we had actually, you know, turned the corner on confidence because when
+    you're in a bad economic situation and a financial situation, confidence is really
+    key. And I think that's what we're trying to do. It's really key. And once you get
+    that confidence back and firms are willing to engage with each other and people know
+    that they're going to actually be able to obtain funding, then they can actually
+    return to their normal place in providing financial services to the economy.
+
+[00:19:08] SPEAKER_02
+    If you look at the data, one could see at least a correlation between the stress
+    tests and the recovery of confidence in the banks is just measured by their
+    performance.
+
+[00:19:22] SPEAKER_03
+    Yeah, I viewed that. And I think that was a key turning point. And what helped, of
+    course, was we had TARP. And the TARP had some money. And that money was available
+    to recapitalize these banks if the banks turned out to ultimately have trouble
+    raising funds. So the TARP legislation provided the backstop equity to ensure the
+    public that the equity was going to go in one way or the other. Either the banks
+    were going to go out into the market and raise the equity or the government was
+    going to put the equity in. Yeah.
+
+[00:19:51] SPEAKER_02
+    So in the narrative of the recovery from. The worst recession since the Great
+    Depression, there was too big to fail. And there was also giant vampire squid and
+    Occupy Wall Street. But what you're talking about kind of got lost, didn't it, in
+    understanding. And you were perceived as maybe the enemy, right, because you came
+    from Wall Street, too, right?
+
+[00:20:20] SPEAKER_03
+    Well, I mean, I don't I don't try to worry too much about what people think of me. I
+    think the you know, the the problem of the crisis was that the Federal Reserve in
+    extremists was forced to do extraordinary things to keep large financial
+    institutions from failing. We weren't trying to keep them from failing for those
+    firms sake. We were doing that because if those firms fail, that would take down the
+    entire financial system and generate far worse outcomes for households and
+    businesses. But the problem was that these firms were saved. Households lost their
+    homes. Business, small businesses failed. And so there was a fundamental unfairness
+    about the financial crisis that we were perceived as contributing to. But believe
+    me, I think what we did was the right thing. I think it far beats the alternative of
+    having a Great Depression, because obviously, if that happened, maybe you would have
+    had justice in some sense that these large firms would have failed. But it would
+    have been far worse for households and businesses as well.
+
+[00:21:16] SPEAKER_02
+    And in fact, you rescued essentially homeowners from the first housing crisis. And
+    you know, it's not a catastrophe, maybe in a century, right?
+
+[00:21:26] SPEAKER_03
+    Well, I don't think we rescued them. A lot of people, there are a lot of
+    foreclosures, a lot of people lost their homes. So I would say we put a floor under
+    the economy that meant we had a very severe recession rather than a Great
+    Depression. And then we got a subsequent economic recovery. I mean, what I'm
+    proudest about is where we are today. I mean, I think, you know, I'm going to retire
+    in June. And it's nice to be able to say you're retiring at a time that the
+    unemployment rate is at an extremely low. Right. Right. Yeah. Yeah. I mean, as of
+    today, 3.9 percent, which is the lowest it's been in several decades, and inflation
+    is pretty close to our target. So I feel good about this is a good time to step off
+    the stage.
+
+[00:22:04] SPEAKER_02
+    So what are the lessons that you can say you've learned from this recession?
+
+[00:22:12] SPEAKER_03
+    Well, there's a whole bunch of lessons. I mean, we could be here for quite a while.
+    But I think the most important one is that the Federal Reserve has to be, you know,
+    a little bit more forward looking in terms of thinking about financial stability as
+    a risk to the economy. I mean, so. I think we deserve some credit for how we
+    responded post the, you know, in the middle of the financial crisis. But we had some
+    culpability for the financial crisis actually occurring. And I think at the time
+    there was this sort of notion that you can't identify bubbles in real time. You can
+    only clean up after the fact. I never agreed with that. And I think the crisis
+    showed that that was not a really good template. So now much more proactive in
+    trying to look at the economy, identify incipient financial assets. We're seeing
+    some of that in the economic bubbles. Every other FOMC meeting, we have a whole
+    session that looks at financial stability risks that face the U.S. economy.
+
+[00:23:02] SPEAKER_02
+    So let's focus on that for a minute or two.
+
+[00:23:07] SPEAKER_02
+    People may not remember this, but the calamity sort of started in housing itself
+    with something called sub prime. And that was a boon to housing, actually, the sub
+    prime mortgage. And it pretty much surged everywhere, particularly in California.
+    But also in the US. Coast to coast, north to south, east to west, you had sub prime
+    mortgages. And then you had Wall Street and all of its creativity taking essentially
+    the debt from sub prime. Yeah, packaging it into securities. Mixing it in a cocktail
+    with treasury securities, your favorite securities. And then selling it to the rest
+    of the world with higher yields. And everybody had an appetite for higher yields.
+    And so this stuff was gobbled up. So then you had this American export called toxic
+    debt. Yeah. Yeah. Yeah. Yeah. Yeah. Which came out of that. And at the time of sub
+    prime, if I recall, lots of very important people said, whatever it is, it'll be
+    contained. And that was sort of a favorite word.
+
+[00:24:06] SPEAKER_03
+    Well, people looked at the actual size of the sub prime market. And at the time, it
+    didn't seem very large. What they didn't recognize is that this was not the real
+    problem. The real problem was a housing boom that was being driven by very lax
+    underwriting standards. And that boom was basically... The real problem was that
+    this was leading to a vast increase in housing supply, which was going to inevitably
+    lead to a price bust on the other side. So when we got to the other side and prices
+    started to go down, all the bad lending decisions were exposed. All the bad
+    structures in terms of these securities were exposed. And so that was really the
+    downside. A lot of reasons why we had a financial crisis. But I think the housing
+    boom and bust really lies at the core.
+
+[00:24:50] SPEAKER_02
+    So, again, what does the Fed know now? Yes. Yes. Yes. That you think would prevent
+    it from making the same maybe errors or lapses of understanding?
+
+[00:25:01] SPEAKER_03
+    Well, I think that, you know, I think if you go back and sort of say, how could it
+    have been different? Well, how could it have been different is the Federal Reserve,
+    I think, could have been paid a lot more attention to the lax underwriting standards
+    that were basically fueling the housing boom. Now, sub prime, I think, you know,
+    some people thought that sub prime was actually a good innovation because it helped
+    lower modern income households. They actually purchased homes. The bad part of the
+    story, though, was when the underwriting practices just became, you know, the so-
+    called ninja loans, no income, no job, but you still could get a mortgage loan. So,
+    it was really the very poor underwriting practices for mortgages that I think was
+    something that the Federal Reserve could have probably pushed harder against.
+    Recognizing that the responsibility for underwriting practices in the United States
+    is incredibly diffuse, you know, their state mortgage brokers. Some of the employees
+    were going into housing sans credit, that was part of the problem altogether. Right.
+    Right. Right. is done through the securities firms some of this is done at the bank
+    so you know it would have been hard but i would have felt better if the Federal
+    Reserve had tried harder so lots of commentators both journalistic and economic have
+    said that uh cryptocurrencies bitcoin in particular is a little more than a little
+    more sophisticated than dutch tulips centuries ago uh having said that they may have
+    written that when bitcoin was four thousand dollars and now it's somewhere around
+    nine thousand dollars so what do you make of this event well i think you know
+    bitcoin uh is not a very good currency because it's not a stable store of value uh
+    it's not legal tender uh and it's actually not even a very good payments medium i
+    mean if you try to transact on bitcoin uh the transactions take a long time to
+    execute and the amount of throughput how many transactions you can put through the
+    bitcoin pipes is very very limited so i don't think it's a currency i think it's
+    mostly a speculation at this point i think people should be very careful in
+    speculating on uh digital currency now the part of bitcoin that is interesting is
+    the distributed ledger uh blockchain technology that sort of underpins it and i
+    think that blockchain technology actually may actually be quite interesting from a
+    technological perspective in terms of having independent places where you can verify
+    transactions and therefore it's not all you know centralized in one location and
+    that gives you could potentially give you a lot of resiliency again from a cyber
+    security perspective so a lot of people are working on the blockchain technology
+    which i think is actually quite interesting uh the bitcoin as an asset class i'd be
+    quite a bit more skeptical about so going back to uh january 1st 2009 just about
+    everything was going wrong with the financial system with the economy and the
+    development of the economy as we know it what were you thinking back then in those
+    days when lots of people thought the stock market uh was gone as as we knew it i was
+    thinking about okay what's what's the problem and how can we address it with the
+    feds the the tools that the fed has um you know obviously you know the fed is much
+    more constrained than people think by the Federal Reserve act in terms of what we
+    can do so for example we can't buy any asset we can only buy treasuries and agencies
+    and we can't buy any assets we can only buy treasuries and agencies and we can't buy
+    any assets and we can't buy any assets and we can only buy mortgage-backed
+    securities and so within the confines of what the Federal Reserve acts act allows us
+    to do what can we do to actually stabilize the situation and you know stabilizing
+    the situation is basically about restoring confidence and so we rolled out a lot of
+    different liquidity facilities commercial paper funding facility the term asset back
+    lending facility there were guarantees from the fdic so the government not just the
+    Federal Reserve but the government broadly came forward and tried to essentially
+    backstop the financial system to restore confidence so that lenders and borrowers
+    would re-engage and that re-engagement was absolutely essential if we were going to
+    have a viable economic recovery when did you think that you were succeeding i i as i
+    said before i think the stress test the results of the stress so spring of 09 spring
+    of 09 i mean the economy was was starting to show signs of stabilizing prior to this
+    to the stress test results but when the stress test results came out and markets
+    particularly participants said i believe them that this is a viable stress test that
+    has credibility of the market that's when i felt that we'd actually turn the corner
+    now were we home free no not by a long shot the second thing that actually helped
+    was it turned out that the tarp capital that was injected in the major u.s banks was
+    essentially a little bit they they didn't like the tarp capital because it came with
+    lots of restrictions and so as we got through the rest of 2009 banks started to go
+    out and aggressively raise interest rates and they started to raise equity so they
+    could actually pay off their tarp capital from the government that was actually a
+    really good thing because it basically meant that the banks recapitalized themselves
+    quite quickly and so i think one of the reasons why you saw in your slides that you
+    showed earlier why the u.s banks came back pretty quickly is that they recapitalized
+    themselves much faster than any other banking system in the world so how would you
+    characterize the u.s banking industry today precisely in that context i think global
+    peers i think it's i think it's healthy it has a much bigger capital cushion much
+    bigger liquidity cushion but the banks are making profits the return equity is
+    sufficient that the major u.s banks trade at book value well above one so that's
+    telling you that they're earning their cost of capital so i think they're you know i
+    think the banking system is healthier than it's been in a long time do you hear from
+    some banks that the capital requirements are still too onerous and that's impairing
+    our profitability you hear a little bit of that i think i think what you hear more
+    about is that there's so many different capital requirements there's a leverage
+    ratio there's uh the basel capital requirements there's this the stress test that
+    the fed does every year so i think that uh what uh vice chair quarles is looking at
+    which i support is how can we make this regime more efficient so i felt that you
+    know i had i had a part to play and it was it was you know it was rewarding to me to
+    be able to contribute so there there are a lot of people younger than us in this uh
+    room um i'm sure there are when when we were as young as they are um you were
+    actually every day talking about the market at the Federal Reserve bank of new york
+    making policy no but i knew that i wanted to get back in policy i i started my
+    career at the board of governors in washington the Federal Reserve and uh i did want
+    to get back into policy for a number of years uh my first serve you know close call
+    was when bob rubin went to washington in in 2003 as the head of the national
+    economic council uh and but it just took a long while and tim geithner i retired
+    from goldman at the end of 05 and tim geithner asked me in 2006 will you be willing
+    to come on board and be head of the marcus group you know six months of calm
+    followed by several years of chaos but you know i was really glad that i had the
+    opportunity to do that and of course when tim got kicked upstairs become the
+    treasury secretary i was fortunate to become the president of the Federal Reserve
+    bank of new york so those last five years of the 90s uh were also tumultuous in the
+    sense that uh you had uh great gdp growth we had the technology you had the dot-com
+    boom which actually became something of a bust because you had all these companies
+    that had no earnings they had cash earnings they called them at the time the
+    difference was the damage to the u.s economy was far less because there wasn't a lot
+    of leverage there wasn't a lot of dependence on wholesale funding markets there
+    wasn't a big loss of confidence in the fight in the ability of the financial system
+    to function so you know the dot-com boom and bust was a big boom and bust but the
+    effects on the financial system and how the economy performed were pretty mild so um
+    did you have any inkling i guess uh by the time you were at the fed um working for
+    tim i guess uh of what was unfolding well no not not based on your experience well i
+    mean when we were when i was at golden i mean a colleague ed mccalvey wrote a piece
+    called the dark side of the of the of the of the brave new business cycle and the
+    thesis of this piece is was we're going to have long-lived economic expansions for a
+    whole variety of reasons inventories being less important more open trade and all
+    these things would mean that the economic expansions were going to tend to last
+    longer and be less volatile the dark side was that people were going to become then
+    complacent because they're going to get used to these very you know sort of benign
+    economic expansions and as a result of that i think there will be a lot more
+    financial consequences now i had no idea it was going to play out like it did in the
+    in the great financial crisis but there were the seeds of the idea there and i think
+    i you know i think i i did have a sense that that the whole housing boom could
+    unwind in a very bad way we had done a lot of work at goldman sachs in the run-up to
+    the housing boom and we were focused very much on people how people were using uh
+    their housing equity as a piggy bank to finance construction and so that is the kind
+    of the the the the the consumer spending, and we felt that that was probably not a
+    very sustainable thing. And the thing that really tipped my view of things was, I
+    can't remember exactly when I discovered this, but there was a website called
+    condoflip.com. And condoflip.com was about how you could get in the queue to buy a
+    Miami Beach condo. Not to buy the condo, just to get in line to buy the condo. And
+    there was a whole mania about just actually trading places in line on condoflip.com.
+    And when I saw that, I was pretty confident that this was going to end badly.
+
+[00:34:52] SPEAKER_02
+    So I think on that note, there are probably some questions from our guests here
+    today. And so maybe we can take a few, if that's possible. Yeah, I see a hand right
+    here.
+
+[00:35:10] SPEAKER_04
+    Catherine Mann, I'm the chief economist at Citi. So there's a period of complacency
+    now, perhaps, slowly coming to an end, as the federal reserve proceeds on its
+    normalization path. How much volatility in financial markets do you think your
+    colleagues are going to be willing to accept along that path before they change that
+    path? I'm wondering, are you going to tie yourself to the mast?
+
+[00:35:44] SPEAKER_03
+    Look, I don't think the Federal Reserve cares about financial markets, per se. We
+    care about two goals. Maximum sustainability. Sustainable employment in the context
+    of price stability. Now, do financial markets and how financial markets perform
+    affect the real economy and therefore affect our ability to attain those goals? Yes.
+    So the financial markets are not completely irrelevant. But our goal isn't a given
+    level of the stock market or a given level of volatility in financial markets. I'm
+    actually happy that volatility in financial markets picked up a little bit. I
+    thought that the very low period of volatility we've had over the last few years was
+    potentially dangerous. Because people were starting to begin to lose their jobs.
+    They were starting to get confident that the markets had very little risk. And so
+    the fact that we've actually had a little bit of an upturn in volatility this year
+    and that's sort of shaken the tree branches a bit and shaken out some of the sort of
+    weak products like the inverse VIX exchange traded products, I think that's actually
+    a good thing. Obviously, if the stock market were going to go down a lot and
+    interest rates were going to go up a lot, that would change the economic outlook.
+    And if it changed the economic outlook, it would have implications for the path of
+    monetary policy. But only if it changes the economic outlook is it going to actually
+    have implications for how the Federal Reserve conducts monetary policy.
+
+[00:36:57] SPEAKER_02
+    You mentioned, by the way, earlier that the Fed has been more effective
+    communicating to the market. Well, we're trying. You mentioned forward guidance.
+    We're trying. We're trying. Do you think the reduction in volatility is a
+    consequence of the Fed's more effective communication to the market?
+
+[00:37:17] SPEAKER_03
+    Well, it's funny. When we do the number of rate hikes that we said we would do a
+    year earlier, the market's says we're communicating really well. That was last year.
+    When we don't do it, the number of rate hikes that we said we were going to do at
+    the beginning of the year, 2016, the market says we're not communicating so well. So
+    I think it really depends a little bit on how the environment's actually unfolding.
+    Look, we're trying to be a lot more transparent. And the Fed has moved dramatically
+    in the direction of transparency, not just in the last few years, but over several
+    decades. I mean, prior to 1994, the Federal Reserve wouldn't even announce. It had
+    actually made a monetary policy change. You had to actually infer the monetary
+    policy change by whether the Fed did an open market operation or didn't do an open
+    market operation that you would have expected. And from that, you would infer that
+    the Fed had actually changed the level of interest rates. I'm a big proponent of
+    more transparency. I think it's served the Federal Reserve well. If you're
+    transparent and market participants understand how the Fed is going to react to
+    incoming information, that allows the markets to interact. You anticipate what the
+    Feds are going to do. And that actually makes the linkage between the Fed and
+    financial conditions more robust, because that's what really matters. I mean, at the
+    end of the day, the economy doesn't get driven by the federal funds rate. It gets
+    driven by how the federal fund rate affects financial conditions. And that is
+    financial conditions that actually drive the economy. More transparency probably
+    tightens that linkage. And so that probably makes monetary policy more effective.
+
+[00:38:51] SPEAKER_02
+    I see a hand back there. Thank you.
+
+[00:38:59] SPEAKER_02
+    So on the volatility question, since it comes up again and again and again, one of
+    the things that the Fed has done since you got started is much more talking about
+    everything the Fed is doing. Is that what you're focused on?
+
+[00:39:23] SPEAKER_03
+    Well, I mean, I think there's a question about whether the Fed is too predictable.
+    And if the Fed is too predictable, does that lead to complacency in financial
+    markets? You know, there was a criticism of the Fed over the 2004-2006 period when
+    the Fed literally raised interest rates every meeting quarter point, you know, year
+    after year, that that basically caused some of the complacency that led to the
+    financial crisis. So there is some people that argue the Fed should be more
+    unpredictable. I don't really agree with that, because at the end of the day, we
+    want the markets to be able to think along with the Fed and deliberately sort of
+    creating noise in the system so that markets are more volatile. That doesn't seem to
+    me to be a very efficient regime. If the markets understand what the Fed is going to
+    do, then the markets can actually anticipate the Fed's action before the Fed
+    actually acts. So it can actually tighten financial conditions or ease financial
+    conditions even before the Fed acts. So I'm not a big fan of the idea of the Fed
+    sort of deliberately obscuring what it's going to do or what its goals are. I think
+    it works much better if we're transparent.
+
+[00:40:30] SPEAKER_02
+    So here's a question right here. This table. Yeah. And if you could just remind us
+    who you are.
+
+[00:40:39] SPEAKER_00
+    Yes, it's Henson Orser from Nomura Securities. You mentioned transparency and a
+    better correlation between fed funds and financial conditions. The Fed's gone now
+    six times, and yet financial conditions haven't tightened that much. Certainly not
+    as much as they did when they mentioned taper tantrum and financial conditions
+    tightened a lot. We've started to reduce the balance sheet, and yet there still is
+    no term premium in the markets. In fact, it may be negative. Does that surprise you
+    at all? Do you think there's another shoe to drop?
+
+[00:41:17] SPEAKER_03
+    Well, I mean, I think term premium are low for a number of reasons. One is
+    quantitative easing, not just in the U.S., but around the world. So we're not the
+    only central bank that... You know, has expanded our balance sheet. The Bank of
+    Japan and ECB are continuing to expand their balance sheet. So that's number one.
+    Number two, term premium may also be low for a different reason, because people are
+    less worried about inflation risk to the upside. So in the old regime, when we had
+    an inflation problem, you had to be compensated for that inflation risk from holding
+    longer-duration assets. But if you now view that the inflation risk is lower because
+    the Federal Reserve is a better job of stabilizing inflation, there's less risk of
+    buying longer-dated securities. So I think some of it's the quantitative easing
+    around the world. Some of it is probably a little bit more confidence that inflation
+    is going to stay sustainably low in the future. Yes, sir?
+
+[00:42:16] SPEAKER_02
+    Michael Hanson.
+
+[00:42:22] SPEAKER_01
+    I'm the head of Global MicroStrategy at TD Securities. So when the FOMC gave the
+    most recent statement, there was this second mention of symmetric that the market
+    got. It got kind of very interested in and took sort of a dovish interpretation. And
+    so I'm curious. Obviously, you were in the room making the decision, and nothing
+    that goes in the statement is obviously deliberated quite substantially. Was that,
+    in your mind, a signal of some sort of change in the Fed's reaction function? Was it
+    a way to signal the Fed's willingness to overshoot on the inflation objective? And
+    in an earlier speech, you had mentioned that it would take some sort of a
+    substantial or meaningful overshooting and change policy. What would that look like?
+
+[00:43:04] SPEAKER_03
+    Well, I can't speak for my fellow FOMC participants. I can only speak for myself.
+    Look, I think I've said it many times that being a little bit above 2% after being
+    below 2% for many, many years is not a problem. And I've said it for many, many
+    times that our inflation objective target is symmetric. We had this concern that
+    people in the marketplace were sort of viewing that 2% was a ceiling. And I've said
+    it repeatedly in speeches for many, many months. And I've said it repeatedly in
+    speeches for many, many months. And I've said it repeatedly in speeches for many,
+    many months. Maybe probably years now that the target's symmetric. It's not a floor.
+    So I think that's very consistent with what we now see in the statement.
+
+[00:43:48] SPEAKER_02
+    So when, speaking of the FOMC, when the votes come, is there, in your experience, a
+    special cache that's attached to the vote that comes from New York?
+
+[00:44:06] SPEAKER_03
+    I would... I would... I would not be the right person to judge that. Look, I think
+    the New York Fed is unique in the sense that most central banks, the policy-making
+    apparatus and the execution of policy apparatus is in the same location. At the
+    Federal Reserve, it's split. So the FOMC sets policy, but the Federal Reserve Bank
+    of New York actually executes on that policy. That's one reason why, you know, at
+    the Bank for International Settlements, the New York Fed plays a special role. I'm
+    actually headed this evening to New York. I'm going to... I'm going to the Basel,
+    Switzerland, for, I think, my 51st visit, and, you know, that's... We're there. I
+    think the New York Fed is there because we actually are part of the operational part
+    of the monetary policy-setting process. You know, also, I think the New York Fed,
+    you know, is... You know, we sit in New York City, which is a major financial
+    center, and we're the bank that actually has all the international engagements, so
+    the BIS is part of that. So I think... You know, I think the...
+
+[00:45:05] SPEAKER_02
+    We're going to Basel tonight. I think... We're going to... We're going to...
+
+[00:45:10] SPEAKER_03
+    We're going to... What are you going to do after June? Tim Geithner used to always
+    say, plan beats no plan. Well, I'm actually inverting that. No plan beats plan.
+    So...
+
+[00:45:18] SPEAKER_02
+    At least for a while. So thank you very much for coming here today, and here's
+    hoping all's well with you in the months ahead. Thanks so much. Thank you, Matt.
+    Appreciate it. Thank you.

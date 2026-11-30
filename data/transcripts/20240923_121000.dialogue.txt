@@ -1,0 +1,142 @@
+# 20240923_121000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 14 turns
+# audio 00:07:16 | processed in 41s (10.7x real time)
+# generated 2026-08-14T00:15:37+08:00
+
+[00:00:00] SPEAKER_00
+    Joining us right now on The Economy, the Fed's 50 basis point rate cut last week,
+    and much more is Neel Kashkari. He is the president of the Federal Reserve Bank of
+    Minneapolis. He published an essay this morning explaining why he supported that 50
+    basis point cut, saying that in his view, the balance of risk has shifted away from
+    higher inflation and toward the risk of a further weakening of the labor market. And
+    President Kashkari, thank you for being here.
+
+[00:00:28] SPEAKER_02
+    Thank you, Becky. It's great to be with you.
+
+[00:00:31] SPEAKER_00
+    We've had a lot of people trying to figure out exactly why the Fed went 50 basis
+    points last week, so maybe you can explain. If you are worried about the labor
+    market at this point, is this the equivalent of saying mission accomplished when it
+    comes to inflation?
+
+[00:00:45] SPEAKER_02
+    Well, I think all of us are reluctant to ever declare mission accomplished, but
+    certainly the risks have shifted. I look forward and I think, which risk am I more
+    worried about right now? A surprising uptick in inflation or a surprising uptick in
+    inflation? A surprising uptick in unemployment is the latter, at least it is for me.
+    I think right now we still have a strong, healthy labor market, but I want to keep
+    it a strong, healthy labor market. And a lot of the recent inflation data is coming
+    in looking very positive that we're on our way back to 2%. So I don't think you're
+    going to find anybody at the Federal Reserve who declares mission accomplished, but
+    we are paying attention to what risks are most likely to materialize in the near
+    future.
+
+[00:01:21] SPEAKER_00
+    That makes a lot of sense, but it also makes a lot of sense for why you would have
+    cut 25 basis points. Why go 50?
+
+[00:01:28] SPEAKER_02
+    Well, I think it's a judgment call. Ultimately, even I said, you know, I've been on
+    the more hawkish end of the committee over the last couple of years. Even I say
+    after 50 basis points, I still think the policy is in a net tight position. At some
+    point, we're going to be coming to the question of, are we at around neutral?
+    There's a lot of ambiguity around neutral. I write about that in my essay. Other
+    people comment on it. And at some point, we're going to have to debate, are we
+    getting there? I think after 50 basis points, we're still in a net tight position.
+    So I think it's a judgment call. Ultimately, even I said, I've been on the more
+    hawkish end of the committee over the last couple of years. Even I say after 50
+    basis points, I still think the policy is in a net tight position. At some point,
+    we're going to be coming to the question of, are we at around neutral? There's a lot
+    of ambiguity around neutral I was comfortable taking a larger first step. And then
+    as we go forward, I expect on balance, we will probably take smaller steps unless
+    the data changes materially.
+
+[00:02:07] SPEAKER_00
+    I mean, I guess that's the biggest question for it. As somebody who's watched over a
+    long period of time, I'm used to 50 basis points signaling the Fed thinking it's
+    behind the curve and that there is a real emergency in order to do something like
+    that. If this is things are looking great, but we're still cutting 50 basis points,
+    I don't get it.
+
+[00:02:28] SPEAKER_02
+    Well, it's just we're in a relatively tight position. Let's take a meaningful step
+    to get on our path. Ultimately, we want to get back to a neutral policy stance where
+    the economy is in balance and we're not pushing the economy one way or the other.
+    And this was just a larger first step to get us going. I think if you look, we've
+    held rates at a pretty high level for an extended period of time, longer
+    traditionally than history. And this is just acknowledging let's take a step now
+    toward neutral, recognizing that we're still tight.
+
+[00:02:57] SPEAKER_00
+    I guess part of it, we've had so many armchair psychologists and we've played some
+    ourselves sitting here trying to figure out what the reasoning was behind it. I'm
+    going to throw a couple of theories at you. You tell me if anything sounds right, if
+    anything sounds crazy. One of them was, OK, the Fed was behind the curve on raising
+    rates when inflation was really hot. They don't want to repeat that mistake. Another
+    was, OK, this is an unusual time. And this is an unusual time. The calendar where,
+    you know, they didn't move in July, didn't have a meeting in August. They don't have
+    a meeting next month. So maybe this is taking the combination of all those four
+    months and kind of putting it into one package. And then you have people asking
+    about the the election here, too. And why make a big move ahead of the election?
+
+[00:03:40] SPEAKER_02
+    Well, I think the first two, certainly we were late and and I was late in raising.
+    We always want to learn from our mistakes and we don't want to repeat those. That's
+    not what's driving this move. But we are aware of the mistake that I think that we
+    collectively made in holding rates a little bit low for a little bit too long. So
+    there's always learning that's going on. I do think that the calendar in terms of
+    when our meetings happen and when the data releases happen, that's a factor. And we
+    get data with a lag. You know, the GDP data, it's been well documented, is backward
+    looking. And then by the time we get it, by the time we can factor it in. So that's
+    always ever present. And then the election, as Jay Powell has said many times, and I
+    think all my colleagues have said, it's simply not a factor in our deliberation. And
+    so I think the first two theories that people offered you, those are not crazy
+    theories. All of those go into our risk assessment of what's the best action we can
+    take to ultimately, hopefully achieve a soft landing and preserve our dual mandate
+    goals.
+
+[00:04:37] SPEAKER_00
+    Michelle Bowman, the governor, Michelle Bowman, actually dissented. She she voted
+    for 25 basis points and doesn't seem like a big deal to have one dissent. It's the
+    first time there's been a dissent, though, at the FOMC since 2000. Five. So almost
+    20 years. Was it a more contentious meeting? Was it a more thoroughly discussed
+    meeting?
+
+[00:04:58] SPEAKER_02
+    It was there was active deliberations. There was active deliberations at the
+    meeting. There was a lot of discussions, obviously, leading up to the meeting. And
+    ultimately, look, for those of for those, whether it's Governor Bowman or many
+    people on Wall Street who said, hey, 25 basis points is the right action. I don't
+    think I would have argued against 25 basis points and said, oh, no, we're making a
+    mistake. I think the 25 was reasonable. 50 was reasonable. It was just ultimately
+    the judgment of the committee that 50 made more sense to get going. What's
+    interesting is that nobody on the committee was saying we should be holding here,
+    not even Governor Bowman. And so there was unanimous view that we should take steps
+    to begin dialing back our policy stance in the face of the changing landscape of
+    inflation and employment.
+
+[00:05:40] SPEAKER_01
+    You know, back in the 80s and 90s and and even beyond that, when when we just had a
+    seems like a totally different rate structure. In terms of. In terms of where fed
+    funds were in the 10 year and everything else was inflation correspondingly higher
+    so that, you know, tighter or more restrictive policy made sense back then. I don't
+    remember inflation being at four and five percent in the 80s and 90s. I remember it
+    being low and rates just always being structurally higher. It just seems to me that
+    we got almost addicted to low interest rates after the quit twin. And I think that's
+    a good thing. But I think that's a good thing. You know, we're in a time of crisis.
+    And here we are headed back down there for no reason. Instead of keeping our powder
+    dry for the next serious break that it always seems like it's coming. Why not just
+    you know, you work hard to get to five to five, you know, those 500 basis points.
+    Why not keep them till you see some some trouble on the horizon?
+
+[00:06:40] SPEAKER_02
+    Well, Joe, if you look at my, for example, in the essay that I published, I
+    described my SEP, my dot plot, my individual forecast. And I'm coming in at a much
+    higher level than I was. Prior to the pandemic. And so what you're getting at
+    ultimately is where do things settle out when the economy is at neutral? There's a
+    lot of uncertainty about where ultimately we are headed. You know, it's interesting
+    that markets are not pricing in going back down to a zero federal funds rate or a
+    one percent federal funds rate. So the markets seem to be buying a longer or higher
+    for longer strategy narrative. And that's what we just have to watch and see how the
+    economy evolves.

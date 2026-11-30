@@ -1,0 +1,67 @@
+# 20231218_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 7 turns
+# audio 00:04:27 | processed in 33s (8.2x real time)
+# generated 2026-08-13T23:46:17+08:00
+
+[00:00:00] SPEAKER_00
+    To Steve Leisman, who joins us with a special guest, who happens also to be known as
+    Mr. President. Steve.
+
+[00:00:09] SPEAKER_01
+    Yes, Joe, we're going to have to talk about the title situation in just a few
+    minutes. But joining us right now is Chicago Fed Mr. President Austin Goolsbee.
+    Austin, thanks for joining us this morning. Thanks, Steve. It's only Joe that has to
+    call me Mr. President. Please just call me Austin. Okay. All right. We'll get to
+    that. I'll call you Austin for the moment, or Mr. Goolsbee. Austin, I wonder if it
+    would be useful just to start off to create a baseline here. How do you explain to
+    folks, how would you explain to the market what you all did on Wednesday? What was
+    the change in policy as you understand it?
+
+[00:00:46] SPEAKER_02
+    Well, as you know, I don't speak for the committee. Every member of the FOMC just
+    speaks for themselves. I thought that we were voting on that meeting, and we voted
+    not to raise rates. We put out, as we do each quarter, a statement of economic
+    projections, which each of the individual members says what do they anticipate the
+    conditions will be over the coming year and beyond. So the policy change was no
+    change. We kept the rates where they were. I think we reflected, and in my mind, I
+    see that the data inflation, which I've highlighted on this program with you, Steve,
+    over and over again, is the key thing where we've missed on our mandate. And the key
+    thing that should drive our decision making is on inflation. And we've seen
+    significant improvement on the inflation front, bringing us back closer to what
+    looks like to our target. And I think that that's reflected in the SEP
+
+[00:01:54] SPEAKER_01
+    dots, if you want to think of it that way. When you put the word any into the
+    statement to talk about additional policy firming or tightening, what is that
+    telling you? Is that telling you that all of a sudden there is no longer a bias to
+    hike, or is there still this bias to hike for the committee?
+
+[00:02:13] SPEAKER_02
+    Well, like I say, I don't speak for anybody on the committee. For me, I believe that
+    if we get improvement on inflation, that we're clearly moving to target. And we're
+    still not there yet. We still need to see these markers. But if we get inflation
+    back into the range of our dual mandate goals, then we've got more symmetric
+    concerns, let's call it, about both sides of the dual mandate.
+
+[00:02:42] SPEAKER_01
+    The reason I'm asking this question, Austin, about what happened last week is
+    because I want to ask you the question about what the market heard. And you guys, it
+    looks like on average, on a median forecast, three rate cuts. Somehow the market
+    heard five or six. You said, I don't know when this is going to happen. The market
+    said, for sure in March. How do you react to how the market reacted to what you all
+    did last week?
+
+[00:03:09] SPEAKER_02
+    Look, I like your phrase. It's not what you say or what the chair says, it's what do
+    they hear and what do they want to hear? I was confused a bit with the time frame.
+    Was the market just imputing here is what we want them to be saying? I thought there
+    was seemed to be some confusion about how the FOMC even works. We don't debate
+    specific policies speculatively about the future. We vote on that meeting. And we
+    voted at that meeting not to raise rates. We put out an SEP, that forecast over next
+    year that the individuals on the FOMC collectively INFLATION IS GOING TO BE COMING
+    DOWN, WHICH WOULD ALLOW US TO REDUCE THE RESTRICTIVENESS. AND IT'S FAR BEER FROM ME
+    TO GET INTO THE HEAD OF WHAT THE MARKET IS. I THINK WE WOULD BE BEST TO REMEMBER THE
+    OLD VOLKER LESSON THAT OUR JOB IS TO ACT AND THEIR JOB IS TO REACT AND IF WE GET
+    INTO ONE OF THESE CIRCULAR, WELL, LET'S CHOOSE OUR ACTION VERSUS THE OTHER VERSUS
+    THE OTHER VERSUS THE OTHER. BASED ON HOW WE THINK THEY'RE GOING TO REACT TO US
+    SAYING WHAT THEY WOULD, I THINK WE'RE GOING TO GET MIXED UP.

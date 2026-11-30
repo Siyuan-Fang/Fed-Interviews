@@ -1,0 +1,358 @@
+# 20260303_164500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 22 turns
+# audio 00:23:36 | processed in 148s (9.6x real time)
+# generated 2026-11-30T10:49:48+08:00
+
+[00:00:00] SPEAKER_00
+    The President's war has obviously disrupted oil prices in their way up over the last
+    couple of days. That means gasoline prices go up, so that means inflation goes up.
+    But the Fed has some experience dealing with this, right?
+
+[00:00:15] SPEAKER_01
+    So I think the question is, obviously, when Russia invaded Ukraine, it sent a
+    commodity shockwave all around the world. And I was on, go back a few years, I was
+    on Team Transitory, which said, hey, I think that this inflation that's coming out
+    of the pandemic won't be that bad and will be short-lived.
+
+[00:00:32] SPEAKER_00
+    Obviously, we adjusted that view.
+
+[00:00:34] SPEAKER_01
+    That was not the right call. And we adjusted, we raised rates aggressively, in part
+    because of that commodity shockwave. That was one of the contributing factors for
+    why inflation got so high. But now, if you fast-forward a few years, when Hamas
+    attacked Israel, I was ready for a commodity shockwave that didn't come. And so now
+    the question I think that we are wrestling with and markets are wrestling with is,
+    how long is this going to last? How bad is it going to get? Is it going to look more
+    like Russia-Ukraine, or is it going to look more like Hamas attacking Israel? And
+    that's going to have effects on monetary policy. I don't think anybody thinks when
+    Russia invaded Ukraine and the inflation that resulted in it was going to be that
+    bad. I think the Fed should have just ignored that. I mean, that would have been the
+    true transitory call. It's a one-time effect. Just look through it. I think right
+    now, it's just too soon to know what imprint this has on inflation and for how long.
+
+[00:01:25] SPEAKER_00
+    Well, there's a follow-on question to that in that we've seen a sort of hockey stick
+    action in gasoline prices since gasoline futures went up and oil prices went up over
+    the last 24 hours. It's also used oil in many other manufactured products and
+    pharmaceuticals and plastics, et cetera. How long do we need to see elevated prices
+    before this becomes not just a headline spike, but it gets into core inflation?
+
+[00:01:52] SPEAKER_01
+    Yeah, I mean, that's something we think about all the time. Obviously, you know,
+    Mike, we focus on core. Our target is headline inflation, but we focus on core
+    because core is a better indicator of where a headline is going. But even when you
+    strip out food and energy, they do eventually affect core. Because just as you said,
+    energy goes into producing core goods and services as well. So I think that process
+    takes a while. For me, though, the bigger issue is just if headline inflation is
+    going to be elevated for an extended period of time, coming off of five years of
+    elevated inflation, boy, that's a scenario that we need to pay close attention to.
+    And we have to pay attention to what happens to long-run inflation expectations as
+    well. And so there's a lot to pay attention to right now. Coming into this moment, I
+    was feeling pretty good. Inflation is still too high, but I feel like it's been
+    slowly heading in the right direction. The labor market is pretty good, a little bit
+    getting softer. But generally speaking, we're around the bands of our dual mandate.
+    And so I felt like policy was in a pretty good place. And we have the luxury of just
+    letting it gradually glide back to neutral. Now we need to see with this new shock,
+    potentially a new shock hitting the global economy, how long is the effect and how
+    big is the effect?
+
+[00:03:06] SPEAKER_00
+    Well, as Rosanna said, Rosanna, Dana used to say, it's always something. And years
+    ago, before we started the war, we were worried about tariffs. Remember tariffs. The
+    consensus of the Open Market Committee seems to be, in listening to people speaking,
+    that we're kind of in peak tariffs now. And you've basically said the same thing.
+    Inflation should begin to come down in the second half of the year. But since the
+    Supreme Court ruling, has that changed in your view in terms of we're not going to
+    know what tariffs are for a while now, and we're not going to know when they're
+    going to come down? And what they're going to put them on, or how they're going to
+    affect the economy, so you can't really have confidence that inflation is going to
+    come down?
+
+[00:03:44] SPEAKER_01
+    Well, I think there's no question that the Supreme Court ruling, and now the
+    uncertainty about what is the new tariff regime, which authorities are they going to
+    use, how close can they get back to replicating what they had originally imposed,
+    that's introduced uncertainty. And uncertainty is a drag on the economy broadly. I
+    don't think, I haven't seen any evidence that the new tariff regime, whatever it is,
+    is going to lead to a new round of tariffs. It seems like based on the commentary
+    from the administration, they mostly want to try to recreate what they had before.
+    And the question is, how close can they come to that? So I would expect that
+    inflation, just on that one factor, is likely going to be on the same trajectory, or
+    maybe a somewhat lower trajectory if they're not able to fully replicate the tariffs
+    that they had before. I haven't seen a lot of evidence that tariffs are going to go
+    much higher from here. But yep. Sure. Sure. Yeah. Okay. see
+
+[00:04:38] SPEAKER_00
+    well does this push out the time frame for you to be able to have confidence that
+    we're not seeing a tariff impact
+
+[00:04:45] SPEAKER_01
+    i don't just on the tariff effect setting aside geopolitics in iran just in the
+    tariff effects i don't it isn't obvious to me that it's going to delay the
+    deceleration of the expected deceleration of inflation because i don't see a lot of
+    scenarios where they're going to substantially increase tariffs from here
+
+[00:05:04] SPEAKER_00
+    so where do you put yourself now obviously you have to put a new dot plot together
+    for the next meeting on march 18th uh what what do you think do you think first of
+    all there's going to be any move in march i would assume you would say no but after
+    that when do you think it's more likely that you might consider it as a live issue
+
+[00:05:25] SPEAKER_01
+    well in december if you look at my december scp i had preferred us not cutting in
+    december but the committee did if you just do the math i effectively had one dot now
+    for 2026. i basically had two and two and because they did three then i brought one
+    dot forward so that leaves me with one dot coming into recent events so one expected
+    cut later on this year now with the geopolitical events that we talked about uh you
+    know i just need to see we need to get a lot more data in the inflation data before
+    iran i think has suggested that inflation is running somewhere between two and a
+    half and three percent i think housing inflation is trending down i've got a lot of
+    confusion around this but after the money all the investment is running through the
+    райons inflation has been trending up there's been shifting ocean prices up through
+    the presentation service incentives and good goods inflation has been trending up
+    because of tariffs services inflation i think is slowly trending down tied to the
+    labor market and the labor market is in a decent place but showing some signs of
+    softness and so that's what gave me confidence hey one cut later this year might
+    make sense now the neutral rate um i don't know well tell us where you think we are
+    compared to neutral because the question i have is every sap the scp says two years
+    from now uh are you ever going to really hit it well we have to hit it and I think
+    my colleagues and I are committed for the credibility of the institution and for
+    anchored inflation expectations that we absolutely have to hit it but where the
+    neutral rate is has been a big question mark over the last several years I we kept
+    forecasting that the U.S economy is going to slow down and then it just powered
+    through I thought when we raised rates as aggressively as we did that we'd be
+    slamming the brakes on the economy we weren't the economy that proved to be much
+    more resilient in the face of tariffs it created a lot of uncertainty created a lot
+    of noise race goods inflation went up but the U.S economy proved more resilient and
+    so the fact that the U.S economy has been this resilient given the stance of our
+    monetary policy tells me the neutral rate must be higher at least in the near term
+    and the thing about the dot plot which is it's a very imperfect communication device
+    that long run dot is meant to represent where is the long run neutral after all of
+    the shocks in the economy have passed and everything is settled back down to normal
+    that doesn't necessarily tell us that much about where is neutral today we don't
+    know when the shocks will ever stop under this administration at the last meeting
+    and you touched on this just a second ago the focus of the committee's concern
+    seemed to shift away from the labor market back to inflation are the risks now
+    balanced they feel more balanced again before setting aside the recent changes we
+    need to understand the inflation and labor market do feel more balanced I'll give
+    you a quick anecdote I go out and I travel around my district which is Minnesota
+    North and South Dakota Montana part of Michigan and northwestern Wisconsin North
+    Dakota is always structurally short of workers so for 10 years I've been going to
+    North Dakota and the number one issue I hear from businesses large and small is we
+    can't find enough workers I was in North Dakota a couple weeks ago a round table of
+    small businesses and roughly half the businesses said we're fully staffed that is
+    the first time in 10 years I've heard that from businesses in North Dakota part of
+    the story of why there's been no job creation is because there's been very little
+    immigration into this country but anecdotes like the North Dakota anecdote suggests
+    to me there's also not a lot of underlying organic demand for labor right now so I
+    do see signs yes 4.3 unemployment rate is still a good unemployment rate but I do
+    see evidence that the labor market is not demanding a lot of more workers right now
+    so I take that and I try to balance that against the fact that inflation is still
+    too high but I do believe it's gently trending down now uh you said you travel
+    around talking to businesses around the district of course and I'm wondering what
+    they're telling you about this low hire low fire environment is it because they
+    can't find workers that they're not hiring or is it because of all the uncertainty
+    that they're not hiring are they finding that they can get the job done with the
+    staff that they have and therefore we have a new dynamic I think it's the latter two
+    I think there's a lot of remains a lot of uh domestic uncertainty and global
+    uncertainty the topics you all are well aware of and they are finding they can get
+    by with what they have and every business large business that I talk to I asked them
+    specifically when I talked to the CEO or one of the senior leaders are you using AI
+    for real not just some little pilot are you actually using it and virtually says yes
+    even businesses that two years ago said that they were skeptical that consultants
+    were pitching them AI and they aren't even sure how they could use it they give me
+    real specific examples now it's not transforming their whole business but there are
+    pockets of their business with they've been able to put it to work and do things
+    that they couldn't do before or do things much more efficiently and I do think that
+    that is affecting their decisions on okay how many people do we want to hire given
+    we are early in this adoption phase uh staying with AI because you brought it up
+    there is an argument that's being made by some people that you would be able to have
+    lower interest rates because AI will increase productivity there's also an argument
+    that AI will lead to a higher neutral rate because of investment and or uh demand
+    rising where do you come down I mean I think if if you have a massive new AI is not
+    a low capital technology this is massively capital intensive with hundreds of
+    billions of dollars maybe trillions of dollars going to build data centers and
+    compute things you all understand if the economy how does it how does that happen
+    all right the economy reallocates capital to its most productive use through higher
+    rates and that means apartment buildings that would have been built absent AI that
+    capital is now going to shift over and build data centers because mortgage rates are
+    going to be higher than they otherwise would have been that's how capital gets
+    reallocated in the market economy and so my first um long term could have an effect
+    on the neutral rate and bring things down it's possible in the near term do I think
+    it's probably pushing up the neutral rate yes I think so likely and you know people
+    make comparisons to the 90s and Greenspan famously saying hey there's a productivity
+    Boom it wasn't a debate about cutting rates it was a debate about whether they
+    should be raising rates and Greenspan used the productivity Insight to say let's
+    just hold them where they are by the way that was about federal funds rate and so
+    when people look to the 90s i think that there are there are lessons to be learned
+    from the 90s but i don't look at that and say oh that means we should be cutting
+    rates right now when the policy rate is is well below where it was in the 90s what
+    are these ceos telling you about pricing are they sitting on the need to raise
+    prices are they going to be raising prices because of tariffs where are they the
+    most common comment that i've heard in recent months is you would expect to see some
+    repricing at the start of the year that they they were reluctant to pass on they
+    passed on some cost to their customers last year they wanted to try to adjust their
+    supply chains or adjust their product mix to avoid having to pass that pain on but
+    the longer it goes eventually they will have to pass it on and that the start of the
+    year would be a natural inflection point so i think we are starting to see some
+    evidence of uh continued pass through in this in this early inflation data but i'm
+    not hearing a lot of anecdotes that they see major inflation waves yet to come it's
+    more that things are slowly adjusting to the effect of tariffs from last year so
+    this is still a look through it situation it's uh well it's a pay attention to it
+    situation i mean yes we're we're trying to get a sense of where we think inflation
+    is headed but we can't be completely dismissive of the fact that consumers are
+    feeling the prices and you look at the goods inflation goods inflation core goods
+    inflation is real should be negative in a normal in a normal american economy in
+    recent years it was negative briefly and then it has climbed linearly since then and
+    so that's real and that's having an effect on the economy what's your forecast for
+    inflation this year then uh the progression i assume you end the year lower than we
+    are now yeah somewhat lower than we are now and i'm more focused on the trajectory
+    than i am you know are we going to print 2.5 are we going to print 2.2 but generally
+    lower again i go through the the fundamental components the big components housing
+    inflation i have a lot of confidence is trending down because we understand the
+    mechanism from new rents and new leases after a year or two it translates into the
+    official housing statistics new rents and new leases have come way down so we've got
+    a lot of confidence that housing inflation is coming down that's a big piece of the
+    basket then you've got core goods i talked about had already returned a slight
+    disinflation which is normal in the u.s economy climbed because of tariffs that
+    ought to be lived event unless there's new tariff effects brewing and then you have
+    core services uh outside of housing and that ought to be tied to wages and if the
+    labor market is slowing and i think it is that ought to be coming down so that's the
+    reason i've got some confidence that inflation is heading in the right direction but
+    for recent events which now has introduced a new shock that we need to pay attention
+    to or as i've said and yet here we are so uh how much confidence do you have in the
+    forecasts that you're going to be putting out in march i mean i had a lot of
+    confidence uh up until a couple days ago that just like the dynamic that i described
+    of where inflation is heading i had more confidence and so now back to where we
+    started does this more like russia does this look more like russia invading ukraine
+    or does end up looking more like hamas attacking israel uh i don't know yet and so
+    we need to wait and see so uh let's shift gears a little bit here and talk about the
+    new boss for you who fans out there not the same as the old boss it might surprise
+    the president but the fed chair just can't walk in and lower interest rates on their
+    own the main power the chair has is persuasion so how do you think kevin warsh will
+    do with that i think he'll do well i mean he's obviously spent five or six years as
+    a governor at the Federal Reserve board so he knows the institution well i think
+    he's been focused on studying these issues for a long time and i think he will come
+    forward with you know he's he's talked about a wide range of things in between when
+    he was at the board and now everything from monetary policy to how we implement
+    monetary policy to how we're organized i think those are all great topics and i look
+    forward to hearing what his priorities are and then engaging in the discussion he
+    hasn't been exactly complimentary about the fed in the last couple of years how's
+    that going to go over how does that go through the system i think it'll be fine i
+    mean i think look we've made mistakes we're not perfect i think we're all doing our
+    very best in a highly uncertain environment i've said i was on team transitory i
+    thought that inflation coming out of covert would be shorter lived and not that bad
+    i was wrong about that and so i think we should be forced to step back and look at
+    what have we done well what did we miss why do we miss it and how do we do better
+    going forward now assuming he is confirmed and in place on on time how long will it
+    be before people like me are referring to it as a way that people ask when did it
+    become the trump economy when do you think people will look at it as him as the
+    centerpiece driving the fed well i haven't thought about that um i mean that'll be
+    for you that'll be your call because you're going to be writing the headlines or
+    your editors will be writing the headlines on top of your stories you know i don't
+    know but people are going to take his views seriously the moment he shows up the
+    moment he engages in debate and makes you know the chair has a lot of influence the
+    chair can say hey here are the range of options i want the committee to consider and
+    then we have deliberations around those options and so i think the day he shows up
+    and starts setting the agenda for the fomc in a way it becomes his fed well one of
+    the things he wants to do is have a smaller balance sheet now whether that means you
+    go back to scarce reserves or just a smaller balance sheet where would you come down
+    on that idea i think it's timely to have that debate when i first got into the
+    federal funds system ten years ago i asked the question why did the fed switch from
+    a scarce reserves regime to an ample regime and one of the explanations i was given
+    is that well an ample regime is much simpler instead of the new york desk having to
+    trade in and out of markets to keep the federal funds rate in the range you just set
+    a rate you dial it in and you forget it sounds great in theory in reality we do that
+    we also have a ceiling facility called the discount window we have a separate
+    ceiling facility called the supplemental window we have a floor facility called the
+    onrp once in a while we have to make technical adjustments on the rates to keep
+    things in the range and then once in a while the new york desk still has to
+    intervene and inject reserves into the market so this very simple regime that we've
+    created is not nearly as simple as it was originally explained and so for us to step
+    back and look at that and say is this optimal for the u.s economy i think that that
+    would be a debate that would be well worth having he also thinks that you all talked
+    to him about this at least two or three times a week and really said yeah we're
+    going to do it better at some point so um we really do want to do it better than
+    before and you've said this several times but it's really important that we get out
+    of the way of the practice and it's true that the we all agree we're much better at
+    this than we should be and so when i was on the phone with mike imlaz and we were
+    시청ing this and i said hey you know i've got a problem and i want to get your help
+    decide what we do and i said well you know lots of invitations from chambers of
+    commerce and universities and rotary clubs. I turn down the vast majority of those,
+    but I do want to visit every state in my district at least once a year and just
+    communicate what is it that we're looking at at the Fed. Most of the time, I'm not
+    seeking to make news. I'm just explaining, hey, this is what's going on in the
+    economy. This is what we looked at. This is why the committee made the decision that
+    they made at the last meeting. Now, I also live stream these events in the spirit of
+    transparency, so I'm not shedding secrets. And yet, me doing that can lead to some
+    headlines. And now, when you have 12 presidents doing that across their districts,
+    it's good for democracy because we're communicating to our constituents, but I can
+    also see how people say, well, it generates a lot of headlines on certain news
+    outlets. And so, I don't know how to change that if you want to be transparent to
+    the American public and transparent to the communities that we are charged to
+    represent. That's the part of it. That's the part that makes it hard.
+
+[00:20:31] SPEAKER_00
+    As far as we know, Kevin Warsh hasn't been formally nominated yet, and then he has
+    to go through the nomination hearings. And we have one senator, at least, who says
+    he's going to block everything until the investigation into Jay Powell is finished.
+    In your understanding, what happens if Warsh is not confirmed by the time the chair
+    loses his chairmanship, not his seat on the board?
+
+[00:20:53] SPEAKER_01
+    Well, this happened between Jay Powell's first and second terms, and it happened
+    sometime in the Greenspan era. Were there delays? Not through any big problems, but
+    there was just a delay in the White House acting and the Senate acting? And, my
+    understanding is the Board of Governors votes at that moment to then re-extend the
+    current chair to serve as Chair pro tem, so it's just an extension, so to speak, of
+    the role as at the Board of Governors, and that will be up for the governors to sort
+    out. But that's the precedent.
+
+[00:21:21] SPEAKER_00
+    Well, the interesting thing is you vote every year who is going to be the chair of
+    the Open Market Committee, and this year, you voted Jay Powell to be the speaker. To
+    that end, is there any reason why you're going to vote not Jay Powell? Well, the
+    interesting thing is, you vote every year who's going to be the Chair of the Open
+    Market Committee, and this year, you voted Jay Powell to be the member of the OPMC.
+    Powell to be the chair until next year. But in that past episode, they just voted to
+    have him be the chair until a successor is in place. Was the board trying to send a
+    message?
+
+[00:21:42] SPEAKER_01
+    I'm unaware. I mean, that was every year. I'm used to every year we have a vote on
+    who the chair of the FOMC is going to be for that year. And this just seemed like
+    the routine process that we followed every year. So I'm unaware if there was some
+    implied message attempting to be sent.
+
+[00:21:57] SPEAKER_00
+    Would you like to see Jay Powell stay on as a governor?
+
+[00:22:00] SPEAKER_01
+    I think Jay Powell has done a terrific job as a governor and as chair. And I'd love
+    it if he chose to continue because I think he's a great colleague.
+
+[00:22:08] SPEAKER_00
+    We'll finish up with an audience question here. If employment continues to soften
+    and inflation doesn't come down, which is worse for America?
+
+[00:22:21] SPEAKER_01
+    It's hard. This is a pickle. I'll give you a quick example. Conventional economic
+    analysis says that... I've talked about this publicly before. I've talked to a head
+    of a local head of a labor union in Minnesota, one who represents low-income service
+    workers. And she made the opposite comment. She said for her members, inflation is
+    worse than a recession. And I said, I don't understand that. In a recession, you
+    lose your job. In inflation, you just pay more. She said, because my members, are
+    used to recessions. They rely on a brother, a sister, a mom or dad, a friend who
+    still has a job to help them get through it. But inflation affects everybody. So
+    there's nobody in your network you can lean on for help because they're all
+    suffering like you are. That was a profound insight that I was not ready for. And it
+    made me step back and reassess my judgments about these things. So I'm going to give
+    you an I don't know answer. We got to get inflation back down to 2%. And we need to
+    keep the labor market strong.
+
+[00:23:27] SPEAKER_00
+    So all these people can rush out at lunch and trade, no move in March?
+
+[00:23:33] SPEAKER_01
+    I'll let you speculate about that.

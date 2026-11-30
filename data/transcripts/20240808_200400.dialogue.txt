@@ -1,0 +1,156 @@
+# 20240808_200400 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 23 turns
+# audio 00:08:32 | processed in 40s (12.9x real time)
+# generated 2026-11-30T10:08:57+08:00
+
+[00:00:00] SPEAKER_01
+    You might have heard the former president referring to what's going on right now as
+    a hurdle toward a depression. Well, if that's the case, the market's had a funny way
+    of showing it, at least today, with the S&P 500 putting in its best single-day
+    performance we've seen in a couple of years, the Dow tracking its biggest gain of
+    the year. But again, these are volatile market conditions, something I'm sure our
+    next guest monitors. I don't think he necessarily depends on it one way or the
+    other. But Austin Goolsbee is the Chicago Federal Reserve president, kind enough to
+    join us. Austin, good to see you.
+
+[00:00:30] SPEAKER_00
+    Yeah, Neil, good to see you, and I appreciate that intro.
+
+[00:00:34] SPEAKER_01
+    Well, here we go, right? We've got Donald Trump saying we're headed toward a
+    depression, aren't we?
+
+[00:00:43] SPEAKER_00
+    Well, as you know, when you become a sworn member of the Federal Reserve, you're out
+    of the elections business. So I don't have any opinion on what any candidate has to
+    say. The part that I appreciate about the intro is the Fed's job is given to it by
+    law. Which is maximize employment and stabilize prices. That's the dual mandate for
+    the Fed. That's exactly what we look at. And that is only what we look at. There's
+    nothing in the mandate that says, go make sure that the market feels comfortable.
+    And some days the market's way down, and some days it's way up. And that's, we watch
+    it, but that's not what should drive central bank behavior, in my opinion.
+
+[00:01:29] SPEAKER_01
+    Okay, so let's take Donald Trump out of it for the time being. I don't see a
+    depression. Yourself?
+
+[00:01:36] SPEAKER_00
+    I mean, I don't see depression. We got a number, a jobs number that was
+    disappointing last week. It was below what the market expected. It was below what a
+    lot of people expected. And the question now is, as the job market is cooling, but
+    it's cooling back to levels that in the old days we would have said, that's about
+    full employment, or that's kind of the steady state. Is it going to stop there? Or
+    is it going to keep getting worse? And that's a very important question. To me,
+    that's not one you can answer with one month's number. It was definitely a
+    disappointing number in the last jobs, the jobs read we got. But we got to watch a
+    lot more than just the payroll jobs numbers. And we got to watch it for a lot more
+    than one month.
+
+[00:02:29] SPEAKER_01
+    Well, the sentiment seems to be building, Austin, that you guys on the Fed are now
+    less worried about it. More worried about holding off on interest rate cuts and fear
+    that we're going to slow things down. Is that true?
+
+[00:02:42] SPEAKER_00
+    There's a sense in which that's true. You know the rules. I'm not allowed to speak
+    for the committee or for anybody else on the committee. I only speak for myself. I
+    understand. I completely understand. I hope to get you an embarrassing moment when
+    you flub something, but go ahead. Yeah, no, exactly. They're going to drag me off
+    the screen. I started at the Fed a little over a year and a half ago. And
+    overwhelmingly, what? The focus I thought we should have and that you can see in the
+    statements that we had was overwhelmingly about inflation because in our dual
+    mandate, we were not succeeding on inflation. It was way too high and the job market
+    remained very strong. So we were doing fine on that side of the mandate. All of our
+    focus had to be on inflation. Now, 2023, inflation came down almost as much as it
+    has come down in any year. Now, 2023, inflation came down almost as much as it has
+    come down in any year. And that happened without a recession. So on dual mandate
+    grounds, that was quite a year.
+
+[00:03:48] SPEAKER_00
+    And the question now is, can that magic continue to 24? And the question now is, can
+    that magic continue to 24? So for sure, it's putting more focus on the other side of
+    the mandate than it was before because it was close to 100% inflation, 0%
+    employment.
+
+[00:04:03] SPEAKER_00
+    In my view, we're now in kind of a balanced race. In my view, we're now in kind of a
+    balanced race. That's what I think. That's what I think. RISK KIND OF POSTURE
+    BECAUSE THE JOB MARKET HAS COOLED AND INFLATION HAS COME DOWN. SO NOW WE'RE GETTING
+    BACK TO MORE NORMAL CONDITIONS, IF YOU WANT TO THINK OF IT THAT WAY.
+
+[00:04:18] SPEAKER_01
+    YOU WERE QUOTED RIGHT AFTER WE SAW SOME OF THE REPORT, THE EMPLOYMENT REPORT AND ALL
+    THAT, SAYING WE CAN FIX THIS. I DON'T WANT TO STATE WHAT YOU SAID, BUT THAT'S WHAT
+    THE FEDERAL RESERVE'S GOAL IS AFTER ALL, TO FIX THINGS AND TO MAKE SURE YOU DON'T GO
+    TOO EXTREME EITHER WAY. BUT ARE YOU MORE WORRIED, YOU PERSONALLY, AND AS A VOTING
+    MEMBER OF THE FED, MORE WORRIED NOW ABOUT THE ECONOMY SLIPPING INTO SOMETHING BAD
+    AND INFLATION LESS SO?
+
+[00:04:52] SPEAKER_00
+    I WOULDN'T SAY, I WOULD SAY MORE THAN I WAS WHEN I GOT TO THE FED, BECAUSE LIKE I
+    SAY, A YEAR, A YEAR AND A HALF AGO, WE WERE ALL ABOUT INFLATION. HOW ABOUT MORE THAN
+    LAST WEEK,
+
+[00:05:02] SPEAKER_01
+    AUSTIN, WHAT DO YOU THINK?
+
+[00:05:05] SPEAKER_00
+    MORE THAN LAST WEEK. WHAT? WE GOT THE JOBS NUMBERS, AND THEY WERE DISAPPOINTING,
+    DEFINITELY MORE THAN THE DAY BEFORE THAT. BUT THE THROUGH LINE, MY LINE ABOUT FIXING
+    IT WAS ABOUT THE DUAL MANDATE, AND IT WAS SAID IN THE CONTEXT OF THERE WERE A BUNCH
+    OF MARKET PARTICIPANTS SAYING THE STOCK MARKET IS DOWN SO MUCH, THE FED HAS TO TAKE
+    AN EMERGENCY ACTION. AND I SAID, WE'RE NOT IN THE BUSINESS OF RESPONDING TO THE
+    STOCK MARKET. WE ARE IN THE BUSINESS OF MAXIMIZING EMPLOYMENT AND STABILIZING
+    PRICES. AND IF THOSE START TO GO WRONG, THEN OUR JOB IS TO TRY TO ADDRESS THAT ON
+    THE REAL SIDE OF THE ECONOMY. AND I STILL THINK THAT. AND I HAVE CONCERNS. LOOK, WE
+    SET THE INTEREST RATE HIGH. WE'RE TIGHT. AND WE SET THIS RATE A YEAR AGO. AND
+    CONDITIONS WERE VERY DIFFERENT A YEAR AGO THAN THEY ARE TODAY. YOU'VE SEEN A LOT
+    MORE COOLING OF THE JOB MARKET, AND YOU'VE SEEN A LOT MORE IMPROVEMENT ON THE
+    INFLATION SIDE. WE NEED TO BE THOUGHTFUL, BECAUSE IF WE'RE TOO TIGHT FOR TOO LONG,
+    WE'RE GOING TO HAVE TO COME TO GRIPS WITH WHAT THAT'S GOING TO DO TO THE REAL SIDE
+    OF THE ECONOMY.
+
+[00:06:18] SPEAKER_01
+    SO REAL QUICKLY, IT SOUNDS LIKE WHAT YOU'RE SAYING AS WELL, AUSTIN, IS THAT YOU'RE
+    NOT GOING TO LET THE MARKETS BULLY YOU.
+
+[00:06:26] SPEAKER_00
+    YEAH, LOOK, YOU KNOW MY OLD MENTOR AND FRIEND WAS PAUL VOLCKER. AND VOLCKER'S LINE
+    TO ME THAT I THINK OF ALL THE TIME IS, OUR JOB IS TO ACT. AND THE MARKET'S JOB IS TO
+    REACT. AND LET'S NOT GET THE ORDER MIXED UP. AND I THINK AT TIMES LIKE THIS, IT'S
+    IMPORTANT TO REMEMBER THAT.
+
+[00:06:46] SPEAKER_01
+    BUT DO YOU FEEL UNCOMFORTABLE THAT THE FEDERAL RESERVE HAS BEEN THRUST IN THIS
+    POSITION OF POTENTIALLY CUTTING RATES OR JUST MOVING ON RATES SO CLOSE TO AN
+    ELECTION?
+
+[00:06:58] SPEAKER_00
+    A LITTLE. BUT I THINK THE ONLY ANSWER TO THAT, OUR ELECTIONS COME ON A REGULAR
+    BASIS. SO WHATEVER THE FED DOES, SOMEBODY'S GOING TO SAY THEY DIDN'T LIKE THAT. ALL
+    WE CAN DO IN THE FED IS COMMIT TO THE THING THAT WILL BE DRIVING OUR DECISIONS IS
+    THE DUAL MANDATE OF WHAT'S HAPPENING TO EMPLOYMENT, WHAT'S HAPPENING TO INFLATION.
+    AND WE'VE BEEN LAYING OUT FOR A YEAR AND A HALF WHAT THE CRITERIA WOULD BE, WHAT
+    WE'RE LOOKING FOR, WHAT DATA ARE WE OBSERVING, WHAT HAS TO HAPPEN FOR RATES TO GO
+    DOWN, FOR RATES TO STAY THE SAME, FOR RATES TO GO UP. SO THAT'S... THE FED'S OUT OF
+    THE ELECTION BUSINESS. THE FED IS IN THE ECONOMIC BUSINESS. AND WE'VE BEEN PRETTY
+    CLEAR ABOUT WHAT THE REACTION FUNCTION WOULD NEED TO BE AND WHAT CONDITIONS, IF YOU
+    SAW ON THE DATA, WOULD WARRANT RATE CUTS.
+
+[00:07:53] SPEAKER_01
+    SO WHAT'S A BIGGER HEADACHE FOR YOU, YOUR JOB ON THE FEDERAL RESERVE OR ROOTING FOR
+    THE CHICAGO WHITE SUCKS?
+
+[00:08:00] SPEAKER_00
+    OH, MAN, THAT'S A COLD... IT'S A
+
+[00:08:02] SPEAKER_01
+    COLD DAY. THIS IS A COLD DAY
+
+[00:08:04] SPEAKER_00
+    FOR YOU TO PULL THAT. THE... LOOK... THERE'S ALWAYS NEXT YEAR. WE CAN START ROOTING
+    FOR THE CUBS, BUT I UNDERSTAND THEY'RE ONLY A HALF GAME OUT OF LAST PLACE ALSO.
+
+[00:08:15] SPEAKER_01
+    ALL RIGHT. SEE, I DIDN'T WANT TO RUB THAT IN, BUT JUST WANTED TO GET YOUR THOUGHTS.
+    AUSTIN GOESBY, GREAT SEEING YOU AGAIN. THANK YOU VERY MUCH.

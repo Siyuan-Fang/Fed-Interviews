@@ -1,0 +1,144 @@
+# 20250822_130000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 13 turns
+# audio 00:08:57 | processed in 45s (12.0x real time)
+# generated 2026-08-14T01:04:39+08:00
+
+[00:00:00] SPEAKER_02
+    There's a lot going on with this meeting, I will say, and delighted to be here with
+    you. The framework review, which we will hear more about, very complicated context,
+    obviously, and I'd love to tell you a little bit about how I'm seeing economic
+    conditions in the outlook. So let's get into that.
+
+[00:00:15] SPEAKER_03
+    There is this dual mandate that's in question, the idea of inflation versus labor.
+    Where are you in the continuum of which you need to be most worried about?
+
+[00:00:23] SPEAKER_02
+    Well, you need to be, this is a time when you need to be looking at the balance. You
+    need to be looking at all of it. And, you know, growth has been slowing recently.
+    But at the same time, overall economic fundamentals are relatively solid. And that's
+    a context in which it's not surprising to see the indicators being mixed. Some are
+    stronger and some are a bit weaker. So you've got to look at the whole picture and
+    not focus too much on any one or two specific indicators.
+
+[00:00:49] SPEAKER_00
+    There's a lot of people who are concerned that you might be late getting to the
+    economy if you wait for unemployment to rise significantly. On the other hand, you
+    might see inflation rise fast. What about the compromise that's been floated by some
+    people that you cut rate once and then you wait?
+
+[00:01:08] SPEAKER_02
+    Well, so you do have to be thinking about all of it. We cannot wait until all of the
+    uncertainty is behind us. You've got to make decisions in real time. So I think that
+    part is true. It is a complex context for monetary policy because I see upside risks
+    to inflation related to tariffs. We're already starting to see some of that. that
+    and downside risks on the labor market side and so it's about balancing those
+    features um and i don't get ahead of a decision that we're going to make four four
+    weeks from now we're going to see data in between now and then but it's going to be
+    about balancing those to uh to really offset our risks and focus on both sides of
+    that mandate well i know data is important but it's also backward looking so what
+    are companies in your district telling you about their plans for both employment and
+    prices yeah absolutely because i do think that complementing all of the statistical
+    analysis that we are always per you know i'm a total dated geek right you got to be
+    in this role with what we're hearing is really important and what i'm hearing is uh
+    pretty consistent with what i'm seeing in the data actually and so on the labor
+    market side while the job growth has certainly slowed it's somewhat more
+    concentrated at the same time a number of those indicators are quite healthy and and
+    so on that side of it they're uh you know i think that their arguments for um taking
+    a bit more time but i'm very focused on how those upside those downside risks are
+    evolving and then on the inflation side what i'm hearing is that early days in terms
+    of the impact of tariffs coming through into prices over time for a number of
+    different reasons so what i'm hearing from firms around my district which is most of
+    new england and what we're seeing in the data as we do that analysis at the boston
+    fed are pretty much telling a similar story from that context i was looking at where
+    inflation was the last time that we were here and heard a jackson hole speech versus
+    now and it's crept higher it's gone in the wrong direction when you look at cpi it's
+    basically ground around the same place in core pce why did there seem to be
+    confidence before that inflation was on a sustainable path down to two percent why
+    is it no longer well you know that underlying inflation i was quite confident a year
+    ago that that trajectory was back down to restoring price stability and in terms of
+    what i hear around the district high price level and concern about inflation is one
+    of the number one things that i hear about which is one of the reasons i'm so
+    focused on the importance of that side of the mandate as well as maximum employment
+    but you know the tariff impacts are significant and we have done analysis in the
+    boston fed understanding that it's not just direct imports but the range of goods
+    and services that we're going to have to buy on imported intermediate goods as well
+    a much broader range it would surprise many people how many kinds of services
+    actually use imported intermediates as part of what's happening there and so we are
+    anticipating that over the next couple of quarters so the rest of this year into
+    early next year inflation is going to remain elevated and then my baseline would be
+    it would start to come back down but i don't rule out a larger and more persistent
+    impact to mike's earlier point that this is going to be the case with the current
+    inflation is that it's going to be more restrictive as opposed to cutting by 25
+    basis points or even 50 basis points because would that really cause runaway
+    inflation at a time when i know that the chair has talked about policy being
+    relatively restrictive well it's about the balance right i mean the inflation side
+    and again that is what i hear about in every uh conversation i have across the first
+    district which is most of new england and so it's about balancing understanding that
+    preserving healthy labor markets also really matters for the public. And so doing
+    that balance, I would say it's not a done deal in terms of what we do at the next
+    meeting, but a range of possibilities is on the table and we're going to get more
+    data between now and then.
+
+[00:05:13] SPEAKER_00
+    Definitely. And everybody out there listening, that's good advice. Wait, don't bet
+    yet. Is it more likely that we see a rapid rise in unemployment? Because that tends
+    to be what happens when it starts to go up. Or a more long-term but steady rise in
+    inflation that would lead to inflation expectations becoming unknown?
+
+[00:05:37] SPEAKER_02
+    Well, so from my perspective, the risks on the two sides have come into rough
+    balance. And so that's a really complex context for monetary policy when you could
+    see the unemployment rate rising and you could see higher inflation. You know, my
+    baseline is not one, one that is as concerned about inflation expectations rising at
+    the moment. Earlier in the year, I had more concerns about that. I would say that at
+    the moment, monetary policy is kind of modestly restrictive. That's actually
+    appropriate for a period when inflation is elevated. We haven't brought back price
+    stability, at which I am more than, I'm totally committed to. But at the same time,
+    there are those risks with the slower employment growth that could lead unemployment
+    rates to rise and balancing. So I think at the moment where we are is appropriate.
+    But if we start to see worsening labor market risks relative to inflation and
+    starting to dial back, the restrictedness would become appropriate.
+
+[00:06:37] SPEAKER_01
+    And Dr. Collins, I was going to ask you a bow tie question about the privilege of
+    taking your Ph.D. under Rudy Dornbush and what it means for the future of the dollar
+    and that. Unfortunately, the economist Donald Trump is watching. Thank you,
+    President Trump, for watching this morning. May I quote, the United States is the,
+    quote, hottest, unquote, country anywhere in the world. There is no other country
+    that is even close. And just think one year ago, we were a, quote, all caps dead
+    country with no hope of ever seeing all caps greatness again. But that all changed
+    on Election Day, November 5th, 2024. Many, including Ken Rogoff of your Harvard,
+    line up and say markets all time high, economy okay, inflation edging up. Market
+    speaking, is the Fed too exposed right now? Does the Fed just have to wait because
+    so many things are firing on all cylinders, as the president just noted?
+
+[00:07:37] SPEAKER_02
+    Well, you know, I am laser focused on the data and the range of data from what's
+    happening in the relative short term to what the indicators are suggesting in terms
+    of longer term trajectories. I think, as I said earlier, those underlying
+    fundamentals are still quite healthy.
+
+[00:07:52] SPEAKER_01
+    Have we broken the disinflation vector here? We sit at this Jackson Hole where we
+    got a service vector and a goods vector nudging upwards.
+
+[00:08:01] SPEAKER_02
+    I think my baseline is, again, it's going to remain elevated for some time related
+    to those tariffs, which are still unfolding. There's a lot of uncertainty with that.
+    But it's possible that we'll see more persistence. There are a lot of unusual
+    dimensions of behavior right now, which means that some of the history doesn't give
+    us as much of an indicator of how things are going to unfold. We got to realize
+    that. But again, we can't wait until all of that unfolds. We have to wait until all
+    of that uncertainty is resolved before we make our decisions. Those fundamentals are
+    still healthy. And keeping that balance in mind of the mandate that Congress gave us
+    for price stability and maximum employment is where I will keep my focus. We just
+    have about 30 seconds. What's Fed Chair Powell going to say?
+
+[00:08:41] SPEAKER_03
+    No one's listening.
+
+[00:08:44] SPEAKER_02
+    Well, I don't want to get ahead of the chair. He's going to talk about, obviously,
+    the framework. We have had a robust process there, which I feel really good about,
+    and about what he's seeing in our conditions and the outlook.

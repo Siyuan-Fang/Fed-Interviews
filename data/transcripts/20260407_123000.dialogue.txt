@@ -1,0 +1,233 @@
+# 20260407_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 24 turns
+# audio 00:13:32 | processed in 52s (15.6x real time)
+# generated 2026-11-30T11:02:01+08:00
+
+[00:00:02] SPEAKER_00
+    Bloomberg Audio Studios. Podcasts. Radio. News.
+
+[00:00:07] SPEAKER_02
+    Good morning, and we'd like to welcome all of our viewers and listeners on Bloomberg
+    Television and Radio Worldwide. I'm here at the New York Fed with the president of
+    this regional bank, John Williams. Thank you very much for joining us this morning.
+    Well, welcome to the New York Fed. We have so much news and headlines about Iran
+    today, and it does affect people's economic lives a lot. But I know you can't make a
+    forecast, but what's the best estimate that your people have been able to come up
+    with now for what this is going to do to inflation and how quickly?
+
+[00:00:42] SPEAKER_01
+    Well, I think it will directly go into headline inflation because energy prices are
+    an important component of that. So I expect headline inflation to actually be
+    elevated, you know, in the middle of this year. Of course, if energy prices come
+    back down or stabilize, then that won't add more. So right now, my view on inflation
+    is we're looking at an inflation rate for the year as a whole of something like two
+    and three quarters percent. But, of course, it depends what happens with energy
+    prices. What could we get to in the meantime?
+
+[00:01:10] SPEAKER_02
+    What's the sort of thinking about where inflation on a numerical basis could end up?
+    Well, again, it's hard to predict that.
+
+[00:01:19] SPEAKER_01
+    Estimate, not a forecast. Clearly, we can get into, you know, above 3 percent
+    inflation. I think, you know, market's expectations right now are. For CPI to be,
+    you know, something like three and a quarter percent over the next year. So, but it
+    really depends on what happens, both in terms of how high do energy prices get, but
+    also how long they stay high or whether they come back down. Personally, I'm also
+    very focused on what's happening with underlying inflation, core inflation,
+    inflation expectations and other indicators as well. Besides what's happening to
+    energy prices, understanding the broader picture. Well, what's happening with core
+    inflation? Yeah, so there, I think the story hasn't changed very much. Clearly.
+    Higher energy prices does add a little bit to core inflation. You think about
+    airfares, which is part of core inflation, but is influenced by, you know, fuel
+    prices. So I expect that to add maybe, you know, a tenth or two to core inflation
+    over the year, the energy price component. But we've seen tariff rates come down.
+    We've seen some other, I think, more positive signs on underlying inflation. So
+    overall, I'm kind of where I've been for a while with core inflation around two and
+    a half percent this year.
+
+[00:02:28] SPEAKER_02
+    Well, how long, how high, how fast would inflation have to move to merit a rate
+    response?
+
+[00:02:36] SPEAKER_01
+    Well, I think really it does go back to kind of the full kind of set of factors
+    influencing inflation. And I'm going to bring up tariffs because it is a big part of
+    the story so far about why core inflation has been elevated. So I am watching, you
+    know, imported good prices, looking at core inflation, inflation expectations. And
+    then obviously on top of that, what's happening to food and energy. So to my mind,
+    monetary policy today is really well positioned given where all of those dynamics
+    have been playing out and well positioned to kind of wait and see on some of the
+    effects of, you know, what's happening today. This isn't, I'm not saying we're just,
+    you know, in some kind of we can't act. I think this monetary policy is exactly
+    where it needs to be. And then we can respond if the situation changes. Right now, I
+    think that monetary policy, though, is pretty well positioned, you know, given what
+    we've been seeing so far. Monetary policy is well positioned, but what about the
+    economy? What's the state of the economy? Well, you know, if you asked me this a
+    month or two ago, we would be talking about remarkable resilience of the economy
+    growing at 2% last year, looking to grow even faster this year. Clearly, with the
+    conflict in the Middle East, that changes that a bit. So I'm, you know, consumers,
+    families are going to be paying higher fuel costs, gas price, with the gas price
+    increases. So I've been bringing down my forecast. Growth this year, probably
+    somewhere between 2% and 2.5% for growth this year. And unemployment rate probably
+    staying around where it is now, 4.3%. And, you know, economy that's, you know,
+    continuing to grow, but roughly at trend. Again, driven by consumer spending and
+    investments, especially in AI.
+
+[00:04:15] SPEAKER_02
+    Well, you mentioned unemployment. You cut rates in the last year. We were told
+    basically to prop up the labor market. What is the state of the labor market? Is
+    that accomplished?
+
+[00:04:26] SPEAKER_01
+    Well, it's hard to read all the tea leaves because it's a pretty complicated
+    situation with the labor market. We are seeing some, you know, various kind of
+    different signals. My view is if you look at the unemployment rate, it's today at
+    4.3%. It's about where it was in July. So we've seen some, you know, stability there
+    in terms of the unemployment rate and in job openings and some of the other
+    indicators. So I feel like we've gotten the labor market, we've seen the labor
+    market much more stable now. Definitely not a labor market that's weak. I mean,
+    based on the economic indicators. That said, if you look at the surveys, including
+    the survey that we do and the conference board survey, that's not how people are,
+    you know, kind of feeling about the labor market. Definitely we've seen a continued
+    process of people being more pessimistic about the labor market. Not about a
+    recession or something, but just a view that this is a pretty low hire, low fire
+    labor market. And maybe the kind of views are not as strong as you would think just
+    looking at the average. Aggregate payroll and unemployment data.
+
+[00:05:28] SPEAKER_02
+    You're well positioned to do whatever you need to do to help the economy. But can
+    monetary policy really do a lot in these situations? What's the lag? Jay Powell was
+    talking about it could be a year from now before it hits the economy, whatever you
+    did.
+
+[00:05:41] SPEAKER_01
+    Yeah, absolutely. So monetary policy, based on all the kind of historical evidence,
+    takes about a year to have its full effect on the economy and even longer on
+    inflation. So we always have to be forward looking. We have to be thinking about
+    where is the economy going to be rather than where. Where it is today or where it's
+    been in the past. So that means trying to, you know, think through where is
+    inflation going to be, you know, later this year or next year. Where is the economy
+    going to be? Now, I do, you know, I go back to kind of the analysis we've done. I do
+    expect underlying inflation eventually later this year to start coming back down
+    because the effects of tariffs on inflation will start to wane. I do expect, you
+    know, a continuation of the kind of good, you know, positive movement in underlying
+    inflation. But we'll have to watch. Does that continue? And again, what happens in
+    terms of the conflict and its effects on inflation?
+
+[00:06:33] SPEAKER_02
+    We're worried about the Iran war. We're worried about tariffs. People are worried
+    about AI. And you mentioned the consumer sentiment numbers. But the economy has been
+    fairly resilient. Why?
+
+[00:06:48] SPEAKER_01
+    Well, I think America has the best productivity, highest productivity in the world.
+    It's got the highest. It's among the highest productivity growth. We are a
+    remarkably resilient, innovative, dynamic economy. And I think, you know, new
+    technology is making a big difference, not just AI, but more broadly. We've seen
+    productivity growth that's actually been, you know, above par for the past six
+    years. So I think there are some fundamentals that are driving, you know, solid
+    gains in productivity, in real incomes, and, you know, demand for, you know, demand
+    to hire people. But there's. You know, there's these various cross-currency you
+    mentioned. So, again, last year, the story, the surprise was the economy was so
+    resilient despite the uncertainty, despite other, you know, factors like the
+    tariffs. This year, you know, it's another test of that resilience. But investment
+    in AI and data centers, I think, will continue to be strong this year. And for, you
+    know, as long as the economy continues to grow, I think consumer spending will
+    continue to be a very positive factor.
+
+[00:07:51] SPEAKER_02
+    Well, along those lines, what's your. Read on average hourly earnings for wages or
+    whatever measure you want to use. Average hourly earnings came down to three and a
+    half percent. What's a sweet spot? What's a level at which it won't be a concern?
+
+[00:08:08] SPEAKER_01
+    Yeah, I think we're at that level. If you look at all the different indicators and
+    now we have some very good real time indicators. We have, you know, the standard
+    official statistics. I think pretty much all of them are telling us that
+    compensation is continue to grow real compensation. Is is growing and it's growing
+    in a way that's consistent with productivity growth we're seeing. So to my mind, the
+    labor market and, you know, whether you look at the unemployment rate or and you
+    look at wage growth, these are not factors pushing up inflation at all. So I feel
+    like we're we're at a good place for that. And I think that's consistent with what
+    we're seeing in the labor market in general.
+
+[00:08:47] SPEAKER_02
+    You've been traveling around the state of New York lately. What are you hearing from
+    CEOs for a long time? The story. Has been we're just sitting there because we don't
+    know what's going to happen.
+
+[00:08:59] SPEAKER_01
+    I think that story has changed a bit. You know, the when you think about how do you
+    respond to uncertainty? The first thing you probably do is you pause any longer term
+    plans around hiring and investment and try to figure out what to do. I think a lot
+    of CEOs have said, well, we're past that. So now we just have to navigate a world
+    with with higher uncertainty, make the decisions that make sense, make the
+    investments that make sense. And you hear about. That a lot with AI and investments
+    in AI. So I think we're we're kind of in the second stage. You will respond to
+    uncertainty is really about, OK, we need to make decisions. Let's let's move
+    forward. And I think that's consistent with what we're seeing. You know, we're
+    seeing positive job growth. We're seeing an economy that continues to grow and
+    invest. Well, are people talking at all about cutting back? Well, it's interesting
+    on that. I mean, going to the specific question, I think most of the conversation
+    that the CEOs, most of them are talking about. Is really about making smart
+    decisions, hiring people with AI skills, not hiring in areas that may be jobs we
+    don't need because we could use AI. So there's a lot of, I think, thought going into
+    that, but not in terms of, you know, we need to cut back our labor force. You know,
+    of course, you see this with the data, too. We're not seeing high, high levels at
+    all of initial claims for unemployment or layoffs. So I think it's a low hire, low
+    fire and low unemployment economy. It's unusual. It's unusual. It's an unusual mix,
+    but I think that's where we're still seeing even today.
+
+[00:10:29] SPEAKER_02
+    The next FOMC meeting at the end of the month is Jay Powell's last as chair, maybe.
+    What's your understanding as the vice chair of the Open Market Committee about what
+    happens if Kevin Warsh is not confirmed by then?
+
+[00:10:43] SPEAKER_01
+    Well, Chair Powell already spoke to that recently in terms of the Board of
+    Governors. I'll speak to the FOMC, the Federal Open Market Committee. I mean, every
+    January we have a vote about selecting a chair. And a vice chair. And that vote is
+    in place for throughout the year. So there's no issue of continuity. There's no
+    issue of anything. You know, that's all in place. Typically, we have this vote in
+    January for the chair of the FOMC. Or if a new chair is confirmed by the Senate,
+    then that person becomes the chair of the FOMC. But I would just highlight the most
+    important thing here is that, you know, we're just focused on doing our work.
+    There's no issue about continuity or things like that at the FOMC. We're just, you
+    know, doing what we always do, which is digging into all the data, you know, trying
+    to do our very best to achieve our maximum employment and price stability goals.
+
+[00:11:37] SPEAKER_02
+    So basically, if Warsh is not confirmed, you don't have to do anything. You just
+    continue on. Exactly. At the FOMC, just continue on. Now, Kevin has come in, come
+    out and said that there's a lot of things he would like to change. And we won't go
+    down the whole. Laundry list. But how effective do you think with this FOMC, with
+    this board, can he be in affecting change in the short run? Are we looking at some
+    sort of massive change in the way things are done? Or is this going to be a process
+    that takes place over years?
+
+[00:12:14] SPEAKER_01
+    Well, at first, you know, Kevin Warsh understands the Federal Reserve very well. He
+    was a governor. I knew him then. I think he has a keen understanding of what our
+    mission is and the importance of what. You know, I can't speak for him and I haven't
+    spoken to him lately, but I do expect that when he when he does get confirmed by the
+    Senate, that he will share his views and perspectives as he thinks about, you know,
+    what he wants to accomplish as chair. And, you know, I've worked now with in with
+    four different chairs and in many governors and very many presidents. And the most,
+    you know, I think the most common element of all this is when people come into the
+    Federal Reserve, they understand the importance. The importance of the work we do,
+    the importance of the mission to the American people. And that's that's exactly what
+    I expect when Kevin Warsh rejoins, if you will, the Federal Reserve.
+
+[00:13:04] SPEAKER_02
+    Now, one of the open questions is what happens to Chairman Powell when he's no
+    longer chairman, but still a governor? Would you like to see him stay on?
+
+[00:13:14] SPEAKER_01
+    Well, that's a decision for Chair Powell. And I don't have any comment on that. I
+    leave that to him.
+
+[00:13:22] SPEAKER_02
+    Well, we'd like to thank you very much for talking with us. This morning, John
+    Williams, the president of the New York Fed and vice chair of the Open Market
+    Committee, will send it back to you.

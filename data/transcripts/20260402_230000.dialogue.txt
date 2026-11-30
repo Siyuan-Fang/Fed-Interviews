@@ -1,0 +1,78 @@
+# 20260402_230000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 9 turns
+# audio 00:04:45 | processed in 17s (16.6x real time)
+# generated 2026-11-30T11:01:09+08:00
+
+[00:00:00] SPEAKER_00
+    Out front now, Austin Goolsbee, President of the Federal Reserve Bank of Chicago.
+    Austin, great to have you. And this is a really dire warning from some oil analysts
+    that oil could spike as high as $200 per barrel if the Strait doesn't reopen soon.
+    It's an astounding number. How seriously should we be preparing for that?
+
+[00:00:20] SPEAKER_02
+    Well, it's a pretty serious situation. And of course, it all depends on how long it
+    would last. If this were a thing that there was a spike in the price of oil, like
+    what we've seen now, but even more, but it quickly went away, it seems like the
+    overall impact on the U.S. economy might be limited. If this is going to be an
+    extended period over weeks, over months, or longer, you will like... You'll very
+    likely see that start showing up in consumer confidence measures. You'll see it out
+    the window when you drive by the gas station. But there's also the hidden indirect
+    effects. It will also affect the price of fertilizer, so you're going to have an
+    impact on food prices. Much of the manufacturing, which is just-in-time
+    manufacturing, so at any given moment, a lot of the parts, components, and supplies
+    are being shipped from one place to another place. They will be affected, too. So if
+    this is an extended increase in costs, it'd be a pretty tough supply shock for the
+    U.S. economy.
+
+[00:01:26] SPEAKER_00
+    It has been one year, actually, to the day since Trump's so-called Liberation Day,
+    which was that day where, at the White House, he announced those double-digit
+    tariffs on America's trading partners and predicted that this would happen as an
+    adult, as a result, I should say.
+
+[00:01:44] SPEAKER_01
+    Jobs and factories will come roaring back into our country, and you see it happening
+    already. We will... Supercharge our domestic industrial base.
+
+[00:01:55] SPEAKER_00
+    So as we know, Austin, that has not happened. There are 89,000 fewer manufacturing
+    jobs in the U.S. since Trump said that, according to his own Labor Department. Did
+    you think that there was any chance the president could make good on that promise?
+    Are you surprised that this is what's happened?
+
+[00:02:13] SPEAKER_02
+    Well, at the Fed, we're out of the fiscal policy and the tax business, which tariffs
+    are definitely in. So we just take the conditions as they come and try to figure out
+    how do we stabilize prices in this country? How do we maximize employment? I do
+    think we've got a little bit of an unfortunate timing that we had a series of tariff
+    shocks coming through 2025. Inflation started kicking back up again to an
+    uncomfortably high rate, and we were hoping that it was then going to fade and be a
+    one-time transitory. Right. Right. Increase in inflation. For the oil prices now to
+    be rising like this before the previous one has faded out, there can be some
+    complications with that. And if you looked in past history, when the price of
+    gasoline goes up a lot in a short period of time, people's expectations, consumers'
+    expectations of where inflation is going to be over the next 12 months start going
+    up pretty significantly. And that will potentially put us in. Into a tougher spot
+    still.
+
+[00:03:24] SPEAKER_00
+    Yeah. With that increase since Trump's tariff announcement, you also know you have
+    the Bank of America warning the Fed's favored inflation gauge will, quote, surge
+    imminently to a peak of nearly 4 percent this quarter and won't move back to the
+    Fed's preferred 2 percent until next year because of the war. How worried are you
+    that we could see that number? How do we prepare for that?
+
+[00:03:49] SPEAKER_02
+    I mean, I am concerned about that. Right. I've been saying underneath all of this,
+    if we could stop putting stagflationary dust in the air, I do think that there was
+    some solidity in the economy and that we could continue growing. We're just going to
+    have to see how this plays out. It's adding another level of uncertainty on what as
+    we as I go around the Midwest here in the Chicago Fed District, I talked to a lot of
+    manufacturers. They have for months been talking about the impact. That the
+    uncertainty has they say we're just going to sit on our hands and wait until we can
+    figure out what the rules of the road are and how things are going to play out. I
+    think that's contributing to why the hiring rate is so low. We're in this low
+    hiring, low firing kind of environment. That's a reflection of uncertainty.
+
+[00:04:42] SPEAKER_00
+    Austin Goolsbee, appreciate you being with us tonight. Thank you.

@@ -1,0 +1,305 @@
+# 20250324_174500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 42 turns
+# audio 00:14:58 | processed in 69s (13.0x real time)
+# generated 2026-08-14T00:37:14+08:00
+
+[00:00:00] SPEAKER_01
+    The president came out a short time ago and said the Fed should lower interest
+    rates. When he talks,
+
+[00:00:05] SPEAKER_00
+    do you listen? Well, we hear lots of voices. I would say my job is really to talk
+    within the 6th district and see where policy should go based on what I'm hearing in
+    terms of the momentum of the economy. And today, what I would say is there's a lot
+    of uncertainty. Forecasting is maybe a bit more challenging than it's been in the
+    past. But I stay on my job to just talk to the business folks that we see and hear
+    from them to understand sort of what's happening on the ground. And that really is
+    the thing that informs me very much.
+
+[00:00:39] SPEAKER_01
+    Well, this is the part where I'm normally going to try to pry out of you some sort
+    of guidance on future interest rate moves. But when you look at the summary of
+    economic projections, the dot plot from last week, one gets the impression that you
+    don't really have a clue at this point.
+
+[00:00:55] SPEAKER_00
+    Well, what we've heard and what I've heard is that we don't really know where the
+    economy is going to go. Business leaders don't know. Families don't know. And local
+    policymakers don't know either. So one of the things that really has impressed upon
+    me is the idea that people are taking on board information as it occurs. What
+    they're hearing are things that are leading to expectations that there'll be upward
+    pressure on prices so that inflation will happen longer. And I've taken that on
+    board. So my projection of where inflation is going to go this year is pretty much
+    sideways. And we won't get back to a more neutral level of inflation, our 2% target.
+    I don't project until sometime early in 2027. But it is very much hearing people
+    take in the latest news, figure out what that means for them. And then I will
+    respond to that in terms of how I think about the economy's trajectory and policy.
+
+[00:01:48] SPEAKER_01
+    Last month, you said you thought that we would have two rate cuts this year. The dot
+    plot didn't change, still calling for two rate cuts. But a number of people move
+    their dots up to say maybe we get fewer than that.
+
+[00:02:00] SPEAKER_00
+    Were you one of those? I was one of those. So I was a two. I moved to one, mainly
+    because I think we're going to see inflation be very bumpy and not move dramatically
+    and in a clear way to the 2% target. Because that's being pushed back. I think the
+    appropriate path for policy is also going to have to be pushed back in getting us to
+    that neutral level.
+
+[00:02:20] SPEAKER_01
+    Well, some of your colleagues also moved their dots down, suggesting that we might
+    see more rate cuts, probably because they think the economy will weaken. What do you
+    think the odds of a economy weakening because of fiscal policies are?
+
+[00:02:35] SPEAKER_00
+    Well, what I would say is I am hearing more concerns about the trajectory of the
+    economy. That's undoubted. But what I also will say is the data that's come in to
+    date has not actually shown that. And we've still seen a resilient economy. I do
+    know that consumer sentiment has started to take a dip. And the question that we
+    face right now is, is consumer sentiment going to be a leading indicator like it was
+    pre-pandemic? Or is it going to be a leading indicator like it was pre-pandemic? Or
+    is it going to be something that doesn't really translate into actual observed
+    behavior in the economy as how it played out for most of the pandemic? Right now,
+    it's an open question. And it's one of the things I'm going to be watching very
+    closely in the months to come.
+
+[00:03:12] SPEAKER_01
+    Well, it's hard to know for sure what consumers are going to do. But you talk to
+    business leaders all the time. What's the general attitude of CEOs right now about
+    business outlook and about their plans for, say, hiring or even raising prices?
+
+[00:03:27] SPEAKER_00
+    So, you know, we actually have started to ask our business leaders exactly this
+    question. Where do you think pricing pressures are going to go? Higher or lower?
+    What we've heard consistently is they think they're going to go higher. Then we ask,
+    what do they think is going to happen in terms of their sales? And they're also
+    quite bullish on the sales rising as well, which says to me, they think that
+    consumers are going to be able to manage these higher levels of prices and whatever
+    changes in prices that happen moving forward. We'll have to see if that actually
+    plays out. I think that would be one of the big questions and stories that emerges
+    through the course of 2025, namely how the consumer manages in the face of these
+    elevated price levels.
+
+[00:04:06] SPEAKER_01
+    Well, if companies are saying prices are going to go up, are they going to pass that
+    along if tariffs come on and add to the cost of their materials?
+
+[00:04:15] SPEAKER_00
+    Well, we've done surveys to ask this question as well. And what we've gotten in
+    survey responses is, yes, they're expecting to try to pass these through. The
+    expectations about unit price costs going up is clear. But if you look at in our
+    surveys about what they're expecting for price changes, the amount of price change
+    they're expecting almost matches the cost change one for one, which says a complete
+    pass through is the expectation. And then again, we'll have to see what happens in
+    terms of whether consumers take that on board.
+
+[00:04:42] SPEAKER_01
+    What are they telling you about the labor market and their plans for employment
+    going forward?
+
+[00:04:46] SPEAKER_00
+    Well, labor markets, they're still tight, not as tight as they were two years ago.
+    But what we hear from most businesses is that's not a source of worry for them. I
+    feel like if they can get, if they need workers, they'll be able to get them. And
+    that wage pressure is not really outsized relative to where they were pre-pandemic.
+    So folks are feeling pretty good about the prospects in terms of workers.
+
+[00:05:08] SPEAKER_01
+    Border crossings are way down and deportations are supposedly ramping up. What do
+    you hear from the service industries about their abilities or even construction to
+    find workers?
+
+[00:05:18] SPEAKER_00
+    Well, we haven't been hearing this as an across the board thing, but we are hearing
+    from particular sectors that there is a shortage that's starting to emerge in terms
+    of work crews on housing construction. We're just going to have to watch to see if
+    that remains isolated or whether it becomes something that is more widespread, which
+    then will have implications for the ability of the economy to meet the demand that's
+    out there.
+
+[00:05:43] SPEAKER_01
+    You were talking about consumer sentiment. What do you make of the rise in inflation
+    expectations, which at least in the Michigan survey has been fairly dramatic?
+
+[00:05:51] SPEAKER_00
+    Well, as you know, for many, many years, short run inflation expectations have
+    really matched where people are. And I think seeing the hell of it, I think it's a
+    good thing. I think it's a good thing. I think it's a good thing. I think it's a
+    good thing. I think it's a good thing. I think it's a good thing. I think it's a
+    good thing. I think it's a good thing. Hearing the talk about the tariffs and
+    hearing the idea that tariffs push up prices, I think has shaped people's
+    expectations in the short run. It's the medium and the longer term that I'm trying
+    to focus on much more. There, the reaction has been far less dramatic. But to the
+    extent that that starts creeping up, that'll be something that I'll have to worry
+    about.
+
+[00:06:21] SPEAKER_01
+    Well, there was a lot of pearl clutching on Wall Street when Chairman Powell
+    suggested that the impact of tariffs on inflation would be transitory. Would you use
+    that characterization?
+
+[00:06:32] SPEAKER_00
+    Well, I try not to use that word anymore. I will just say that. But I do think that
+    we have to acknowledge that historically, when tariffs have played out, there's been
+    a one time jump in prices. And then the economy's return to its usual trajectory,
+    such that policy doesn't have to respond to it. For me, I think there is a question
+    about whether that's going to happen this time. We just we've just gone through a
+    period of elevated inflation. So it is very much on the consumer's mind. And I think
+    that's a good thing. I fear that they might be more sensitive to higher prices today
+    than they have been in the past. But they might not. And we'll just have to see how
+    that plays out.
+
+[00:07:08] SPEAKER_01
+    Well, this whole question of seeing how it plays out, given how we're getting
+    government by tweet and things change all the time. Are you sort of foreclosed from
+    acting preemptively? Are you going to be necessarily behind the curve?
+
+[00:07:21] SPEAKER_00
+    I don't think we're going to be behind the curve, mainly because we know we're
+    waiting. And so from my perspective, the longer you have to wait, that means you're
+    going to have to wait. And the longer you have to wait, the longer you have to wait.
+    And so I think that the longer your actions, when you decide that it's clear where
+    the economy is going, are going to have to be larger than they would be otherwise.
+    So I would say we don't want to make, if not in our interest, just move in one
+    direction, find out that the economy is going a different way and then have to undo
+    that. I'd much rather take the time, make sure that when we act, it's acting
+    appropriately to where the economy is. And we can make sure that we stay close to
+    our dual mandate objectives.
+
+[00:07:57] SPEAKER_01
+    Now, you produce the GDP. now number from the Atlanta Fed. It's gotten a lot of
+    publicity lately. Yes it has. Not for its cheery news but even adjusted for gold.
+    It's sort of unchanged which is a big drop from the growth rates we've seen. Do you
+    think we're in the midst of a real slowdown or was this just sort of a temporary dip
+    at the beginning of the first quarter.
+
+[00:08:18] SPEAKER_00
+    Well we'll have to see. You know GDPNow is a now cast. So it takes data as it comes
+    in through the course of the quarter. What I would say is the drop from the two
+    point two percent down to anywhere from zero to a half a percent is a sign that that
+    that that suite of data that set of data that came in is suggesting slowdown. We'll
+    have to see what that looks like for the end of the quarter. I will say most
+    businesses I'm talking to aren't reporting to me that they're seeing that kind of a
+    slowdown. So we'll just have to wait and see what happens.
+
+[00:08:47] SPEAKER_01
+    Well if the economy slows a lot which would suggest maybe that lower rates are
+    needed but inflation hasn't come down to two percent and you want to have higher
+    rates to quell inflation. If you have that sort of stagflation which do you choose
+    to act on.
+
+[00:09:05] SPEAKER_00
+    Well I'm not jumping the stagflation yet. So I'm just going to say that. But I've
+    been saying for a long time it is paramount that we get inflation back to our two
+    percent target. That's the thing that I'm laser focused on to the extent that the
+    labor market and the economy does weaken. And we're not seeing that now. I'll have
+    to manage that when that happens. But right now it is let's get inflation back to
+    two percent. That's one of the reasons why I've been comfortable keeping our policy
+    in a restrictive stance to make sure that we are trying to push that target and that
+    measure to the number that we're trying to get it to.
+
+[00:09:40] SPEAKER_01
+    If I could say this politely one of the constants with the Fed's forecast about
+    inflation is that you keep pushing out the time frame for getting to two percent.
+    What's keeping inflation sticky at this point. And what should we look for to see a
+    sign that it is actually going to come down because PCE is expected to come in. So
+    I'll just say I haven't always been pushing out the time frame.
+
+[00:10:01] SPEAKER_00
+    There will be no but what I would say is this we know housing numbers have not come
+    in as is not normalized as fast as others have as well. We know the goods prices in
+    the most recent period have risen a bit. And we're going to have to keep an eye on
+    that. I hear a lot about eggs and the like. And then we also know that service
+    prices have seemed to have leveled off. So one of the questions that I have in my
+    head is are we seeing a fundamental change from the trends that we had been seeing
+    over the last two years. That's not my baseline out outlook but it's a possibility
+    and it's one of the things that me and my team will be watching closely in the next
+    six to eight weeks.
+
+[00:10:47] SPEAKER_01
+    Well suppose inflation stays about where it is and remains sticky but doesn't go up.
+    Is the Fed funds rate properly calibrated for that level of inflation.
+
+[00:10:57] SPEAKER_00
+    Everyone I've talked to has given me information to suggest that it is. We will just
+    have to see with all the other pressures that are going on whether we have to adjust
+    and adapt based on new realities. So I think it will be an interesting question the
+    extent to which we do see upward pressure on prices as these tariffs come in. And it
+    depends really on the suite of tariffs that we see. It'll be interesting to see how
+    consumers take this on board. I think it'll be the intersection of multiple factors
+    and forces that will determine really what level of policy we need to be at.
+
+[00:11:33] SPEAKER_01
+    Well do you think at this point you have a problem with monetary policy transmission
+    in the sense that you've been cutting rates since September. But market rates have
+    basically stayed range bound and haven't followed you down.
+
+[00:11:46] SPEAKER_00
+    I don't think it's a transmission issue. I actually think it's a collective dynamic
+    issue. As you know the longer rates are our function of things other than just what
+    we set our policy rate as. And there's been a lot of change in there to the extent
+    that there is uncertainty has gone up. You might expect rates to be stubborn on the
+    high side. And so I look at it as a much more meta picture and really try to keep in
+    mind that we don't control the whole economy. We control our policy rate. And that's
+    what really what we have to stay focused on.
+
+[00:12:15] SPEAKER_01
+    Let me go back to the beginning of our conversation and ask if you or the system
+    have heard. From the administration. Besides these tweets or random comments the
+    president makes.
+
+[00:12:29] SPEAKER_00
+    I've not heard anything. And you know I'm I will just keep reaching out doing my job
+    the way I have. And hopefully we will get to a place where the economy is stabilized
+    and both of our mandates are at target.
+
+[00:12:42] SPEAKER_01
+    Well you and your colleagues talk a lot about that having no role in fiscal policy.
+    Do you think the administration should have any role in monetary policy.
+
+[00:12:51] SPEAKER_00
+    Well there is an opinion. And then there's role. To me I would say we are going to
+    make our decision based on the task that we have at hand. We have an FOMC. We have
+    19 measure members. We have the Federal Reserve Act which guides us in terms of
+    doing that. And as long as that's the law of the land that's what I'm going to focus
+    on doing.
+
+[00:13:10] SPEAKER_01
+    Do you find any issue with the Fed's credibility from all this outside chirping at
+    you.
+
+[00:13:16] SPEAKER_00
+    So I'll just say from the time I've been in this job folks have had comments on what
+    the Fed should do. So I saw that buy in a. You know I've been talking to a lot of
+    people about what the Fed should do. I've been talking to a lot of people about what
+    the Fed should do and it has sort of itself has not really been a factor. I do think
+    that we have a lot of credibility and I talk to lots of folks that almost at the end
+    of almost every meeting. I get thanked for what we're doing as a collective. And to
+    me that's the that's the true measure whether when folks that are out there in the
+    economy doing real things talk to me and provide feedback. The feedback has been
+    appreciation appreciation about how we've approached the job and the desire for us
+    to keep doing it.
+
+[00:13:51] SPEAKER_01
+    One last question for our friends on the money market. desks around Wall Street.
+    You're cutting down on QT to five billion a month for treasuries. Do you anticipate
+    ramping that up again or is this basically it until you decide to stop.
+
+[00:14:07] SPEAKER_00
+    So my my preference would be to stay at this rate for a while until we stop. As you
+    know and as your friends on the desk know it's not clear exactly what the threshold
+    level of reserves is at which point money markets might start to function less
+    smoothly. I don't want to get to that that level where we're closer to it now than
+    we were a year ago. So for me slowing down to make sure we don't go too far is fully
+    appropriate.
+
+[00:14:34] SPEAKER_01
+    Would you ever sell mortgages.
+
+[00:14:37] SPEAKER_00
+    I would think about it. You know the committee definitely has as a goal moving out
+    of the mortgage backed security space into into treasuries. But now we just have to
+    make sure that if we're going to go that route and I'd say we've not had any
+    conversation. Stations on that. We do it in a way that doesn't disrupt either the
+    mortgage market or money markets more broadly.

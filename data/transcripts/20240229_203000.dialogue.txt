@@ -1,0 +1,156 @@
+# 20240229_203000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 15 turns
+# audio 00:09:44 | processed in 36s (16.1x real time)
+# generated 2026-08-13T23:49:42+08:00
+
+[00:00:02] SPEAKER_01
+    Welcome back to Yahoo Finance Live. I'm Jennifer Schonberger. While the Federal
+    Reserve's preferred inflation gauge showed prices heated up in January, this on the
+    back of a hotter CPI and PPI, raising the question of whether inflation is stickier
+    than thought. So how does the Federal Reserve view this and what does this mean for
+    the path this year for cutting interest rates? Joining me now in an exclusive
+    interview is the president of the Cleveland Federal Reserve, Loretta Mester.
+    Loretta, thank you so much for joining me. It's great to see you. Thanks for having
+    me. I appreciate it. So your reaction to this morning's PCE data?
+
+[00:00:36] SPEAKER_00
+    Yeah, it came in about the way I expected it to. I mean, we had already gotten, as
+    you mentioned, the CPI report. So it wasn't too surprising that that came in a bit
+    higher than we've seen in the December readings. It doesn't really change my view
+    that inflation is going to be downward, going down to our 2% goal over time. But it
+    does show you that, you know, there's a little more work for the Fed to do here in
+    terms of making sure that we can get all the way back to that 2% goal.
+
+[00:01:08] SPEAKER_01
+    So then how are you viewing this number in the context of, you mentioned, CPI and
+    PPI, which were hotter, and we're seeing a divergence, right, between CPI and PCE in
+    terms of the holistic inflation picture? Are you putting more emphasis on PCE?
+
+[00:01:24] SPEAKER_00
+    Well, of course, our goal is phrased in terms of PCE inflation. But we've lost. We
+    look and monitor a whole panoply of inflation numbers. I think the bigger picture is
+    we've definitely seen inflation move down from its highs. And really what this is
+    all about now is risk management until we get back, right, and doing that until we
+    get back to our 2% goal is going to be important. So right now, you know, my feeling
+    is that, you know, my baseline forecast is that we'll see some moderation demand
+    because we do have a strict monetary policy. And that's... And that's affecting the
+    economy. We haven't seen that much on the consumer side yet. But we have seen some
+    signs that consumers are being more careful with their spending, right? We have seen
+    it on business investment. That's come down. And we're seeing it in manufacturing.
+    When you go out and talk to manufacturers, they're being more cautious. And so
+    that's going to help, you know, bring supply and demand into better balance. And
+    then that will help get the inflation back down. Up until now, a lot of the movement
+    has been... On the supply side, right? So global supply chains have been
+    normalizing. They were very restrictive before. Those kind of disruptions have been
+    easing. And on the labor market, we've had people come back into the labor force and
+    the labor force participation rates have gone up. So I think that that's going to
+    basically mean we can't rely on the pace of deceleration in inflation that we saw
+    last year continuing. And it's just going to be continuing to make sure that we get
+    inflation all the way back down. All the way back to our 2 percent goal.
+
+[00:03:00] SPEAKER_01
+    So when you look at this morning's number, how does this change the calculus, if at
+    all, for you for the policy path?
+
+[00:03:08] SPEAKER_00
+    So it really doesn't change my calculus because what I need to see is, you know,
+    better balance between demand and supply continuing. As I said, we have seen that
+    come into better balance, but there's more work to do there. When we do that, what
+    we'll probably see is wages continue to, you know, disinflate a little bit more than
+    we have on the labor market. Right. We've seen that already. I mean, when we talk to
+    our business contacts in the 4th Federal Reserve District, what they've told us is
+    that their expectation is that wage increases and nominal wage increases this year
+    will be 4 percent. A year ago when we asked them, it was 5 percent. So you have seen
+    some wage, you know, come down. And that's also very helpful in terms of getting
+    inflation back down to 2 percent. I do think demand will begin to moderate further
+    and that growth this year will not be as strong as the growth we saw last year. And
+    that normalizes. Normalization, coming back to better balance is going to be what
+    gets inflation back all the way back down to our 2 percent goal over time.
+
+[00:04:08] SPEAKER_01
+    Do you think there's enough time between now and the June policy meeting to get
+    enough confidence in the downward trend for inflation? Bumpy has sort of been the
+    term that a lot of your colleagues have used. But do you think there is enough time
+    between now and June to start to get that confidence to begin cutting? Yeah. Yeah.
+    Yeah. Yeah.
+
+[00:04:28] SPEAKER_00
+    Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. I think I would like to phrase it not in terms
+    of time, right? This is really about how is the economy evolving. Is it evolving
+    according to what we expect, right? And that for me, it's, you know, growth slowing
+    a bit, moderating a bit, inflation continuing to move down, right? And I do expect
+    that there's going to be some slowdown in employment growth, right? Not a bad, you
+    know, employment picture by any means, but I do think we'll see. I think we'll see
+    some moderation on the employment side. And those are the conditions that we need to
+    see to be able to assess, okay, the economy is evolving the way we want. If
+    inflation expectations, you know, a year ahead, inflation expectations continue to
+    move down, right, then I think we're in a good spot where we could consider, right,
+    an easing of the restrictive level that we're in. But we have to sort of allow the
+    economy to be able to do that. And you're right to point out that one of the things
+    is. We need to be more confident than inflation is on that sustainable downward path
+    back to 2%.
+
+[00:05:35] SPEAKER_01
+    To your point on the employment picture, Fed Chair Powell said that back in the
+    January press conference that if there were weakening in the job market, that would
+    point to cutting rates sooner. So if we were to see a couple of cooler employment
+    reports, an increase in the unemployment rate, would that be a trigger to cut rates?
+
+[00:05:54] SPEAKER_00
+    I don't think of it as a trigger. What I do think what is going to be
+    characteristic. Of policy this year is really risk management, right, up till now,
+    really, you know, when inflation started moving up, you know, higher than anyone
+    wanted or liked and well above our goal, right. And employment was actually pretty
+    healthy. Our sole focus was on our price stability part of the mandate right now, as
+    inflation has started to move back down, which we're very happy about. Right. We
+    need to start it now. Now, managing the risks around both parts of our mandate. And
+    I think that's really what is characterizing policy this year. Now, we have the
+    luxury of being in an economy where growth is still very good, very solid, and labor
+    markets are still quite strong. And so that gives us the opportunity, right, to
+    collect more data, assess conditions, you know, assess those risks and see that the
+    economy is moving in the right direction. So the inflation gets down to 2%. I do
+    expect, you know, my baseline forecast is that we'll see some moderation in the
+    labor market, but that it'll stay healthy, and that's what I'm looking for, that'll
+    give me more confidence, right, that, along with the fact that inflation continues
+    to move down, that we'll want to start thinking about the next phase of policy if
+    things evolve differently than what we expect, right, either on the inflation side
+    or, as you pointed out, on the labor market side, then we'll have to reassess,
+    right, the policies that we're going to have to take into account.
+
+[00:07:29] SPEAKER_01
+    If we get to June, middle of the year, and the inflation picture, the economic
+    picture looks similar to what we have right now, would that be an argument to push
+    back the timing of rate cuts or to cut back on the number of rate cuts?
+
+[00:07:46] SPEAKER_00
+    Well, it depends on what you mean by looks like what we have now, right? We need to
+    see continued disinflation. We need to see inflation moving sustainably back to 2%.
+    And you're right, right? One data report, right? We don't want to move on one data
+    report. We want to sort of see that the trend is continuing down. And so I think we
+    just need to sort of look at that, right, evolution of the economy to be able to
+    assess, right, the balance of risk, right? And you're still viewing three rate cuts
+    this year as your baseline? Yeah, that was what I had submitted in the last round of
+    SEPs. We'll get another round, of course, and I'll do a total look at it. But right
+    now, that feels about right to me if the economy evolves as I anticipate it will.
+    But again, you know, if the economy moves in some unexpected way, we'd want to take
+    that into account when we're thinking about policy.
+
+[00:08:41] SPEAKER_01
+    And you've also mentioned, and I know you don't want to put a time frame on when
+    you're going to cut, but you have used the phrase later this year. That is still
+    your thinking at this juncture given this morning's data?
+
+[00:08:56] SPEAKER_00
+    Yeah, I mean, given what we're seeing. And the fact that we are in an environment
+    where growth is solid and labor markets are very healthy, I think we have the
+    opportunity here to be sure, you know, to see that things are evolving, right? It
+    would be a different picture if things weren't evolving according to our, you know,
+    expectation. But right now, we're in a really good spot. I think both the economy is
+    in a good spot and monetary policy is in a good spot. And that gives us this
+    opportunity really to look at, you know. Balance the risk between our dual mandate
+    goals, making sure that we're on that sustainable downward path to 2% inflation.
+
+[00:09:35] SPEAKER_01
+    Loretta, thank you so much for your insight. As always, it's great to see you. Thank
+    you very much. That's Loretta Mester, president of the Cleveland Federal Reserve.
+    We'll be right back after this.

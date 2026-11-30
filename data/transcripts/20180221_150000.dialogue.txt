@@ -1,0 +1,243 @@
+# 20180221_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 28 turns
+# audio 00:12:01 | processed in 80s (9.0x real time)
+# generated 2026-08-13T23:10:03+08:00
+
+[00:00:00] SPEAKER_01
+    We are here with Neal Kashkari. He is the president of the Minneapolis Fed, and he
+    has been kind enough to invite us to his place to ask you about the economy, and
+    particularly the Fed Minutes today, a lot of focus on what you guys did at the last
+    meeting, including adding the word further to your line about gradual adjustments,
+    further gradual adjustments. Were you sending a signal by doing that?
+
+[00:00:22] SPEAKER_00
+    Well, first of all, great to see you. Thanks for coming to the sunny Mississippi
+    River at the Minneapolis Fed. Yeah, every time we debate each word change in the
+    statement, a lot of debate goes into those. And I think further is intended to say
+    continuing the current path that we're on. And I think that's the debate that we've
+    been having. Personally, for me, I'm very focused on what's the outlook for
+    inflation? What's the outlook for wage growth? Is there still slack in the labor
+    market? And when the minutes come out today, I'll let the minutes speak for
+    themselves. I think that the markets can read those.
+
+[00:00:53] SPEAKER_01
+    Well, one person's view, Patrick Harker, your colleague from Philadelphia, he's out
+    this morning saying only two rate increases because he doesn't see inflation moving.
+    You were the guy who didn't see inflation moving last year. You dissented a number
+    of times. Do you see that changing in 2018?
+
+[00:01:12] SPEAKER_00
+    Well, that's what I'm waiting to see. I don't want to overreact to one job report,
+    which showed the wage increases of about 2.9 percent, or the latest CPI numbers. And
+    again, we don't want to... dismiss the data, but I also don't want to overreact to
+    one month's blip in the data. And we have to look at year over year what's happening
+    and then see, is inflation actually building towards our target? I hope it is. You
+    know, for almost 10 years, the Fed has been undershooting our inflation target. We
+    keep saying inflation's right around the corner, and then it disappoints us. So my
+    reaction has been, let's just take our time, allow inflation to come to us. We have
+    very powerful tools to keep inflation from getting too high. We have very limited
+    tools if inflation ends up being too low. So I've been saying, let's let the
+    inflation come to us.
+
+[00:01:56] SPEAKER_01
+    But just reacting to inflation with those powerful tools can have side effects,
+    certainly in the markets. You've got a jumpy Wall Street these days. If you saw
+    inflation break out, are you concerned that you would see Wall Street overreact,
+    perhaps, to the Fed moving more quickly?
+
+[00:02:12] SPEAKER_00
+    Wall Street overreacts to everything. They overreact on the upside. They overreact
+    on the downside. We can't make policy based on market blips up and down. We have to
+    focus on the long-term, economic outlook, and on the mandates that Congress has
+    given us. Congress has said our dual mandate is stable prices and maximum
+    employment, and we try to achieve those on average over the long term. Wall Street's
+    going to do what Wall Street's going to do.
+
+[00:02:35] SPEAKER_01
+    But if they do that, it could have an effect on the economy. And for years, people
+    on Wall Street have said the Fed will step in because they don't want a collapse in
+    business or consumer confidence if the markets go down too much. Is that so-called
+    Fed put, do you think, still in place?
+
+[00:02:51] SPEAKER_00
+    Well, I think that we, we do care about financial stability, and we do know that
+    there is a feedback mechanism, just like there's a feedback mechanism through the
+    currency markets on the U.S. economy. But we at the Fed aren't targeting currencies.
+    We aren't saying we're going to try to move the dollar up or we're going to move the
+    dollar down. We know that there's a feedback loop. So we do pay attention to either
+    currencies or the stock market, but we're not sitting here trying to engineer a
+    certain level of the stock market. And obviously, we want to avoid crises. So to me,
+    I try to differentiate a stock market correction like the tech bubble. Bursting,
+    which did not lead to a financial crisis from the 2008 housing bust, which did lead
+    to a financial crisis. We have to work very hard to try to prevent crises. But
+    within that, we should allow markets to move up and down.
+
+[00:03:35] SPEAKER_01
+    Is there any building crises that you see in the markets these days, either in
+    equity valuations, a rapid rise in bond yields or the dollar's rapid fall?
+
+[00:03:44] SPEAKER_00
+    I'm not seeing signs personally of an imminent crisis building. Could there be
+    corrections? Could there be moves in the currency market or in the stock market? Or
+    in the VIX, as we've seen? I certainly think that there could be, and we want to
+    keep our eyes open. But most importantly, we aren't seeing massive leverage building
+    up underneath these asset classes the way they did in housing in 2008. One of the
+    key differences from the housing market and the stock market, people are levered in
+    their homes 5 to 1, 10 to 1, maybe 20 to 1. Maybe they had nothing down in 2006 or
+    2007. So if there's a minor price correction, all of a sudden they're in a negative
+    equity position. Generally speaking, investors are much less levered in their stock
+    portfolios, and corporate America is less levered than housing. And so the debt
+    underlying the asset class is actually very important to how painful a correction
+    is.
+
+[00:04:32] SPEAKER_01
+    There's one class that's building up leverage at a rapid pace, and that's the U.S.
+    government. Are you concerned about the level of debt that we're going to be facing?
+    We saw in the auction market yesterday some concern. There's another auction today,
+    a lot of supply. People are beginning to wonder if there is an unlimited asset
+    class.
+
+[00:04:55] SPEAKER_00
+    Well, there's no question that the interest rates and the price of those bonds is
+    going to reflect supply and demand. I'm not concerned in the near term, but I think
+    over the long term, the United States absolutely has to get our fiscal house in
+    order. We cannot run ever larger deficits forever. And the biggest question is, it's
+    not just the U.S., it's when will investors look at other markets, other deep bond
+    markets, as a better alternative. So if Europe, the European economy strengthens, if
+    their fiscal house is going to be better, then we're going to have to pay a lot
+    more. So I think that's a big question. So I think that's a big question. So I think
+    that's a big question. So I think that's a big question. If the fiscal house is
+    stronger, then investors may say, you know what, we find Europe more attractive.
+    That's going to put pressure on the U.S. So in the near term, I think the U.S. will
+    be fine. But over the long term, we absolutely need to live within our means. Do you
+    believe in the crowding out theory? I think there's, of course. I mean, I think that
+    if there's more supply coming in from all over the world, I think it's going to have
+    effect on prices and ultimately on rates.
+
+[00:05:43] SPEAKER_01
+    Well, what's driving rates higher right now? Is it the outlook for inflation? Is it
+    a term premium, a loss of confidence in the U.S. government? What do you think?
+
+[00:05:51] SPEAKER_00
+    I don't think it's a loss of confidence. I do think it's expectations of larger
+    supply, so increasing deficits. Plus, the Federal Reserve is now on a gradual path
+    to shrink our balance sheet as it rolls off over time. And I think that people are
+    more optimistic. I've been surprised that the tax cut that the Congress passed and
+    the president signed has led to a lot of optimism on Main Street about the outlook
+    for the U.S. economy. If that in turn leads to more investment and then more
+    production and a stronger overall economy, I think that that will be good for the
+    U.S. economy. And I think markets are trying to ferret that out. It is not clear to
+    me yet, is this simply a short-term stimulus, or is this going to lead to longer-
+    term more investment? I think time will tell.
+
+[00:06:34] SPEAKER_01
+    Well, that's the question I want to ask you. You talk to business leaders in your
+    district all the time. Are they telling you they need to do some capital deepening
+    to add to their capital stock? We've seen capacity utilization run well below its
+    historical average for a number of years. Do the taxes go up? Do the taxes go up? Do
+    the taxes go up? Do the tax bills stimulate that, or are they waiting to see whether
+    they need to invest?
+
+[00:06:56] SPEAKER_00
+    I think from what I'm hearing, mostly it's waiting to see. And we're labor supply
+    constrained, certainly in our region, but I also think nationally. One of the big
+    sources of economic growth is simply more workers and more consumers. And yet our
+    working-age population has flatlined over the last decade. So a lot of businesses
+    that I talk to say we can't find the workers that we need. If we're not going to
+    bring them in via immigrants, then they're going to turn to more investment to try
+    to promote more automation. And so I also think labor and immigration has an effect
+    here on whether or not businesses decide to invest in more equipment or to hire more
+    people.
+
+[00:07:33] SPEAKER_01
+    Well, what are they telling you about wages at this point? Leave aside the wage
+    gains we saw in the last payroll report. What are CEOs telling you about whether
+    they have to pay up to find those scarce workers?
+
+[00:07:43] SPEAKER_00
+    Well, this is a discussion I have every time I meet with business leaders. First,
+    they say we can't find workers. Then I'll ask them, well, are you raising wages?
+    Usually the answer is no. And then I say to them, well, then you're just whining,
+    right? If you want more of something, but you're not willing to pay more for it,
+    then you're not really serious. Some are saying, yes, we are paying more. Generally,
+    it's at the lower end of the wage spectrum, you know, entry-level workers that I
+    hear about, folks getting the one-time bonuses as an example. And then some are
+    saying, well, we can't find these certain workers, so now we're going to try to turn
+    to more automation. So this is a constant discussion that we're having all the time.
+    And the fact is, over the last few years, we've all been pleasantly surprised how
+    many more have come in off the sidelines and entered the job market. That's clearly
+    a good thing for the country.
+
+[00:08:27] SPEAKER_01
+    Do you believe there's a lot of slack out there, as the administration does, that
+    will come in, the labor force will grow significantly?
+
+[00:08:33] SPEAKER_00
+    I think that there's still some slack left. If you look, U.S. prime age labor force
+    participation is still below where it was in 2006 and 2007. But if you look at
+    Europe, they've fully recovered. If you look at Canada and Japan, they have fully
+    recovered from where they were before the financial crisis. And so why has our
+    recovery been so slow? I don't think we have a great answer to that. But it does
+    seem like there are more workers of prime age range who potentially could come back
+    in.
+
+[00:09:02] SPEAKER_01
+    Regional Purchasing Managers Indexes have shown that companies are paying more for
+    their inputs, for their raw materials, and not raising prices, not getting more for
+    the stuff they sell. You have a lot of consumer product companies in your district.
+    Are they experiencing that? And if so, what are they going to do about it?
+
+[00:09:20] SPEAKER_00
+    Well, I think this is a open question. It's a very competitive marketplace. Some
+    people point to competition from abroad as limiting their ability to pass on these
+    price increases. Some people point to automation and technology and Amazon as
+    another reason why these markets are more competitive. But at the end of the day, if
+    this was all an Amazon effect, I would expect to be seeing higher productivity
+    numbers. We've seen very low productivity numbers for the last decade. That tells me
+    I don't think it's just being driven by global competition and automation and
+    technology development in the likes of Amazon.
+
+[00:09:51] SPEAKER_01
+    Well, what do you think the odds are that the tax cuts and the additional government
+    spending we'll get by the end of the year will either raise productivity or raise
+    inflation?
+
+[00:10:00] SPEAKER_00
+    I think it's hard to see that it would raise productivity so quickly. I think
+    productivity, generally speaking, is a slow burn. You make investments and they pay
+    off over the long term. Whether we see inflation pop up this year or not, it could
+    be that the tax cut helps the Federal Reserve to achieve our 2% inflation target
+    because we've been undershooting it now, as I said, for eight or ten years in a row.
+    So maybe the tax cut will help us. And the good news is, you know, we at the Federal
+    Reserve, I can speak for everybody, we're totally committed to our dual mandate
+    goals. Everyone, we may have minor policy differences, but everyone around the table
+    is committed to achieving the goals that Congress has given us. And so I've got
+    great confidence that the political independence of the institution is absolutely
+    sound. And that ultimately, which will lead to good outcomes in the long term.
+
+[00:10:45] SPEAKER_01
+    You've said you don't talk about your dot and where you are and the number of rate
+    increases we'll see this year. Your mandate, the three Fed rate moves that are seen
+    as the consensus for the year. Is that fair? Does that do the job?
+
+[00:10:59] SPEAKER_00
+    Well, it all depends on what happens with the data. It depends on was this blip in
+    hourly earnings? You know, when the hourly earnings number came out at 2.9 percent,
+    when I dug deeper, hours actually went down. So maybe that was not actually such a
+    strong wage report as it seemed. So to me, I can't judge whether three dots or two
+    dots is the right number or one. We need to see what happens in the data. Are wages
+    going to continue to grow? Is that going to translate into sustained movement
+    towards our 2 percent target? Those are ultimately what are going to drive my
+    decisions.
+
+[00:11:31] SPEAKER_01
+    Let me ask you one personal question before we go. According to my weather app, it's
+    seven degrees out there in Minneapolis today. It's 72 in New York City. There's an
+    opening at the New York City Fed. The last presidents of the Minneapolis Fed, a
+    couple of them went on to become the president of the New York Fed. Do you have any
+    interest in moving to a warm climate?
+
+[00:11:50] SPEAKER_00
+    No, I love Minneapolis. By the way, I love the cold. So the cold is a lot of fun.
+    And this is a wonderful community, great quality of life here, and terrific people
+    here at the Minneapolis Fed. So I'm very happy here. Thank you.

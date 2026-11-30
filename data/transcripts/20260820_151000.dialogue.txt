@@ -1,0 +1,213 @@
+# 20260820_151000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 31 turns
+# audio 00:10:33 | processed in 50s (12.5x real time)
+# generated 2026-11-30T11:19:43+08:00
+
+[00:00:00] SPEAKER_03
+    He didn't like the word cooperate. Joining us now to talk more about the bond market
+    and the economic outlook and inflation, another exclusive. We've got St. Louis Fed
+    President Alberto Musalem here at Post 9. Also joining us is Steve Leisman, who
+    covers the Fed for us. President Musalem, it's great to have you. Welcome.
+
+[00:00:15] SPEAKER_02
+    Good morning. Thanks for having me.
+
+[00:00:16] SPEAKER_03
+    How do you interpret what's going on in the bond market right now?
+
+[00:00:20] SPEAKER_02
+    You know, we monitor the bond market all the time, like any other variable. My sense
+    is nominal growth is pretty strong. It's around 6% now. My sense is there's a
+    competition for capital happening from, you know, government financing, gross
+    government financing, plus the AI build-out, which is being financed in the U.S. and
+    globally now. And I think those two things are moving the bond market.
+    Interestingly, inflation expectations are anchored. Fed credibility is not in
+    question. And so I... Observe that it's mostly term premium rising, real term
+    premium.
+
+[00:00:53] SPEAKER_03
+    If the Treasury is doing this kind of intervention in the bond market, does it make
+    it harder for you guys to talk about raising interest rates and going against what
+    they're trying to do?
+
+[00:01:03] SPEAKER_02
+    No, we focus very simply on the labor market and on inflation. We independently set
+    monetary policy independent of debt management or fiscal policy.
+
+[00:01:16] SPEAKER_03
+    Okay. I knew you were going to say that, but I had to ask anyway. So you don't have
+    a vote during this term, but you would have voted for a rate hike at the last
+    meeting?
+
+[00:01:25] SPEAKER_02
+    Yeah, my sense is that real interest rates or monetary policy is neutral or
+    accommodative here. When I look at the real interest rate, real policy rate, it is
+    below where the committee believes the neutral long-run rate ought to be. Our policy
+    rate is also in real terms below market real interest rates, which, as you said, are
+    rising for the reasons we just discussed. And when I look at financial... When I
+    look at financial conditions, whether you look at prices or quantities of financing,
+    financial conditions are pretty accommodative here.
+
+[00:01:57] SPEAKER_03
+    So inflation is the problem.
+
+[00:01:59] SPEAKER_02
+    So when I go around my district and I talk to households, businesses, and
+    governments, the number one concern they have right now is inflation. We see that
+    real incomes, real disposable incomes, that is, of households are not growing very
+    robustly. In part because of inflation, we see households dipping into their savings
+    or savings rates is coming down. We see households dipping into HELOCs and into
+    wealth effects to finance consumption. Businesses are facing high input costs, non-
+    labor input costs. And occasionally we hear of a local government that's having to
+    contract with suppliers with shortening contracts, sometimes with inflation
+    indexation keys in there. So inflation is above target. Everybody can see that. But
+    there are other dynamics that are important to be aware of.
+
+[00:02:52] SPEAKER_03
+    I guess my thing is that you don't want to raise interest rates, raise mortgage
+    rates, and raise auto loans and everything like that if the inflationary problem is
+    mainly tariffs and energy and oil prices, right? Because you can't do anything about
+    those two things, and they very well could be temporary.
+
+[00:03:12] SPEAKER_02
+    So my sense is that inflation is high for two reasons. We've had a sequence of
+    supply shocks. We might have another supply shock in the fall with a super El Nino
+    coming. And in addition to that, we have very persistent demand forces in the
+    economy. The AI build directly into CapEx and investment and indirectly through
+    equity prices and wealth effects onto consumers. And we see sticky consumer price
+    inflation. So going back to the last meeting, what I perceived is that— With real
+    rates below our long-run neutral, the probability that inflation would come back to
+    target in 18 months, I'm looking at 18 months in the future, was lower than the
+    probability that inflation would stay above target. So that was one reason why I
+    supported that or the decision to raise rates. And the other reason is that I
+    believe that earlier, more gradual interest rate increases are preferable, better,
+    less disruptive than later. Potentially larger, potentially more abrupt increases.
+
+[00:04:21] SPEAKER_01
+    Albert, it sounds like you're making a really interesting argument. Like, forget
+    inflation, because you look at the market pricing of inflation, the tip spreads,
+    under control, expectations. But it's the higher growth rate, the higher term
+    premium. In that world—and we know you have a long history in finance, so you know
+    about this stuff better than certainly I do. But in that world, with higher term
+    premium, higher growth, does the Fed need to respond with higher rates just for that
+    reason, even apart from inflation?
+
+[00:04:52] SPEAKER_02
+    I'd like to simplify it even further. Inflation, underlying inflation, once you
+    strip out the supply shocks—so my team has done that work— Right. —is running
+    between 2.5% and 3%, which is too high. We need to bring inflation back down to 2%
+    over the next 18 months. So a level and a timeframe. And that's as simple as it is
+    without looking at term premium or growth calculations. Well, you know where I'm
+    going with this. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah.
+    Yeah.
+
+[00:05:15] SPEAKER_01
+    Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. And I want to talk about
+    R-Star, which is the idea that the neutral rate, because of what's going on—and it
+    is crazy what's going on. We have never lived through $700 billion of AI investment,
+    right? So that whole world, in that world, R-Star is higher. And maybe the fed funds
+    rate, again, inflation being a given, and I understand what you're saying about
+    that, maybe that needs to be higher.
+
+[00:05:39] SPEAKER_02
+    So when you have a productivity increase, which we're having a productivity
+    renaissance, not yet—excuse me, a productivity recovery, not yet a renaissance. So
+    that should push our star higher. And we have a very meaningful competition for
+    capital, for sure. All that is putting upper pressure on real rates, and we're
+    seeing that in markets. I guess your question was one of growth. And let me say
+    this, the best thing we can do for growth at the Fed is to bring inflation back down
+    to 2%. If we do that, we'll keep inflation expectations anchored, we'll support the
+    real incomes of households and families, and we will keep the borrowing costs of
+    households, businesses, and governments from rising.
+
+[00:06:19] SPEAKER_00
+    I thought it was fascinating to hear the secretary talk about corporate issuance and
+    the AI-related debt and say it was basically yield agnostic. But he seemed to
+    endorse the view that there is some crowding out on government treasuries. Others
+    argue you look at some corporate spreads and that's not exactly true. They just
+    might be happening at the same time. Do you come down on one side or the other?
+
+[00:06:41] SPEAKER_02
+    I think there are some parts of the economy that may be crowded out by the
+    competition for capital between governments and hyperscalers, the housing market,
+    for example, and mortgages. You know, some small SME, small businesses. So there
+    could be crowding out, not necessarily between the government and the hyperscalers,
+    but of other sectors because of higher yields. That's a possibility, yes.
+
+[00:07:06] SPEAKER_03
+    Did the jobs report in July change anything for you? Because that was weak.
+
+[00:07:10] SPEAKER_02
+    So, you know, the data. So far, let me say this. I look at the hard data. I look at
+    the soft data. I look at a lot of surveys that we do. We do a lot of outreach. So I
+    meet with dozens of people before each meeting.
+
+[00:07:23] SPEAKER_03
+    You have all the data at the San Luis Fed front. We use it every day.
+
+[00:07:27] SPEAKER_02
+    All the feds are data feds. My point to you is that we really need to look at the
+    mosaic of everything, put it together. It's not one data point that's going to
+    change my view. The labor market data was a little weaker than expected. The
+    revisions were. A little lower. On the positive side, the unit labor costs, the
+    employment cost indices suggest there's no inflation pressure coming from the labor
+    market. So on the inflation side, we have some encouraging data. On the labor market
+    side, we had weaker data. But there's a lot of seasonality there from state and
+    local government teacher employment. Depending on which month it falls, that could
+    distort the numbers.
+
+[00:08:06] SPEAKER_03
+    I mean, you seem to still believe in forward guidance because you're here talking
+    about your views. Where rates should be. How do you think this is going to go down,
+    the fact that this new chairman does not do forward guidance?
+
+[00:08:18] SPEAKER_02
+    So I talked about the past, the last meeting. I didn't talk about the coming
+    meeting.
+
+[00:08:22] SPEAKER_03
+    You think we should raise it in September?
+
+[00:08:24] SPEAKER_02
+    We can get to that in a minute. So I think forward guidance is useful when interest
+    rates are at zero. We're not at zero right now. We're in a normal state of affairs
+    where the federal funds rate is our primary tool. So I'm open-minded and okay with
+    putting forward guidance aside. That said, there's a big difference between what
+    forward guidance is, which is a commitment to a policy path and actually
+    communicating your framework. Your framework is about what your objectives are, what
+    time frame you're going to achieve them in, and what are you going to do to get
+    there. And it's well known that communicating the framework leads to better
+    inflation outcomes, lower inflation outcomes, better transmission of policy, and
+    it's good for democratic accountability. So what is your
+
+[00:09:09] SPEAKER_03
+    framework for September?
+
+[00:09:11] SPEAKER_02
+    So the way I'm seeing it is, well, I'll tell you my framework, which is different to
+    a forward guidance, as I just said. I can't keep track of them. Okay. Okay. My
+    framework is 2% is our target. PC inflation is the index that we're targeting. When
+    you have supply shocks, you have to look at core inflation. I want inflation to be
+    back down to 2% within 18 months. The primary tool is the federal funds rate. The
+    balance sheet is an auxiliary complementary tool. I have two scenarios for
+    inflation. There are many scenarios. But I'll boil them down to two. One is that
+    inflation comes down back to target. And one is that it stays elevated. As I said at
+    the beginning, I think the probability that it stays elevated is higher right now
+    than it comes back to target. So two scenarios, two probabilities. And therefore, my
+    policy recommendation and action was to raise the rate at last time. Yeah. And I'll
+    see how I'm going to revise that into the next meeting.
+
+[00:10:03] SPEAKER_03
+    Feels like that's where you're going again.
+
+[00:10:04] SPEAKER_02
+    Well, it depends. You know, we gather all this data I talked about at the beginning.
+    We form a view. I form a view. Right. Into the meeting. Sometimes in the meeting, I
+    learn tremendous amounts from my colleagues about arguments and positions and data
+    and perspectives on the economy. And I never want to prejudge. I want to maintain
+    open mind into every meeting.
+
+[00:10:24] SPEAKER_03
+    Well, it's good to get a little window into how you're thinking about it. Thank you.
+    Thank you very much. It's good to see you here in New York. And that is Alberto
+    Masalem, the St. Louis Fed president.

@@ -1,0 +1,131 @@
+# 20250716_193000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 14 turns
+# audio 00:07:20 | processed in 33s (13.3x real time)
+# generated 2026-08-14T00:57:26+08:00
+
+[00:00:00] SPEAKER_02
+    Joining me now in a Fox Business exclusive for First Reaction is Federal Reserve
+    Bank of Atlanta President Raphael Bostic. President Bostick, I'm sure you were
+    watching it along with the rest of us this morning, starting at around 11.23, I
+    think it was, that word hit the tape that a senior administration official said
+    President Trump's likely going to fire Jay Powell. What went through your mind at
+    that point?
+
+[00:00:25] SPEAKER_01
+    Well, first of all, it's really good to be on the show, Liz. I'm always happy to be
+    back with you. You know, we get lots of announcements, lots of things about the Fed
+    all the time. And, you know, I really try not to spend a lot of time focusing my
+    energy on that. You know, we've got a very complex situation in terms of the
+    economy. And I really just want to make sure that I'm laser focused on trying to
+    understand where it's trying to go so we can devote our policy discussion on the
+    things that actually matter. And that's really what I spend my time doing.
+
+[00:00:54] SPEAKER_02
+    Have you spoken to Jay Powell today?
+
+[00:00:57] SPEAKER_01
+    I have not spoken to the chair. I don't really try not to call him most times unless
+    there's something really important. We have our regular series on that. And that's
+    really how I try to keep it.
+
+[00:01:10] SPEAKER_02
+    You know, when we saw this come to pass and the president was, we called it floating
+    a trial balloon of sorts. The markets didn't like the first bit of news that he
+    might be fired. The markets dove and we can cycle through all of the interdays here
+    and people can actually see for themselves. But the point that the president was
+    making was he couldn't believe. That the Federal Reserve chair hasn't cut rates.
+    Now, Mr. Powell has said we need to wait and see. We fought really long and hard to
+    bring inflation down from four decade highs back in June of 2022. We don't want a
+    mistake to make a mistake and cut rates too early. And suddenly all of these tariffs
+    come through and we start to see inflation pick up once again. You had said about
+    three months ago that you had yet. That was March, I guess. That you had yet to see
+    inflation pass through from the tariffs. What do you see today?
+
+[00:02:07] SPEAKER_01
+    Well, today, I think we are we may be in an inflection point. You know, over the
+    last several months, the inflation data has come in really in a very nice way. Very
+    close to target, in fact. But this most recent CPI print really is sending a
+    different message about what the potential trajectory of inflation can be. We see
+    that the headline number. It moved away from our target, not toward it. We see that
+    that we on a month to month base. So if you just look at May to June, we saw the
+    highest increase in prices that we've seen all year. And then if you look at the
+    basket, almost half of all the products in the CPI basket, if you weighed it by
+    expenditure, are now showing price increases of five percent or more. In January,
+    that share was about a quarter. So we are seeing things underlying in the economy
+    that suggested inflation pressures are up. And that's a real issue. And that's
+    really a source of concern. It's something that we're really going to have to watch
+    moving forward.
+
+[00:03:02] SPEAKER_02
+    You know, we've got it up on the screen. You saw inflation in toys, furniture,
+    apparel, cars and used cars fell. But we are starting to see that, you know, when
+    you see import heavy types of product like toys and apparel, that is starting to
+    move higher. So what is your base case? Would you absolutely stay away if you were a
+    voting member, which you are not this year? Would you stay away if you were a voting
+    member from cutting rates at the moment?
+
+[00:03:33] SPEAKER_01
+    Well, right now, I would wait. And I would just tell you, we spend a lot of time
+    trying to ask businesses and find out what's likely to happen. And what businesses
+    have told us is that this isn't your usual textbook tariff situation where it's
+    announced the tariffs move in one day. And then you kind of know where things are.
+    This is a situation that's quite fluid. And so different businesses are using
+    different strategies in terms of how they're thinking about moving. And so we're
+    going to have to wait and see what happens in terms of how they're using their
+    prices as their cost basis adjusts more in recent weeks. I've actually come to the
+    view that it may be several months more, maybe even into 2026 before we'll see the
+    full effects. But I really want to make sure that I understand what the full trend
+    is likely to be. One other thing I would just say in our surveys and in our
+    conversations with business leaders across the Southeast, they all tell us the price
+    pressures are real. And there is going to be a point where that stuff is going to
+    show up. And so we're going to have to wait and see what happens in terms of prices
+    and margins. And we'll just have to see how much goes to the final consumer price
+    versus how much gets taken up in the margins of these businesses. Right now, I'm not
+    hearing a consensus on what the answer of that's going to be.
+
+[00:04:44] SPEAKER_02
+    Are you saying, then, that if it takes that long before we start to see costs coming
+    through on pricing, that it could be next year before we see a rate cut?
+
+[00:04:56] SPEAKER_01
+    I'm not saying that at all. I'm just saying that everything is on the table. And I
+    really want the data to guide us. If it's the case that we see the prices start to
+    evolve in a consistent and gradual, steady way away from our target, then that is
+    going to lead us to have to think about a particular policy approach. If we see, on
+    the other hand, that the negotiations that are going on right now lead to a tariff
+    level that puts an arrest to that and halts that so that we don't see those
+    pressures continue, then that's going to be a problem. Thank you. And let me close
+    up with a question from the audience. Is there going to be a different policy
+    prescription from our perspective? Today, I don't know which of those pathways we're
+    going to follow. So I'm watching the news like you. I watch your show to try to get
+    insights on things like that so that I know moving forward what I think the most
+    appropriate policy action for us will be.
+
+[00:05:47] SPEAKER_02
+    President Vostok, I do want to play a sound bite from President Trump earlier when
+    he talked about where he thinks rates should be. Of course, he is a real estate guy,
+    so we know he wants them lower. But listen and then I'd get your reaction.
+
+[00:05:58] SPEAKER_00
+    We should be paying three points lower and we would save a trillion dollars a year
+    in interest if that were the case and all it is is the stroke of a pen and that goes
+    for his board too because his board is not doing the job because they should try and
+    rein this guy in.
+
+[00:06:14] SPEAKER_02
+    Even if President Trump were to fire Jay Powell or replace him can he force the
+    board to cut rates?
+
+[00:06:25] SPEAKER_01
+    Well it's a committee and you know you've been on committees I'm sure you know that
+    there's robust discussion about what a pathway to move forward is. One thing I
+    really appreciate about our committee is we do have a diversity of views and every
+    time I go into a meeting I listen hard to what folks are seeing and hearing and why
+    they are falling out where they are. I would say I go into every meeting not locked
+    into a particular course of action. I really do want the data and the arguments and
+    the viewpoints of my colleagues to govern how we move forward. Now I think we should
+    move forward. I will say today our mandates are the ones that we've had all along.
+    Stable prices that's inflation and maximum employment. Today inflation is not at our
+    target and that has been true for quite some time and for me it says we have to
+    really make sure that we do all that we can to preserve our credibility. We told
+    people we were going to do all.

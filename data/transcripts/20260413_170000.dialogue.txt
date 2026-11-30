@@ -1,0 +1,116 @@
+# 20260413_170000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 14 turns
+# audio 00:06:24 | processed in 27s (14.0x real time)
+# generated 2026-11-30T11:02:29+08:00
+
+[00:00:01] SPEAKER_01
+    Right now, crude oil prices are on the rise, but markets making a move into positive
+    territory as the United States enforces a blockade of Iranian ports in the Strait of
+    Hormuz. Let's bring in Austin Goolsbee, President and CEO of the Federal Reserve
+    Bank of Chicago. Austin, great to see you. Great to see you again. It's been a
+    minute since you've been here in D.C. So the Iranian delegation to the talks are
+    ratcheting up the propaganda machine. Here's what Mohammad Goluboff, who's the
+    Speaker of the Iranian Parliament, put out on X. Enjoy the current pump figures with
+    the so-called blockade. Soon you'll be nostalgic for $4 to $5 a gallon gas. But the
+    blockage of exports in Iran, but everybody else in the Persian Gulf can still export
+    oil or natural gas, and you can get it from Saudi Arabia on the west side. So what's
+    the net effect of this?
+
+[00:00:44] SPEAKER_02
+    Yeah, look, it's a world market, like you say, John. So what would matter is how
+    much a blockade shutdown of the whole world's production. Might not be that much,
+    but in the short run, might have a bigger impact, you know, than you would want it
+    to. A lot of it just depends how long does this go. If the President Trump's actions
+    lead them to come to the table and they negotiate some ceasefire and the tankers
+    start coming back out of there, the overall impact might not be that lasting. If we
+    were going to have an extended $90, $100 plus a barrel of oil month after month
+    after month, we would have to... Here in the U.S., start factoring that into our
+    calculations. And you've seen that happen to gasoline prices, and it would start
+    spilling over. It'd first go into airlines, anybody who has to drive, and then it
+    would probably pretty quickly start getting into food prices.
+
+[00:01:47] SPEAKER_00
+    Okay, so Austin, that's if that happens, right? And welcome back to the program. So
+    if you were to take the President at what he is saying right now, that the
+    timeline's not changing, and the markets don't seem... You tell me, overly spooked.
+    I mean, oil's still hovering right below $100 a barrel. The U.S. equity market's now
+    positive. The NASDAQ, the S&P 500, you've seen is rotating the bug there. So there
+    seems to be at least some cautious optimism there. The White House continues to
+    explain this as short-term pain for long-term gain. Do you buy into that?
+
+[00:02:22] SPEAKER_02
+    Well, the geopolitical part, I'm not sure. But what you said a couple of minutes
+    ago, we have had dramatic... Like non-movement or something in the market. Sharply
+    unchanged. It doesn't seem like the market... Tragic stability. Tragic stability. It
+    doesn't seem like the market is freaking out. Right. If you look at oil futures,
+    where people are in the market making bets, where do they think the price of oil
+    will be six months from now and things like that, it looks like people still expect
+    this to be a short-run argument, short-run conflict. And it's worth remembering, the
+    strongest thing we've had in the U.S. economy is, for all the talk about AI... AI
+    data centers and that, has been the U.S. consumer, chugging right along, continuing
+    their spending. As long as the consumer remains strong, I think the economic growth
+    is going to remain strong. If this were extended, if the price of gasoline were to
+    remain at these kind of high levels or higher for a longer period, then we would
+    have to reevaluate what does that mean for consumer spending. But if it goes how the
+    market thinks it's going to go, then it would be a transitory bet.
+
+[00:03:32] SPEAKER_01
+    A few weeks ago, Charles Payne was really excited that he got changed back from 100
+    bucks when he filled up his pickup truck. Not anymore. So European nations rely much
+    more on oil that comes out of the Persian Gulf than we do. I think less than 2% of
+    our oil supplies come out of it. Listen to what Keir Starmer of the U.K. said about
+    all this. The ongoing closure of the Strait of Hormuz is deeply damaging. Getting
+    global shipping moving is vital to ease the cost of living pressures. The U.K. has
+    convened more than 40 nations who share our aim to restore freedom, freedom of
+    navigation. This week, the U.K. and France will co-host a summit to advance work on
+    a coordinated, independent, multinational plan to safeguard international shipping.
+    When the conflict ends. I mean, what about now?
+
+[00:04:13] SPEAKER_02
+    Look, as you know, John, I'm not a big fan of committees. That sounds like a let's
+    form a committee on committees. But it's not wrong. You can see why countries would
+    be stressed out if you're very dependent on the oil that's coming out of the Gulf.
+    So what?
+
+[00:04:30] SPEAKER_01
+    And it's a world market.
+
+[00:04:32] SPEAKER_02
+    So it will affect everybody. It sounds like the approach that several of the
+    countries are taking is keeping their fingers crossed and hoping that everything
+    kind of settles down. While we
+
+[00:04:47] SPEAKER_01
+    stand on the
+
+[00:04:47] SPEAKER_02
+    sidelines.
+
+[00:04:49] SPEAKER_00
+    Well, Austin, you're a big thinker. I mean, you've watched this play out for weeks
+    now, as we all have. And you see what's happening. Do you think there's something
+    missing from the conversation? Absolutely.
+
+[00:04:59] SPEAKER_02
+    I mean, I do think two things missing from the conversation. One is it's not like
+    the 1970s. So when people, if you're old enough, you remember, uh-oh, if the price
+    of oil goes up a lot, then it would lead us straight into a recession with
+    stagflation. We're a lot less energy using per dollar of GDP than we were back in
+    the 70s. And we became a major energy producer. So there is at least some part of
+    the U.S. economy that if the prices stay up for an extended period, you're likely to
+    see a big increase in investment in the energy production sector of the U.S.
+    economy. The other thing, though, is don't be surprised if you start to see a
+    souring of consumer confidence and consumer sentiment. That is often very tied to
+    the public price of gasoline. People are driving down the street. They see how high
+    the prices are. So I wouldn't be surprised. If you saw that happen, there has been a
+    little bit of a breakdown of that consumer sentiment as an indicator of how people
+    actually behave. But this is a space we got to keep an eye on because the American
+    consumer has been the strongest thing we got going.
+
+[00:06:15] SPEAKER_01
+    Well, I think that the president really surprised Iran when he did this. So we'll
+    see. Maybe look him back to the table.
+
+[00:06:19] SPEAKER_02
+    Asti, great to see you again. Thanks for coming. Thank you, John. Sandra, great to
+    see you.

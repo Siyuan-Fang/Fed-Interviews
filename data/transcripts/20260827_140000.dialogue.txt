@@ -1,0 +1,148 @@
+# 20260827_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 19 turns
+# audio 00:06:30 | processed in 30s (13.2x real time)
+# generated 2026-11-30T11:20:13+08:00
+
+[00:00:00] SPEAKER_02
+    Find out Steve Leisman, who's joined by Cleveland Fed President Beth Hammack in a
+    first on CNBC interview.
+
+[00:00:05] SPEAKER_01
+    Steve. Hey, Mike. Thanks. Yeah, one of the things we get to do in Jackson Hole is
+    catch up with members of the FOMC, and I am joined now by Beth Hammack, the
+    Cleveland Fed President. Thanks for joining us here.
+
+[00:00:15] SPEAKER_00
+    Thanks for having me, Steve.
+
+[00:00:16] SPEAKER_01
+    Pretty interesting conference coming up with the topic on technology and finance and
+    payments, but also a lot of talk about the outlook for the economy and for the
+    Federal Reserve. Yesterday, we got an inflation report, a little bit on the high
+    side. I don't want to prejudge your views on it, but I'd like to hear what you
+    thought about the inflation report yesterday.
+
+[00:00:35] SPEAKER_00
+    Yeah, well, as you know, Steve, we spend a lot of time in Cleveland thinking about
+    inflation because we run the Center for Inflation Research. And I can tell you that
+    that PCE number that came in at 0.25 was exactly where our now cast was projecting
+    it to be. So it was right in line with what we were expecting. If you annualize that
+    number, that gets you to about 3 percent inflation per year. And so what I see when
+    I look at the numbers, and of course, we've got a lot of time before. Our next
+    meeting. So I don't want to prejudge anything. But I believe now is the time to act.
+    I believe that we've been in an inflationary situation for more than five years.
+    It's been running well above our target. I don't see any restriction in policy when
+    I look at financial conditions and when I see talk to market participants in the
+    capital markets. I'm hearing businesses are very happy to go out and borrow. They're
+    very happy to to to raise capital. They're not thinking about that as providing any
+    restraint whatsoever. And I think it's appropriate. It's appropriate for us to put
+    some restraint there to help bring inflation back down to target. The longer
+    inflation stays above our objective, the harder it will be for us to bring it back
+    down and the more pain that individuals and businesses are going to be experiencing.
+
+[00:01:38] SPEAKER_01
+    Tell me what you saw when you looked into that number. There's talk about the idea
+    that some of these things that are pushing inflation, just supply shocks, higher oil
+    prices, tariffs working through the system and that they will go away. Did you see
+    something more sinister in that number yesterday?
+
+[00:01:53] SPEAKER_00
+    I wouldn't use that word. I mean, what I would say is that. Worrisome. Well,
+    persistent. I think what I'm seeing is more persistence in it. We have had these
+    layered shocks. And I think one of the questions is, are they going to neatly roll
+    off and just disappear into the background? Or are there going to be new shocks that
+    are going to come on that are going to keep things more persistent? To me, the real
+    problem with us missing on our inflation objective for so long is the risk that an
+    inflationary mindset starts to set in with the public. And so the things that I'm
+    looking for are when I'm out talking to businesses and households, am I hearing them
+    still believe that we have our 2 percent objective and that we're going to be able
+    to do it? Are we going to deliver on that 2 percent objective? If you look at
+    inflation expectations, whether it's market based measures or surveys based
+    measures, it does seem like individuals are still focused that we will deliver on
+    that 2 percent. But I was out in Erie, Pennsylvania, not that long ago, sitting down
+    with a roundtable of workers, and they were all saying that they're feeling a sense
+    of despair. They're working every day, coming in. They've got good jobs. And yet
+    they still feel like they can't make ends meet. They can't go and afford an ice
+    cream cone on the weekend with their kids. One fellow said that he'd always gone to
+    all of his sons. Football games. And this spring, he couldn't do the travel football
+    because the price of gasoline was just so high. And so when I hear things like that,
+    to me, that says maybe we're starting to get some of that inflationary mindset set
+    in. I don't think we're there yet, but that's what I want to make sure we avoid.
+
+[00:03:10] SPEAKER_01
+    You suggest that you look around the economy and say you're not restrictive. It
+    tells me that you think you're maybe below the neutral rate. And do you have a sense
+    of where neutral might be and how restrictive you need to get to kind of put a cap
+    on the aggregate demand side of the equation?
+
+[00:03:25] SPEAKER_00
+    I think. Neutral is one of those things that you know it when you see it. It's more
+    an experiential thing. Certainly, my background in markets has given me more that
+    feel for where things are. I know there are a lot of theoretical estimates. There's
+    a wide range on the theoretical estimates of where neutral is. My estimate tends to
+    be towards the higher side of people on the committee in terms of where I think it
+    is. And that's one of the reasons. For me, what I look at to see are we restrictive
+    or are we not is just talking to businesses, seeing the capital markets. We're
+    seeing trillion-dollar IPOs happen in the marketplace. We're seeing records amount
+    of debt issuance. To me, that doesn't feel like we have restriction in the economy.
+
+[00:04:01] SPEAKER_01
+    I want to change gears a little bit. The new Fed chairman is coming with a different
+    idea about communications and doesn't want to talk about his reaction function or
+    his views on the economy. And you sort of sit here and tell us all those things. Do
+    you have a difference with the Fed chairman about what Fed officials should be
+    talking about?
+
+[00:04:17] SPEAKER_00
+    Well, to me, the Federal Reserve is an important institution as the U.S. Central
+    Bank. And to do the job that we need to do, we need to remain independent. Being
+    independent means that we're not thinking about short-term political pressures.
+    We're not thinking about what the flavor of the day is. We're focused on the long-
+    term and delivering on that dual mandate as set by Congress. But hand in hand with
+    that independence comes accountability and transparency. And I feel like it's
+    important for me as a member of the committee to talk about how I see the economy
+    unfolding, where I think things are headed. The more information I can give to the
+    public about how I'm going to make decisions, the better they can make decisions.
+    And the better they can incorporate. Any changes that might be coming down the pike.
+
+[00:04:56] SPEAKER_01
+    What about this idea that if you talk less, the market will give you a better signal
+    for where policy should be? I don't mean you. I meant Fed officials. The committee
+
+[00:05:05] SPEAKER_00
+    generally, yeah. I mean, so I spent a long time in markets, as you know. And I'll
+    say three things.
+
+[00:05:10] SPEAKER_01
+    Well, you were the treasurer for Goldman Sachs, right? I mean, among other jobs.
+    Among other things, yeah. Not a small job, this.
+
+[00:05:16] SPEAKER_00
+    So I think about financial conditions, and it's one component of a broad frame of
+    how I think about the economy. It's one measure of it. I can tell you that market
+    participants. Their primary objective is to make money for themselves and their
+    clients. And they do that by betting on what the Fed and what the Fed and other
+    policymakers will do, not what we should do. And my job as a policymaker is to react
+    to what we should do and to implement policy that we should do. And so I see markets
+    as a good complement, but not a substitute for us taking action.
+
+[00:05:46] SPEAKER_01
+    Real quick, one more question. The Treasury just announced it was going to be buying
+    more buybacks on the long end. What is your view of that from the Federal Reserve?
+    Is that something you have to offset? In your balance sheet?
+
+[00:05:57] SPEAKER_00
+    The Treasury has its own set of objectives and its own goals that it's pursuing. My
+    goals and objectives are around maximum employment and price stability. And we
+    operate independently, as you know. And so I'm squarely focused on delivering on
+    that dual mandate.
+
+[00:06:09] SPEAKER_01
+    That was an eloquent no comment. Thanks very much. You're very welcome. From Jackson
+    Hole, Beth Hammack, the Cleveland Fed president. And we'll have full coverage
+    tomorrow, of course, Mike, of the big speech by new Fed Chairman Kevin Warshaw.
+    Debuts here at the symposium.
+
+[00:06:25] SPEAKER_02
+    We absolutely. Well, Steve, thank you very much. And thanks to Cleveland Fed
+    President Hammack as well.

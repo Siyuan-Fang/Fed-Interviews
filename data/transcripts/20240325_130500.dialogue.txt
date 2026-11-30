@@ -1,0 +1,220 @@
+# 20240325_130500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 27 turns
+# audio 00:14:33 | processed in 69s (12.6x real time)
+# generated 2026-08-13T23:52:29+08:00
+
+[00:00:00] SPEAKER_01
+    Joining me now in an exclusive interview is Chicago Fed President Austin Goolsbee.
+    Austin, thanks so much for joining me. Welcome back to the program. It's great to
+    see you.
+
+[00:00:09] SPEAKER_00
+    Hi, Jennifer. Thank you for having me.
+
+[00:00:12] SPEAKER_01
+    Last week, Fed Chair Powell said during his press conference that despite hotter
+    inflation data in the first couple months of this year, he didn't feel that the
+    overall picture for inflation has changed all that much. Do you share that view?
+
+[00:00:28] SPEAKER_00
+    I think I share that view. I think the big CPI and PCE inflation readings of January
+    remained higher than we wanted them to be and higher than expected in February, but
+    they did come down. They follow on seven straight months of really quite good CPI
+    and PCE readings. So we're in a little bit of a murky. The overall, it seems hard
+    for me to view that the seven months previous to the start of this year were just
+    random. So we're in an uncertain state, but it doesn't feel to me like we've changed
+    fundamentally the story that we're getting back to target.
+
+[00:01:21] SPEAKER_01
+    Setting CPI aside for a second, because that's been running hotter than the Fed's
+    preferred inflation gauge, of course. We're in a very, very low weather state. And
+    we're in a very, very low weather state. And we're in a very, very low weather
+    state. 4PCE sits at 2.8% as of January, and it's been falling by a tenth of a
+    percent every month. We'll get a new reading on that metric this Friday. But do you
+    expect that that trend could continue at that pace?
+
+[00:01:44] SPEAKER_00
+    Well, it better. And let's hope we even start speeding up the improvement. We have
+    to. I mean, 2.8 is well above our target, as you know. we're going to get to 2%.
+    We've always known it's gonna take place over time. As I say, we're in this murky
+    period where we've got to strike a balance of the dual mandate. The law gives us the
+    dual job of getting as prices stabilized and maximizing employment. We've been in a
+    restrictive environment, I think. If you look at the real federal funds rate, that
+    is the rate minus the inflation rate, as inflation has come down, it means that
+    we're in a historically pretty restrictive territory, and it gets more restrictive
+    as we hold the rate steady and inflation comes down. The real restrictiveness goes
+    up. So I think with that level of restrictiveness, you will have to start paying
+    attention to the other side of the mandate too if it goes for too long. And you saw
+    Chair Powell discuss the employment side of the mandate at the press conference as
+    well.
+
+[00:03:00] SPEAKER_01
+    I wanna come back to that piece of the employment mandate in a moment, but sticking
+    with inflation right now, the committee has projected inflation will end this year
+    at 2.6% on core PCE. That's only two tenths of a percent away from where we sit
+    right now. Yes, the trend could be slower or bumpier than what we've seen over the
+    last several months, but as you said, the inflation picture has changed that much.
+    Given that, what is the prospect that we could be at that level of 2.6% by the
+    summertime?
+
+[00:03:34] SPEAKER_00
+    Well, the one thing to note is that the 2.6% would be average for this whole year.
+    So the fact that we got two big readings in January and February mean that for the
+    next 10 months, they will have to be a fair bit lower to get the 2.6 down by the end
+    of this year. So I think there's a big difference between 2.6, 2.6 repeated for 18
+    months and what we've been seeing, which is more variability. So we were literally
+    down at 2% for six or seven months at the end of last year. Now we've had two high
+    readings and we need to see progress in that inflation coming down. That's the
+    foremost thing on our mind. On the dual mandate, the where we have missed, as you
+    know, has been on the inflation side. The job market has been quite strong, but the
+    inflation side of the mandate is where we've missed. And I continue to highlight the
+    main puzzle has been about housing, that we've got to get housing inflation coming
+    down closer to where it was before the pandemic. You've already seen goods come down
+    to very close to where they were pre-pandemic. Services still elevated, but not that
+    much elevated higher than they were pre-pandemic. And the big outlier has been
+    housing. I do think the market rents show that there is progress to be made, but we
+    have yet to see that in the overall data. So I'm very highlighted about that issue.
+
+[00:05:17] SPEAKER_01
+    So still some room for improvement, obviously, but you did say that we're very
+    restrictive here. So I'm curious, is a June rate cut on the table?
+
+[00:05:27] SPEAKER_00
+    Well, as you know, I don't ever like tying our hands or signaling that we've made up
+    our minds or that I've made up my mind before the meetings when we're gonna get a
+    lot of data between now and whenever that decision has to be made. You've seen the
+    evolution of everyone's thinking and my own thinking, when we had seven months of 2%
+    inflation or even less, the- statement ends up being fairly prescient to have added
+    language that says the committee needs to have more confidence that we're on the
+    path to 2%. We then saw this uptick in inflation and we just got to make sure that
+    we're on trend. We never, I believe that we should never rule out or rule in
+    anything when we've got a whole lot of data to come and we've got multiple meetings
+    and multiple months of data.
+
+[00:06:27] SPEAKER_01
+    So, but is it still possible that we could see June on the table? I mean, or is it
+    off the table?
+
+[00:06:31] SPEAKER_00
+    Look, as I say, I'm not gonna, I don't wanna get backed into speculating about
+    what's not even the next meeting but two meetings from now. Everything's always on
+    the table or off the table. It all depends on the data and the conditions in my
+    opinion.
+
+[00:06:49] SPEAKER_01
+    Let me ask you this, three rate cuts have been penciled in by the median for this
+    year. Is that in line with your thinking?
+
+[00:06:59] SPEAKER_00
+    That was in line with my thinking this time for the, as you know, the summary of
+    economic projections is not forward guidance, is not debated. We don't vote,
+    discuss, deliberate on these future meetings. That's the things in the statement are
+    what we discuss and debate. The summary of economic projections are individual
+    projections, which we don't have any debate on. I was at the median for this one and
+    we'll have to see how the conditions develop on that.
+
+[00:07:36] SPEAKER_01
+    Doubling back on what you said in terms of the rate being restricted right now, I
+    have here in my notes, the Atlanta Fed ran some numbers using the Taylor Rule and
+    three versions of that rule show that the Fed's target rate should be in the range
+    of 3.9 to 4.7% right now.
+
+[00:07:57] SPEAKER_01
+    Do you subscribe to the Taylor Rule? What are your thoughts on that? And yes, I know
+    we have room to improve on inflation. What about cutting now?
+
+[00:08:10] SPEAKER_00
+    Okay, there's a lot of important issues in that question. Okay, so the Taylor Rule
+    is a formula that looks at past history of the Fed and says you plug in the
+    inflation rate, you plug in the unemployment rate, make some estimates of what the
+    neutral rate of each of those would be, and it kind of spits out here in the past as
+    how the Fed's has behaved. I'm a loose subscriber to the Taylor Rule, but especially
+    at moments where you've got oddities happening like supply shocks or things that
+    make the current situation quite different from previous times that the economy's
+    been in. quite different from previous times that the economy's been in. quite
+    different from previous times that the economy's been in. quite different from
+    previous times that the economy's been in. quite different from previous times that
+    the economy's been in. quite different from previous times that the economy's been
+    in. quite different from previous times that the economy's been in. You just gotta
+    be a little careful with being too mechanically tied to, let's just do whatever the
+    formula says. There are many Taylor Rules, Taylor Style Rules, let's call them. And
+    some of them are for lower rates, but there are also some Taylor Rules that are
+    arguing the rates should be higher. So all of those are inputs that let's pay
+    attention to, but I don't think that a formula should convince us, ah, if the, if
+    the machine says, you know, the chat GPT tells us we should go cut the rates right
+    now, or we should wait until next year to do it. I don't think we should be overly
+    enthusiastic to embrace those rules because we know that 2023, for example, was
+    extremely unusual, really quite substantial drop in inflation with no recession at
+    all, virtually without precedent. Given that we just got to the point where, you
+    know, we got through the year in which that happened, let's be a little circumspect
+    of using the old rules to determine what the rate should be right now.
+
+[00:10:07] SPEAKER_01
+    And to your point, let me ask you about the pulse of the consumer right now, because
+    we did see retail sales come in a little bit more tepid. What's your sense of the
+    strength of the consumer now and consumer spending as we go through this year, do
+    you expect any weakening?
+
+[00:10:27] SPEAKER_00
+    Yeah, I think, I think you're right. I like it. It's tepid. You've seen two to three
+    months where consumer spending was weaker than it was expected to be. I mean, it's
+    still, the consumer has been a strong part of the economy and you've seen a lot of
+    growth. I would highlight, it's mixed our picture a little of how much consumer
+    spending and what payroll jobs numbers we can sustain for a given rate. I mean, the
+    rate of inflation has been mixed a little by the recalculation about immigration. So
+    you've now seen the CBO and others saying there was a lot more immigration last year
+    than they had initially calculated. And if true, larger population, there's no
+    question about it is gonna lead to more aggregate GDP, is gonna lead to more
+    aggregate consumption. So I think we still gotta get a handle on when we're trying
+    to make calculations that are not per capita, that are about the aggregate. I think
+    we're gonna have to pay a little closer attention to what was in the denominator, as
+    it were, not just a numerator.
+
+[00:11:44] SPEAKER_01
+    And let me ask you about the balance sheet because last week Chair Powell said that
+    he thought it would be appropriate to begin slowing the pace of shrinking the
+    balance sheet runoff quote, fairly soon. Do you share that view? And how soon is
+    fairly soon?
+
+[00:12:03] SPEAKER_00
+    Yeah, I don't know the exact date. I do share that view. And I thought Chair
+    Powell's, the second part of Chair Powell's comment is also quite important, which
+    is to say, slowing the rate of the balance sheet runoff is not the same question as
+    what will be the ultimate size of the balance sheet. And the issue that we want to
+    pre-announce and approve is the approach in a regular, in a regularized way, a
+    slowing down so we can tell what is the point or where do we think the range of
+    banks having ample reserves is, because that's quite important for our rate control.
+    So I thought the Chair was spot on from my view on what should happen with the
+    balance sheet.
+
+[00:12:57] SPEAKER_01
+    And I know that rate cuts on a separate track from the balance sheet, I know that
+    rate cuts on a separate track from the balance sheet, but would you begin slowing
+    that runoff before cutting rates or no?
+
+[00:13:09] SPEAKER_00
+    I would keep them totally separate. I think if you remember back in the bad old
+    days, where at every meeting, it felt like the market is demanding to know what are
+    you going to do on balance sheet and what are you going to do on rate cuts? That was
+    confusing. It added a lot of volatility, I felt like, and I think it was an
+    accomplishment to get on the balance sheet side, get it separate and get it on a
+    regularized path. And I felt with the Chairman's statement, it was an indication in
+    my view of correct policy. I think we want to get on a regularized path, doing it a
+    little slower as we get closer to the point at which the reserves, the point at
+    which reserves are ample. And I think we should keep that separate from rates, yeah.
+
+[00:14:07] SPEAKER_01
+    Real quick, I got to go, but do you think one would come before the other or it just
+    depends?
+
+[00:14:13] SPEAKER_00
+    I think it just depends. Like I say, I want them on separate tracks. Our decisions
+    about the balance sheet are not decisions about rate and monetary policy. I think
+    it's important we keep those separate.
+
+[00:14:26] SPEAKER_01
+    All right, well, Austin, thank you so much for your insight. Thank you. It was great
+    to speak with you. Hope to speak with you again soon.
+
+[00:14:31] SPEAKER_00
+    Great to see you, Jennifer.

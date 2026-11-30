@@ -1,0 +1,174 @@
+# 20260508_182000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 22 turns
+# audio 00:11:20 | processed in 40s (17.1x real time)
+# generated 2026-11-30T11:08:25+08:00
+
+[00:00:02] SPEAKER_01
+    Bloomberg Audio Studios.
+
+[00:00:04] SPEAKER_00
+    Podcasts, radio, news.
+
+[00:00:07] SPEAKER_02
+    And now to the West Coast, Bloomberg and TV and radio international economics and
+    policy correspondent Michael McKee is out there catching up on the sidelines of the
+    Hoover Institution Monetary Policy Conference at Stanford University. That's where
+    we find him sitting down with the president of Chicago Fed, Austin Goolsbee.
+
+[00:00:24] SPEAKER_01
+    Thanks, guys. And thank you very much, Austin, for joining us, taking time out from
+    the conference here. Obviously, we all got up early to watch the jobs report here
+    come out at 5.30 Pacific time. Did you basically walk away from that thinking, OK,
+    employment's off our worry list for right now?
+
+[00:00:43] SPEAKER_03
+    Yeah, for the month. I mean, it felt like a pretty stable month. The unemployment
+    rate itself holding kind of stable, decently positive on the payroll employment
+    growth, given the context of where we've been. So, you never want to make too much
+    of one month, but it wasn't a worry point for sure.
+
+[00:01:07] SPEAKER_01
+    Well, a couple of months in a row now, we've had decent job creation and an
+    unemployment rate that is basically stable. So, is inflation the main danger right
+    now?
+
+[00:01:17] SPEAKER_03
+    I've been feeling that, as you know, Mike, I'm optimistic fundamentally. If we get
+    some progress on inflation. And. We show we're headed back to the to a path of on
+    our way to 2 percent inflation. I'm optimistic rates can go down. We just haven't
+    been having that now for some time. And that makes me more concerned. And I'm less
+    I'm less optimistic. We've been above the 2 percent Fed inflation target for five
+    years. And we were at least making progress for much of that time. Last year, we
+    stopped making progress and the hope was the pause in progress was going to be
+    temporary as the tariffs increased one time cost one time and then went away that we
+    would add now an oil shock on top of things before the other went away. So, we're
+    not really sure if or when that part is going to go away. I think for me makes
+    inflation the that's the. Topic of the moment. We've got to get some clarity.
+
+[00:02:29] SPEAKER_01
+    Well, where do you stand on the bias debate? You didn't join in. You weren't a
+    voter, so you couldn't you couldn't vote to dissent. But do you support. Are you
+    sympathetic to that idea?
+
+[00:02:42] SPEAKER_03
+    I look before I ever got to the Fed. I was always a little publicly skeptical about
+    the value slash appropriateness of using forward guidance to begin with, saying
+    things that the committee. Doesn't think it's going to do X thing for some number of
+    months or committing itself to two actions well in the future, I think that can that
+    can be unwise to use at moments where we're not at the zero lower bound when you
+    were the that that kind of behaviors really started when we're at the zero lower
+    bound when you can't change the rates. Now, we're not in that in that circumstance,
+    I usually don't get too worked up about the exact wording of the statement in of of
+    this kind of form, because we don't know what the conditions are that the committee
+    is going to be facing at even at the next meeting, much less multiple meetings in
+    the future. So let's just take a step, take a step back and take a deep breath to
+    the. Extent that incoming chair Warsh says he wants us to think about communications
+    in the statement he's expressed some not regrets, but some reservations, let's say
+    about the use of forward guidance, I'm pretty sympathetic with his view
+
+[00:04:12] SPEAKER_01
+    well as a decision by most people to leave the by a statement in as it was basically
+    sort of not tying the hands of the incoming chairman.
+
+[00:04:24] SPEAKER_03
+    Now, you know the rules, I'm not allowed to I can speak only for what I think not
+    for what anybody else thinks or or what's behind their votes. I don't see how you
+    can look at the current situation and. At least to me view that the only thing
+    that's on the table conceivably our rate cuts. Inflations have been above the target
+    for five years stalled out. Progress stalled out last year in the last three or four
+    months, you've seen it deteriorating inflation rate is rising, the new data that are
+    coming in are worse than the than the months before and you're seeing it in
+    categories where it's not supposed to be if it was just tariffs or oil prices like
+    core services inflation, so. I'm I'm still hopeful that that's going to prove
+    temporary but we. If we. Start to see a deterioration of inflation expectations. And
+    the unemployment rate and the job market looks stable. I don't I think for all
+    credibility of the Fed, we have to be paying attention to the inflation rate when
+    it's deteriorating and and going the wrong way.
+
+[00:05:43] SPEAKER_01
+    Well, let me ask you about what you think of expectations right now, because in his
+    last press conference, Jay Powell noted that we'd had this series. Of supply shocks
+    and that people were maybe getting. Used to the idea that inflation is normally this
+    high.
+
+[00:05:59] SPEAKER_03
+    Yeah, that's bad. I mean, if we if we start to see that in the data, as you know,
+    we've got a long history in the United States and in other countries that if people
+    begin assuming that inflation is going to continue at higher than than desired
+    rates, it becomes a lot harder to get rid of the inflation and it puts the central
+    bank in a in a lot tougher spot.
+
+[00:06:24] SPEAKER_01
+    Well, do you. Think that's what people are thinking these days?
+
+[00:06:26] SPEAKER_03
+    I hope not. But in in history, when the price of oil specifically price of gasoline,
+    very public price, when it goes up, there is a lot of consumer level expectation
+    that responds to the price of gasoline and kind of an outsized way. So before it
+    showed up in the data, as soon as the war began and the price of oil surged, I said
+    I would not be surprised. If we saw a significant deterioration of consumer
+    confidence, which we then did see, and we better keep an eye on the on the inflation
+    expectations, because a lot of times it has.
+
+[00:07:07] SPEAKER_01
+    Lowest Michigan numbers ever today. But if you raise rates, it's not going to open
+    the Strait of Hormuz. It's not going to take tariffs away. So is that a viable
+    strategy at this point? Or are you risking demand destruction?
+
+[00:07:24] SPEAKER_03
+    Yeah, you are risking demand destruction and you you're just restating slash
+    rediscovering what makes stagflationary shocks among the worst things that a central
+    bank has to deal with. Because if you face a negative supply shock that destroys
+    employment and drives up prices at the same time, raising the rates doesn't solve
+    your problem. Cutting the rates doesn't solve your problem and leaving your rates
+    where they are doesn't solve your problem. So the monetary framework that we passed
+    unanimously in it, we thought about, well, what will we do if we get shocks that are
+    hitting both sides of the mandate at the same time? And we said, quite reasonably,
+    we'll look at which side is deviating more and how long do we think the deviation is
+    going to last? I still think that's the reasonable way to think about it. But I
+    would emphasize, as I say, the job market has been stable. For a year, year and a
+    half, the part that is deteriorating and what has moved me from optimistic about
+    rate cuts to less optimistic is that inflation alone is getting worse. It's not even
+    stalled out in progress. It's getting worse, whereas the job market has been stable.
+    So I kind of think by the criteria we outlined in that framework review, we got to
+    it. It behooves us to take a. Serious look at what's happening on the inflation
+    side.
+
+[00:08:56] SPEAKER_01
+    Well, we assume a week from today there will be a new chairman of the Fed and away
+    from policy in terms of policymaking. There are changes he wants to make. Let me run
+    through a few of them and see what you're thinking. One of the things he's concerned
+    about is the dot plot and the SEP and the fact that everybody focuses on the median.
+    Would you be in favor of eliminating or changing either one of those?
+
+[00:09:21] SPEAKER_03
+    I could be. I mean, I'm going to be interested. I'm going to see what presuming he's
+    confirmed as chairman, see what he proposes. I've written in past years about some
+    dissatisfactions that I've had about the the release of the dot plots and the ways
+    in which it doesn't help to identify what the reaction function is of the committee.
+    So I think that Kevin Warsh is going to come in with a lot of new ideas. So I think
+    that Kevin Warsh is going to come in with a lot of new ideas on monetary policy, on
+    balance sheet, on communication and those. I think it's good. Let's have some new
+    ideas and think those through.
+
+[00:10:03] SPEAKER_01
+    Well, the balance sheet, of course, is the big question. He wants to bring it down.
+    There's a couple of different ways you can do it. Do you think the balance sheet
+    needs to be smaller? And if so, how would you go about it?
+
+[00:10:17] SPEAKER_03
+    I don't know about needs to be smaller. Can't be smaller. Can't be smaller. Depends
+    in large measure. How you conduct monetary policy, as you know, but in the older
+    days up to 2008, we conducted monetary policy mostly through open market operations.
+    Now we've shifted to the as we call it, the ample reserves regime. We pay interest
+    on reserves. That's a different way of doing monetary policy. And it's corresponds
+    with a bigger balance sheet than the old way. You could do it any number of ways.
+    And like I say, it's. It's not it's not my position to weigh in and say, I want us
+    to do it A, B or C direction. I'm interested in seeing what what the new chair has
+    in mind and evaluating that.
+
+[00:11:07] SPEAKER_01
+    It's going to be a fun new voyage. He'll take over maybe next Friday. We'll have you
+    back Monday to talk about how everything has changed. That's right. But hopefully we
+    will have you back soon. Austin Goolsbee. Yeah, he is the president of the Chicago
+    Federal Reserve.

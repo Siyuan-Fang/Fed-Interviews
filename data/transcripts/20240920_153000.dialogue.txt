@@ -1,0 +1,72 @@
+# 20240920_153000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 4 turns
+# audio 00:04:46 | processed in 35s (8.2x real time)
+# generated 2026-11-30T10:10:28+08:00
+
+[00:00:00] SPEAKER_00
+    I am very pleased, Leslie and Carl, to bring you a special guest. We have with us
+    from Washington, D.C., Chris Waller, the Federal Reserve Governor. Chris, thanks for
+    joining us this morning.
+
+[00:00:10] SPEAKER_01
+    Hey, Steve. Thanks for having me on.
+
+[00:00:12] SPEAKER_00
+    All right. Well, great. I think I'm just going to start where everybody, I think,
+    wants to know, which is how did you get from a market pricing in 25 to eventually
+    doing 50 basis points? And you obviously voted for this, so I'm guessing you
+    supported it. Explain why you thought 50 was the right number this time.
+
+[00:00:30] SPEAKER_01
+    Yeah, Steve, I think 50 really was the right number. As Chair Powell said in his
+    press conference, we're at a point where the economy is strong, inflation is coming
+    down, and we want to keep it that way. So we felt that 50 was the right policy
+    action to do that. Now, on my own thinking, if you recall back in January, I gave a
+    speech where I argued that if inflation continued to moderate at the pace it had
+    been going, we could begin cutting rates and bring the rate down a fair bit. But
+    just because inflation was falling and the economy was doing fine and there was no
+    recession in sight. Now, we had a bit of a bump in the first quarter that pushed
+    that back, but that's exactly the situation we're sitting in now. The economy is
+    strong, inflation is coming down, and therefore it's time to cut. Now, in terms of
+    25 versus 50, when I gave a speech two weeks ago today, the data we had after the
+    July jobs report signaled to me that cutting, say, 25 would have been, good idea but
+    i was open to the idea that we could front load if further data came in suggesting
+    it well this the inflation data that we got during blackout pushed me in that
+    direction for the following reasons everybody was focused on core cpi but what they
+    weren't doing was looking at how that cpi report and the next day's ppi report we're
+    going to feed into total and core pce inflation and once you did that there's an
+    estimate that august pce monthly inflation will be somewhere around say 0.14 very
+    low if you take that estimate and you add it to the last three months of data on
+    core pce that four month number annualizes to less than 1.8 percent so over the last
+    four months if this estimate comes in correct core pce is running below our target
+    and that's with very high housing services inflation we did a simple calculation my
+    my team and i that if inflation housing inflation grew at two percent annualized and
+    you plug that into the monthly numbers core pce would be running under one percent
+    for the last four months so that is what put me back a bit to say wow inflation is
+    softening much faster than i thought it was going to and that is what put me over
+    the the edge to say look i think 50 is the right thing to do i it makes sense i i i
+    guess i did what you what you said i shouldn't do which is i looked at that pc cpi
+    number i also looked at the market probabilities of an 85 percent uh probability of
+    a 25 and i thought that the case is done but i guess it was the ppi the next day and
+    then the calculation beyond that chris what's the right pace here and how do we
+    figure out what the right pace is the market i'm going to give you a fresh quote
+    here looks like it thinks you're going 50 again is that the right call well so first
+    of all i can think of several scenarios 25 for this time and 50 again in december is
+    the probability so right so as chair paul said he said this is really going to
+    depend on the data you know i can think of several scenarios that will determine the
+    pace so for example if the data comes in fine no nothing bad one way or the other
+    you could imagine going 25 at the next meeting or two if the labor market data
+    worsens or the inflation data continues to go up and down it's going to go up and
+    down it's going to go up and down it continues to come in softer than everybody was
+    expecting then you could see going at a faster pace of possibly 50. and if the
+    inflation data suddenly reverses which you know we've seen this before it's not
+    something new you could even argue for maybe we should pause it so there are
+    scenarios in which you could do a number of things over the next couple of me and
+    that's why as chair the chair paul said we're really data dependent at this point
+    but it just collapsed when i wish to go ahead sorry now you go ahead no i was just
+    going to say the other thing i would just advise people is get off the calendar day
+    you know it's really a matter of what we do over the meetings which includes january
+    and march but we don't put in a number for kind of january march so focusing on the
+    calendar day i think it's just a list might a little bit misguided in terms of
+    looking out what you really want to think of is six to twelve months out not just
+    toward the end of this year

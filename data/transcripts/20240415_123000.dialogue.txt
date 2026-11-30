@@ -1,0 +1,203 @@
+# 20240415_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 23 turns
+# audio 00:11:15 | processed in 55s (12.2x real time)
+# generated 2026-08-13T23:56:59+08:00
+
+[00:00:00] SPEAKER_00
+    Numbers just came out pretty amazing. Are you continually surprised by the American
+    consumer?
+
+[00:00:07] SPEAKER_01
+    Well, first of all, welcome to the New York Fed. We're celebrating the 100th
+    anniversary of this building here on Liberty Street. So, yeah, the consumer spending
+    has been strong. I think it is driven by strong fundamentals. Job growth has been
+    solid. We've seen real wage gains. We're in a pretty strong economy with good
+    growth. So, yes, it's part of that story. But, you know, I think what we're
+    realizing is we're getting a nice tailwind from the supply side of the economy. Good
+    labor force growth, strong productivity, good real wage gains. So, with that, I
+    think, you know, consumers are spending.
+
+[00:00:41] SPEAKER_00
+    What's the thinking in your office and among your colleagues about does this last?
+    Or is this a surprise that you think could go away at any minute?
+
+[00:00:49] SPEAKER_01
+    Well, one thing that makes it really hard to forecast is we're still feeling the
+    effects of the after effects of the pandemic and Russia's war in Ukraine and all the
+    things that have happened in between. So, we're definitely still seeing an
+    adjustment process by the consumer, in the economy overall. But, you know, overall,
+    I think that the economy will continue to grow at a solid rate this year, probably
+    not as high as the 3.1% we saw last year, but something like 2% or around that. So,
+    I feel like we're still in a good place, probably not as rapid a growth as we saw
+    last year.
+
+[00:01:22] SPEAKER_00
+    Speaking of international events, I have to ask you, the Middle East going on right
+    now, how do you think about the economic and policy implications of these events?
+
+[00:01:33] SPEAKER_01
+    Right. So, obviously, we're watching this very carefully. I think the primary way
+    you see it through is, first of all, through commodity prices. But second is, you
+    know, what we think of as a flight to safety, where investors, when they see risks
+    in the global economy, they tend to bring money to the U.S. dollar. And that tends
+    to push yields down somewhat. Right now, I think, you know, markets are pretty
+    stable. We're not seeing big movements in that way. But generally, that's the way I
+    would, what I would expect to see when you see heightened geopolitical tensions.
+
+[00:02:07] SPEAKER_00
+    When you think about what the markets are reacting to and what could come out of
+    this, is this more of an inflation worry or a growth concern?
+
+[00:02:16] SPEAKER_01
+    Well, it's really hard to say. It really depends on how the situation evolves. Right
+    now, I don't think of this as, maybe in the near term, it could be an effect of
+    financial conditions and commodity prices, as I mentioned. I don't think of this as
+    a major driver of the overall forecast or outlook for economic growth or for
+    inflation.
+
+[00:02:37] SPEAKER_00
+    Speaking of inflation, CPI came in much hotter than expected and sort of freaked
+    everybody out on Wall Street. And markets sort of took that as a turning point in
+    Fed policy. Do you see it that way?
+
+[00:02:48] SPEAKER_01
+    I don't see it as a turning point. I think that, you know, we saw inflation come
+    down maybe quicker than we expected last year. We definitely saw really lower
+    readings in inflation in the final six months. That, I never thought that that was
+    going to stay that low. That was unusually low. We're now seeing some, a little bit
+    unusually high readings. Overall, I think the picture is one of the economy is
+    getting in better balance. We still have a strong labor market and we're seeing
+    inflation gradually come down. Now, I do think that, you know, for me, what do I see
+    in the data? Well, the economy, and you pointed out the, you know, retail sales
+    today, but more broadly, the economy continues to be strong. Again, I think we're
+    being helped by strong demand and supply, and those are helping, you know, growth.
+    And we're seeing, you know, inflation come down a little bit slower than expected.
+    And so, you know, I think markets are taking all of that information into account
+    and how they expect policy to be. For me, I'm, you know, data dependent as always,
+    really take the totality of the data and think about what it means for achieving our
+    maximum employment and price stability goals. So I don't see this as a game changer
+    or anything. I do think it's important information that will clearly, you know,
+    affect my thinking and my forecast.
+
+[00:04:04] SPEAKER_00
+    Even those who've thought about what PCE might be after the PPI and CPI say
+    inflation isn't coming down rapidly anymore. But you do have the strong growth. You
+    have very low unemployment. Why cut rates if the economy is doing fine at this
+    level?
+
+[00:04:20] SPEAKER_01
+    Well, first of all, I think monetary policy is working at the rates that we have
+    now. So I think, I think monetary policy is in a good place over the past, say, 12
+    to 18 months. We've seen all, pretty much all the measures of imbalances in the
+    labor market and our economy recede, many of them back to levels we saw in 2018 or
+    2019. So we're seeing, you know, restoring balance in the economy. We are seeing a
+    slow decline in inflation. So I do think monetary policy right now is in a good
+    place. I'm not fixated on where do rates need to go, you know, over the next year.
+    What I'm focused on is how do we best achieve our maximum employment. And price
+    stability goals. The data we're seeing show that the economy is strong and that's
+    really good news and labor market strong. At the same time, we are getting better
+    balance and we're seeing some decline overall in inflation. So for me, it's really
+    about getting that right. And then whatever we need to do to adjust monetary policy,
+    we can do to best continue the progress towards our goals. So that's how I'm
+    thinking about it. And we'll just have to keep watching the data and make the
+    decisions based on those goals.
+
+[00:05:27] SPEAKER_00
+    Well, is your base case that you will come back to where real interest rates are and
+    how will inflation continue to come down?
+
+[00:05:29] SPEAKER_01
+    Do you have any thoughts about that as you look at the cut rates this year? My own
+    view is I think that with inflation continuing to gradually come down and I guess I
+    would say gradually as the operative word here. And with the economy remaining
+    strong, I do think that given where the level of rates are, real interest rates now
+    are considerably higher than they were before because inflation has come down quite
+    a bit. So we will need to start a process at some point to bring interest rates back
+    to more normal levels. And my own view is that we will, you know, that process will
+    likely go down. I THINK WE ARE GOING TO HAVE TO FIGURE OUT HOW TO BEST ADJUST POLICY
+    AS NEEDED TO ACHIEVE OUR GOALS. IT WILL LIKELY START THIS YEAR. IT WILL BE DRIVEN BY
+    THE DATA AND ACHIEVING OUR GOALS. IT IS POSSIBLE YOU DON'T DO ANYTHING THIS YEAR?
+    YOU ARE ASKING ME TO SPECULATE ON WHAT WILL HAPPEN. RIGHT NOW, MONETARY POLICY IS IN
+    A GOOD PLACE. WE ARE SEEING PROGRESS.
+
+[00:06:27] SPEAKER_01
+    THE ECONOMY IS GROWING.
+
+[00:06:32] SPEAKER_01
+    YOU MENTIONED THE REAL RATE. IS POLICY TIGHT NOW? I DO THINK WE HAVE RESTRICTIVE
+    MONETARY POLICY. I DO THINK POLICY IS TIGHT. WHAT DO I LOOK FOR? THE ECONOMY IS
+    GROWING. IT GREW OVER 3%. WE ARE ADDING 275,000 JOBS OVER THE FIRST THREE MONTHS.
+    THAT SEEMS LIKE AN ECONOMY THAT IS STRONG AND NOT BEING HELD BACK BY MONETARY
+    POLICY. IF YOU TAKE A STEP BACK, ALL THE OTHER INDICATORS WE LOOK AT, ALL OF THEM
+    ARE MOVING FROM BEING VERY TIGHT TO LESS TIGHT, AND MOST OF THEM BACK TO A MORE
+    STRONG LABOR MARKET OR GETTING CLOSER THERE. JOB OPENINGS ARE STILL HIGH. WAGE
+    GROWTH IS STILL A BIT HIGH. THESE ARE ALL MOVING IN THE RIGHT DIRECTION. THE STANCE
+    OF MONETARY POLICY HAS BEEN AN IMPORTANT DRIVER OF RESTORING BALANCE TO THE ECONOMY
+    AND HELPING BRING INFLATION TOWARDS 2%.
+
+[00:07:23] SPEAKER_00
+    WHAT IS LEFT WITH INFLATION? WHAT IS LEFT WITH INFLATION? HOW DO YOU SEE IT IN THE
+    INTEREST-RATE RESPONSIVE SECTORS?
+
+[00:07:36] SPEAKER_01
+    MONETARY POLICY CAN AFFECT INFLATION IN THE ECONOMY. IT WORKS THROUGH MULTIPLE
+    CHANNELS. THERE ARE SOME SECTORS THAT MAYBE ARE NOT AS INTEREST SENSITIVE, BUT THE
+    ECONOMY IS INTEREST-RATE SENSITIVE. WE HAVE SEEN THAT OVER THE PAST COUPLE OF YEARS
+    AS WE HAVE MOVED FROM AN ACCOMMODATED POLICY TO A RESTRICTIVE POLICY. MONETARY
+    POLICY IS WORKING. I EXPECT IT TO CONTINUE TO WORK WITH THE ECONOMY. WE HAVE SEEN A
+    BROAD-BASE DECLINE IN INFLATION IN ALL OF THESE CATEGORIES. IT IS JUST THAT WE HAVE
+    NOT GOTTEN TO 2% AND WE NEED TO KEEP POLICY IN THE RIGHT PLACE TO ACHIEVE THAT 2%
+    GOAL.
+
+[00:08:11] SPEAKER_00
+    THE QUESTION I ALWAYS ASK IS WHAT ARE COMPANIES TELLING YOU THESE DAYS ABOUT THEIR
+    HIRING PLANS, ABOUT WHAT THEY ARE HAVING TO PAY, AND ABOUT INFLATION, WHETHER THEY
+    ARE RAISING PRICES OR HAVING TO PAY HIGHER PRICES?
+
+[00:08:23] SPEAKER_01
+    CLEARLY, IF YOU ASK ME THIS QUESTION A YEAR OR TWO AGO, THAT IS ALL THEY WANT TO
+    KNOW. I THINK THAT IS THE QUESTION WE WOULD BE TALKING ABOUT. PRICE INCREASES,
+    COMPENSATION INCREASES, THE CHALLENGES OF HIRING EMPLOYEES. TODAY, I THINK THOSE
+    COMMENTS ARE STILL OUT THERE A LITTLE BIT, BUT FAR LESS THAN BEFORE. WE ARE HEARING
+    FROM OUR CONTACTS THAT IT IS EASIER TO FILL POSITIONS THAN IT USED TO BE. WAGE
+    COMPENSATION PRESSURES ARE LESS AND PRICE PRESSURES ARE LESS. I THINK THAT IS
+    CONSISTENT WITH WHAT WE ARE SEEING OVERALL IN THE DATA. I THINK WE ARE SEEING A
+    REBOUND OF PRODUCTIVITY. I THINK WE ARE GETTING MORE OPTIMISTIC ABOUT POTENTIAL
+    GROWTH IN THE ECONOMY FOR A COUPLE OF REASONS. ONE IS, THROUGH THE PANDEMIC AND
+    EVERYTHING THAT HAPPENED AFTER THAT, I, LIKE MOST PEOPLE, HAD CONCERNS THAT THE
+    SUPPLY SIDE OF THE ECONOMY HAD SUFFERED DAMAGE, THE LABOR FORCE IN TERMS OF LABOR
+    FORCE AND PARTICIPATION. AS WE HAVE WATCHED THE DATA OVER THE PAST TWO YEARS, WE
+    HAVE SEEN AN INCREASE IN LABOR FORCE PARTICIPATION, INCREASE IN LABOR FORCE
+    PARTICIPATION, INCREASE IN LABOR FORCE PARTICIPATION. I'M NOT SAYING WE ARE IN SOME
+    NEW HIGH GROWTH KIND OF WORLD, BUT I DO THINK POTENTIAL GROWTH IS PROBABLY CLOSER TO
+    2% OR A LITTLE HIGHER, WHICH IS WELL ABOVE A LOT OF ESTIMATES OF THE PAST FEW YEARS.
+    THAT IS A VERY POSITIVE SIGN FOR U.S.
+
+[00:09:45] SPEAKER_00
+    REAL INCOMES AND FOR THE ECONOMY, AND HONESTLY, FOR HELPING GET INFLATION DOWN. A
+    QUESTION FOR ALL OF OUR FRIENDS AROUND US ON TRADING DESKS. YOU HAD A BRIEFING ON QT
+    AT THE LAST MEETING FROM THE FED STAFF TODAY. WHAT DO YOU THINK ABOUT THE BALANCE
+    SHEET,
+
+[00:10:01] SPEAKER_01
+    AND DO YOU THINK THAT IT SHOULD START SOON? DOES THAT MEAN MAY OR DOES THAT MEAN
+    JUNE? I THINK WE SAID FAIRLY SOON.
+
+[00:10:11] SPEAKER_01
+    I THINK THE REASONING FOR SLOWING THE PACE OF REDUCTION OF OUR BALANCE SHEET MAKES A
+    LOT OF SENSE. IT IS A PRUDENT COURSE OF ACTION. WE ARE DECREASING THE BALANCE SHEET
+    QUITE RAPIDLY, AND BY SLOWING THAT, WE WILL HAVE MORE ABILITY TO MONITOR, ASSESS,
+    AND ANALYZE AS WE GET EVENTUALLY TO AN AMPLE RESERVES KIND OF WORLD THAT WE ARE
+    AIMING FOR. EVERYTHING IS GOING. WITH THE BALANCE SHEET, EVERYTHING IS GOING EXACTLY
+    AS PLANNED. THINGS ARE GOING WELL. WHEN WE DECIDE TO SLOW THE PACE OF THE BALANCE
+    SHEET, THAT IS A DECISION FOR THE COMMITTEE. NO DECISION WAS MADE AT THE LAST
+    MEETING, BUT OBVIOUSLY WE WILL GET TOGETHER RELATIVELY SOON AND DISCUSS THIS
+    FURTHER. TO ME, THIS IS A SIGN OF SUCCESS OF THE PLANS WE LAID OUT ALMOST TWO YEARS
+    AGO TO REDUCE THE BALANCE SHEET. WE HAVE HAD VERY LITTLE DISRUPTION IN MARKETS. IT
+    HAS WORKED EXACTLY AS PLANNED, BUT WE HAVE HAD VERY LITTLE DISRUPTION IN MARKETS. WE
+    ARE JUST EXECUTING ON THAT PLAN, AND THAT IS GOING VERY SMOOTHLY. QT COULD COME
+    BEFORE RATE MOVES. THESE ARE REALLY SEPARATE ISSUES. ON OUR SHRINKING THE BALANCE
+    SHEET, WE ARE FOCUSED ON GETTING TO AMPLE RESERVES. ON MONETARY POLICY, WE ARE
+    FOCUSED ON ACHIEVING OUR MAXIMUM EMPLOYMENT AND PRICE STABILITY GOALS. THOSE ARE
+    DIFFERENT OBJECTIVES. THOSE INSTRUMENTS CAN MOVE AT DIFFERENT TIMES AND DIFFERENT
+    WAYS.

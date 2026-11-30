@@ -1,0 +1,166 @@
+# 20260828_164000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 20 turns
+# audio 00:09:41 | processed in 54s (10.8x real time)
+# generated 2026-11-30T11:22:41+08:00
+
+[00:00:00] SPEAKER_03
+    Steve, how
+
+[00:00:00] SPEAKER_00
+    you doing? It was great.
+
+[00:00:03] SPEAKER_01
+    Love being out in Lorain. Well, we're going to maybe modify it. I'm not sure.
+
+[00:00:10] SPEAKER_00
+    All right. That first voice was Fed Chairman Kevin Warsh in Jackson Hole just this
+    past hour, making a rare stop during his post-speech photo op walk to talk with our
+    own familiar voice, senior economics reporter Steve Leisman. Steve actually joins us
+    now in Jackson Hole, Wyoming, with a first-on-CNBC interview with Chicago Fed
+    President Austin Goolsbee. Steve.
+
+[00:00:32] SPEAKER_02
+    Yeah. And for the record, Dom, I think when I asked about what kind of hike he was
+    going to take, he was going to modify the hike. I think he meant the one he's going
+    to take on the trails here and in the mountains. I don't think he was talking about
+    interest rates. But maybe our guest here, Chicago Fed President Austin Goolsbee, has
+    a thought about that. I mean, was it hike just a kind of literary thing, or was
+    there some special message?
+
+[00:00:53] SPEAKER_03
+    Seems like literary, but they're going to say, are you bringing your bear spray? You
+    know, we didn't have an extended analogy. But there's a Bernanke hike, and there's a
+    Cohn hike, and is there a Warsh hike in there? Don Cohn was there. You can see he
+    was happy to be.
+
+[00:01:07] SPEAKER_02
+    So let me just ask your reaction to the speech. Was it what you expected? Was there
+    new information there for you?
+
+[00:01:13] SPEAKER_03
+    I mean, it's not my place to evaluate what the chairman says. I found myself in
+    agreement with a lot of the details that he was talking about. The emphasis that the
+    job market is stable, and that really the problem side of the dual mandate has been
+    the inflation side. And I think that's where we should be. And as I look at the
+    data, I agree with the analysis that the chairman put forth that we've been above
+    the target. It was going the wrong way. We've gotten a couple of months. We've
+    gotten a couple of months. We've gotten a couple of months. We've gotten a couple of
+    months. We've gotten a couple of months of more benign readings. But that certainly
+    doesn't feel like out of the woods. And all eyes got to be for Fed action. All eyes
+    got to be on, is this inflation going to be temporary because of the shocks? Or is
+    this more persistent because the economy is getting hotter than it's capable?
+
+[00:02:18] SPEAKER_02
+    We just got an inflation report. And the chairman said he looked at underlying
+    inflation. He doesn't see confidence that it's moving back. He doesn't see
+    confidence that it's moving back to the target. When you looked at yesterday's
+    inflation report in combination with the previous ones that came before it, do you
+    see underlying inflation that is maybe separate from these supply shocks?
+
+[00:02:36] SPEAKER_03
+    Yes, potentially. I mean, I've highlighted for several months. And before June, when
+    we got multiple months that were negative, my biggest problem with them wasn't the
+    headline number being too high and going up. It was that the services component was
+    not going to be as good as it was going to be. And so I think that's where we're
+    going to get. The issue is that the price of oil prices are going to be $155
+    million, and the value of it is too high and going up. And that can't really be
+    coming from tariffs or from oil prices. So I will highlight that as a space of real
+    concern. Now we saw improvement in that in June. And then we saw a little bit of a
+    giveback here in this latest one. Not that it was bad. It's definitely better than
+    it was before. But that's why I was personally comfortable with holding. Let's
+    figure out what the Fool does. And we'll talk about that in just a moment. out in
+    this period, is this a sign that we're headed back to 2% or is the economy starting
+    to re-overheat again?
+
+[00:03:35] SPEAKER_02
+    But beyond the kind of immediate readings, there's two ideas that I'm hearing around
+    the table about inflation. One is you let the supply shocks roll through and you're
+    back in Shangri-La on the other side of it. The other thing is inflation doesn't go
+    away on its own and it requires the Fed to act or a recession and or both in order
+    to kind of kick it off its inertia. What is your view of that?
+
+[00:03:56] SPEAKER_03
+    Those are kind of the two worldviews stated succinctly. It partly depends on are
+    these supply shock driven inflation and what's the nature of the supply shocks or is
+    it demand driven? I think we're pretty, pretty clear on if it's overheating demand,
+    that's the kind of thing that if you generate inflation from overheated demand, that
+    can have legs and it's hard to get, get, get rid of that. The supply shocks, it
+    depends what's the nature of the shocks and how long are they going to last? And so
+    my concern slash critique to the yes, it's just transitory and going to go away has
+    been, it's supposed to have gone away. They were supposed to have peaked in the
+    fourth quarter of last year. Then it was going to have peaked in the first quarter
+    of this year, then the second quarter of this year, then the third quarter of this
+    year. It's supposed to peak and start coming down. And if these last couple of
+    months are a sign that yes, it's now beginning, that will be great. But when I
+    dissented at the, in December of last year, it was on the grounds. Let's not front
+    load all the rate cuts and assume that it's going to be temporary and go away. I'm,
+    I'm uneasy with that, given the history of the last five, six years. So you're
+    losing
+
+[00:05:19] SPEAKER_02
+    patience at this point? Do you think the Fed needs to address this inflation now?
+
+[00:05:22] SPEAKER_03
+    I wouldn't say it was losing patience, and like I say, at the last meeting, because
+    we started to see some progress in some of these inflation measures, particularly in
+    services, I'm, I'm fine with, let's wait and see if this is a blip or let's see if
+    this is the beginning of we're headed back to 2%. That's the fundamental question
+    that, that I'm trying to answer that it feels like is, is, is before the committee
+    to make.
+
+[00:05:50] SPEAKER_02
+    Can I ask you some questions about some changes that are being discussed for the
+    board? Do you like going from eight meetings to six meetings?
+
+[00:05:57] SPEAKER_03
+    I, we're still in the middle of thinking through a lot of the, what would you call
+    it? The revision, the re the rethink of the operational practices of FOMC. I'm open
+    to let's, let's think through those. I don't have a strong opinion coming in on,
+    should it be six or should it be eight or should it be 10 or, or whatever it is. I
+    think the, my read of the law and I'm not a lawyer, but if you look at the law, that
+    is something that the, the chairman can choose as long as it's more than four. I'll
+    be interested. What are the costs and benefits to that, to other forms of
+    communication? You know, the SEP, I, as you know, kind of embraced and closet
+    support the idea, let's scale back the use of explicit forward guidance especially
+    in a period where we're not in general lower bound.
+
+[00:06:53] SPEAKER_02
+    So, give me an idea where you think the FED, your responsibility as a, as a policy
+    maker begins and ends when it comes to providing your views. Do you need to provide
+    the reaction function? Should you tell us if X then Y?
+
+[00:07:06] SPEAKER_03
+    I try to outline for my own view so the world can understand what am I looking at?
+    And how do I see the state of the economy? The chairman did both of those right now.
+    So, he did both of those? I, I felt that he did. And as I say, I agreed, you know,
+    you have to think about what's going to happen in the next 30 days. You can't grow a
+    lower bound. I felt he did. And as I say, I agreed with his read on a bunch of this,
+    much of the state of the economy. Like the twilight, there's Edmund Burke quote,
+    though twilight may be long, there is a difference between day and night. The
+    difference between what is reaction function and what is explicit forward guidance.
+    The more explicit you were, if I see inflation do X in the next two readings, then I
+    advocate a rate change of X, Y, Z. In a way, that's a reaction function, but to me,
+    that's way too precise. And I would not be super comfortable.
+
+[00:08:01] SPEAKER_02
+    Last question. The Treasury recently announced it's going to increase bond buybacks.
+    The Treasury recently worked with Japan to intervene in the end to strengthen the
+    end. Today's comments by the Fed chair, they kind of go the opposite way. The idea
+    of the Fed hiking rates is going to go the opposite way. The idea of the Fed hiking
+    rates is going to go the opposite way. It ends up weakening the end, not much
+    movement on the long end. Are the Treasury and the Fed working across purposes here
+    in terms of what they seem to want policy-wise?
+
+[00:08:30] SPEAKER_03
+    I don't think so, but in a way, the fiscal, when we're setting monetary policy, the
+    point of Fed or central bank independence is we got to look at the conditions and
+    choose what we think is the right thing to do. It's on stabilizing the prices and
+    maximizing employment. And it's not really about coordinating with an
+    administration. It's not about give the stock market what it wants. It's about those
+    two things. And that's where I want it to stay. Now, the traditional purview of the
+    Treasury to set the duration, whatever the debt duration is going to be of the
+    United States, that's what the Treasury should decide. And I took this to be that.
+    And that just goes in the background. I always say there's no bad weather, only bad
+    clothing. You give us the conditions and we figure out the jacket. And in a way,
+    these fiscal, Treasury, dollar, other things that are in the Treasury's purview,
+    those are just the conditions that we'll take when we set the policy.

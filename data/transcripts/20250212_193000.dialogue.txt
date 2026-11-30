@@ -1,0 +1,122 @@
+# 20250212_193000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 15 turns
+# audio 00:06:44 | processed in 31s (13.2x real time)
+# generated 2026-11-30T10:12:29+08:00
+
+[00:00:00] SPEAKER_03
+    All right. A stark warning from Doge head Elon Musk as the Trump administration
+    pushes full steam ahead on its efforts to slash government spending. Democrats still
+    denouncing Doge as unlawful, but President Trump is ordering all government agencies
+    to comply with Doge. Let's bring in Austin Goolsbee and get his thoughts. President
+    of the Federal Reserve Bank of Chicago. Austin, been looking forward to this all
+    day. Just curious your thoughts off the top here on Doge. Do you support it?
+
+[00:00:26] SPEAKER_02
+    Well, look, it's great to see you again, Sandra. And kudos from your old hometown
+    out in Chicago. We're buried under snow. The thing about the Fed is, as you know,
+    we're in the interest rate business, not in the fiscal policy tax and spending
+    business. So in a way, it doesn't make any difference what I or anyone from the Fed
+    thinks. The Congress and the administration are going to do what they're going to
+    do. And those are the conditions. Like you said, there's no bad weather. There's
+    only bad clothing. That's the motto of the Fed, too. That goes into the economic
+    conditions. If they cut government spending substantially, and that gives space,
+    let's call it fiscal space, to reduce deficits, if that lowers interest rates, that
+    makes the Fed's job easier.
+
+[00:01:23] SPEAKER_03
+    Amen to that, right? So it's not like they're disconnected. You're just saying
+    you're not in the business of weighing in on Doge. But surely it affects what you
+    decide to do every day, right? I mean, when it comes to interest rates, the reason
+    why we've seen interest rates go up so much is because of massive federal spending
+    that led to inflation that had to be tamed. Therefore, interest rates had to go up
+    to get this situation under control. So if Doge is effective in cutting government
+    spending and debt, doesn't that, to your point, just make your and the Federal
+    Reserve's job easier?
+
+[00:01:58] SPEAKER_02
+    It could. There are a lot of reasons why inflation went up. There were a lot of
+    supply shocks involved in there, too. The price of oil, the supply chains, and
+    things like that. But anything that affects the Fed's dual mandate. The law tells us
+    we've got to stabilize prices and maximize employment.
+
+[00:02:24] SPEAKER_02
+    the inflation rate makes our life easier. And so I think I agree with you.
+
+[00:02:33] SPEAKER_03
+    Uh-huh. Okay. I want to play what we just heard in the White House briefing room. I
+    heard it, and I thought, oh, we have to ask Austin about that. It was a reporter who
+    asked a question about inflation and got a response from Caroline Leavitt. Listen.
+
+[00:02:45] SPEAKER_01
+    President Trump called for lower interest rates. The Fed said it's holding rates
+    steady to try and tamp down further inflation. So how would... LOWERING RATES HELP
+    KEEP INFLATION IN CHECK FOR THE AMERICAN PEOPLE? Sure.
+
+[00:02:57] SPEAKER_00
+    Well, first of all, on the inflation point, we did receive those numbers and they
+    were worse than expected, which tells us that the Biden administration indeed left
+    us with a mess to deal with. It's far worse than I think anybody anticipated because
+    unfortunately the previous administration was not transparent in where the economy
+    truly was. We know people at those very podiums told the American people that
+    inflation was transitory and that it would go away. That was not the case. And now
+    the last report of the Biden administration as revealed today shows that inflation
+    is still about 4.5% higher over the past three months. This is an indictment on the
+    Biden administration's mismanagement of the inflation crisis and their lack of
+    transparency in addressing it. As for tackling inflation and interest rates, the
+    president has made his position on this very clear. He wants interest rates to be
+    lower. He wants inflation to be lower. And he believes that the whole of government
+    economic approach that this has led to is not the case. And he believes that the
+    whole of government economic approach that this has led to is not the case. And he
+    believes that the whole of government economic approach that this administration is
+    taking will result in lower inflation. I have said that from this podium many times.
+    The president had record low interest rates and inflation rates in his first term.
+    He believes that the economy can handle it and withstand it. And we're doing a lot
+    to tackle the inflation effort on this front. It's a whole of government economic
+    approach. And I've talked about what we're doing to tackle inflation quite a few
+    times.
+
+[00:04:17] SPEAKER_03
+    We wanted to play that out, Austin, because obviously it's very important to listen
+    to the details of this administration and how they plan to get those prices. And
+    it's an interesting point, right? Because the president on one hand says he wants to
+    get those interest rates down to make housing more affordable and loans more
+    affordable for the average American. However, if we're still dealing with this
+    inflation problem, if we see rates go lower, doesn't that just exacerbate what is
+    already an inflation problem that is out there and doesn't seem to have gone away
+    yet?
+
+[00:04:50] SPEAKER_02
+    Partly, it depends on what the causes of the inflation are. There were many factual
+    statements in there that everyone has to agree with. I mean, there's no sense in
+    which the inflation numbers that we got today, which are concerning, though they're
+    just one month, they are concerning. They're not the result of any policy of the new
+    administration. We've been dealing with inflation that was too high for some years.
+    I joined the Fed about two years ago. The inflation rate was already, very high. And
+    we've, at the Fed, been spending our time trying to get it down. So I think the
+    trade-off, if we have trade-offs, yeah.
+
+[00:05:35] SPEAKER_03
+    Why isn't it working? Inflation seems to only keep going up.
+
+[00:05:41] SPEAKER_02
+    Well, it has. Inflation in 23 and going into 24 fell almost as much as it's ever
+    fallen in a single year. And we didn't have a recession. That's fair. We then, last
+    January, we had a recession. We had a recession. We had a recession. We had a
+    recession. He saw something very similar to what we just saw today, which was this
+    bump up in inflation, and then it came down again. So I think we've got to figure
+    out what the causes of inflation are. And there are tensions. There is a balance
+    between not wanting to reduce growth and harm the economy versus not wanting it to
+    overheat. If the administration carries out higher growth, higher productivity,
+    again, that makes the Fed's job. Awesome.
+
+[00:06:24] SPEAKER_03
+    It sounds like you're a fan of the policies we've seen so far from this
+    administration economically.
+
+[00:06:30] SPEAKER_02
+    I'm for growth and fighting inflation. Anything that does that, I'm for it.
+
+[00:06:35] SPEAKER_03
+    All right. Austin, there's so much more I want to dig into there. I'd love to have
+    you back soon. Thank you so much for enduring the cold, snowy Chicago weather to
+    join us. Thank you.

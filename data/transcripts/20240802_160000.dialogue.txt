@@ -1,0 +1,141 @@
+# 20240802_160000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 12 turns
+# audio 00:10:08 | processed in 56s (10.8x real time)
+# generated 2026-08-14T00:10:10+08:00
+
+[00:00:00] SPEAKER_01
+    Hiring dropped precipitously. The unemployment rate shoots up more than anticipated.
+    Everyone wants to know, did the Fed make a mistake by not cutting rates on
+    Wednesday?
+
+[00:00:13] SPEAKER_02
+    Well, look, you know I'm not going to get myself in trouble and talk about what
+    people's thinking are from the meeting. You're going to have to wait for the
+    transcript to come out to see what was on people's mind. I've been saying to you,
+    Mike, for a long time and publicly that we'd never want to overreact to any one
+    month's numbers. And if you back up to the last half of 2023, you know that the
+    market said maybe there will be seven cuts for the year. And then when a month would
+    come in, then that seven would drop to three. Then there was a group saying maybe
+    there will be an increase in rates. The job of the central bank is to figure out the
+    through line and to move in a steady way. I've been warning that we are tight. We
+    are restrictive. The real fed funds rate is as high as it's been in decades. And as
+    inflation falls, that gets tighter. If we stay restrictive for too long, we're going
+    to have to think about the employment side of the mandate. And if you look here, if
+    you take this summary. The statement of economic projections in the SEP, the neutral
+    rate of inflation, the long-term rate of inflation and unemployment, say that people
+    think full employment is about 4.1 percent. So if unemployment is going to go up
+    higher than the neutral rate, that is exactly the kind of pinching on the other side
+    of the mandate that the law says the Fed has to think about and respond to.
+
+[00:01:53] SPEAKER_01
+    Then the question is, here are the rates and the why did you do that? And now do you
+    think maybe you are behind the curve?
+
+[00:02:18] SPEAKER_02
+    Well, look, like, like I say, I'm not, I'm not going to get into talking about the
+    secret discussion. You've got to wait for the minutes and the transcript to come
+    out. I, I was a seat filler at the Oscar's that that's really Cleveland's seat. I
+    was there for one meeting. The, the you know, You know, You know, You know, You
+    know, committee acts on the through line of the data and the through line of the
+    data you should not change what you think the through line is based on one month's
+    number but oh and the overall you know that i believe that we are restrictive i
+    think that i've i've been saying for months that what we wanted to see was
+    improvement on inflation and especially improvement in the components like housing
+    and services and we've been seeing that and that the longer we were restrictive
+    we're going to have to start thinking about the employment side of the mandate well
+    you've heard what the banks economists and traders are saying today should the next
+    move in september be a 50 basis point cut and what do you think about jp morgan
+    proposing from a risk management perspective there's a strong case to act before
+    september 18th look paul volcker my old mentor and friend you always our job is to
+    act and their job is to react and let's not get the order mixed up on that i i fully
+    understand why markets want to jump if they get one scrap of information or they see
+    one thing they want to conclude a trend out of one data point and i would just
+    caution us if we had acted at the end of 2023 based on a couple of observations
+    reservations, then the same people would have said, ah, but look, inflation went
+    back up in the first quarter. So that was a mistake. I think the most important
+    thing is to look at the through line. What will determine the action is we don't
+    want to tie our hands now. We're going to get a lot of information between now and
+    the next meeting. And what will determine the size or the if there is action at all
+    will be the conditions. And that's the way it should be. That's as I always say, the
+    data dogs, there's a time for walking. There's a time for sniffing. The sniffing
+    time is when there's a lot of uncertainty and you don't know what's what's what.
+    Once you get the through line, that's the time for walking.
+
+[00:04:34] SPEAKER_00
+    What exactly would it take to see a cut before that September meeting?
+
+[00:04:41] SPEAKER_02
+    I'm not going to get in a speculative discussion. I'm not going to get in a
+    speculative discussion. I'm not going to get in a speculative I'm not going to get
+    in a speculative discussion. I'm not going to get in a speculative discussion. I'm
+    not going to get in a speculative argument. And it's this the debate a little bit
+    about that, A little bit about that, with the the FOMC acts in a consensus Barkur
+    Khan, commentator, manner we come we have deliberation and debate. And we vote on
+    things. And I hope I try to bring the throughline mentality of don't take one months
+    number. Look at what the They show the labor market cooling. What we want is for the
+    labor market to get into good balance, sort of the full employment natural rate. If
+    we're not stopping at that, then we're not neutral, and we're going to have to be
+    thinking about the employment side of the mandate.
+
+[00:05:32] SPEAKER_00
+    It's not just about the next cut. It's also about the path forward from here. For
+    the people that think that you might get multiple, even multiple half-point rate
+    cuts through September, through November, through December, what do you tell them in
+    terms of what to expect for the entirety of the path going into next year?
+
+[00:05:51] SPEAKER_02
+    Look, you know I don't like tying our hands even for the next meeting, so I
+    certainly don't want to commit ourselves to what's going to be the rate path five,
+    seven meetings from now. With all of that said, just look at the Statement of
+    Economic Projections, and you can see that as a committee, the individuals have
+    believed that the conditions will be appropriate to have multiple rate cuts with the
+    unemployment getting into better balance and with inflation coming down to target,
+    but even at a run rate that's a little higher than what we've seen in the last
+    couple of months. So it's not any secret. The Fed's been pretty vocal about here's
+    what the reaction function is and expecting, as is historically true. When
+    conditions... When conditions warrant a cut, they tend not to be one individual cut.
+    The SEP shows that the median dot of the dot plot has multiple cuts over the next
+    year.
+
+[00:06:56] SPEAKER_01
+    How weak is the U.S. economy overall? I want to point out something that your
+    governor, J.B. Pritzker, the governor of Illinois said just two days ago. Interest
+    rates are holding companies back from making the investments that are necessary. All
+    these companies are companies that are on a generally upward trajectory over the
+    last decade, but are having a hard time in the moment because of some of the
+    challenges the Federal Reserve has brought.
+
+[00:07:24] SPEAKER_02
+    I mean, in a way, that's a description of monetary policy. That sounds like he's
+    saying policy is restrictive, and I agree with him. When the real federal funds
+    rate, that is the fed funds rate minus inflation, that's as high as it's been in a
+    very long time. That's the highest it's been over this cycle as inflation comes
+    down. We set that rate a year ago at a time when conditions were very different than
+    they are now. And you should be tightening by choice, not by accident. You shouldn't
+    back yourself into tightening. What we need to do is take the through line on
+    inflation and unemployment, and that's what should determine our policy. I don't
+    want to argue about the words how good or how weak is the economy. The numbers are
+    the numbers. We've seen. GDP growing around trend. We had one weaker than expected
+    GDP growth number at the beginning of the year. Then we had a stronger than expected
+    in the second quarter. And so we we're growing, but it's slowing down. The strongest
+    thing in the economy has been the job market. The weakest thing in the economy has
+    been the inflation. Both of those are converging back to let's call it normal or
+    what it was pre pandemic. And our. Absolute goal now is we want to settle at
+    something like full employment, not blow through normal and deteriorate.
+
+[00:08:54] SPEAKER_01
+    I think the major thing that people want to know going forward is now you mentioned
+    all the data coming up. What are you going to be looking at? What is going to what
+    are you going to base your interest rate decisions on?
+
+[00:09:09] SPEAKER_02
+    I mean, for the dual mandate comes to us by law, the law says what are the primary
+    things we got to look at? Are. Inflation and the job market. And are we maximizing
+    employment? So those are going to be the big two kahunas as we go forward. But it is
+    still an economy with cross currents where you've got some things that remain quite
+    strong by historical terms and other things that have deteriorated. So if you look
+    at credit card delinquencies or small business defaults, those have been. Rising and
+    they have moved into what I call warning sign stage. So I'm going to be looking at
+    what Chair Powell calls the totality of the data, not just the monthly PCE inflation
+    and and jobs reports, but the PCE inflation and the jobs reports are the are the big
+    two for sure by law.

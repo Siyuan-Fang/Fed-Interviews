@@ -1,0 +1,179 @@
+# 20260323_124500 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 23 turns
+# audio 00:08:02 | processed in 34s (14.1x real time)
+# generated 2026-11-30T10:57:37+08:00
+
+[00:00:02] SPEAKER_02
+    Bloomberg Audio Studios.
+
+[00:00:04] SPEAKER_00
+    Podcasts. Radio. News.
+
+[00:00:32] SPEAKER_02
+    Voice. Descending at last week's FOMC meeting, continuing his push for interest rate
+    cuts. Governor Myron joins us now for more. Steve, good to see you. Good morning.
+    Thanks for having me back. Governor, where do we begin with these headlines right
+    here? As a policymaker, as an official, when things are moving this fast, what do
+    you do?
+
+[00:00:48] SPEAKER_03
+    Well, look, we've already had some whiplash this morning, and I think that
+    underlines that we shouldn't be making policy based on short-term headlines, right?
+    We should wait for all the information to come in before really changing our
+    outlook. And I think it's just still premature to have a clear view about what this
+    is going to look like as you look 12 months out. And because of monetary policy
+    lags, we really need to be looking a year to a year and a half out. And there's just
+    not enough information yet about what that looks like.
+
+[00:01:14] SPEAKER_02
+    Communication in the near term, of course, matters. The chairman of the news
+    conference last week really vowing to anchor inflation expectations. Do you think
+    that's a worthwhile pursuit at this point?
+
+[00:01:23] SPEAKER_03
+    I do. Look, traditional central banking, Federal Reserve wisdom is that oil shocks
+    hit headline inflation, but they don't really pass that much into core as by as much
+    as they do as they do into headline. And the two ways that you would want to respond
+    to it, and so therefore you typically look through an oil shock. Now, the two
+    exceptions would be if inflation expectations beyond the first year start to move
+    higher. That hasn't happened thus far. Inflation expectations for the first year out
+    have moved higher, of course. But as I look at the CPI swap market beyond the first
+    year, there hasn't been that much movement. Medium term, five-year, five-year,
+    longer term, five-year, five-year forward expectations have actually been coming
+    down lately, right? So evidence of that. And the other reason why you would want to
+    respond to an oil shock is if you saw a wage price spiral, if you saw wages
+    responding to oil price increases, gas price increases, that could result in the
+    type of reinforcing inflation dynamics that you want to forestall. Now, again, thus
+    far, there's little evidence of that. In fact, wage pressures have been declining
+    for the last few years on a steady, steady, steady basis. So that's also something
+    that I don't really see right now.
+
+[00:02:25] SPEAKER_02
+    So the market, the labor market is just not strong enough to worry about it.
+
+[00:02:28] SPEAKER_03
+    I think the labor market still could use additional support from monetary policy.
+    And that's why I dissented last meeting, as I have continued to dissent for all
+    previous meetings.
+
+[00:02:36] SPEAKER_02
+    How lonely were you at that committee meeting just last week, voting for a 25 basis
+    point reduction in the face of an energy shock? How robust was the conversation
+    around the table?
+
+[00:02:45] SPEAKER_03
+    Look, I think a lot of people around the table, like me, were hesitant to draw
+    conclusions from the oil news thus far, because as I said before, we have to look 12
+    to 18 months out, not what happened to the oil price yesterday, right? And so
+    looking 12 to 18 months out, there's still not enough time. And I think that
+    monetary policy itself should adjust in response to what's happened.
+
+[00:03:05] SPEAKER_02
+    Well, check out the all futures curve. That has changed. I've just had one eye on
+    December over the last three weeks or so. That's gone from the 60s and threatening
+    to break out into the 90s at one point earlier on this morning. That's a change.
+    That's a real step up, no?
+
+[00:03:17] SPEAKER_03
+    It has. And I boosted my, you know, in the summary of economic projections, I
+    boosted my inflation dot for the end of the year to 2.7%, reflecting that in part,
+    right? So there is some expectation of higher headline inflation. However, as I said
+    before, I think it's way too early to draw conclusions that leading beyond headline
+    inflation in a way that matters from Ontario policy. Don't forget higher oil prices
+    also depress demand, right? They take money out of the pockets of consumers that
+    we're spending on other goods and services and redirects it towards gas and other
+    energy costs. And that depresses demand and causes unemployment to move a little bit
+    higher. That offsets some of the increase in inflation.
+
+[00:03:50] SPEAKER_02
+    One of your colleagues this morning, Austin Galsby at the Chicago Fed, speaking to
+    the press saying we could see a circumstance where we'd need to raise interest
+    rates. How high is the bar to raise interest rates? What kind of circumstances would
+    you personally need to see?
+
+[00:04:03] SPEAKER_03
+    Yeah, so I just laid out a couple of them before, right? If it looks like the oil
+    shock is bleeding into inflation expectations beyond the first year, then you get
+    really concerned about second round effects. Or it looks like you're starting to
+    cause a wage price spiral. Then you get really concerned about second round effects.
+    First round effects are not something you traditionally respond to as a central
+    bank. Now, I'll say one thing beyond that, which is that these oil shocks have been
+    things that this Fed has looked through for a long time, right? It would be highly
+    unusual for the Fed to start looking through them now. And when you think about what
+    happened in 2021 and 2022, we did have negative supply shocks, like the oil shock
+    from the Russia-Ukraine invasion. But in my view, part of the reason why it was able
+    to reverberate through the economy the way it did was because policy settings at the
+    time were very different. Monetary policy and fiscal policy were at all-time
+    historical accommodative levels. We were doing $120 billion a month of QE. We were
+    doing $2 trillion fiscal packages at a time. That's not the case right now. We're
+    not hitting the gas on demand that would interact with the oil. We're not hitting
+    the gas on demand that would interact with the higher oil price in a way that would
+    reverberate these prices through the economy now. That's not the case at all.
+
+[00:05:06] SPEAKER_01
+    But right now, we're just seeing price spike on paper market. But what's happening
+    in the physical market is actually a void. We are seeing not just shut-ins, but some
+    of these installations going to take years to rebuild. At what point does that start
+    to potentially de-anchor inflation expectations?
+
+[00:05:23] SPEAKER_03
+    Yes. So you'd want to see the oil price shocks start to reverberate through supply
+    chains and pushing up prices more broadly. We are, though.
+
+[00:05:31] SPEAKER_01
+    In terms of airlines, diesel, that means that it's going to be more expensive in
+    terms of some goods and services that are delivered by truck.
+
+[00:05:38] SPEAKER_03
+    Yeah. There's been a few instances. But you want to see that in a broad-based way
+    that starts to bleed into core inflation and boost it in a way that's sort of not
+    just a one-off time, but you start to see really second-round effects that are
+    concerning for the longer term. And if that starts to happen, then you start to get
+    concerned about inflation. And I think that that is what you did see happen in 21,
+    22. And thus far, I don't see it happening on a broad basis. Now, it could happen,
+    right? But thus far, it hasn't happened on a broad basis. You get some idiosyncratic
+    stories like airline prices that are more directly tied to jet fuel. But beyond
+    that, you haven't really seen it. And I think part of the reason why is because
+    we're not hitting on the gas. We're not hitting the gas on demand. We're not
+    boosting demand with all-time record accommodative policy in a way that would allow
+    pricing to accommodate a supply shock like that.
+
+[00:06:21] SPEAKER_02
+    It's fair to say that I think a lot of Fed watchers watching this right now, and I'm
+    getting some reaction from them in real time, agree with you that this isn't the
+    environment to hike rates. The opposite, though, is a difficult to make. Is it the
+    right time to cut interest rates this quickly, this soon?
+
+[00:06:36] SPEAKER_03
+    Yeah. So, as I said before, traditionally, you would look through an oil price shock
+    like this, which means that my policy outlook from before is unchanged. And my
+    policy outlook from before would be gradual cuts of interest rates. I had about six
+    cuts for the year at the last step in December. I reduced that to four cuts for the
+    year in response to the inflation data that we received between the two projection
+    periods. So, I'm maintaining my outlook that I had before the- It's not just that
+    the outlook doesn't change.
+
+[00:07:01] SPEAKER_02
+    Forgive me for jumping in, but the balance of risks around the outlook should
+    change. That should change off the back of energy shock. Isn't that a fair summary
+    of where we should be?
+
+[00:07:10] SPEAKER_03
+    Well, the balance of risk does change, but I think it's actually changed on both
+    sides equally. The inflation risks have got a little more concerning, but the
+    unemployment risks have gotten more concerning, too, because the negative supply
+    shock that is the oil price is also a negative demand shock. You're taking money out
+    of goods and services that are not energy that would have been spent on those goods
+    and services anyway. And I view the labor market as continuing its gradual softening
+    trend to the last three years. That trend has been in place for three years. I've
+    seen nothing that would convince me the trend has stopped, right? That's a very,
+    very powerful medium-term trend that's been in place for several years now. And
+    taking money out of goods and services that's not energy to devote to higher energy
+    prices is exactly the type of thing that worries me that that trend might
+    accelerate. So, the balance of risk changed, but I think it got worse on both sides.
+    I don't think it changed asymmetrically.
+
+[00:07:53] SPEAKER_02
+    Governor, it's good to see you. Thanks for making time for us, as always. We
+    appreciate it, sir. Governor Stephen Martin there of the Federal Reserve on the
+    argument for lower interest rates following a major, energy shock.

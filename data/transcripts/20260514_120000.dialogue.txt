@@ -1,0 +1,300 @@
+# 20260514_120000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 27 turns
+# audio 00:15:55 | processed in 82s (11.6x real time)
+# generated 2026-11-30T11:09:47+08:00
+
+[00:00:02] SPEAKER_03
+    Bloomberg Audio Studios.
+
+[00:00:04] SPEAKER_00
+    Podcasts. Radio. News.
+
+[00:00:32] SPEAKER_03
+    Can we just start with how you've been received internally over the last few months?
+
+[00:00:36] SPEAKER_02
+    Sure. This has actually been one of the biggest surprises, you know, given all the
+    drama at the beginning. I've been received internally, I think, very, very politely,
+    very cordially, and very kindly. And I think folks have largely enjoyed some of the
+    intellectual conversations, some of the challenges that I've leveled against some of
+    the ways that they've been thinking beforehand. And I think that the overall
+    response has been, you know, very welcoming and very kind. And that's one of the
+    things that I'm most grateful for.
+
+[00:01:00] SPEAKER_03
+    What are the kind of ideas that, have been received well, that are shaping debates
+    right now that will linger and continue beyond your departure?
+
+[00:01:08] SPEAKER_02
+    Yeah, sure. So one, you know, so an example of one of those things is the importance
+    of regulations for determining the supply side of the economy. I mean, we spend a
+    lot of time, you know, out in the financial world, out in policy, discussing the
+    effects of a 33 versus 35% marginal tax rate. But the truth is that regulations are
+    often infinite taxes. And being told you're not allowed to do something versus you
+    are allowed to do something is a very, very strong difference. And this had played a
+    role in the development of the economy. And I think that's a very, very strong
+    difference. It played a very small role in a lot of the modeling discussions
+    happening at the Fed, in a lot of the outlooks that I sort of, that I heard people
+    present. And I came in and really hammered that idea, and I think sort of moved it
+    forward. And now a lot of people talk about it very often, internally and
+    externally. And, you know, sort of talk a lot about supply shocks. This is a
+    positive supply shock that is unfolding and continues to unfold, and will, I hope,
+    mitigate some of the negative supply shocks we also get hit by.
+
+[00:01:56] SPEAKER_03
+    Let's talk about another supply shock. And I think it's been central to some of the
+    arguments you've made on the committee, and that's population growth. The negative
+    population growth is a very, very strong argument. And I think it's been central to
+    some of the population growth that we've seen, which has lowered the break-even rate
+    for the labor market and contributed to arguments in some places for hotter,
+    stickier inflation. You've taken the other side of that. Can you just explain that
+    for us?
+
+[00:02:15] SPEAKER_02
+    Yeah. So I think this is a really subtle issue with a lot of moving parts. Now, at a
+    very high level, what I would say historically is that we've seen a lot of countries
+    in different places have declines in population growth rates and stagnant
+    populations or shrinking populations. And I think the cross-country and historical
+    evidence is that it's unambiguously disinflationary or, even eventually,
+    deflationary. Now, there's a few ways that that works. One is by reducing... Sorry,
+    there's a few consequences of lower population growth. One is it does reduce the
+    break-even and payroll growth rate, so the number of jobs you need to create every
+    month to hold the unemployment rate constant. That does come down. That's a mildly
+    hawkish implication because it means you shouldn't get so concerned about very, very
+    low job creation rates. However, there's also dovish implications as well, which are
+    that it lowers the neutral rate, it brings interest rates... down over time. And
+    we've sort of seen that across countries and historically to be the case. And it's
+    also disinflationary through long-lived capital and consumer goods. And if you think
+    about something like housing, the supply of houses is relatively fixed in the short
+    run. And if you throw millions of new people into an economy, you're going to drive
+    up the price of rents because they need places to live. You're going to create
+    inflation. And that inflation is very, very persistent because of the way that
+    housing inflation is calculated. It's very, very sticky. If you have declining
+    population growth, you don't need as much... you don't need as much home price
+    growth. And that very inflationary tailwind gets taken away and ceases to be a major
+    driver of inflation. And I think you've been seeing that start to play out in the
+    data. Market rents in this country have been growing at a 1% rate for the last few
+    years. This is one of the biggest components of the inflation indices. And I think
+    you're going to continue seeing measured PCE and CPI rents and measured PCE and CPI
+    shelter inflation continue to converge down to those very low levels. So I think
+    there's one hawkish implication, which is the lower... even payroll rate. But
+    there's also some very dovish implications, which is that it reduces the neutral
+    rate and it brings down inflation through some of these long-lived capital and
+    investment goods.
+
+[00:04:10] SPEAKER_01
+    This is a longer-term structure for how to think about inflation and the benchmark
+    rate of the Federal Reserve and how it sort of works with the sort of long-term
+    inflation rate. Near-term, though, one thing that you've been known for, a hallmark
+    of your time on the Fed, was that you voted to cut rates at least once at every
+    single meeting. Do you think that that still holds? Even though in the short term,
+    it does seem like the inflationary shock is overwhelming potential structural
+    changes that could lead to disinflation.
+
+[00:04:40] SPEAKER_02
+    I do. And I think this is maybe one of the biggest differences between me and a lot
+    of other folks, is that I take very seriously the idea of monetary policy lags.
+    Very, very seriously. Monetary policy doesn't hit the economy right now. If we
+    changed interest rates today, it wouldn't flow through into the economy until 12 to
+    18 months from now. Right? Now, there's some disagreement over exactly how long
+    those lags are, but I think 12 to 18 is... Is the consensus view. And therefore, for
+    any shock that's hitting the economy today, you can't think about what the effect in
+    the next few months is. You need to think about what the effect in the next 12 to 18
+    months is. And, sorry, the effect 12 to 18 months out. So, if oil goes higher, it's
+    a supply shock. Straits of Hormuz are closed, right? That's going to boost the oil
+    price today, and with it, a bunch of other stuff that's very tightly tied to energy
+    prices, like airfares, right? That's going to go higher very quickly within the
+    course of a few months. And we've been living through that. And that is very real,
+    right? There's no way... That is very real inflation. But it is not inflation that
+    monetary policy can affect. Monetary policy can affect 12 to 18 months from now. So,
+    there's got to be a reason that you think airfares and oil prices are going to be
+    moving higher in the summer of 2027 and the fall of 2027, not the summer and fall of
+    2026. And so, it's those lags that really should be driving where you think about
+    forward-looking monetary policy should be. And that's a lot of what I've tried to
+    hone into when thinking about population growth. And deregulation and saying that
+    the traditional view that we should look through in oil shock should prevail. This
+    is very, you know, vanilla, basic, sort of traditional monetary policy.
+
+[00:06:11] SPEAKER_01
+    Part of the problem is that the market doesn't agree, at least not in terms of where
+    longer dated bonds are trading and where yields are shifting, where you see them
+    shifting higher, even as the front end stays where it is. Do you think that in this
+    type of environment, it's imperative to have some sort of Fed-Treasury accord, akin
+    to what people have been talking about, where the Treasury... So, let me address
+    this separately.
+
+[00:06:33] SPEAKER_02
+    So, the market not agreeing is, in part, a Hall of Mirrors issue, because if you
+    have...if the Fed says, we're very backward-looking and inflation over the last 12
+    months is going to determine policy that affects 12 to 18 months from now, meaning
+    the economy in 2027 is affected by data in 2025 in that world, right? So, very, very
+    backward-looking. If that's how the Fed communicates that it's setting policy, then
+    the market is going to be very backward-looking. So, if the Fed is going to start to
+    reflect that. And so, the market reflecting a lack of interest rate cuts, right, is
+    in part because the Fed is telling them we're backward-looking, right? And so,
+    that's going to create a self-reinforcement problem. Now, on the Fed-Treasury
+    accord, you know, so first of all, you know, I won't be involved in that if it
+    happens, but, you know, I have done some work on the balance sheet, and I do think
+    it is important that one of the problems with having a very large balance sheet and
+    lots of securities, lots of Treasury securities on the Federal Reserve's balance
+    sheet. Because it does start to get the Fed involved in questions that have some
+    fiscal implications, right? If we own a huge chunk of debt, then that means that
+    we're impinging on decisions that traditionally are the realm of the fiscal
+    authority. What is the distribution of public debt that it issues that's held by the
+    public? And so, I do think it is important that if you have a large balance sheet,
+    there needs to be, you know, some clear delineation about who's doing what. For me,
+    these questions are really murky, and they, you know, they implicate independence to
+    an extent. And therefore, it's one of the reasons among many that I would favor
+    having a smaller balance sheet.
+
+[00:08:10] SPEAKER_03
+    How close do you think the Fed should work with the Treasury to achieve that? How
+    closely should the Fed work with the administration?
+
+[00:08:17] SPEAKER_02
+    Yeah. So, my view is that the Fed having a big balance sheet starts to implicate a
+    lot of those lines and becomes problematic. So, the Fed should strive to have a
+    smaller balance sheet as it can, right, to achieve its goals and implementation
+    framework. And if we can, sort of, improve that implementation framework and make it
+    smarter to reduce the minimum size of the balance sheet that we need, then that's a
+    great thing. And that was a major thrust of the paper that I wrote in the spring
+    with Alessandro Barbarino and Anthony Dirks and Alyssa Anderson. And so, that was a
+    major thrust of that work. That was really important. Now, in terms of coordinating,
+    right, the Fed should do what it should do for monetary policy. And the Treasury
+    should do what it should do in terms of fiscal policy. And the level of coordination
+    should, I think, be, you know, sort of, separate, right? They should be doing what
+    they want to do for each of their own priorities. However, there are times when
+    there is going to have to be that type of coordination. So, for example, you know,
+    right now we're doing these reserve management purchases where we're expanding our
+    balance sheet to sort of provide a minimum level of reserves into the economy to
+    meet reserve demand. We're, you know, we're buying Treasuries. We're buying Treasury
+    bills. We're letting mortgages continue to mature off of our balance sheet and
+    replace them with Treasury bills, right? Like, in theory, if we did enough, you
+    know, sort of conversion of our balance sheet, of our existing balance sheet into
+    Treasury bills, we might be absorbing all of the supply, right? And then some. So,
+    this is an example of a time where there would have to be very tight coordination.
+
+[00:09:50] SPEAKER_03
+    We've got an administration right now very interested in financial markets. The
+    president often looks at where the index level is in the equity market. We've got a
+    Treasury secretary that used to trade this stuff. Did you speak to them in your time
+    at the Fed? Did you talk to them? Did you talk to them? Did you talk to them? Did
+    you talk to them? Did you talk to them in your time at the Federal Reserve? Did the
+    president ever pick up the phone and say, hey, Steve, what's happening? Tell me what
+    you're seeing in the market and the economy?
+
+[00:10:06] SPEAKER_02
+    Yeah. So, I spoke to the president when I went to go resign from the Council of
+    Economic Advisers. I went to bring my resignation letter. But, you know, he doesn't
+    tell me anything. He doesn't tell the whole world, right? This president is very
+    forthright with his views, and he tells journalists all the time, including
+    Bloomberg journalists, exactly, you know, exactly what's on his mind about policy
+    and where it should be. So, no, I didn't, I'm not in receipt of any information
+    that's not- that's not public.
+
+[00:10:34] SPEAKER_03
+    Because we've talked- started this conversation by talking about how you were
+    received internally, externally. I thought unfairly at times, basically, everything
+    you said about interest rates and on the economy was always described as just doing
+    the president's bidding at the institution at the Federal Reserve. Did people see it
+    that way internally? When you put your hand up and said, I want a rate cut 25 basis
+    points, I'm dissenting, was there a roll of the eyes? Here we go. This is the
+    president of the Federal Reserve. You're saying, no. No. You're saying, this is the
+    president's guy doing the president's bidding?
+
+[00:11:02] SPEAKER_02
+    Well, thank you for those words. I do think it's clear that I've disagreed with lots
+    of people on policy on lots of times. There have been times when there have been
+    signals out of the White House that they wanted policy rates lower than I had my
+    dots, and there have been times when there's been signals out of the White House
+    where they thought that I was too dovish. So, for example, the NEC director, after
+    my first vote, said that he would have preferred a 25 basis point cut. So I clearly
+    do my own thing and have my views, and they're all, I think, grounded in very
+    traditional economics. And we were talking about population growth before. Like,
+    this is not new, right? Like, six years ago, we all would have been talking about,
+    is everybody becoming Japan? You know, that would have come up several times a week,
+    right? Like, none of this is new. None of this is heterodox economics. None of this
+    sort of says we need to discard with the entire framework. It's all within the
+    traditional framework. And this is part of why I think the reception internally has
+    been generally pretty good is because I'm engaging with folks. It's on their ground,
+    right? Like, I'm within the world of normal economics, and we're talking about what
+    drives the interest rate and the neutral interest rate, and does population growth
+    drive it, and is it inflationary or disinflationary? This is all well within sort of
+    normal.
+
+[00:12:11] SPEAKER_03
+    I ask because we're trying to figure out what kind of an institution Kevin Walsh is
+    walking into, how he'll be treated, how difficult it will be to get people on his
+    side as he starts to think about changing this institution, particularly when the
+    former Fed chair will be sitting there as a governor on the Board of Governors. Can
+    you help us understand that from a man inside the building, what that might look
+    like in the next few months?
+
+[00:12:31] SPEAKER_02
+    Yeah, so I think one thing that's important to understand is that people at the Fed
+    are responsive to arguments. And as I said before, you know, I've been hammering
+    deregulation, among other things, since the day I got there. And, you know, they
+    start to respond, but it takes time, right? You know, it's a bit of a slow-moving
+    process.
+
+[00:12:54] SPEAKER_03
+    Does power being there make it harder?
+
+[00:12:56] SPEAKER_02
+    Well, you know, I don't know about that. You know, certainly Chairman Powell built a
+    lot of the institutions and processes that exist there. And so, you know, so that
+    dynamic may play into it. I don't know. But that'll be an issue for Chairman-
+    designate Walsh to deal with when he gets there.
+
+[00:13:16] SPEAKER_03
+    When you heard the chairman in the news conference present to the press and to the
+    world that he was staying gone as a governor, was that the first time you heard of
+    it? Or did he tell the Board of Governors ahead of time that that was his plan?
+
+[00:13:26] SPEAKER_02
+    No, he didn't tell me ahead of time that that was his plan, but he'd always said
+    that, you know, publicly and privately that it was something he might do. And so it
+    wasn't entirely a surprise. What was your reaction to it? You know, look, my
+    reaction to that is that when I was the incoming chairman of the Council of Economic
+    Advisers last year, I was very grateful to the previous chairman, Jared Bernstein,
+    for spending time with me on the phone, being very generous with his time, several
+    hours over days and weeks, giving me advice. I had to be a good CEA chairman, and I
+    really appreciated that, and sort of how does the place run, and what are your
+    responsibilities, and how do you do a good job? And I thought that was really
+    generous of him, and I was really appreciative of that. And then I went out of my
+    way to make sure that they very quickly put his portrait on the wall of former CEA
+    chairman in the offices in the Eisenhower building, you know, just to make sure that
+    happened quickly without delay, and I was really grateful. So, look, transitions are
+    important, and I think that, you know, it is maybe helpful to have someone there to
+    give advice. Here's how to be an effective chairman. Here's how to lead the
+    committee. You know, here's how the building works. It may be a little bit different
+    than it was 20 years ago, right? I think that can be helpful, but I still think it's
+    important that it be a transition, because you want to have people's loyalties
+    undivided. You want to have there be very clearly one chairman. You want to have a
+    place where there's no question about who's in charge, and there's no talk of rival
+    factions and things being split. I think you want to have a sense of unanimity and
+    clarity. And so transitions are important, and I think it can be helpful to have
+    help in transition, but I still think it's important.
+
+[00:14:56] SPEAKER_03
+    It is a transition. Stephen, it's good to see you. Thanks for being here. You know,
+    I just wanted to finish on this. I think a lot of people might describe your tenure
+    at the Federal Reserve as somewhat controversial. I see it completely differently.
+    I've seen this play out now over a number of months, and I've said this repeatedly.
+    You've had energized debate at the FOMC that spilled out publicly in a way that we
+    haven't seen in a long, long time, if ever, at the Federal Reserve, where people are
+    being much more opinionated about where we are in this moment. And the one
+    complaint, the consistent complaint I've had about the Federal Reserve, is one that
+    you've had too, which is the groupthink. And it's very, very difficult right now to
+    describe this committee and anyone working at the Federal Reserve as part of
+    groupthink right now, because everyone's expressing themselves in a much newer,
+    fresher, more welcoming way.
+
+[00:15:39] SPEAKER_01
+    Yeah, it seems like right now no one could accuse this committee of groupthink,
+    given how fractured it is, and frankly, all of the commentary coming out. So over to
+    you, Kevin Warsh, to come in and have that debate.
+
+[00:15:50] SPEAKER_03
+    Best of luck. Steve, it's good to see you. Thanks for having me. Appreciate it.
+    Stephen Morin there, Fed Governor Stephen Morin.

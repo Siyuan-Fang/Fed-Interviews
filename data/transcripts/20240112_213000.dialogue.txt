@@ -1,0 +1,101 @@
+# 20240112_213000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 9 turns
+# audio 00:06:57 | processed in 22s (18.9x real time)
+# generated 2026-11-30T10:06:05+08:00
+
+[00:00:01] SPEAKER_00
+    All right, it's all about getting to 2%, if you think about it. I'm not talking
+    about a brand of milk. I'm talking about right now the inflation rate in this
+    country. The Federal Reserve's goal is eventually to get it down to 2%. Now, we had
+    a retail inflation report that came out yesterday that shows it's running at an
+    annual clip of 3.4%, which is still a heck of a lot better than the 9.1% it was
+    running at about 18 months ago. Then lo and behold, a wholesale inflation report
+    comes out. These are the prices before the prices that get to us. And that was
+    showing virtually no growth at all, about a 1% pickup year over year, which would
+    technically be below the Fed's target. This is way over my comprehension and ability
+    to understand, but fortunately, I have Austin Goolsbee with me, the Chicago Federal
+    Reserve Bank president, kind enough to help us out with this. Austin, good seeing
+    you. What did you make of today's- Yeah, thanks for having me back now. No, thank
+    you. Today's wholesale report, which to a lot of people kind of evened out the
+    retail report.
+
+[00:00:59] SPEAKER_01
+    Well, there's bad news and there's good news. Highlights, there are a lot of
+    different measures of inflation. The bad news is the producer price index, probably
+    the most noisy, least predictive of the inflation measures. So I don't think you
+    should take too much heart from the fact that you showed that inflation improvement.
+    The good news is if you take a step back, over the course of the last year, we've
+    had a very substantial drop in inflation. So I don't think we want to get too hung
+    up on any one month's report. The measure that the Fed looks at, which is the PCE
+    deflator, not the CPI, the new months of inflation continue to show good progress in
+    getting inflation down. And that's the thing that got wildly out of control. I mean,
+    we had inflation that got up as high as 9%. And now we're down into the threes and
+    the new months are in the twos, and that's the right direction.
+
+[00:02:00] SPEAKER_00
+    All right. And you were referring to a personal consumption. And it's known to be a
+    favorite of you and your fellow brainiacs at the Fed. But, you know, Austin, the one
+    thing I wonder is Americans just aren't buying it. And it's, you know, the trend is
+    definitely a friend that the numbers don't belie that. But when there's a disconnect
+    and for you guys, when you gather for your meetings and decide the course of
+    interest rates, are you puzzled by that and that Americans aren't feeling it? Many
+    are still buying a lot of stuff. The jobs are still strong and all of that. But
+    there's a significant delay going on here, the likes of which I haven't seen when we
+    usually had a good spate of numbers that they're not buying it. Does that work into
+    the Fed? Does it work into the Fed's thinking, seeing how the market reacts to that?
+
+[00:02:47] SPEAKER_01
+    A bit on all of those. I think you're right. I haven't seen, you haven't seen, and I
+    haven't seen a divergence between kind of the numbers and the people's sentiments
+    about the economy this big and really maybe forever, but in a long time. That said,
+    as you know, the Federal Reserve Act gives the Fed a job, which is a dual mandate
+    that we have to look at the actual numbers. We got to maximize employment and
+    stabilize prices. So we care about consumer sentiment and business sentiment to the
+    extent that they are predictive of actual behavior. And the one thing that I'll
+    observe is that people's feelings and consumer sentiment, especially, which used to
+    be a pretty good indicator of consumer spending, that relationship has broken down.
+    So we watch the feelings. There is a Beige Book where we monitor business and
+    consumer sentiment that feeds into the FOMC decisions on interest rates, but mostly
+    we're looking at the actual data.
+
+[00:03:56] SPEAKER_00
+    But, you know, you must look at those market screens and see how, I know, you know,
+    when the year was wrapping up and Jerome Powell was talking or telegraphing, what
+    you guys seem to indicate were maybe three rate cuts the year we're in right now,
+    and the markets were already doubling that up and saying they would happen as soon
+    as March. How do you tampen that down? I talked to a number of Fed officials who
+    have since been saying rates might have to stay, you know, higher at this level
+    longer. I talked to a number of Fed officials who have since been saying rates might
+    have to stay, you know, higher at this level longer. Yet, you know, the market
+    pressure is to cut, cut, cut, cut, cut. What do you say to that?
+
+[00:04:35] SPEAKER_01
+    My starting point, as you know, I was, Paul Volcker was my great mentor and friend.
+    And Paul used to always say, our job is to act and the market's job is to react and
+    let's not get the order mixed up. And so I kind of start from that. In this case, I
+    do. I do think there was a little bit of a mix up in the market about how the Fed
+    Open Market Committee works. That is to say, we debate as a body and vote on today's
+    actions. We don't debate and vote on future. We don't make future decisions. Every
+    quarter, we individually put out these forecasts, the statement of economic
+    projections, and that SEP statements, which are individual statements, which are
+    individual statements, which are individual statements, which are individual
+    statements, which are individual statements, which are individual statements. We
+    don't get to see what the other people are doing. They looked at that and they said,
+    ah, see, the Fed has decided that they're going to cut the rates three times, four
+    times, whatever, in the course of the year. But they were getting the cart before
+    the horse, I think. What's going to drive the decisions about rates is going to be
+    the actual data.
+
+[00:05:46] SPEAKER_00
+    I'm sorry, Austin, but they do that often. And you and I have talked about this in
+    the past in different capacities. And they always, you know, overreact or overtake
+    something. I'm sorry, Austin, but they do that often. And you and I have talked
+    about this in different capacities. And they always, you know, overreact or overtake
+    something.
+
+[00:06:25] SPEAKER_01
+    I'm sorry, Austin, but they do that often. And they always, you know, overreact or
+    overtake something.
+
+[00:06:55] SPEAKER_00
+    Austin, always good seeing you. Thank you very much.

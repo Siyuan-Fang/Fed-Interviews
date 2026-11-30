@@ -1,0 +1,124 @@
+# 20260920_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 14 turns
+# audio 00:06:29 | processed in 26s (14.9x real time)
+# generated 2026-11-30T11:23:07+08:00
+
+[00:00:00] SPEAKER_01
+    President Trump's economic turnaround is especially impressive given the severity of
+    the situation he inherited from his predecessor when inflation soared to a 40-year
+    high and middle-class families were torched with price increases of 21.5% or more.
+    Under President Trump, the private sector has created over 1 million jobs. Real
+    wages are outpacing inflation. The bottom 25% of wage earners are seeing larger wage
+    increases than those at the top. And the working families' tax cuts has delivered
+    the largest share of tax relief directly to millions of low- and middle-income
+    Americans.
+
+[00:00:38] SPEAKER_00
+    That is Treasury Secretary Scott Besson speaking before the House Financial Services
+    Committee touting the economic gains that the president has made during his second
+    term. Besson is meeting with China's vice premier today in New York City, just
+    arriving moments ago for the meeting at JPMorgan Chase's headquarters. Joining me
+    now, the president and CEO of the Federal Reserve Bank of Michigan. Thank you for
+    being here to talk about the economy.
+
+[00:01:06] SPEAKER_00
+    I want to get your take on Kevin Warsh's action and the Fed's action to raise rates
+    by a quarter point. Warsh admits that he's looking at the big picture, they all are,
+    it was a unanimous decision, and that he can't control individual prices like oil,
+    for example. But I'm thinking about this rate increase and what could potentially be
+    coming down the pike. We've got this sticky inflation, a problem started by Joe
+    Biden. It's sending inflation to 9%, but now we've got this 1.4%, Neil, that we've
+    got to figure out. And the president is thinking about it, the Fed is thinking about
+    it, even the Treasury is thinking about it. Where do we go from here?
+
+[00:01:42] SPEAKER_02
+    Well, it's ultimately the Fed's job to get inflation back down to our 2% target. The
+    number that you said, we've got 1.4%, I agree with your number. Core inflation is
+    running at about 3.4% right now. So even if we strip out energy, which is really
+    volatile, and strip out food, they matter a lot. But in terms of where the economy
+    is going, inflation is still too high. So my colleagues and I, this week or last
+    week at the FOMC, we voted unanimously to raise interest rates. We're going to do
+    our part, and then hopefully we will get some help from other sectors, sectors of
+    the economy, as things go back to normal.
+
+[00:02:16] SPEAKER_00
+    Do you feel confident that the Fed has the tools to be able to tackle the problem as
+    it exists right now? Because I just think about the oil price being a geopolitical
+    issue, the war in Iran, and supply issues as a result. You know, my thought is, to a
+    certain extent, this is transitory. It just depends how quickly this conflict ends.
+
+[00:02:38] SPEAKER_02
+    No, you're right. I mean, there's nothing we can do with interest rates that's going
+    to open up the Strait of Hormuz or bring oil prices down. But the inflation that the
+    American people are feeling every day is much beyond just oil prices. It's in all
+    aspects of the economy. It's in the services sector, for example, widely. So we have
+    tools to bring that back down. But you're right. Hopefully, we'll get some help.
+    We'll get some help from other parts of government or other parts of the real
+    economy.
+
+[00:03:03] SPEAKER_00
+    I was watching the market play out and react to this decision on Wednesday. And you
+    had a stock market that went lower, which I wasn't surprised because the stock
+    market is always looking for cheaper money, not to see rate hikes, no matter what
+    the circumstance is. But I was also watching bond yields closely, specifically the
+    10-year. And we're stuck at that 5% mark. Does that concern you? Because that
+    impacts everyday Americans. It impacts mortgage rates. It impacts the rate that
+    you're paying on your car loan or your credit cards. And so these are the kinds of
+    things that people are feeling right now in addition to the oil price shock.
+
+[00:03:42] SPEAKER_02
+    No, you're right. And the 10-year Treasury, just as you said, is a very important
+    interest rate for the whole economy, the global economy. There are a lot of
+    different factors that go into it. So one of the factors that goes into it is the
+    American economy is growing at a pretty good clip right now. There's a lot of demand
+    for investment capital to go into data centers and AI. And so when there's a lot of
+    demand for investment, that tends to push up interest rates to draw capital from
+    other sectors of the economy. And so there are some good reasons why interest rates
+    are high. Ultimately, it's the Fed's job to take that information and to set
+    monetary policy to get inflation back down to 2%. So the high interest rates, it is
+    something people feel. But there are some good reasons why interest rates may be
+    where they are.
+
+[00:04:25] SPEAKER_00
+    Is there some good news coming down the pike? The potential for oil prices? We don't
+    necessarily know when, but growth to kick in as a result of some of the economic
+    policies that President Trump has implemented. And all of a sudden, you see
+    inflation start to move lower and growth start to move higher. And you've got more
+    of a Goldilocks scenario where we could even start talking next year about cutting
+    rates.
+
+[00:04:48] SPEAKER_02
+    Well, certainly, growth has been quite strong. It's surprised us a little bit to the
+    upside this year. The American economy has been very resilient. We've got a tariff
+    and trade war. We've got geopolitical conflicts in Ukraine and in Iran. And despite
+    that, the U.S. economy has been growing at a good clip, and productivity is showing
+    some signs of improving. And so my hope is, as some of those conflicts go to the
+    background, that the growth can really take over and hopefully bring inflation down.
+    Hopefully, disinflation can take over, which will make the Fed's job a lot easier.
+
+[00:05:20] SPEAKER_00
+    And we are keeping an eye on Scott Besant and his meeting this morning with the vice
+    premier of China. But I'm also thinking about the Treasury getting involved in this.
+    It's not the first time. We've seen it historically. But buying bonds on the longer
+    end of the curve. Talk to my viewers a little bit about how this will help mitigate
+    what we're feeling right now.
+
+[00:05:40] SPEAKER_02
+    Well, ultimately, it's the Treasury's job to manage the debt market. And so they
+    decide how much they want to issue, if they want to buy something back. And so I
+    have to defer to the Treasury secretary to make those judgments. But you're right.
+    It's been the Treasury's responsibility forever since there has been a U.S. Treasury
+    bond market. That's their responsibility. And they're going to manage it the way
+    they think makes sense for the long-term fundamentals of the U.S. economy.
+    Meanwhile, the Fed takes that as an input, and then we set interest rates, move them
+    up and down to get inflation back down to our 2 percent and to hopefully keep the
+    labor market strong. And the labor market, we haven't talked about it yet, is quite
+    strong with a 4.1 percent unemployment rate.
+
+[00:06:19] SPEAKER_00
+    All right. We are going to leave it there. We are out of time. But I could go on and
+    on with you. Thank you so much for being here. President and CEO of the Federal
+    Reserve Bank of Minneapolis, Neel Kashkari, thank you.
+
+[00:06:29] SPEAKER_02
+    Thank you. Thank you.

@@ -1,0 +1,129 @@
+# 20230516_183000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 10 turns
+# audio 00:09:42 | processed in 52s (11.2x real time)
+# generated 2026-08-13T23:33:38+08:00
+
+[00:00:00] SPEAKER_00
+    But here at Amelia Island, you've told people that you're a little nervous about
+    where we are after 500 basis points of increases, and you'd like to see how the
+    economy is going to evolve, which everybody is sort of taking as you're suggesting a
+    pause in June. What would it take to get you to go the other way? Inflation is still
+    high. Would it take much to convince you to vote for another rate increase?
+
+[00:00:26] SPEAKER_01
+    I don't get into the hypothetical, and I haven't committed or decided anything. I
+    think it's a mistake for us to commit our decisions weeks before the meeting when
+    we're still going to get a lot more information. As I say it, I'm just like an old-
+    fashioned data dog, and the past evidence in the data has been that when you have
+    financial stresses like the bank stresses we're going through now, and when you have
+    big rate increases that take a while to have their full impact, you at least want to
+    take those into account when you're looking at landing the plane. I think the good
+    news is you've seen some of the froth, taken the froth off in the labor markets.
+    We've so far been doing pretty well that job vacancies are coming down. Without the
+    unemployment rate going up, and the overriding goal is let's get the inflation back
+    to target without generating recession. That's what I want, and that's kind of the
+    Fed mission.
+
+[00:01:40] SPEAKER_00
+    Well, you said that you almost dissented at the last meeting, but you were persuaded
+    to go along. Was it a close call? I didn't say that
+
+[00:01:48] SPEAKER_01
+    I almost dissented. Someone asked me, was it a close call? And I said, yes, I think.
+    I can't speak for anybody else, but for me, I felt it was a close call. Two meetings
+    ago, the data had come in, was looking pretty hot. We hadn't had any financial
+    stresses, and the argument for the improved economic outlook in the SEP was making
+    people a little anxious on the side of how much inflation might still be stored in
+    there. Then one meeting ago, before this past meeting, we got the bank stresses and
+    incorporated that into our plan. So at the last meeting, you had not seen yet in the
+    data, and in my conversations with financial market and bank participants, you had
+    not yet seen credit crunch taking place in the data. So I felt that at the end of
+    the day, staying on the plan that we had out. And I think that the fact that we had
+    that outlined, knowing that there was going to be some bank stress, did make sense.
+    Now you've seen more slowing coming in. You've seen even numbers that were
+    relatively strong, like retail sales. They were lower than expected. And if in
+    nominal terms, retail sales were up four-tenths of a percent, but inflation was up
+    four-tenths of a percent, it's worth remembering that what actually matters is the
+    real economy.
+
+[00:03:24] SPEAKER_00
+    When the Fed raises interest rates, banks always tighten their credit standards and
+    loan demand goes down. So are you or the people in your district seeing something
+    worse than what ordinarily would have happened?
+
+[00:03:37] SPEAKER_01
+    Yeah, that's an important point to make, that one of the mechanisms of monetary
+    policy when you're raising interest rate is lending standards go up. It's harder to
+    get credit. Businesses choose not to borrow as much because borrowing is more
+    expensive. That's the key. That's the fundamental question is, is there a reason to
+    think that the financial conditions are tighter than just what the interest rate
+    says? In previous times of bank stress, they definitely have been. And if you look
+    at the senior lending officer opinion survey put out by the Fed, as rates went up,
+    you did. You did see tightening before there ever was the bank stress, but we
+    definitely need to get a handle on how much on top of the interest rates this is
+    doing. And you've seen throughout the market numbers that range from what would be
+    the Fed's fund equivalent of this bank stress. Kind of the lowest you've seen is
+    that it's the equivalent of another 25 basis points. And there's some saying it's
+    like. A hundred basis points, 150 basis points increase on top of monetary policy.
+    So if that does some of the work of monetary policy, you just got to take that into
+    account.
+
+[00:05:05] SPEAKER_00
+    Well, speaking of the work, you guys are focused entirely on inflation and bringing
+    it down. But we haven't seen a lot of movement after a quick drop from nine to
+    around five. We haven't seen a lot of movement in inflation. Are you convinced that
+    you've put enough restraint on the economy?
+
+[00:05:22] SPEAKER_01
+    I don't know. I don't know. If we've put enough restraint, that's what we've got to
+    watch. Inflation is down and continues to make progress. It's not as fast as we
+    wanted it to or we expected it to be. And therein lies the that that's the note of
+    the of the issue of can you get it down more without starting a recession? Because
+    we have a dual mandate. We got to look at employment and inflation by law, both, not
+    not just one. I think. You've seen good. Prices already come down as we shift back
+    to spending our money on services. Housing inflation hasn't come down yet, but we
+    expect it to because of the components that kind of moves with the leg. And then
+    this question of services has been more persistent than we thought it would be. But
+    you've seen prices coming down in that space as well. So I think those things, plus
+    the fact that inflation expectations. Have remained pretty well anchored, tells you
+    there there is at least there are at least some forces that are that are going to
+    keep moving in that direction.
+
+[00:06:35] SPEAKER_00
+    Well, your background suggests that you care a lot about employment, and obviously
+    it is one of the mandates, as you mentioned. Do you think that the data that we're
+    seeing now and you could include retail sales today, industrial production suggests
+    that the soft landing scenario is any stronger than it has been so far? Yeah. Yeah.
+    Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah.
+    Yeah. Yeah. Yeah.
+
+[00:06:54] SPEAKER_01
+    Yeah. So any more likely? Any more likely. Yeah. I mean, definitely hopeful in that
+    there's one group that looks at the labor market and that it's it's prized measure
+    of tightness is the vacancies to unemployment ratio. And that ratio hit record
+    highs. And it's come down a lot. It's still the level is still higher than it. than
+    it was before but it's come down in a way that hasn't tanked the labor market the
+    danger of course is if you if you get a recession and you try to land the plane nose
+    down tends to be that the labor markets when they deteriorate they deteriorate
+    rapidly the unemployment rate goes way up you see layoffs and everybody's trying to
+    avoid that if at all possible you probably would see if you looked at a spread that
+    you're but you've been put by wall street on the sort of the dovish side at this
+    point whatever a dove means these days what would you say to the idea of rate cuts
+    in the sense that wall street is already thinking that you're probably going to have
+    to do that but yeah look like the thing is i've said my very first speech that i
+    gave is when i took over in chicago emphasize i'm not a fan of setting monetary
+    policy based on what the market says or how or try to predict how the market's going
+    to react i think the overwhelming thing that the feds got to do is pursue the dual
+    mandate it's about the real economy it's about inflation which is too high but at
+    least we're making progress and is about and the employment mandate where the job
+    market remains quite strong and so i i think it's far too pre-modernized to be
+    talking about rate cuts and premature to be saying even for the next meeting are we
+    going to pause are we going to raise are we going to cut we got to get as much data
+    as we can and it behooves us at a moment where we followed the strangest business
+    cycle in history with one of the strangest credit conditions that we've seen in
+    decades we got to look at a lot more measures than just unemployment inflation and
+    wages in the kind of the conventional box of of numbers that we that we looked at in
+    the past well you get the you your next meeting is june fourteenth the next cpi
+    report is june thirteenth can we call you call you up in in the fed meeting room and
+    ask you what you think austin gillsby thanks very much for joining us today the
+    president of the chicago Federal Reserve

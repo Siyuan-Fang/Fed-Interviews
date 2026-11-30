@@ -1,0 +1,208 @@
+# 20261113_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 19 turns
+# audio 00:14:16 | processed in 69s (12.4x real time)
+# generated 2026-11-30T11:33:20+08:00
+
+[00:00:00] SPEAKER_02
+    Now from Chicago, Chicago's third president, Austin Goolsbee. Mr. President, I
+    believe, is what we call you these days. Steve, great to see you again. We just got
+    the PPI report, which completes our duo for the week, the CPI and the PPI, a little
+    bit better than expected. Give us your sense right now, Austin, if you will, about
+    the inflation dynamic in the economy. And if you could wrap in answering Becky's
+    question to me, which is, how long does it take these prices to end up in the
+    consumer bucket? And then, of course, there's Secretary Besset, who we just
+    interviewed, who said, you know what? Oil prices are coming down, so everything's
+    going to be OK.
+
+[00:00:39] SPEAKER_01
+    Well, I think these have been signs of trouble. We've had some signs of trouble now
+    for several months in a row. If you look at how broad-based the inflation is, it's
+    not just that we're above the target. And have been for some time. It's that in
+    categories that are not driven by oil prices and not driven by tariffs, you're still
+    seeing stalled progress and, in some cases, going the wrong way. And especially, I
+    will highlight services. For me, that's one of the most important categories. And
+    you don't need to tell business people or consumers out in the economy that health
+    insurance and health costs. Are really one of the big generators of inflation. And
+    that's not really going away, no matter what happens to the price of oil. So, I
+    think the dynamic has been on the troubling side. I'm still hoping we get some
+    progress. Not to get too far down in the weeds, but as you know, we've had for the
+    last several years this seasonality thing. Where the fall numbers actually look
+    artificially good. And then the January 4th. February, March numbers look a little
+    artificially high. So, I do think we want to square. These fall numbers are supposed
+    to be the beneficial ones. So, if we're getting numbers that are troubling in the
+    fall, let's hope we don't get another increase like we've seen in the first quarter
+    as we go into next year.
+
+[00:02:18] SPEAKER_02
+    So, we've had this conversation before about where the inflation comes from. And one
+    thing I have not. Heard from Fed officials is the idea that the labor market is a
+    source of inflation. And we have had wages running so far below or recently, of
+    course, below inflation. And my question is this. You have these strong jobs report.
+    Are you becoming concerned at all that the job market becomes a source of inflation?
+
+[00:02:45] SPEAKER_01
+    Well, I want to caution everybody on that. A couple of years ago, you'll remember we
+    kind of had this discussion going the other way. The wage growth is not a leading
+    indicator of inflation. It's actually a lagging indicator of inflation. So, what
+    usually happens when shocks hit, prices go up first and then wages go up. And then
+    when inflation comes down, then wages come down. So, I don't take a ton of comfort
+    from the fact that wage growth is consistent with 2% inflation because it feels like
+    we're hitting some new price shocks. So, I don't take a ton of comfort from the fact
+    that wage growth is consistent with 2% inflation. So, I don't take a ton of comfort
+    from the fact that wage growth is consistent with 2% inflation. So, I don't take a
+    ton of comfort from the fact that wage growth is consistent with 2% inflation. I
+    think it's a problem that would show up in wage growth at some time over the coming
+    months rather than as a leading indicator.
+
+[00:03:33] SPEAKER_02
+    Austin, can you talk about your sense of the direction of travel when it comes to
+    policy here? Does it need to be higher?
+
+[00:03:42] SPEAKER_01
+    Look, you know I don't like committing forward guidance. Even before the chairman
+    said he didn't like forward guidance, I don't like tying our hands before meetings
+    and specifying, here's how much. Here's how much. Here's how much. need to go up. I
+    will say from my point of view the thing that determines how rapidly rates need to
+    rise or the direction that rates need to travel is going to be what's happening on
+    inflation and are we on a path back to 2% or are we going the wrong way. I think the
+    job market looks stable if anything as you point out maybe tightening a little bit
+    and so the failure in the dual mandate sense has all been on the inflation side so
+    as as long as we see some progress and it looks like we're getting back toward 2%
+    I'm comfortable that rates would go to where they're gonna settle eventually and
+    then in my view that's well below where they are today but if we continue to get
+    stalled progress or even reverse progress regress on inflation then that's the end
+    of it. That's a totally different kettle of fish and if we look at the supply shock
+    inflation and what you heard there from previous speakers was kind of well if it's
+    coming from oil or it's coming from tariffs a lot of times the conventional wisdom
+    says look through supply shocks because they they can go away quickly. Nobody says
+    that if demand is overheating and what we've seen over the last six months let's say
+    is this data that we've seen over the last six months let's say is this data that
+    we've seen over the last six months let's say is this data that we've seen over the
+    last six months let's say is this data that we've seen over the last six months that
+    we've seen over the last six months okay. data center build out coming from AI has
+    been heating up the economy as I'm out in this seventh district here in the Midwest
+    everywhere we go we're hearing from business people. Construction costs are really
+    high they can't get computer chips electricians are expensive and you combine that
+    with I got one farmer downstate Illinois sent me a diesel pump says the prices are
+    killing him so I you don't have to scratch the surface very much. People think
+    inflation is the biggest problem facing the economy at this moment.
+
+[00:06:00] SPEAKER_02
+    I wonder, Austin, if you could tell me where you are relative to the metric used by
+    Fed Chairman Kevin Walsh. He has said, I believe it was in his Jackson Hole speech,
+    that if he doesn't have confidence inflation is headed back down to 2%, we have work
+    to do. Does the Fed have work to do?
+
+[00:06:16] SPEAKER_01
+    Yeah, I think, look, how can you look at the inflation rate? We say the target is
+    2%. We've been above 2% for almost six years. And while at some times we were making
+    progress, lately we're not making any progress. And if anything, it's going the
+    wrong way. Inflation is rising. It's proved far more persistent than we predicted at
+    the beginning from the supply shocks. And now we're adding this old fashioned demand
+    overheating coming from the AI data center build out that looks like it's starting
+    to spread out of its out of its lane. So I think the Fed needs to we need I I'm not
+    supposed to speak for anyone else or the committee. I believe that the the central
+    bank has definitely got work to do to to continue to reestablish its credibility.
+
+[00:07:15] SPEAKER_00
+    I hear you about the huge inflation that's coming probably from the AI build out and
+    the real demand for that. I just wonder if you think that those sort of forces could
+    change quickly. I look back at what the vote from last week kind of told people
+    about 40 of 41 issues that were on the ballot to try and slow down or put
+    moratoriums on the build out for AI were passed by the voters. It's not. Popular
+    with the American public. You see this big issue that's taken place with NVIDIA. And
+    while a lot of their competitor stocks have gone up this week, obviously, it's hurt
+    NVIDIA, which has been kind of the kingpin for all of the AI growth. And I just
+    wonder if you think any of that growth could face a sudden stall, how how you might
+    handle that and what that would mean for the economy.
+
+[00:08:08] SPEAKER_01
+    Yeah, that's a that's an interesting two part question there. Normally demand
+    overheats. Overheating. Once it gets going, it lasts a long time. There might be
+    some particulars about this, this sector to the extent it's a sectoral overheating
+    that it could change quickly. I still keep highlighting, though, this services
+    inflation and especially health care costs. That's not a thing that feels like it
+    switches around or turns on a dime, as it were. So I want us to be careful. It's
+    not. It's obviously overheated. I have up until the last six months or so, I've been
+    of the view that the mostly that AI overheat was kind of staying in its lane. And it
+    was only the directly affected adjacent sectors that that were facing these cost
+    pressures. And as it was rising, some other stuff was going down. So it wasn't a it
+    wasn't an overall aggregate overheat. I've begun to change that over the last six
+    months. The good news is, if you're right in the dynamic, the overheating plays
+    down. I think you would see that pretty quickly. I'm not making that
+
+[00:09:25] SPEAKER_00
+    as a guess. I'm just saying it could happen. And I'm kind of pointing back to what
+    could happen. And I think you would see it. Treasury Secretary Besant just told us,
+    you know, his kind of threat that he threw out there was the Fed should go move
+    carefully because he pointed back to the ECB raising rates back in 2008, right ahead
+    of the great financial crisis. Right ahead of the great financial crisis. Right
+    ahead of the great financial crisis. Right ahead of the great financial crisis. And
+    do you think there's any risk of that with the Fed this time around, I guess, is my
+    question.
+
+[00:09:52] SPEAKER_01
+    Well, let's hope we're not. He's not anticipating a financial crisis. He said
+    afterwards, I should follow up because I asked him.
+
+[00:10:00] SPEAKER_00
+    He's not anticipating that there's a big crash coming in the market. But he is
+    saying that oil price increases are temporary. And he thinks that could disappear. I
+    hear your point about it being not just oil prices, but also the AI build out.
+
+[00:10:14] SPEAKER_01
+    Yeah, look, I respect the secretary and I'm trying to figure out the same thing he's
+    trying to figure out, which is how persistent is this inflation? It was the tariff
+    inflation and oil price shock was supposed to have gone away by now and hasn't. So
+    one puzzle is why have those supply shocks been as persistent as they have been? And
+    then a second thing is if demand is overheating and that's contributing. To
+    inflation, that's more worrisome because those don't usually go away that quickly
+    for me that keeping an eye on services inflation, which probably is not coming from
+    tariffs or oil is are some of the more troubling aspects of the inflation reports
+    we've been getting for the last several months. But I don't want this. I want us to
+    make progress on inflation. If we get evidence that the tariffs. The tariff
+    inflation, the oil inflation, the AI overheating inflation, that those things are
+    lessening, I'm going to be much more comfortable with the with the setup in the oil
+    market itself. There is this one unfortunate dynamic, which is even if the price of
+    oil goes down rapidly, they would whatever resolve the war, the whole thing that the
+    refinery capacity is still very problematic. So the price of diesel and the. The
+    price of Jeff fuel probably stay high, even if what at the point where the price of
+    oil starts coming down.
+
+[00:11:52] SPEAKER_02
+    Austin, I've known you long enough to know that you're going to look right through
+    this question. So I'll tell you what the question is, and then I'll ask it in a way
+    that maybe you can answer. OK, the question is 25 or 50, and I think you're not
+    going to answer that question. So I'm going to ask you this way. Can you talk about
+    since you have different members of the committee are talking about going faster or
+    slower? What would cause you to support? Faster rate hikes versus slower ones. What
+    is the dynamic there? What is the underlying thinking as to why the Fed might need
+    to go? And just say that there was a modest bid in the market on the Fed doing more
+    in December. So it could use some guidance in this regard.
+
+[00:12:32] SPEAKER_01
+    Well, I'm not going to just immediately turn to Becky and say, Becky, it's great to
+    see you again. I will say you could
+
+[00:12:38] SPEAKER_02
+    say, Joe, in the meantime. Yeah, I mean, although it's not Taco Tuesday.
+
+[00:12:45] SPEAKER_01
+    Yeah, it never will be. You'll never pay me for that thing, Joe. Look, Steve, I'm
+    telling you, in my view, the thing that will determine how fast rates go up or what
+    the direction of rates will be or how long the pause will fundamentally be about. Do
+    we think inflation is headed back to 2 percent and all of the aspects, whether you
+    think their supply shocks are temporary and you can look through them? Or you think
+    there's not overheating or the services inflation that we've gotten for several
+    months here is it turns out to be a blip. All of that would be in the space that we
+    can be more gentle. And to the extent that you that the through line suggests
+    inflation is getting worse, that's the Fed has to be more aggressive. It's all going
+    to be about this attribute, this question. What is happening to inflation? And are
+    we on path back to 2 percent? My feeling is right now we're not. And and we got to
+    deal with that, because if we don't in the same conventional wisdom that says you
+    can look through supply shocks because they go away, that conventional wisdom says
+    do everything you can to prevent demand overheating inflation shocks because they're
+    very painful to get rid of once they get started.
+
+[00:14:11] SPEAKER_02
+    Also, we thank you for joining us this morning. Great to see you guys again.

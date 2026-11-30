@@ -1,0 +1,71 @@
+# 20240301_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 7 turns
+# audio 00:04:28 | processed in 26s (10.4x real time)
+# generated 2026-08-13T23:50:38+08:00
+
+[00:00:00] SPEAKER_01
+    I have Chicago Fed President Austin Gillespie here with me. Hey, Austin. Great to
+    see you again, Steve.
+
+[00:00:04] SPEAKER_00
+    So less than, or just a little more than 24 hours since the PCE inflation numbers
+    yesterday. Some people ready to just throw it in, say inflation is reaccelerating.
+    Other people say it's just an anomaly. Where do you come down?
+
+[00:00:16] SPEAKER_01
+    I always say one month is no months. You know, it wasn't a great month, but it was
+    showing something quite different than the previous seven months in a row. So we're
+    just going to have to keep watching the inflation. I wouldn't be surprised if we
+    found out there was a lot of noise component in it. But if we get multiple more
+    months, especially on the housing side, that's the thing that's really been weird. I
+    mean, the goods inflation is back down to where it was pre-pandemic. Services
+    inflation, which we always think is a little stickier, has actually come down over a
+    longer run period. And the thing that we got to keep an eye on because we don't
+    fully understand why it hasn't dropped more is the housing side.
+
+[00:01:01] SPEAKER_00
+    What do you do with that? We have these other private sector reports that show
+    market rents are coming down. Is there some anomaly? Why it's not showing up in
+    the... I don't totally...
+
+[00:01:12] SPEAKER_01
+    In a way, I thought that mechanical, hey, it's just how the data are computed. I've
+    been saying that for some months. So every month that goes by that it still doesn't
+    start matching to the market's data, I got to reevaluate a little bit. I think it's
+    what I think, but I still think mostly it is going... I think we're on this path
+    that if... Just look over the last seven months, inflation has definitely improved.
+    2023 was one of the biggest drops in core inflation that we've seen in modern
+    memory.
+
+[00:01:48] SPEAKER_00
+    When you see something like the January data, does it change your outlook on
+    monetary policy and the outlook for policy?
+
+[00:01:55] SPEAKER_01
+    I mean, the monetary policy, we're data dependent. And so if you're going to have a
+    if the data start changing on a trend basis it's got to change your thinking but one
+    month it's no months i mean you you definitely uh should be careful over indexing on
+    on one data point especially if it's in january when they're when they're
+    rebalancing things i kind of think part of what this is is the time taste cnbc time
+    and fomc time those are on different time scales and so it's the fomc measures of
+    are we getting on path to get inflation down to target that's measured over months
+    not minutes and right we we got a little bit of that i'm not going to quote the
+    famous phrase which is that the long term is made up of a whole lot of short terms
+    but we'll leave it there well i'll i'll i'll take that criticism enough here's the
+    thing though um it was just an observation fair enough i agree um but but the
+    question i have is whether or not you think we may have played through all of that
+    supply side improvement that we had in the inflation numbers and the 24 is a year of
+    less progress because that process has played out yeah look this is a critical issue
+    so there's there's one world view let's call it that you can look at 23 and say yes
+    we had great gdp growth and unemployment didn't go up much while simultaneously
+    inflation came way down but that just because the supply chain was healing and it's
+    not going to heal again my take on that is we learned on the way up that inflation
+    was more persistent from negative supply shocks because they spill over from one
+    industry to the next industry to the next and maybe that same dynamic would work
+    this way as you got improvements so the supply the new york fed's supply measure of
+    supply chain uh index right is now back to zero it's now back to where it was pre-
+    pandemic but that the impact of that is not instantaneous i still think there is a
+    quite a possibility that you that it could flow through and part of the supply shock
+    is on labor supply you're seeing labor force participation much higher than where
+    you was expected to be right now and i know that the way the lag on on wage uh
+    effects is longer even than the on prices in the supply chain

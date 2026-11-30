@@ -1,0 +1,335 @@
+# 20260130_200000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 37 turns
+# audio 00:16:39 | processed in 77s (13.0x real time)
+# generated 2026-11-30T10:41:31+08:00
+
+[00:00:00] SPEAKER_00
+    Bloomberg Audio Studios.
+
+[00:00:02] SPEAKER_01
+    Podcasts, radio, news.
+
+[00:00:05] SPEAKER_02
+    What is sort of technically your last 24 hours as a Fed governor, your term is up
+    tomorrow, but you're staying on.
+
+[00:00:13] SPEAKER_03
+    Thanks for having me back. It's good to see you again. Look, as you say, my term
+    expires over the weekend, but per the Federal Reserve Act, I'll be staying in my
+    seat until someone is confirmed to replace me, presumably Chairman-designate Kevin
+    Warsh. This is common practice and has happened many times by other governors who
+    have waited for someone else to be confirmed into their seat.
+
+[00:00:31] SPEAKER_02
+    Now, the question is, how long is that going to take? Have you had any indication
+    from the White House or from anybody on Capitol Hill? We know that Senator Tillis is
+    threatening to block the nomination, but that could easily be handled. That could go
+    away any time. Do you have any idea how long you're going to be still at the Fed?
+
+[00:00:47] SPEAKER_03
+    I have no idea. I mean, I wish I knew. You know, my confirmation process took, what,
+    six weeks or so? A little bit more than that. So, you know, I have no idea how long
+    it will take for Chairman-designate Warsh, but, you know, I'm confident that the
+    process will work and the Senate will come together.
+
+[00:01:05] SPEAKER_02
+    All right, so you get to March 18th. That's the next FOMC meeting. You're still
+    going to dissent for lower rates? And I ask because this time you only dissented for
+    25 basis points instead of 50.
+
+[00:01:16] SPEAKER_03
+    Yeah, so I dissented for 25 instead of 50 for a couple of reasons. One of them is
+    that we did cut, since I joined the FOMC in September. About three times, you know,
+    we reduced the federal funds rate by 75 basis points. That means we're less far from
+    neutral than we were when I arrived in September. Now, I still think rates are too
+    restrictive, as I've made very clear. I still think we need to cut interest rates
+    substantially further from here. However, given that we've moved, we've made some
+    progress reducing rates, we can now sort of, I think, in my view, proceed at a
+    slower pace of about a quarter point per meeting. It's no longer as imperative to
+    move in 50 clips as it was. The other thing that happened is the labor market data
+    did come in a little bit better. And they didn't come in to an extent. They
+    alleviated all my concerns about the labor market. You know, far from it. Indeed,
+    the labor market has been on this gradual cooling trend for over two years now. And
+    it should take much more than just one data print to make you change your mind about
+    the trend in the labor market. But nevertheless, we did get a little bit of better
+    data. And that helped alleviate, you know, some concerns for you, but not all of
+    them. You know, I still have some concerns there.
+
+[00:02:17] SPEAKER_02
+    Well, we got a 4.4 percent unemployment rate last month. And next Friday, we're
+    expecting to get the same thing. So that's two months, at least, of evidence. The
+    labor market is somewhat stabilized, which is what the Fed was saying in its
+    statement this last time. And yet, Jay Powell said, given the numbers that you've
+    got to work with, it looks like PCE inflation on the core is going to go to 3
+    percent or more. The optics don't look good for cutting rates when inflation is
+    going up and the labor market is stabilized.
+
+[00:02:47] SPEAKER_03
+    So I disagree with a couple of things you said. First of all, the unemployment rate,
+    even though it's the single most important indicator, is far from the total of
+    information that we know about. The labor market. There's plenty of evidence in the
+    labor market data that indicates that we can accommodate additional demand for
+    labor. There have been signs like it taking longer for some folks to find jobs.
+    Pockets of weakness among, you know, younger folks and folks without college
+    degrees. That all indicates that there, you know, increased part-time work for
+    economic reasons. All this indicates that there's additional slack in the labor
+    market beyond what's indicated in the unemployment rate alone. If you look at the
+    employment to population ratio for younger folks, it's trending downwards for a long
+    period of time, and it has shown less stabilization than the overall unemployment
+    rate is. And this is the type of thing that is concerning for me. So I disagree with
+    the assessment that there's enough labor market stabilization that we can drop our
+    concerns about the labor market. I still have some concerns. Now, I'm not as
+    concerned as some others, but those concerns still do exist for me. And on
+    inflation, I think, you know, I've been making this argument that almost all of the
+    inflation overage over our target is due to quirks of how we measure inflation. It's
+    due to two things. It's due to the portfolio management services, which pick up just
+    the stock market prices. So AI pushes stock prices higher. That mechanically feeds
+    through into portfolio management services, which contributed 36 basis points to
+    core year and year. A normal year is six basis points, right? So there's over a
+    quarter of a point of core inflation excess that's basically just the stock market
+    moving higher. And all of the professional investors in the audience know there's
+    been decades of fee deflation in that industry, not inflation. So there's an error
+    in how this works. This thing is measured and interpreted. The other thing is
+    housing. The way the housing inflation is measured, it's picking up the housing
+    market rents of 2022 and 2023, not 2026 or 2027.
+
+[00:04:35] SPEAKER_03
+    We shouldn't be making policy based on what happened in 2022. We should be making
+    policy based on what's happening in the next 12 months. So once you correct for
+    these two errors, the backward looking nature of shelter and the messed up portfolio
+    management fees, you look at market-based core X housing instead of looking at
+    regular core, inflation is running 2.2%. That's within noise of our target. We don't
+    have an inflation excess of any inflation that's relevant for supply demand and
+    balances of the type of monetary policy we respond to. We should not be making
+    monetary policy. We should not be asking people to give up their jobs because of
+    quirks of how inflation is measured. That just to me is not a good idea for policy.
+    It's a bit it's a grotesque interpretation of stable prices.
+
+[00:05:17] SPEAKER_00
+    I am I am curious, Steve, just about how we start to measure things going forward.
+    And I just want to go back to the labor market for a second, because there's been a
+    lot of discussion Yeah. about the stability or maybe the potential instability
+    there. I spoke this morning with the CEO of American Express, and he actually talked
+    a lot about small businesses, the kind of middle market businesses, if you will,
+    that at least in his view, weren't as healthy as some of the larger businesses. And
+    I'm curious if there's been any meaningful discussion at the Fed about that kind of
+    middle market of our economy.
+
+[00:05:44] SPEAKER_03
+    You know, excuse me, there is there is there is conversations about that. You know,
+    people talk a lot about case shaped, you know, sort of case shaped economies and
+    things like that. And I think usually they're talking about households. When I talk
+    about. But there certainly is an element of that on the firm side as well. You know,
+    from my perspective, some of that stuff is helpful for understanding where the
+    economy is going. But I don't believe in targeting a specific sector of the economy.
+    I believe that, you know, the the statutes that Congress gave us instruct us to
+    target the the overall macroeconomy as a whole. And I'm focused on aggregate
+    employment and focused in on aggregate inflation. And so I do see, you know, there
+    is there definitely are pockets of weakness here and there, but I'm focused on the
+    overall levels.
+
+[00:06:23] SPEAKER_00
+    But there was some. There was a discussion a few years back with Jay Powell when he
+    did start to look at certain segments, the idea that when you look at the economy
+    and aggregates aggregate, sometimes it obscures, you know, certain things, whether
+    it's to the upside or the downside. Is there not any value in maybe trying, I guess,
+    bisect or dissect things into different sections?
+
+[00:06:42] SPEAKER_03
+    Oh, no, there absolutely is, because it can help you. It can help you predict where
+    the overall is going to go. Right. And I did that a moment ago with the with the
+    labor market. When you as I was saying, if you look at if you look at younger folks,
+    if you look at folks at college degrees, if you look at folks that are marginally
+    attached. To the labor market, I think that they're often they're leading indicators
+    of where the overall labor market is going to go. And they portray additional slack
+    beyond what just the unemployment rate itself would give you. And I think, you know,
+    to the extent you're seeing weakness in some smaller business, some small business
+    segments like like the the Amex CEO that you mentioned before. That is the type of
+    thing that I would be interested in in knowing more about in terms of what it what
+    it portends for the overall economy.
+
+[00:07:18] SPEAKER_01
+    Stephen Meyer and I want to talk about Kevin Warsh, of course. That's the big news
+    of this morning. President Trump posting untrue. It's social that he will nominate
+    Kevin Warsh as the next Fed or as the next chair of the Federal Reserve. This has
+    been the horse race that has been captivating Wall Street. I want to bring you this
+    note from Neil Dutta over at Renaissance Macro. He writes that if you get a few cuts
+    now to appease the president, you may well get tougher hikes later. Moreover,
+    because Warsh has been a policy hawk his entire life, his newfound dovishness looks
+    very suspect. Now, that's maybe a little bit more blunt than I would have phrased
+    it. But there's a lot of people on Wall Street on the sell side who share that view.
+    And I'm curious how confident you are that, you know, as a Fed chair, Warsh will be
+    the dove that it seems that President Trump wants.
+
+[00:08:05] SPEAKER_03
+    Look, I think Neil is fantastic. I'm a huge I'm a huge Neil fan. But I think that
+    Chairman-designate Warsh has a long and illustrious career in history as a very
+    insightful thinker on monetary policy. I think he's a fantastic pick for the from
+    the president. I think he's got enormous credibility. I think he's got enormous
+    gravity. I think he's got enormous, enormous respect from financial markets, from
+    economists, from everyone. I think he's going to do just a knockout job. What
+    specific policies he supports or he's going to support going forward? You know, I
+    can't answer that. I'm not him. You've got to ask him those questions.
+
+[00:08:40] SPEAKER_01
+    Well, I would love to. So fingers crossed there. But as a Fed governor, I mean, as
+    you know, well, the job of the Fed chair is not just their opinions on where policy
+    should go, but it's building consensus, you know, in the room itself. And so with
+    the current makeup. Of the FOMC, I mean, you think about some of the views on
+    interest rates on the balance sheet. Do you think that Warsh will be able to
+    basically build that consensus with that makeup?
+
+[00:09:04] SPEAKER_03
+    I do. I do. And the reason is that he's been there before. He knows how the place
+    operates. He knows a lot of the a lot of the key figures involved. And he's got the
+    respect and the credibility that you need to do that. And I think that people want
+    people want him to succeed. I think people want the Fed to sort of have a good role
+    in the economy, a good role. And in the country. And I think that they'll want him
+    to succeed. And I think that he will be able to marshal the arguments, the evidence
+    that he needs to persuade people of his of his policy views.
+
+[00:09:32] SPEAKER_02
+    I'll talk about your experience. You came to the Fed from the White House. And I'm
+    sure, you know, people said he was just put there to do what Donald Trump told him
+    to do. Did Donald Trump tell you to do anything in particular? And do you think he
+    told Kevin Warsh that and even if he didn't, how do you how did you and how would
+    Kevin fight the perception that he's the president's man inside the Fed?
+
+[00:09:56] SPEAKER_03
+    Look, the president has never, ever asked me to do anything on monetary policy. He
+    has never asked me to do any specific action on monetary policy. He's told me his
+    views on monetary policy, but he tells the whole world his views on monetary policy.
+    You know them as well as I do, right? That's not a secret. He's never asked me to do
+    anything. And I wasn't in the room with any of, you know, Chairman Designate Warsh's
+    conversations with the president or anybody else involved in this election process.
+    So I don't know what those conversations are. I don't know what those conversations
+    were like. But if they were anything like the conversations I had with the president
+    about monetary policy, then he wouldn't have asked him to take any specific actions.
+
+[00:10:30] SPEAKER_02
+    Well, how do you how do you get the public to
+
+[00:10:33] SPEAKER_03
+    realize that you do that by taking policy actions that are consistent with the data?
+    And I think that, you know, I've laid out a case where the inflation measures that
+    are consistent with supply, demand and balances in the economy, the inflation
+    measures that are relevant for monetary policy are indicating that there's no
+    material overheating. There's no material inflation issues in this country right
+    now. So by taking policy steps that are consistent with the economic data that are
+    justified by the state of the economy, I think you're delivering the right policy.
+    At the end of the day, the financial markets and the economy respond to whether the
+    policy is the appropriate policy or not. Right. They don't respond to why the why
+    the policy is there. Right. The interest rate doesn't really care why, you know, the
+    long end of the yield curve ultimately doesn't really care why the why the short
+    rate is where the short rate is. It cares. Whether the short rate is appropriately
+    set and what the consequences of the short rate are for the economy. The motives of
+    the people who went into sort of setting the short rate, those aren't really
+    important. Is it the right policy for the economy or not is what matters. And I
+    think that that's what I've that's what I've labored to labor to work for is to sort
+    of is to do a lot of a lot of analysis of the inflation scenario, a lot of analysis
+    of the labor market, a lot of analysis of the economy and put that all out there.
+    And I put all of my analysis out there all the time. I try and be as transparent as
+    I possibly can with my calculations. Everybody knows exactly why I hold the views I
+    hold.
+
+[00:11:56] SPEAKER_00
+    See, I am curious. Once you move on back to your original role over at the National
+    Economic Council, how is fiscal policy, meaning fiscal policy dictated from the
+    White House and obviously through Congress itself? Is that going to be in sync, do
+    you think, with what at least what you know now with regards to the Fed's thinking
+    and Kevin Walsh's thinking? Is that going to be in sync?
+
+[00:12:17] SPEAKER_03
+    Well, first, let me say that I honestly have no idea what I'm going to be doing, you
+    know, after. After Chairman-designate Walsh is confirmed. I have no idea. You're not
+    going back
+
+[00:12:27] SPEAKER_00
+    to the White House?
+
+[00:12:28] SPEAKER_03
+    I have no idea. I have no idea. You know, it's a problem.
+
+[00:12:32] SPEAKER_00
+    Do you want to go back?
+
+[00:12:33] SPEAKER_03
+    Well, you know, I think I'm going to be doing a lot of thinking over over coming
+    weeks about about, you know, about what will happen and what things will look like.
+    But I don't know. You know, we'll we'll see. We'll see. We'll see how things shake
+    out. But, you know, with respect to fiscal policy, you know, as a member of the Fed
+    board, it's just it's not really appropriate for me to comment on it one way or
+    another. And you'd have to talk to folks, you know. In the White House and in
+    Treasury. And I'm sure they've got plenty of views on appropriate fiscal policy that
+    they'd be very happy to give you.
+
+[00:12:59] SPEAKER_00
+    Do you want to come work here? You make a great co-host. Well, I mean, no offense to
+    Mike. He's great, too.
+
+[00:13:03] SPEAKER_03
+    But, you know, I mean, there are some pretty great snacks upstairs. So, you know,
+    it's it's it's not unappealing.
+
+[00:13:08] SPEAKER_01
+    Yeah, we have a lot of good snacks on the desk right now. But we should talk about
+    the balance sheet, because one of the differentiating factors of Kevin Walsh is also
+    his views on the balance sheet. We know that he's skeptical about expanding it to
+    the extent that the central bank has. Very skeptical. About QE as well. And the
+    point has been made to me today on Bloomberg television. You know, if the Fed is
+    going to step away from a stance where it's using the balance sheet to influence the
+    shape of the curve, that you could see long end rates go higher. That obviously
+    wouldn't be good news for mortgage rates, which I know that President Trump is very
+    focused on. And I wonder, you know, whether those views hold any water with you
+
+[00:13:47] SPEAKER_03
+    about about whether to do something with the balance sheet.
+
+[00:13:50] SPEAKER_01
+    Yeah. Whether or not, you know, stepping away from expanding the balance. She will
+    translate into higher long end rates.
+
+[00:13:56] SPEAKER_03
+    So, you know, my my perspective is that it is a good idea to shrink the balance
+    sheet. I've said this numerous times, but I also think that in order to shrink the
+    balance sheet, we need to do some regulatory reform because there are regulatory
+    requirements that create demand for reserves in the banks. We we require the banks
+    to hold reserves because of the various requirements under the Basel system. Right.
+    So once we do some regulatory reform, then I think we can get back to shrinking. The
+    balance sheet, it is something that I would like I would like to do, whether that
+    has an effect on long rates, I think depends on a lot of stuff. It depends on how
+    you're shrinking the balance sheet, whether you're doing roll off or whether you're
+    or whether you're selling securities. I think doing roll off is passive and is less
+    likely to have a substantial effect on long rates. But I think at the end of the
+    day, you know, what really matters is the overall stance of policy as as combined
+    short rates and balance sheet policy. And if you're at the zero lower bound, then.
+    Short rate can't do anything. And then it's the balance sheet policy that's really
+    setting the tone for for the bond market. Right. But if you're not the zero lower
+    bound, then in theory, you can be moving the short rate around to offset whatever
+    you're doing on the balance sheet. And so what you're doing when you set policies,
+    you're targeting a particular level of financial conditions that let you hit your
+    monetary policy targets, stable prices and maximum employment. And if for some
+    reason financial conditions were to deviate from what allowed you to hit stable
+    prices and maximum employment. You can change the short rate. To offset that and
+    thereby get back to stable prices and maximum employment. So if you want to shrink
+    the balance sheet because you have a principle that that you want the Fed to have a
+    minimal footprint in the economy, for example. Right. Then if that were to cause an
+    increase in long rates, you can offset that tightening of financial conditions by
+    reducing the short rate. So as long as you're not the zero lower bound, you have
+    multiple tools to to to affect this this situation.
+
+[00:15:52] SPEAKER_02
+    One last question. We know now who the next chair of the Fed is likely to be, but we
+    don't know what's going to happen to the current chair of the Fed. Would it be
+    uncomfortable for the committee? Would it be difficult to have Jay Powell stay and
+    be in the room when Kevin Warsh is trying to lead people perhaps in a different
+    direction?
+
+[00:16:13] SPEAKER_03
+    Look, you know, I think that I think that Chairman Powell, you know, deserves a
+    thank you from all Americans. I think his work during the during the pandemic
+    recession, you know, was part. of a critical effort that really helped save the
+    country from a second great depression and everyone uh everyone owes him a thank you
+    for that um however i really can't tell you what he's gonna decide to do uh you know
+    and uh you gotta get it you know you gotta get it from the source uh you know i
+    don't i don't know

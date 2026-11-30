@@ -1,0 +1,196 @@
+# 20260306_201000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 20 turns
+# audio 00:10:06 | processed in 44s (13.9x real time)
+# generated 2026-11-30T10:54:11+08:00
+
+[00:00:00] SPEAKER_02
+    Bloomberg Audio Studios. Podcasts, radio, news.
+
+[00:00:05] SPEAKER_00
+    We'd like to welcome Beth Hammack to Bloomberg Television and Radio Worldwide. You
+    just finished a panel. You made an address basically suggesting that risks are two-
+    sided now. You've been on the side of inflation being the biggest concern, but then
+    we got this jobs report today that sort of makes the case for some of the doves on
+    the committee. What did you make of it?
+
+[00:00:29] SPEAKER_01
+    Well, I try not to make too much of any one individual number, and certainly this
+    number was a disappointment, mostly because it means that there are more Americans
+    who aren't working. That's what disappointed me in this report. We've seen the
+    economy overall. It's been pretty healthy. It's been brightening. The outlook has
+    been positive. When I'm out in the district talking with businesses, I hear them
+    talking about their optimism and that they're looking to make more investments in
+    their businesses, and they think demand is going to be reasonably robust. But we've
+    had a labor market that I would characterize as stabilizing. You know, it's been in
+    that 4.3%. 4.4% range from an unemployment rate perspective. Obviously, the headline
+    jobs number has been the piece that's been a little bit weaker. When I talked to you
+    last, it was August, which was the first of those reports where we saw more
+    softening in the labor market. But it does look like it's been stabilizing, and I
+    think part of that is due to the accommodation that we put into the economy towards
+    the end of last year. And now we have a lot of tailwinds, I think, looking ahead in
+    terms of the economy and in terms of growth. On the other side of our mandate,
+    inflation has been above our target for five years, we've made virtually no progress
+    over the past two years. We're still right around 3% on inflation. And so we need to
+    make sure that we're maintaining a balance of policy that's going to help bring
+    inflation back down to target while still supporting the labor market. So when I
+    look at things broadly, to me, it seems like there are two-sided risks to rates.
+
+[00:01:47] SPEAKER_00
+    Well, there is a question on Wall Street that came out in the last minutes where it
+    was suggested that some members of the Open Market Committee wanted to put the two-
+    sided risks into the statement. At this point, is monetary policy tight enough to
+    address the inflation side?
+
+[00:02:05] SPEAKER_01
+    That's a great question. I think we're right around neutral. You know, there are a
+    lot of different estimates of what that neutral rate is. To me, when I see the
+    economy continuing to perform reasonably well, I take confidence that we're probably
+    not being overly restrictive. When I talk to business leaders, they're still willing
+    to make investments, they're taking out loans. The banks that I've talked to in the
+    district see that their loan growth is improving. And so all of these things are
+    around that neutral level, and that we should stay at least around neutral to help
+    make sure we're putting the right amount of pressure in bringing inflation back down
+    to target.
+
+[00:02:37] SPEAKER_00
+    So we basically can look at the next meeting as kind of a wash. It's too early to
+    make any decisions based on what's going on with the war. And as far as you're
+    concerned, you don't need any more accommodation right now.
+
+[00:02:51] SPEAKER_01
+    Yeah, I'm just one person. But as I see it, I think we could be on hold for quite
+    some time.
+
+[00:02:55] SPEAKER_00
+    But as a voter, an important person, we're not going to... I think all 19 of us are
+    important. Your role here. So one of the things that's going to happen over the next
+    few months is a new chair is going to come in. A lot of people talking about Kevin
+    Warsh is going to lower interest rates, but one guy can't do it himself. It's, as
+    you say, 19 people on the committee. So how do you think that plays out with a new
+    chair, you know, who's not Jay Powell anymore?
+
+[00:03:22] SPEAKER_01
+    Well, I mean, there's been transitions in the chair of the committee since the body
+    was founded in 1913. And so there have been a number of evolutions. And I think you
+    saw the transition from Greenspan to Bernanke to Yellen to Powell. And I think this
+    will be another transition and the committee will adapt. And I'm excited to work
+    with the new chair. I think that whoever walks into that role, the chair seat is a
+    particularly influential seat. They historically have tried to bring the committee
+    together, get a perspective on where people are. And I have every confidence that
+    Kevin, if he assumes the job, is going to do his absolute best for the American
+    public, like all the rest of the...
+
+[00:03:59] SPEAKER_00
+    Well, he's wanted to make some changes, and one of them is a smaller balance sheet.
+    This is kind of your area of going back to your days at Goldman Sachs. What do you
+    think of that idea?
+
+[00:04:09] SPEAKER_01
+    I think it's a discussion that we should have. I think there are lots of things that
+    we've done for a long time. And one of the things I love about being on the
+    committee and being part of the system is that we have really rigorous, really deep
+    debates about what is the right thing to do, what's the best thing that we can do to
+    support the economy. And so I think it's a fair conversation to say, should we have
+    a balance sheet as large as it's been, or should we look at reducing it? What are
+    the pros and cons? What are the ramifications? Typically, we don't do things very
+    rapidly. We take our time, and we make sure that we're thoughtful. The magnitude of
+    the decisions that we're making are significantly greater than what I did in my
+    previous life, so it's appropriate that we move a lot more slowly. But I'm excited
+    to have these conversations. One of the other things he's talked about is our
+    communication strategy. Do we have the right communication strategy? Should we be
+    using more words in our statements? Or fewer words? Are the press conferences
+    something? So I think there'll be a new leader coming in, like in any organization
+    that has a new leader. I'm sure we'll bring fresh ideas, fresh perspectives, and
+    it'll spark a bunch of really good discussions.
+
+[00:05:11] SPEAKER_00
+    Well, from your old job perspective of looking at this whole system of the balance
+    sheet and everything that's developed over the years since you went to interest on
+    reserves, would it be very, very hard to change again, given the infrastructure
+    that's arisen around this?
+
+[00:05:30] SPEAKER_01
+    So I think when we talk about reducing the balance sheet, it's really about are we
+    going to be in an ample reserves regime or a scarce reserves regime, I think is
+    really what the question is around. And obviously, the details are going to matter
+    on any particular proposal. But in order to maintain good rate control, if the banks
+    demand a certain amount of reserves, we have to supply those reserves. Right now,
+    we're doing that by holding treasuries on our balance sheet. If we move to a scarce
+    reserve regime, we would do that by engaging in open market operations. And so
+    there'd be repos, rather than treasuries. Net-net, the size of the balance sheet is
+    still the same. It's just the form of those assets that's different. The duration
+    profile, the risk profile is slightly different, depending on which format you have.
+    And so I think it's a reasonable question to say, is it better to be in treasuries?
+    Would we rather be in repos? That's a discussion that we can have. Away from that,
+    the banks are going to demand what they want from a reserve perspective. A lot of
+    that is driven by our liquidity regulations, by their payment flows. And by just
+    their willingness and their desire to have safe assets on their balance sheet. And
+    so there are a number of factors at play that are going to drive that size of what
+    they want those reserves to be. But the form in which we're supplying them could
+    change.
+
+[00:06:42] SPEAKER_00
+    Let me go back to the making of monetary policy and ask you about when you go around
+    the Cleveland district. What are you hearing from companies about their plans? We
+    were told for a long time by all kinds of Fed officials that companies are saying
+    we're sitting on our hands because we're waiting to see what's going to happen. Has
+    that changed at all?
+
+[00:07:00] SPEAKER_01
+    That's changed. Companies are no longer sitting on their hands. I think they
+    recognized somewhere around last fall that we were living in a world of uncertainty
+    and that was not going to change and they had to keep operating their businesses. So
+    when I was out in Akron a few weeks ago, we were talking with some business leaders
+    and they were talking about trying to go out and hire, you know, saying if they
+    could find 10 workers, they'd hire 10 workers because they're seeing the demand and
+    they want to be able to meet that. What I hear most often in the district is that
+    it's hard to find skilled laborers and tradesmen. And that's been a real barrier to
+    growth for a number of the companies in the 4th district.
+
+[00:07:32] SPEAKER_00
+    If they are considering raising prices, are we going to see more of that? We did see
+    a big jump in goods prices in the last PPI.
+
+[00:07:42] SPEAKER_01
+    Yeah, it's, you know, the pricing pressures have been reasonably consistent. As we
+    talked about, we've been closer to 3% than our objective of 2%. It's coming from a
+    variety of sectors. You know, some of it is driven by energy costs. Some of it is
+    driven by food costs. I hear that very regularly when I'm out in the district with
+    businesses, that those two pricing pressures are really significant. You know,
+    talking to a grocery, a grocer, they were talking about how their energy costs have
+    been really elevated and they have to factor in how much of that do they want to put
+    into the food costs that they're selling things for. And so businesses are
+    continuing to really deal with these pricing pressures. One of the things, if you
+    look at the data, is you do see PPI significantly higher than CPI, right? So the
+    producer prices are going up a lot more than the prices to consumers, which means
+    that businesses are going to be buffering that. That's eating into their margins.
+    And one of the questions that we continue to ask businesses is how long can that
+    persist? At what point will you need to pass on those pricing pressures? Right now,
+    they've been nervous to price on more because they're worried about the demand
+    outlook and they don't feel that they necessarily have all the ability to price it
+    on without impacting demand. But that's something that we'll be keeping a close eye
+    on.
+
+[00:08:49] SPEAKER_00
+    What are you discerning from people in your district, both in the executive suite
+    and then regular people, and the price rises, which is going to be gasoline for most
+    people in the short run, because it could have an effect on consumer sentiment. Now,
+    we know they're not as related as they used to be, consumer sentiment and consumer
+    spending. But do you worry that this could lead us to something like stagflation?
+
+[00:09:17] SPEAKER_01
+    You know, we run in Cleveland the Center for Inflation Research, and our team has
+    done a lot of work around what the impact of higher energy prices is on consumers.
+    And there is evidence to show that it can impact consumers. I think the economy
+    right now is in a reasonably good place, but obviously all these developments, the
+    macro developments, bear watching. You know, the impact of oil prices, it's too soon
+    to say. What I'm going to be looking for is how big and for how long. So the
+    magnitude and persistence of any potential increase in oil prices, what's that going
+    to mean? How long is that going to persist? And how will that flow through? It could
+    be that it puts more persistent inflationary pressure there, but it also could mean
+    that there's a drop off in demand because it's a bit as well. And so there really
+    are two-sided risks that are worth watching.
+
+[00:10:01] SPEAKER_00
+    Beth Hammack, thank you very much for joining us, the president of the Federal
+    Reserve Bank of Cleveland.

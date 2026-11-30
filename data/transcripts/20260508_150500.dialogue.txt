@@ -1,0 +1,179 @@
+# 20260508_150500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 20 turns
+# audio 00:10:28 | processed in 61s (10.4x real time)
+# generated 2026-11-30T11:07:45+08:00
+
+[00:00:00] SPEAKER_02
+    For more on the jobs number and the economy overall, let's get to Steve Leisman with
+    a very special guest today. Hey, Steve. Hey, Carl. Thanks very much. We're joined
+    from California by Chicago Fed President Austin Goolsbee. Austin, thanks for joining
+    us this morning. Just so much to talk about. Yeah, great to see you, Steve. Hey,
+    let's start off with the jobs report. It came in quite above expectations.
+    Unemployment rate remaining stable at 4.3 percent. What's your overall take on the
+    job market?
+
+[00:00:26] SPEAKER_01
+    Yeah, pretty much stable for a year, year and a half. I characterize that we've been
+    stable without being good. If you look at the rates, the unemployment rate's been
+    stable, the hiring rate's been stable, the layoff rate's been stable, the vacancy
+    rate's been stable. So I still think there's not a lot of evidence that the job
+    market is falling apart. And on the other side of the Fed's mandate, inflation
+    hasn't been great. And it's it's been going the wrong way lately.
+
+[00:00:56] SPEAKER_02
+    I want to get to inflation more specifically, but what's not good about the job
+    market? You've been above 100,000 for a couple of months in a row. You're at a
+    relatively low unemployment rate. And people think that the part that's
+
+[00:01:08] SPEAKER_01
+    not good is the hiring rate. I mean, the hiring rate is we're in a low hire, low
+    fire environment, as they say. The hiring rate is low enough. It would correspond to
+    kind of the depths. Of a recession. But at the same time, the layoff rate is as low
+    as would be at the at the peak of a boom. So we're getting we're getting a little
+    bit of a cross current in the data, but it's been stable. That's the thing that I
+    want to emphasize. To me, there's not a lot of evidence that the job market is
+    deteriorating in any time in the rapid basis.
+
+[00:01:41] SPEAKER_02
+    All right. Let's go to the other side of the mandate now, the inflation side. It has
+    been elevated. Is it all energy? And are you willing just to look through it? Or is
+    there? Is there a more stern response from the central bank required here?
+
+[00:01:55] SPEAKER_01
+    Well, that to that two questions, the second one, let's hold off for a second. I
+    don't think it's just energy. Energy is adding on to it. It's more than just that
+    inflation is elevated. It was already elevated before the war. Then the war
+    increased oil prices. Now it's even more elevated. I think to me, the most
+    concerning part is that if you look at services inflation, that that's not coming
+    from tariffs. That's not coming from oil prices. It's for several months in a row
+    now been higher than is comfortable and going the wrong way. And to pile that on,
+    we've been above the two percent Fed target for five years now. We stopped making
+    progress last year. And now in the last three months, it's going up instead of down.
+    We got to just keep an eye on this, because if everybody starts presuming that
+    inflation rates are going back to something like what they were a few years ago, we
+    would be in a in a bit of a we'd be in a bit of a pickle as as a central bank.
+
+[00:03:06] SPEAKER_02
+    Fed chair nominee says, as repeated several times, inflation is a choice. And I'm
+    assuming by that metric that you guys are making the wrong choice if inflation is
+    continuously above target. Are you thinking about whether or not you need to make a
+    choice to address address that inflation?
+
+[00:03:24] SPEAKER_01
+    Yeah, look, as I say, and Steve, you've been there to the room where the FOMC
+    meeting takes place. It's literally the biggest table that I've ever seen in my
+    life. So there's plenty of room on the table. Everything should always be on the
+    table. That said, we outlined as a as a committee that if if we faced threats to
+    both sides of the mandate at the same time, we voted unanimously on a monetary
+    policy framework that said if we start facing that kind of stagflationary shock,
+    we're going to look at which side is deviating more and how long we think the
+    deviations are going to last. And you're seeing problems on the inflation side. But
+    there is an argument that these these should be one time increases in prices and not
+    lasting inflation shocks. That's what we're trying to figure out that we're piling.
+    We're trying to figure out that we're piling inflation shocks. And we're trying to
+    figure out an oil one on to the tariff one before the tariff one went away. I'm a
+    little concerned about. But that for me, that idea that let's figure out not just
+    which one is getting worse, but how long do we think it's going to last? That's a
+    core of what what I'm trying to figure out.
+
+[00:04:38] SPEAKER_02
+    Also, do you think that the Fed ought to remove that guidance, which people say is
+    the guidance that suggests the next move is a rate cut? And will it matter if you
+    remove that guidance? Is that? Essentially, should it be seen in your mind as a
+    tightening of policy?
+
+[00:04:55] SPEAKER_01
+    And Steve, as you know, before I ever got to the Fed a little over three years ago,
+    I was a little skeptical about the use of forward guidance in the statement as a as
+    a way of making policy. I can understand it when you're at the zero lower bound. So
+    you really can't make policy. But we're not at the zero lower bound by any means. So
+    I'm not going to make policy. I'm not going to make policy. I'm not going to make
+    policy. I'm not I'm not. I have never been that big of a fan of trying to use words
+    to jawbone policy decisions.
+
+[00:05:30] SPEAKER_00
+    Hi, President Goolsbee. It's Sarah. How are you guys judging inflation right now? Is
+    are you looking only at core? Are you stripping out food and energy? And can you
+    just talk us through that? We're going to get CPI on Tuesday. I mean, what people
+    pay for is food and energy. So I am curious. Yeah, no, I don't look how you're
+    thinking.
+
+[00:05:48] SPEAKER_01
+    As I say, I understand why in general the Fed tends to look at core because it gives
+    you a it's not as variable and it gives you a little bit of a better insight into
+    what's a through line. And that's the most important thing is what's a through line.
+    But the fact that that is mostly what we look at drive my mom crazy drives a bunch
+    of what do you mean you don't look at energy and food prices? That's all we look at.
+    I think you're never going to hear me say throw out any data. We should look at food
+    and energy prices. We should look at I think the average you get pizza for about $10
+    a little bit at the scorecard of $20 to $25, 50, we should look at food quality and
+    core. We should within core look at services separate from housing, separate from
+    goods, and we should be incorporating all the private sector information that we can
+    about prices. This I'm just want to be one of the daytime dogs in one of the main
+    rules of the data dog's a sniff every piece of data that hits the floor because it
+    might be food. And I think that's what we should do. And I I thought in the in his
+    hearing chair designate Warsh 문실을 제출하는 개목 mind 조 brought in. Is there anything you
+    think publicly influenced by this? said something that sounded like that, that let's
+    look at a lot of different measures of inflation rather than just key on one. And I
+    strongly agree with that.
+
+[00:07:01] SPEAKER_00
+    I'm also curious how you think the massive amount of spending into AI and building
+    out the AI infrastructure is influencing inflation. Some people say it's
+    deflationary and it's boosting productivity. But right now, I mean, there's a lot of
+    money going into building this all out. And it's not just, you know, in high tech,
+    it's in the industrial part of the economy as well.
+
+[00:07:25] SPEAKER_01
+    Yeah, you're not wrong about that. And look, just on your previous segment, there
+    was that lovely phrase, is the AI trade superseding the economy trade? I want us to
+    just be a little careful at moments like that. If what's happening with AI is
+    there's going to be a huge increase in productivity, but it's not here yet. The more
+    people expect it and hype it, the bigger the threat that we could overheat the
+    economy in the short run as everybody's trying to pull forward where we get a wealth
+    effect that consumers are going to spend out of this high end consumers who have a
+    big increase in stock market wealth are going to increase their consumption and
+    their consumer spending before the economic potential and the bounty of this thing
+    has arrived in the economy. We have to be careful about that.
+
+[00:08:20] SPEAKER_02
+    Yeah. So, Austin, you just wrote a paper on this and I was trying to spare viewers
+    from having to talk about it. But if I could, if I could.
+
+[00:08:29] SPEAKER_01
+    Thanks a lot. Yeah.
+
+[00:08:30] SPEAKER_02
+    Well, it's an interesting academic paper if you're into that sort of thing. Yeah.
+    But if I could sum it up, it seems like when what you're saying is when it comes to
+    monetary policy, the thing you're saying is don't count your chickens before they
+    hatch. And so you sound like you are would be reluctant to do that. Yeah. Yeah.
+    Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah.
+    Yeah. Yeah. Yeah. Yeah. You know, I don't know how much I know that because for some
+    students the only question they are asking is, well, like, what if we could get
+    leapfrogs to the incident at this time?
+
+[00:09:01] SPEAKER_01
+    Yeah, well, let me tell you, Joe, I mean, the, you know, the literature and history
+    has, you know, noted that for candidates, it's important to incorporate potential
+    productivity gains on the front end of monetary policy now, but not necessarily on
+    the back end if they show up. And it's also important how they show up. that they
+    were going to get these productivity gains. I think inflation goes down and the
+    natural thing is for rates to go down. What matters is how much does the knowledge
+    of what's coming affect our behavior? We consumers, we businesses making these
+    investments. And the more you see this kind of crowding out like AI data center
+    investment driving all the non-AI industries crazy. We can't hire an electrician. We
+    can't buy computer chips. The price of land is going through the roof. Those are
+    kind of the embodiment of the people getting excited, equity values getting ahead
+    of, getting into the counting of the chickens. And we just got to be mindful whether
+    that is going to lead to overheating in the short run. Expectations of future
+    productivity growth, the more hype they are, the more they can contribute to
+    inflation in the short run and they can do it. They can force the hand of the
+    central bank.
+
+[00:10:19] SPEAKER_02
+    Austin, thanks for joining us. I'm sorry Joe wasn't here to make fun of you, but I'm
+    sure you don't mind that much. Take care.
+
+[00:10:25] SPEAKER_01
+    Austin Goolsby, Chicago Fed President. Great to see you again. Sarah, back to you.

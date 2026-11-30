@@ -1,0 +1,118 @@
+# 20240119_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 14 turns
+# audio 00:07:26 | processed in 25s (17.8x real time)
+# generated 2026-08-13T23:46:42+08:00
+
+[00:00:00] SPEAKER_01
+    Let's talk about the Fed interest rates and the overall economy. Joining us now is
+    Chicago Fed President Austin Goolsbee. Good morning, Austin. Great to see you,
+    Steve. Are you feeling your influence start to spread in that now your colleagues
+    are quoting you? You had Bostick yesterday talk about the golden path and even used
+    the turkey frying analogy that I think was yours initially, Austin.
+
+[00:00:25] SPEAKER_02
+    Yeah, you take what you can get. If they won't listen to your monetary ideas, at
+    least they'll take your graphic examples.
+
+[00:00:34] SPEAKER_01
+    They're stealing your metaphors, Austin. So tell me something. Are we on the golden
+    path still? Are you more confident that we're headed toward that place where you end
+    up with lower inflation without a recession?
+
+[00:00:47] SPEAKER_02
+    Yeah, look, that's what I said, the golden path. We're definitely not off the golden
+    path. I mean, we haven't come to the end of it. But 2023, we're going to look back.
+    You have to say, as far as the Fed's dual mandate goes of maximizing employment and
+    re-stabilizing prices, we've made a lot of progress on the golden path in 2023.
+    We'll see what happens with PCE inflation. I believe it's next Friday. But inflation
+    has come down a lot, and I've been highlighting for months with you, Steve, and
+    elsewhere. That's the thing. That's the thing that everybody should be watching to
+    determine what will the Fed's rate path end up being. It's not about secret meetings
+    or decisions. It's fundamentally about the data and what will enable us to become
+    less restrictive is if we have clear evidence that we're on path to get to the 2%.
+
+[00:01:47] SPEAKER_01
+    I think that's a little unfair, Austin, in that, yeah, I can look at the direction
+    of inflation, see it's going down, and project that. I don't think that the fed
+    funds rate will come down. I don't think that's any kind of high-level math. What I
+    can't predict, though, is how soon you're going to do it and how much you're going
+    to do it. So I wonder, since you're the last word before we go into blackout period,
+    if you could enlighten us on what you're thinking is how quickly you'll feel
+    confident to start cutting rates.
+
+[00:02:16] SPEAKER_02
+    Well, as I always say, Steve, I don't like tying my hands. We still have weeks of
+    data and the way the Fed. Open Market Committee operates is we go meeting by
+    meeting. So let's not pre-commit ourselves on the hypotheticals of what we would do
+    in three meetings if we saw X, Y, Z in the data. Let's take the long view. If we
+    continue to make surprising progress faster than was forecast on inflation, then we
+    have to take that into account in determining the level of restrictiveness. We've
+    had a. Restrictive policy with rates relatively high because we wanted to get
+    inflation back to target. And that's where we've been missing on our dual mandate.
+    We're making a lot of progress in that front, the inflation rate coming down. And as
+    it does so, then we would clearly be evaluating the restrictiveness. But we don't
+    want to commit ourselves before the job is done. I mean, the job's got to be done.
+
+[00:03:22] SPEAKER_01
+    Instead of talking hypothetically, let's talk theoretically. Which is that you're
+    five and three. I don't even know if there's quite a distinction there, but I'm
+    going to make it anyway. You're at 538 now. You have a long run. You, I mean, the
+    Federal Reserve has a long run funds rate forecast of two and a half. Let's call
+    that 300 basis points of restraint being placed on the economy right now. That was
+    the number in 2023. Can you say that there's a need for the same amount of
+    restraint? Is it going to be placed on the economy, given that inflation is coming
+    down?
+
+[00:04:00] SPEAKER_02
+    I like that. You're taking a theoretical and trying to back us into the
+    hypothetical. But I see where you're going. The only thing I will say is what
+    matters in my mind is the real restrictiveness. So the what's the rate minus what's
+    what's happening with inflation. So I think I agree with the premise that as
+    inflation comes. Down, that opens the door for reduction in restrictiveness, and
+    we've seen inflation coming down. I continue to highlight. Is it a however, baby?
+    It's a however, I continue to highlight that goods price inflation has returned
+    basically to the mild deflation that it was before COVID. We've actually seen
+    surprising progress on the services component of inflation and that the main thing
+    in this. Short to medium term that we need to see more progress on is housing
+    inflation. And we've seen some and we have indicators from market rents that we will
+    see more, but that's where that's where we focus.
+
+[00:05:08] SPEAKER_01
+    You know that's coming. It has to come. All of the private sector data shows. I
+    mean, I've been surprised like you every every time I read the CPI number, that
+    housing number has not come down, but it has to come down, doesn't it?
+
+[00:05:21] SPEAKER_02
+    It should look, but I don't want to jinx it. I mean, I'm not a superstitious person.
+    But that's where we must see progress. But that is why, Steve, I've had some
+    confidence and have been saying for a while this golden path is possible now,
+    historically unusually, because we're seeing supply chain improvements. We are
+    seeing the labor supply negative shock of COVID undoing. You're seeing labor force
+    participation coming back pretty robustly. We're coming into better balance. In
+    terms of growth and in terms of our labor market indicators, and if we can do that
+    while continuing to get toward the 2% target, we can reduce the level of
+    restrictiveness. But the thing that will determine that, of course, is what happens
+    in the data. So when the market is hinging on the words of Fed officials, I really
+    think that's a mistaken direction. What they should be hinging on are these
+    inflation numbers. And the jobs numbers and the growth numbers.
+
+[00:06:29] SPEAKER_00
+    The data so far, though, has been better than expected. I mean, retail sales are
+    better. You know, all the data indicates that the job market is still tight. I'm
+    just wondering, Austin, your view, is there any hike left to be worked through the
+    economy? Are the long and variable effects, are they over? Or should we expect more?
+
+[00:06:49] SPEAKER_02
+    Of hikes or of growth, you're saying?
+
+[00:06:53] SPEAKER_00
+    Of the Fed rate hikes. The last two. The last hike was in July. Are we still working
+    our way through that, or is that over? Long and variable effects, lag effects, are
+    they over?
+
+[00:07:04] SPEAKER_02
+    You can't answer that question unless you have a firmly held opinion of what's going
+    to happen in the data. If inflation was not tamed, if we started to get evidence
+    that we clearly were not on path to get to 2%, of course rate increases would be
+    back on the table. It's a data dependency. It's a data dependency that we have to go
+    from.

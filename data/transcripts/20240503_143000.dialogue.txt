@@ -1,0 +1,172 @@
+# 20240503_143000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 16 turns
+# audio 00:12:02 | processed in 50s (14.4x real time)
+# generated 2026-11-30T10:07:39+08:00
+
+[00:00:00] SPEAKER_00
+    Welcome to the campus of Stanford University, the Hoover Institution's Monetary
+    Policy Conference. And we're very excited this morning to have with us Austin
+    Goolsbee, who is the president of the Chicago Federal Reserve Bank. Thank you for
+    making time for us. On a morning when all of a sudden the disappointments the
+    markets had on Wednesday went away, everybody's happy this morning because jobs came
+    in lower than expected, 175,000. What was your reaction?
+
+[00:00:27] SPEAKER_01
+    Well, I mean, 175,000 is a very solid report. Some of the root of our frictions here
+    might be there's kind of a day trader's timetable and there's an economic timetable.
+    For setting monetary policy, of course, you've got to take a longer arc view on
+    inflation, on employment, and we're just trying to figure out after the excellent
+    dual mandate performance of 2023, let's call it. Where inflation fell almost as much
+    as it has fallen on record and did so without a recession. How much can we continue
+    that into 2024? We hit a bump for sure at the start of the year on the inflation
+    front, and now everybody's just got to take a step back and try to figure out, is
+    that a sign that the economy's overheating or is that a sign of some other thing?
+    The more jobs reports you get, the more you're going to see. The more jobs we get
+    like this where they're solid, but it's clearly moving back into something that
+    looks like pre-COVID and conventional times, the more confident we can be that the
+    economy's not overheating. But we just got to watch this.
+
+[00:01:44] SPEAKER_00
+    You are one of the, I don't want to use the word dovish, but more optimistic people
+    about the possibility that rates could be cut this year. How do you feel now? We do
+    see this slowdown. The ISM numbers slow down. Show slowdowns. Spending numbers were
+    lower than anticipated and lower than in the last quarter. Are we setting up to go
+    back to the idea that rate cuts are going to happen this year?
+
+[00:02:09] SPEAKER_01
+    I don't like committing, tying our hands of even for the next meeting, much less
+    when it comes to the fall and going into next year. I will say the I was optimistic
+    in 2023 that we could hit what I was calling the golden path, that there were
+    reasons why in an unprecedented way, we potentially could get inflation down
+    significantly without having a big recession, which previous to 2023, that really
+    doesn't happen. We did that in 23. As we're looking in 24, like I said, we clearly
+    hit a bump at the start of this year and we've just got to get comfort that it's not
+    a sign of a real recession, but it's a sign of the acceleration of the economy. And
+    we got some cross currents going. There's no question about that. I think what's
+    happened so far in the job market this year is a little colored by, you've got to
+    take into account that we actually had significantly more immigration than we
+    anticipated or than we thought at the time. So everything's got to kind of be normed
+    to a point. We're going to get to a point where we're going to have a lot more jobs
+    that we thought would go up and then we're going to have more jobs that we thought
+    we would, but it's still going to depend on how many jobs there are. On a per capita
+    basis. And that makes aggregate numbers like aggregate GDP growth or aggregate
+    consumption or aggregate payroll growth. You got to scale it down a bit. And we're
+    still trying to wrap our head around how much.
+
+[00:03:44] SPEAKER_00
+    What about the idea of the need to raise rates? The chairman was asked about it a
+    number of times on Wednesday, said it didn't seem like something that was going to
+    happen. Is it at all on the table? I guess so. I think it's hard to answer that
+    question. I think it's hard to answer that question. I think it's hard to answer
+    that question. I think it needs to be done on time. We're going to need to look at
+    the time when things are going to change.
+
+[00:03:55] SPEAKER_01
+    I think it's a time that we can start to take a lot more action to Look, like I
+    said, I don't like speculating when we're going to get a lot of information before
+    the next meeting and before all the meetings for the rest of the year. In an unclear
+    way, I say don't think that nothing is never not on the table. You know, the job of
+    a central banker is to be paranoid about everything at all times and to have thought
+    through plans and how how could we react to different circumstances. So it's not
+    productive to say something's not on the table ever. Something is on the table. I
+    just think it's we're going to we're going to find out this data, these data. And
+    the key element on the economic timetable, not the market trading timetable, is are
+    we continuing the progress slow and steady that we saw last year? Or is some other
+    thing happening that we're reaccelerating? The more judgment. Jobs numbers like the
+    ones we saw today, the more you see easing of inflation, the more comfort we will
+    have. I would have on the committee. I don't speak for anybody else. And if it goes
+    the other way, we'll react to that. You know, that's the that's the Midwestern way
+    is there is no bad weather. There's only bad clothing. You know, we will deal with
+    it. I mean, we're we're out here at Stanford. There's definitely no bad weather. But
+    back in Chicago, you know, it's different.
+
+[00:05:27] SPEAKER_00
+    Well, to drill down on that a little bit, the question then becomes, do you think
+    monetary policy is tight enough? And if so, how do you square that with the idea
+    that inflation has started going up again?
+
+[00:05:42] SPEAKER_01
+    There's two separate parts to that. The first is how restrictive is monetary policy?
+    I think it's restrictive. I think if you look at the real federal funds rate, it's
+    high. It's as high as it's been in some decades. And I think that lately, if you
+    look at the interest interest rate, sensitive parts of the economy, you see that
+    restrictiveness. The second part of the question is, well, then what happened with
+    inflation? And I think the answer, but that's partly what we're trying to find out,
+    is there's a whole lot of other things besides monetary policy and besides the
+    aggregate state of demand that drive inflation rates. And you've definitely seen
+    things happen. On the supply side of the economy with shipping and bridges and and
+    canals, shutdowns and things like that, commodity prices, you've seen movement,
+    energy prices, you've seen movement. And so we just got to get a better, more
+    comfort, I think, on this question of are we on the long arc that we saw all of last
+    year and especially the second half of last year where where inflation is steadily
+    coming up? Are we in some different environment and that's what we're
+
+[00:07:01] SPEAKER_00
+    if you're in some different environment, is it things that monetary policy can
+    affect?
+
+[00:07:06] SPEAKER_01
+    It might be, you know, if it's all supply shock, probably not. I mean, we we kind of
+    saw that dynamic play out at the beginning of the pandemic when the supply chains
+    shut down. So that that's a that's another important aspect that's in this in this
+    effort. You know, as I kind of say that everyone thinks it's a battle between
+    dovishness and hawkishness, but it's really it's not about the birds. It's the data
+    dogs. And the the first rule of the data dogs is know when to walk and know when to
+    sniff. And, you know, the time to sniff is when you're trying to figure these out.
+
+[00:07:48] SPEAKER_00
+    Well, when you look at the overall economy, we mentioned earlier that we're seeing
+    some slowdown. Fed officials have said. We can wait because the economy is in good
+    shape. But how much do you worry that you're going to slow the economy too much? And
+    because things like unemployment are a lagging indicator that you'll find yourself
+    with really slow growth or recession before you can react.
+
+[00:08:15] SPEAKER_01
+    Look, that's the balance that you have to strike that delicate balance. That's the
+    that's the dual mandate. And there was a time when the job market was. It was
+    explosively hot and inflation was well off the chart in it worse than than we
+    wanted. And there's no balance in an environment like that. You're just trying to
+    get the inflation rate down. If we remain as restrictive as as this for too long,
+    we're, in my view, definitely going to have to be thinking about the employment side
+    of the mandate. So far, we've got some cross currents going. As I say, the job
+    numbers today are solid. There's not in a in a previous world. If you said, you
+    know, you're getting jobs numbers in the hundred seventy five thousand two hundred
+    thousand range, people be quite happy with that. So we'll just say I have to say it
+    is true that in normal times when the business cycle turns the wrong way, it doesn't
+    do so. It's not subtle. There's no subtlety about it. The unemployment rate goes up
+    quite significantly. You see credit delinquencies deteriorate a lot. You see a
+    durable goods manufacturing, which and other cyclically sensitive sectors
+    deteriorate it in a noticeable way. And you haven't really seen that. And that's
+    part of where we're that's part of where we're monitoring.
+
+[00:09:48] SPEAKER_00
+    You have a manufacturing intensive district, but also a lot of services. What are
+    CEOs telling you about their vision?
+
+[00:09:57] SPEAKER_01
+    For what's coming and their planning in terms of employment and in terms of prices,
+    as you point out, the Chicago Fed's district is the most manufacturing intensive of
+    of all the Fed and four of the five most manufacturing intensive states are in the
+    are in the district. Our business contacts on on the manufacturing side, mostly they
+    convey more of the same that that twenty twenty four. It's not accelerated. It's not
+    decelerating. They're just trudging along in a in a decent environment. I think we
+    still are seeing play out. We've we got past the supply chain bottlenecks. You don't
+    hear a lot of of of input on that. But we're still in the what you might call a
+    consumer spending transformation that in covid services went down, which normally
+    doesn't happen. In a recession because people couldn't go to the dentist and people
+    couldn't go to the movies or see sports and they shifted to buying physical goods.
+    So the share of their budget that they spent on manufactured goods went way up and
+    we're shifting back. You're seeing that shift back. So that's playing out in
+    manufacturing to very quick.
+
+[00:11:18] SPEAKER_00
+    Last question or two questions you can answer with the answer. No, the things people
+    wanted me to ask you, was there any talk at the meeting of. Raising rates or about
+    raising rates? And did you have an advanced look at the jobs numbers?
+
+[00:11:33] SPEAKER_01
+    OK, well, you don't have an advanced look at the jobs numbers. You're going to have
+    to wait five years to get the transcript from the meetings. The minutes will come
+    out in a few weeks. So I'm definitely not going to say what people talk about. I as
+    as you know, I never put anything on the table or off the table. I try to be. As.
+    Paranoid as possible about about all potentialities and what could happen.

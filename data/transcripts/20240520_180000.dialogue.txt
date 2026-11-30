@@ -1,0 +1,185 @@
+# 20240520_180000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 18 turns
+# audio 00:10:36 | processed in 35s (18.4x real time)
+# generated 2026-08-14T00:02:18+08:00
+
+[00:00:00] SPEAKER_00
+    We're just talking about how we might see another record in the markets today. And
+    I'm wondering how you look at that because everybody says the Fed has let financial
+    conditions get too loose and that is going to lead to inflation again. But financial
+    conditions indexes really measure asset prices. And if asset prices go up, then
+    financial conditions get looser, sort of circular. Do you think that you're
+    restrictive at this point?
+
+[00:00:27] SPEAKER_01
+    Oh, I think monetary policy is restrictive. We're in restrictive territory. But no
+    doubt the economy has performed stronger in the first three months of the year than
+    we probably had anticipated, than I had anticipated. At the same time, we saw that
+    inflation progress stalled in the first three months. We did get an April CPI
+    report, which was welcome news, but I think it's too soon to tell what path
+    inflation's on. So we just need to collect more information on that. But we're
+    seeing moderation on some of the real side of the economy. It's still a strong
+    economy, but we are seeing the impact of the monetary policy that we put in place.
+
+[00:01:06] SPEAKER_00
+    Would you reject the idea that financial conditions got loose and that's the reason
+    the first four months of the year we saw inflation level out or go up a little bit?
+
+[00:01:14] SPEAKER_01
+    Yeah, the markets are going to be the markets, right? They move up and down. I think
+    the way I look at it is, you know, we have a restrictive monetary policy in place.
+    It has shown up in terms of moderating the labor markets. They're becoming better
+    balanced between labor markets and their demanded labor supply. And so we're seeing
+    that kind of work its way through. And that rebalancing is going to put downward
+    pressure on inflation, I think, as things play out. It's just that we didn't see
+    that in the first three months of the year. And we're just going to need to gather
+    more evidence on what exact path inflation's on in order to sort of determine
+    whether it's on that sustainable downward path of 2% that we're all looking for.
+
+[00:01:57] SPEAKER_00
+    There's been some thought that because of the nature of changes in the economy, part
+    of the Fed's problem is that monetary policy doesn't reach a lot of the areas that
+    have been showing price increases. Do you think you have a broad enough anchor on
+    the economy to bring it all down? Or are there still going to be hot spots you have
+    to deal with?
+
+[00:02:16] SPEAKER_01
+    Well, I think a lot of things happened during the pandemic, and we're still seeing
+    sort of those pandemic effects. I don't think we can conclude that monetary policy
+    isn't having an effect as it used to. But the transmission mechanism is something
+    that changes over time. And we'll have to monitor that in order to sort of calibrate
+    policy to where the economy is and where it's going, balancing those risks to both
+    sides of our mandate. And that's what we're in the process of doing now. We gather
+    information. We look to see where the economy is at the moment, where it's headed.
+    And then we calibrate our policy in order to reach both parts of our dual mandate.
+    And really, frankly, in the first part of the year, what we saw was the risks that
+    we were too restrictive have gone down. You know, last year, people were worried
+    about, oh, the Fed may be getting too restrictive, and therefore it's going to
+    dampen the economy. Those risks went down. At the same time, the risks to inflation,
+    I think, are tilted to the upside and remain so. And so that's the balancing that we
+    have to do as we set policy going forward.
+
+[00:03:15] SPEAKER_00
+    Well, you and most of your colleagues have basically said we don't have to do
+    anything right now. We can afford to sit and watch because the economy is in pretty
+    good shape. So the markets are fascinated with when you will have your first rate
+    cut. Are you?
+
+[00:03:30] SPEAKER_01
+    Well, it really depends on inflation in terms of when, right? It really is dependent
+    on how the economy is faring and where it's going and the progress on our dual
+    mandate goals. So what we're going to be doing is looking at that progress. The
+    first three months of the year, we didn't see progress. The CPI report welcomed
+    numbers but still elevated to high inflation. And in fact, the monthly reading in
+    April was higher than what we saw last year. Now, I wasn't one of the people who
+    thought that we would continue to see the great progress we saw in the first three
+    months of the year. The second half of the year continue this year. I always thought
+    we'd see some slowing progress, partly because I think we got a lot of help from the
+    supply side last year. And as supply chains have become more normal and as labor
+    markets have become in better balance, I wouldn't have expected to see as much
+    progress. Nonetheless, the lack of progress, I think, is something that certainly I
+    didn't find welcome at all. And so that's why we have to continue to gather data and
+    really see it. But as you say, there's no real risk in doing that at the moment
+    because the real side of the economy, growth, labor markets are in good shape.
+
+[00:04:35] SPEAKER_00
+    Well, as old sort of saw, the recessions don't happen slowly. They come on rather
+    immediately. And there are people on Wall Street who are worried that the Fed will
+    be behind the curve on growth. Do you have any concerns that there may be something
+    happening that you're not able to measure correctly?
+
+[00:04:53] SPEAKER_01
+    Well, you know, we look at data for sure. We have models for sure. But we do a lot
+    of speaking to businesses. We gather a lot of information from contacts all across.
+    My district is the fourth district. But every president of the Federal Reserve is
+    doing the same thing. And so that's very good information because it's more forward-
+    looking than the data. And a lot of the people that we talked to in the first
+    quarter of the year were actually telling us that, wow, things are stronger than
+    even we anticipated that they would be. So it wasn't just the data showing strong.
+    It was they were also saying. Nonetheless, they did say that they're being more
+    cautious and more careful. Some projects have been put on hold because they want to
+    sort of see how the economy fares. And that's kind of the mechanism that monetary
+    policy is having. It is starting to moderate demand. It just hasn't moderated as
+    fast as some of us might have expected it to this year. In fact, the last time we
+    put in forecasts, I had upped my forecast for growth this year to be above trend as
+    opposed to below trend. So I think we're all sort of looking at the data. Businesses
+    are doing so. We're doing so. And we're trying to calibrate to where the economy is
+    and where it's going.
+
+[00:06:03] SPEAKER_00
+    Speaking of forecasts, you get to put in one more before your retirement at the end
+    of June. What's your outlook for inflation the rest of the year?
+
+[00:06:12] SPEAKER_01
+    Well, you know, we're going to gather all the data that we're going to put together
+    and I'm going to put my forecast in there. I still think, broadly speaking, that
+    inflation is going to come down. That's my modal forecast that we'll see inflation
+    come down. I just don't think it's going to come down quickly. And so that's why the
+    it's really going to be this risk management kind of proposition, as the Fed always
+    has to do, is sort of managing the risks around both of our dual mandate goals. If
+    you remember back to the beginning when we started raising rates, monetary policy
+    was not well positioned for the high inflation readings we were getting. And so we
+    had to increase rates at a very quick pace and to a high level. You know, right now,
+    I think monetary policy is well positioned for risk on either side. And so that's
+    kind of I think what we're going to be doing going forward. Is making sure that
+    we're well calibrated for whatever risks end up happening. And so we're well
+    calibrated now. If there is some deterioration on the real side of the economy that
+    we aren't foreseeing, as you said, you know, we're well positioned to address that
+    by lowering rates. If it turns out that inflation is stalling out, not my base case
+    or even going up, not my base case. We're well positioned to deal with that, too,
+    either by holding rates at current levels for longer or if if appropriate, raising
+    the rate. Again, that's not my base case. My base case is that inflation is going to
+    start moving back down on a slow, gradual path back to 2 percent. But we'll have to
+    see. And that's what we're going to be doing is gathering information.
+
+[00:07:40] SPEAKER_00
+    What odds would you put on the idea of inflation accelerating again, forcing you to
+    maybe raise rates?
+
+[00:07:46] SPEAKER_01
+    Well, I think there are upside risks. My base case is that inflation will gradually
+    move back down. But I think we have to be open to the fact that, you know, the
+    economy can surprise you. We've seen that during this episode of high inflation,
+    partly I think because the pandemic was a significant event and then the reaction to
+    it was significant and the economy may be changing. And so we have to be open to the
+    possibility and be prepared for it. But again, my modal forecast is that we'll see
+    inflation move down. But that's why we're going to be having to be very careful and
+    monitoring what's actually happening in the economy.
+
+[00:08:23] SPEAKER_00
+    When you do start cutting rates, how far do you think the Fed will go? What would be
+    maybe the kind of neutral rate that Americans should expect?
+
+[00:08:33] SPEAKER_01
+    So I do think that there are reasons to believe that the neutral rate is higher than
+    it used to be. And in fact, as you mentioned, we put in these forecasts four times a
+    year. And the last one I actually raised my view of the long run neutral rate. But,
+    you know, we're going to be setting policy again to to achieve our dual mandate
+    goals. And so that's kind of what guides our everyday policy decisions over over the
+    coming months. And over the next year or so. And that's where we're kind of getting
+    to. The reason I thought that it was it was likely that the real rate would have to
+    be higher than it was pre pandemic is because there are reasons to think that
+    investment will be higher. It's this balance between investments and savings that
+    kind of drive where that neutral rate is. And there are reasons to think that
+    investments higher that productivity growth may end up being higher than it's been
+    pre pandemic. And we've seen a lot of automation. Going into firms that had to deal
+    with labor shortages and that automation will pay off in terms of higher
+    productivity growth. So again, you know, not saying necessarily that we know where
+    the neutral rate is because we know that that can be estimated with a great
+    uncertainty. But I do think there's reason to think that it may be higher now than
+    it was in the past.
+
+[00:09:50] SPEAKER_00
+    Only got about 30 seconds left. But one last question. This is going to be your last
+    time to vote on policy and to put out a dot plot. Where's your dot going to be? How
+    many moves?
+
+[00:10:02] SPEAKER_01
+    Well, I haven't determined that yet. You know, I was on the record before saying I
+    was at the median, which was three. The developments I've seen in the economy right
+    now, I would not think that that's still appropriate because the inflation risks
+    have moved up given the progress on inflation. It's stalled out in the first
+    quarter. And frankly, the real side is a little bit stronger than I anticipated. So
+    but again, we're going to be guided by progress on those dual mandate goals. And we
+    need to be more confident that inflation is on that sustainable downward path to 2
+    percent.

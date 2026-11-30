@@ -1,0 +1,233 @@
+# 20260108_130000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 25 turns
+# audio 00:11:41 | processed in 47s (14.8x real time)
+# generated 2026-11-30T10:38:46+08:00
+
+[00:00:02] SPEAKER_02
+    Bloomberg Audio Studios,
+
+[00:00:04] SPEAKER_00
+    podcasts, radio, news.
+
+[00:00:32] SPEAKER_01
+    Yeah, so I'm unsurprisingly the lowest dot. I'm looking for about a point and a half
+    of cuts. A lot of that is driven by my view of inflation. I gave a speech about this
+    about a month ago in December at Columbia University. My view is that almost all of
+    the excess inflation over target is due to quirks of how we calculate inflation. So
+    as you have talked about with many of your guests many times before, shelter
+    inflation really, really lags a lot. And because average tenant rents have caught up
+    to new tenant rents, because market rents have been running at a 1% rate for a
+    couple of years now, I think it's appropriate to sort of think about undervaluing.
+    Undervaluing inflation as abstracting from that a little bit. You know, the shelter
+    inflation is indicative of a supply-demand imbalance from 2022, 2023, not 2027. We
+    need to be making policy for 2027 because policy lags. And the other side of it is
+    the portfolio management fees that I'm sure you've talked about again with many of
+    your guests many times. Stock market went up. Mechanically, inflation moves higher,
+    despite many of your other guests, I'm sure, no doubt, telling you about fee
+    compression in the asset management industry for decades. So you abstract from those
+    two things. Undervaluing inflation is running at 2.3%. That's within noise
+
+[00:01:33] SPEAKER_02
+    of our target. That sounds like an argument for neutral. You're making an argument,
+    though, for this year, for accommodation. Where does that come from? Why are you
+    looking for accommodative monetary policy stance coming out of Washington?
+
+[00:01:42] SPEAKER_01
+    Yes. So a couple of things. First of all, as I just said, underlying inflation is
+    running within noise of our target. And that's a good indication of where overall
+    inflation is going to be going in the medium term. But then the unemployment rate is
+    4.6%, right? So that means that there's about a million Americans who don't have
+    jobs, who could have jobs without causing unwanted inflation, without causing
+    unwanted upward pressure on inflation. I don't think it's right to tell those people
+    that they shouldn't have jobs because we're just mechanically calculating inflation
+    in some silly way. I just don't think that makes a lot of sense. The other thing is
+    that because we've kept policy tighter than I think it ought to be, that makes me
+    mark down our growth forecast for the future relative to where it should be. And so
+    if we hadn't been keeping policy, in my view, too tight over the last year or so, it
+    wouldn't be necessary to provide that type of accommodation. Just quickly, you say
+    mark down in the future because the Fed actually marked up GDP for 2016. What do you
+    mean in the future?
+
+[00:03:02] SPEAKER_01
+    Well, if the Fed's policy has been, in my view, too tight for the last year, that
+    means that my expectations of growth will ultimately be unsatisfied because we
+    didn't get the policy that I wanted.
+
+[00:03:11] SPEAKER_04
+    You have GDP 2.6% roughly over the next few years. Are you saying that the
+    appropriate growth rate is something like that 2% and 2.6% and not necessarily 3% or
+    above?
+
+[00:03:22] SPEAKER_01
+    Well, so that's conditional upon getting the policy projection that I want, right?
+    And I think part of that is due to part of the reason why it's a little bit lower.
+    Then I think 2.8, 2.9 is probably more where it would be if we got if we sort of had
+    the right policy the entire time. Part of the reason it's a little bit lower than
+    that is because we got to account for policy having been too tight over the last 12
+    months.
+
+[00:03:45] SPEAKER_04
+    There's also a question about the reaction function. We've been talking about the
+    data that we're going to be getting tomorrow. What would you have to see to change
+    your view? I mean, if we saw, let's say, the unemployment rate go down to 4.4%,
+    would you start to question whether 150 basis points of cuts is really necessary
+    this year?
+
+[00:04:01] SPEAKER_01
+    That's a great question. And before I answer it, let me step back a foot and say
+    that my forecast is conditional upon shelter inflation coming down, right? And
+    there's people who agree with me, by the way. Like, you look at the research from
+    Goldman Sachs. You know, it's pretty similar to where I am on shelter. They've got
+    shelter inflation running below the pre-COVID rate by the end of the year, similar
+    to where I have it. Where I differ from a lot of my colleagues, again, is thinking
+    that goods inflation is not being driven by tariffs. I don't see tariffs being
+    driven by goods inflation. I see goods inflation. I'm not sure what's driving it.
+    There's a few possibilities in the speech in December. I think the jury's still out
+    on that one. But if I end up being right on shelter, if I end up being right on
+    shelter, and Goldman ends up being right on shelter, and I end up being wrong on
+    tariffs and everybody else is right on tariffs, then we're going to undershoot our
+    target. Two-sided risk is back. And I think that people haven't really internalized
+    that yet. And I think it's important to appreciate that. Now, where would I be
+    wrong? Because so much of my disinflation forecast is based upon shelter. I'm going
+    to be wrong if market rents pick up again.
+
+[00:05:01] SPEAKER_04
+    So are you saying this is all? Is this all an inflation issue and not anything to do
+    with the labor market?
+
+[00:05:04] SPEAKER_01
+    No. As I said before, unemployment is somewhat above where I view the natural rate.
+    And so it's 60 basis points, a million people of unnecessary unemployment that we
+    could reduce by having a more appropriate policy stance.
+
+[00:05:17] SPEAKER_03
+    But to Lisa's point, is there a line in the sand on the unemployment rate tomorrow
+    that would maybe have you think about this a little bit differently? What if the
+    unemployment rate drops down 4.5% or even 4.4%?
+
+[00:05:26] SPEAKER_01
+    Yeah, I would absolutely adjust my projection. So if you look at the September SEP,
+    right, I was 50 basis points high. I was 50 basis points higher than I was in the
+    December SEP. Part of the reason why I adjusted my dot down by 50 basis points is
+    because the labor market didn't perform per my expectations that I had in September
+    and because inflation actually outperformed to the downside, right? So it was
+    appropriate to adjust my dot down. And then on top of that, we had the two type
+    policies I described. So if the data come in a little bit better, yeah, of course
+    I'm going to adjust my expectation.
+
+[00:05:53] SPEAKER_03
+    In just the past few weeks, we've heard from a number of your colleagues talking
+    about how actually they feel like we're pretty close to neutral. Have you made any
+    inroads convincing them that they're not? Right about this? The way you see the
+    world?
+
+[00:06:04] SPEAKER_01
+    You know, I can't speak for them. But, you know, I think that every month we come in
+    and the unemployment rate ticks up a little bit and the inflation, you know, the
+    inflation data sort of seem to be doing a little bit better. I think it's really
+    difficult to argue that policy is neutral, especially when we've been on this course
+    of gradual loosening of the labor market for a couple of years now. It's just really
+    difficult in my mind to sort of argue that policy is not restricting the economy.
+
+[00:06:27] SPEAKER_02
+    A couple of words I want to pick out. And one is neutral and the other is correct. I
+    think it's very. Very difficult to say this is where I think neutral is and this
+    should be the correct policy rate because it's such a guessing game as to where
+    neutral is. And I think you understand that, of course. I also want to pick up the
+    difference between being an economist and being a policymaker. When you say two way
+    risk, I think that really makes us all think about speed and the appropriate speed
+    to adjust monetary policy when there is two sided risk. Why do you think we should
+    be going this fast this year in your mind to cut that aggressively in 2026? Sure.
+
+[00:07:00] SPEAKER_01
+    So so same thing as I said last. Two times I've been here. We're still materially
+    above neutral in my mind, and there's not really a reason to be materially above
+    neutral if the labor market is in a weakening path and inflation is or an underlying
+    inflation is already running close to our target and on trajectory to hit it to hit
+    the target. There's just not a real reason to be so restrictive. And we're running
+    unnecessary risks on the labor market by being so restrictive. And so in my mind,
+    it's like we're selling options for nothing. And I don't see why we're selling those
+    options.
+
+[00:07:27] SPEAKER_02
+    This just requires such a strong amount of conviction, though, coming out of the
+    pandemic. I think what we all learned was. Massive degree of humility, because there
+    were so many things that we thought were obvious that actually things just turned
+    out to be completely the opposite. And I wonder if this year we should have the same
+    approach to monetary policy as a monetary policy official. Do you have to sit here
+    and say, actually, the prudent way to do things is actually to move slowly and work
+    things out meeting by meeting, because that's what I hear from other members of the
+    committee. And I'm wondering why you see things so differently.
+
+[00:07:54] SPEAKER_01
+    Sure. So first of all, I'll say that I was right about inflation coming out of the
+    pandemic. And if you sort of go back to 2020, when I was at the Treasury Department,
+    you know, we were. Arguing for a smaller stimulus package because we didn't see we
+    didn't see COVID as a similar type of recession that we had post GFC, post dotcom
+    bubble, where you had persistent deleveraging, dragging on demand that caused a
+    balance sheet recession with a persistent, slow, crappy recovery. Right. COVID was
+    like a switch turned off. Right. People stayed home and the switch turned on when
+    they started going out again. And so there wasn't going to be a slow recovery. And
+    that's why we were pushing for for smaller stimulus packages, because we didn't
+    think that it merited that type of package. We were concerned about inflation
+    picking up. So. I did. I did get that. I did get that right. And I do understand the
+    value of of of of being cautious and and and having humility in these things. I will
+    say my forecast, as I said before, is predicated upon shelter inflation. And shelter
+    is a weird thing where market rents give us a window into measured into the path of
+    measured inflation that's very different than other sections of the inflation index.
+    We know that market rents, a weighted average of single family, multifamily market
+    rents have been growing at a one percent rate for two years now. We know that
+    average tenant rents have caught up to new tenant rents. Right. There are
+    statistically mechanical relationships that give you a lot of confidence that
+    measured shelter inflation is going to come down a lot. Right. You don't have that
+    type of confidence when you're talking about goods. I said before, I don't know
+    what's driving goods inflation. Right. I don't have this this forecast that goods
+    inflation is going to is going to come down because it's just driven by tariffs that
+    my colleagues seem to have. Right. I don't have that type of confidence on areas of
+    the index that I think are much more difficult to understand. Shelter is a
+    mechanical thing from. Market rents to measured inflation, and therefore it's in my
+    mind appropriate to have that high degree of confidence. And to Lisa's point, where
+    would I be wrong if the market rents pick up again? If the market rents pick up,
+    then I'm going to say my mechanical pass through from from market rents into
+    measured shelter inflation is getting invalidated.
+
+[00:09:49] SPEAKER_04
+    And we'll see that just to hone in a little bit on the housing aspect, since that
+    has been a really hot topic. How much signal would you take if you did start cutting
+    more aggressively at the Federal Reserve and 10 year yields rose and that actually
+    created an issue for mortgage rates and the pass through there? It might actually
+    help with the disinflation, but it might not exactly be the outcome that you're
+    looking for.
+
+[00:10:08] SPEAKER_01
+    Yes. So this is an area where I'd want to where I want to have I want to not jump to
+    conclusions because I want to sort of try and analyze it very carefully and think
+    about what the market is saying, think about what the economy is doing. And if it's
+    the case that you cut rates and you sort of get a burst of activity in some sector
+    of the economy that's not housing and that ends up crowding out housing, then, you
+    know, you wouldn't really mind. You're focused on aggregates. You're focused on
+    inflation. An area. Inflation. You're focused on aggregate unemployment. Right. If
+    it looks like you cut rates and the bond market is giving you a very clear signal.
+    And I'm not just talking about, like, you know, trading behavior for a week. I'm
+    talking about a very clear signal over the course of a period of time that it's not
+    the right move. Then I think, yeah, you want to you want to take that signal and you
+    want to think about what's the market telling me that I missed? Is the market right?
+    Am I wrong? Let me rethink my framework. You're going to miss
+
+[00:10:57] SPEAKER_02
+    this when it's all over. It feels like you're enjoying this. Are you going to miss
+    this when you have to leave the Fed? Or reserve?
+
+[00:11:03] SPEAKER_01
+    Well, you know, that's not part of my forecast. Are you going to hang around? Oh, I
+    have no idea. You know, we'll see. I don't I don't make personnel decisions. OK.
+    You've heard nothing at all from anybody. You know, I think that, you know, we're
+    very clearly now getting into getting into the new year. And the president, you
+    know, the president has said in the past that he would make announcements as we got
+    there. So, you know, I imagine we'll be getting some at some point. But, you know, I
+    don't know. I don't know anything about my future. So I. I wouldn't mind it.
+
+[00:11:33] SPEAKER_02
+    What a position to be in. We're all sitting here waiting just like you. Governor,
+    thank you. It's good to see you. Thanks for having me. Thanks for being so generous
+    with your time. The Federal Reserve governor there, Stephen Myron. Thank you.

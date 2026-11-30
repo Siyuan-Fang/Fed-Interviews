@@ -1,0 +1,137 @@
+# 20230515_113000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 14 turns
+# audio 00:06:46 | processed in 43s (9.5x real time)
+# generated 2026-08-13T23:31:42+08:00
+
+[00:00:00] SPEAKER_01
+    I'm here with Atlanta Fed President Raphael Bostic, our host for today and for the
+    conference here. Raphael, let me just start off with, I think, I think we know where
+    you are on rates. What do you think about where the market is? When you look at
+    where the market is priced for the year end, it's a 440, 439, what do you call it,
+    January fed funds contract, which tells you what they think for the full year.
+    That's 75 basis point difference. Is that worrisome now? What explains it? There's
+    something you've done about it.
+
+[00:00:30] SPEAKER_03
+    Well, first of all, good morning. It's good to have you here, Steve. Always good to
+    have you at our conference. You know, I've been really wondering about this for a
+    long time because, you know, in my world, inflation is not going to come down very
+    quickly. And in that regard, then cutting rates doesn't really fit into that
+    scenario. So, you know, the markets, I think, have been pretty optimistic about how
+    easily inflation will respond to our policy. Honestly, I hope I'm wrong. And they're
+    right, because that will mean that the economy is in balance sooner than later. But
+    it's not my baseline case at all.
+
+[00:01:02] SPEAKER_01
+    What accounts for the disconnect, do you think?
+
+[00:01:05] SPEAKER_03
+    You know, that's a good question. I try not to speak for the markets. What I would
+    say is, even in my building, there is a lot of debate about how strongly our policy
+    is going to bite on the economy. Some think it's actually going to bite really,
+    really strong and come down fairly rapidly. But our fairly rapidly is not even as
+    rapid as the markets are. So my baseline case is we won't really be thinking about
+    cutting until well into 2024. I think what we're going to see is just an orderly
+    decline. I'm hoping that we see what we've seen over the last several months, where
+    inflation has come from a very high level to now it's just a high level. But even if
+    you look at most measures of inflation, there's still two times where our target is.
+    And so there's a long distance still to go.
+
+[00:01:47] SPEAKER_01
+    OK, so that's the kind of downside debate on rates. Five and an eighth, is that it,
+    do you think? Or might you have to go higher?
+
+[00:01:55] SPEAKER_03
+    Well, if you had to ask me, I guess you did just ask me. I had a bias between going
+    up and going down as our next action. I would say we might have to go up. All right.
+    What we've seen is that inflation has been persistently high. Consumers have been
+    really resilient in terms of their spending. And labor markets remain extremely
+    tight. All of those suggest that there's still going to be upward pressure on
+    prices. Now, that's again, that's not my base case either. For about six months now
+    in the dot plot, I've been this is the level I want us to get to. And now we can
+    wait and see. But if there's going to be a bias to action, for me, it would be a
+    bias. It would increase a little further as opposed to cut.
+
+[00:02:31] SPEAKER_01
+    Mr. President, you have not had zero response from unemployment in your from your
+    rates. You've had negative response. You're down now on the unemployment rate. Does
+    that tell you have to lean harder on this economy to get a better response in the
+    job market, to have looser employment conditions and reduce the pressure from wages
+    on inflation?
+
+[00:02:49] SPEAKER_03
+    Well, I wouldn't say we're negative on unemployment. When I talk to business leaders
+    and I go around and talk to lots of folks, they all tell me the labor market is
+    easier for them today than it was 12 months ago, which suggests that there is some
+    easing that's happening in the labor market. Now, it's not happening, happening
+    super fast. And we still have a lot of dynamics in the pandemic that are affecting
+    labor force participation in segments of the economy. But but I do think there's
+    been progress. What about on inflation? Has there been progress? There's definitely
+    been in progress on inflation. And, you know, for me, I think we we've done if you
+    think about this, the easiest part of inflation reduction. Now it's going to take
+    some time to work through. The. Services. Goods are going to still stay somewhat
+    volatile. One thing I would say that's very encouraging to me when you look at the
+    CPI report that came out last week, less than 50 percent of the items in the basket
+    now are showing five percent increase or less. But you're really done a tick.
+
+[00:03:46] SPEAKER_01
+    That it was only a 10th. It was progress at all.
+
+[00:03:48] SPEAKER_03
+    But as you know, there's a lot of math that goes into the calculation of these
+    things. I think in the next several months, the math is going to work in our favor
+    and the economy is going to work in our favor. and this is really important. Becky?
+
+[00:04:00] SPEAKER_00
+    Thanks very much. Rafael, there was a piece, a really interesting piece by Greg Ip
+    in the Wall Street Journal last week. I'm sure you saw it, but he suggested that
+    these levels of inflation, while they're down, they're still pretty elevated. And
+    his concern is that as consumers and businesses get used to that higher inflation,
+    4.5%, 5%, that that's where you get into a problem because businesses can then
+    raise, continue to raise prices. Consumers are kind of used to that. They're used to
+    then going into their bosses and asking for more money. And that's when things get a
+    little more concerning. Do you share that concern?
+
+[00:04:34] SPEAKER_03
+    Of course. I mean, if inflation expectations really become unanchored from the
+    levels that we want it to be, then everyone's behavior changes and it can almost be
+    a self-fulfilling prophecy. Now, fortunately, as we do our surveying of businesses
+    and my conversations with bankers and just regular families, they all tell me that
+    they understand that this is still a very short-run episode and that they're not
+    expecting that we're going to have a very short-run episode. And that they're not
+    expecting that we're going to have a very short-run episode. And that they're not
+    expecting that we're the long-term reality to be at this level. There's still a lot
+    of confidence that our policies are going to be able to get inflation back down to
+    our 2% target. And to be fully clear, we're going to do all that we need to, to make
+    sure that that happens.
+
+[00:05:13] SPEAKER_02
+    So, President Bossi, if this is your long, you know, if you thought we were going to
+    be here and this was a good target for a while and now we got here and you still
+    think we might need to go a little bit more, if you got that, what happened with, in
+    the financial sector, which everyone says added 50 or 100 basis points worth of
+    tightening, why aren't you taking that in? Why didn't that make you think, all
+    right, we're there already, we don't need to go any higher? If you're already at 5,
+    5 and a quarter and we get another 50 or 75 or even 100 from that, why don't you
+    say, wait, I didn't know that was happening. So this makes me change that maybe we
+    don't need to go as far.
+
+[00:05:53] SPEAKER_03
+    I'll say two things on this. So first, I don't really do that calculation. I don't
+    do that calculation. I don't do that calculation. I do that calculation of
+    potentially trading in, you know, one part of a quarter of the period, right? You
+    know, one part of the period. And then the second thing I would say, as I was saying
+    earlier, is I would say, when we raised the rates, we're not really estimating like
+    how much bank action translates into fed funds rates. I think there's a lot of,
+    there are a lot of implicit assumptions there that makes that a really difficult
+    exercise. But the second thing I would say is when we raised rates, my expectation
+    with that financial conditions were going to tighten. The crisis did that on some
+    level. Now, I would have hoped that it had tightened, that they, that financial
+    conditions tightened in a somewhat more orderly fashion, but we're seeing the
+    tightening that needed to happen. And now the question is, how much is that really
+    going to bind on activity? I think I'm going to Is that really going to bind on
+    activity? In my baseline case, I think it will continue to slow down the economy,
+    but it's not going to be in big chunks. I think this is going to be a gradual thing
+    over an extended period of time, and that's why I think an appropriate policy is
+    really just to wait and see how much the economy slows from the policy actions that
+    we've done.

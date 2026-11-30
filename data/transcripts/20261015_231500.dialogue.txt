@@ -1,0 +1,108 @@
+# 20261015_231500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 10 turns
+# audio 00:07:19 | processed in 33s (13.3x real time)
+# generated 2026-11-30T11:28:38+08:00
+
+[00:00:00] SPEAKER_00
+    Out front now, Austin Goolsbee. He's the president of the Federal Reserve Bank of
+    Chicago. And I appreciate your time, President Goolsbee. So consumer prices went up
+    nearly 4% last month, and soaring gas prices was a big part of why. Wholesale
+    inflation, which, as I said, can be concerning because it's maybe a sign of what's
+    to come, hit its highest level in more than four years. So price is just going to
+    keep going up. Is that what you're seeing?
+
+[00:00:28] SPEAKER_02
+    This was definitely a discouraging month in terms of inflation. The producer prices,
+    it's partly that it's an indicator of what's to come, as you say, but it's more,
+    these are the costs that businesses are incurring. So when I'm out here in the 7th
+    District, I'm going around, I just went down state med with the Illinois
+    Manufacturers Association. To a person, they highlight the rising costs, the rising
+    affordability. Concerns on the business side and the producer side, and that's
+    separate from on the consumer side. We've got to get inflation under control. There
+    is still, I still have some optimism that if the drivers of inflation are things
+    that can go away in short order, whether that's tariffs, whether that's wars in the
+    Middle East and supply disruptions, that's the thing that's going to happen. That's
+    the best scenario. If it's coming from overheating demand from AI data center build
+    out, that's a little more disturbing and we'd have to address it more correctly.
+
+[00:01:39] SPEAKER_00
+    And perhaps it's both, but can I ask you about that issue on the war? Gas has been
+    at or above $4 a gallon, Austin, for 167 days this year. That is more than any other
+    year in history, according to AAA. And if you look at the market, the market says
+    that oil prices aren't expected to go down. Any time soon. Okay. And then the market
+    predicts the future based on whether they think the war is going to end. Right. And
+    it's in that context that President Trump says again and again and again, the gas
+    prices are going to just plunge as soon as the war with Iran ends, whatever that
+    means. But here he is.
+
+[00:02:15] SPEAKER_01
+    We're going to win that war very soon. That'll be over. And the gas prices will come
+    tumbling down. When the war is over, gas will fall down at levels that you've never
+    seen before. It's going to end very soon. And as soon as it ends. Your gasoline
+    comes down.
+
+[00:02:34] SPEAKER_00
+    You know, and he's been saying it in the context, Austin, of, oh, you know, this
+    could happen any day and it could happen before the midterms. It's just going to
+    come down like a rock. Is there any scenario where you see gas prices, anything that
+    would bring them down in such a sharp manner in the next 19 days before the
+    midterms?
+
+[00:02:54] SPEAKER_02
+    Well, I'm not a geopolitical expert, and I'm definitely if you're in the Fed, you're
+    not on a midterm political timetable. I think if you look at oil futures markets,
+    they have at various times been predicting pretty significant drops in the price of
+    oil over a short time frame. That's certainly conceivable. The issue that some of
+    the refinery capacity has been destroyed. So even if you got the price of oil down
+    rapidly, that wouldn't necessarily turn into cheaper diesel prices right away
+    because you got to refine that oil. That's a that's a bigger issue. There is one in
+    the weeds thing, which is you if you're a driver, you want the price to go down.
+    That's different, though, than what's happening to the inflation rate, which
+    inflation is. How much did prices go up and will they continue to keep rising if
+    they go up and stay up? That can be frustrating to drivers, but it could rapidly go
+    away. As part of the inflation, that's that's sort of the team transitory, if you
+    will. And we're we're trying to figure out whether it is going to go away.
+
+[00:04:12] SPEAKER_00
+    So I want to ask you in the economy, you know, the economic angle is something that
+    we're hearing a lot about. There was a brand new Fox News poll out that found that
+    nearly 90 percent, 90 percent of all voters said they were either extremely or very
+    concerned about government corruption. And and I just this stands out to me, Austin,
+    because I don't think there's 90 percent of Americans. Americans that agree on
+    anything. In fact, that made it the top area of concern ahead of inflation. Right.
+    And I'm not going to ask you a political question here. This is this is an economic
+    one. But, you know, we're hearing headlines every day, whether it's it's small
+    change, corruption to very, very large corruption. And as a Federal Reserve Bank
+    president and you look at the world, the U.S. is the world's biggest economy. Right.
+    The most transparent, the free capitalist economy of the United States. I can trust
+    I can trust the rules. I can trust the Justice Department. I can trust the courts. I
+    can trust that there isn't corruption. I am curious as to how real you think the
+    risk is to the U.S. economy of corruption and that so many Americans right now do
+    not trust the integrity of the government in our Fed world.
+
+[00:05:23] SPEAKER_02
+    The law tells us what we are supposed to look at when setting the interest rates.
+    And it's two things. It's maximizing employment and stabilizing prices. So the as
+    you get into the what? What? What? What? What? What? What motivates voters and and
+    arguments about corruption and things like that that is out of our lane. I will say
+    we had a major conference here at the Chicago Fed that was about the related
+    question of the vibes and the polling. And if you ask consumer sentiment and
+    business sentiment, how do they feel the economy's doing? They feel really bad about
+    the economy and it differs from the straight up numbers. numbers, the unemployment
+    rate relatively low and stable, the condition of economic growth and the U.S.
+    consumer both look pretty strong. But this feeling that people have about how is the
+    economy doing and where do they see it going, that's a big divergence. And if
+    anything slows down the robust U.S. consumer spending, which could happen if they
+    were getting upset for other non-economic reasons like the ones you're bringing up,
+    or if prices kind of scare people into precautionary savings, anything that disrupts
+    that, that's been the main driver of growth. For all the talk about the AI data
+    centers, it's been broad-based consumer spending that's been driving the economy.
+    And if that starts to show some holes, then the boat is in jeopardy.
+
+[00:07:06] SPEAKER_00
+    Yeah. Yeah. People's confidence and belief is what makes the reality of an economy.
+    Austin, thank you very much. I appreciate your time. As always, we said Austin
+    Goolsbee, President of the Chicago Federal Reserve. Great to see
+
+[00:07:17] SPEAKER_02
+    you again, Aaron.

@@ -1,0 +1,263 @@
+# 20260820_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 23 turns
+# audio 00:15:39 | processed in 70s (13.3x real time)
+# generated 2026-11-30T11:18:53+08:00
+
+[00:00:00] SPEAKER_00
+    Podcasts, radio, news.
+
+[00:00:30] SPEAKER_00
+    Like fiscal sustainability, geopolitical rebalancing, the massive AI investment for
+    this industrial renaissance, which people are very excited about. And those factors
+    are driving this. The thing that I look at specifically is this is happening across
+    the globe. It's not just a U.S. phenomenon. It's a global phenomenon. And it doesn't
+    give us a lot of signal about what we should do in the policy adjustments or the
+    policy calibration for the Fed. And there we look at the short end more than the
+    longer end. And paying attention to the longer end, but really focusing on the job
+    number one, which is restoring price stability right now.
+
+[00:01:05] SPEAKER_02
+    Do you think, President Daley, that the long end of the yield curve is doing some of
+    the work for the Federal Reserve by tightening monetary conditions in a more
+    significant way?
+
+[00:01:14] SPEAKER_00
+    You know, I always hesitate to say that the market's doing our work. But what I will
+    say is it begs the question, what problem are we trying to solve by adjusting policy
+    preemptively? You know, there's a lot of discussion about our credibility there. I
+    don't see our credibility at risk. I also hear a lot about should we be making
+    preemptive cuts or hikes, rather. And I don't see a lot of evidence that that's an
+    urgent problem to solve. So, really, this is about watching the inputs from the
+    financial markets, looking at the 30, the 10, and the 2, and asking, are we getting
+    mixed signals or different signals? And, you know, right now on the shorter end of
+    the yield curve, markets seem to have priced in a little bit more tightening. But
+    they're reacting to the data just like we would expect them to. Inflation prints a
+    little softer than they expect. The labor market a little softer than they expect.
+    They push out rate hikes that they had priced in and adjust as the data comes. So, I
+    think they seem to be signaling to us that they understand our reaction function.
+    And, importantly, I'm looking at inflation compensation and inflation expectations.
+    And you don't see any, you know, worrisome swings in those pieces of data either.
+    So, I think policy's in a good place. But watching this 10 and 30 to see what we
+    need. And to think about what are the structural factors. It's giving us a signal
+    about something. And I think one of the big signals is the AI demand.
+
+[00:02:37] SPEAKER_02
+    President Taylor, we'll get into AI demand. But I am curious about the reaction
+    function. You said that the market seems to be understanding the Fed's reaction
+    function. What is your reaction function in terms of incoming information that would
+    make you think that an adjustment higher for rates would be required?
+
+[00:02:55] SPEAKER_00
+    Well, you know, last week I gave a speech where I talked about, really, there's, you
+    know, there's many scenarios that could occur. But two seem very important for me at
+    this point. One is the one that I would suggest is the modal outlook. My modal
+    outlook is that, you know, and also you saw in the minutes, it's a majority of the
+    participants' modal outlook. That inflation is being driven up by a series of
+    shocks. And those shocks will roll up. They'll roll down. They'll roll through. And
+    as that dissipates, then inflation will return to target in part because we have
+    policy at a very, very slightly restrictive level. So there's that dynamic. But then
+    there's the dynamic of maybe the fact that we have so many shocks coming at once and
+    they're overlapping, they can have an independent compounding effect that means that
+    the total effect is greater than the sum of its parts. The conventional dynamics of
+    shocks just aren't working like they were. I'm not seeing evidence of that right
+    now, but I definitely think we should keep that in mind and watching. If that
+    happens, we would have an inflation problem that we would want to treat. With
+    tighter policy. In the meantime, I was very supportive of the July hold and continue
+    to look at the information that comes between now and the next meeting about whether
+    any signs of that worrisome dynamic would be forming. And I haven't seen them yet.
+    And the recent prints on both inflation and the labor market didn't really change
+    that picture for me at this point.
+
+[00:04:19] SPEAKER_02
+    There's been kind of a paradox forming right now where you've seen inflation above
+    target for more than five years at the same time that the labor market seems to be
+    kind of meh. I mean, it's okay, but people keep talking about low hire, low fire,
+    and that that kind of dynamic with real wages not keeping pace for the past five
+    years will lead inflation to go lower. Why hasn't it, right? I mean, when does that
+    relationship reassert itself?
+
+[00:04:44] SPEAKER_00
+    Well, one of the things that is true is that we've had many periods in our history
+    with, you know, essentially if you're thinking in economics terms where the Phillips
+    curve is very flat and you just don't see the relationship between the labor market
+    and price inflation. And it also shifts. It kind of illustrates why the shocks have
+    been a big component of overall inflation. You know, the tariff shock, the oil price
+    shock, and now the AI investment boom shock. And in all of those, you have to ask,
+    what is the expectation of their duration? Are they spreading to other sectors than
+    the ones that they directly affect? And what do we think they will do if they, you
+    know, compound with each other? Will that make a difference or will it not? So I
+    think that's what's really driving it. I wouldn't look to the labor market. You
+    don't see any signs. The labor market is contributing to inflation. And I really
+    think at this point you have to look at these other factors because that link
+    between, you know, wages and price stability is often weak. We came off a period
+    where it was very strong because we saw a very frothy labor market, very strong
+    labor market. And people were saying that they were worried about a wage price
+    spiral. I think I've talked to you both about that. But we're way past that. And now
+    we have to look at these other factors driving inflation. And so I'd say the main
+    contributor to why inflation has persisted for so long under even when we've had
+    restrictive policy is because they have these shocks. And then, of course, service
+    price inflation is just stickier. It takes a while to come down.
+
+[00:06:12] SPEAKER_01
+    President Daley, I'm just going to keep our audience on top of the moves we're
+    seeing in the bond market at the long end of the curve, up by close to seven basis
+    points, 30s at the moment. If you bring up the board around 526 yields higher
+    through the levels. This is important. We've taken back much of the rally. In fact,
+    all of it. Since we had that Treasury announcement this time yesterday at 830
+    Eastern Time of the back of this move in the bond market, equity futures lower by
+    0.6% on the S&P 500. President Daley, I can imagine you'd love to avoid all the
+    conversation about Treasury, the department and issuance. But forgive me, I have to
+    go there. There are many people who believe we'll see a continuation of this
+    Treasury department under Scott Besson of the policies that we saw under Janet
+    Yellen. And that we'll see less issuance at the long end and more supply at the
+    front end. If T-bill issuance continues to climb and account for more and more of
+    the issuance coming from the Treasury, President Daley, how does that change your
+    view on what to do and what not to do with policy? What does it mean for the
+    everyday workings of the Federal Reserve, who is very focused on managing short-term
+    rates?
+
+[00:07:15] SPEAKER_00
+    Well, I'd say these are early days, and I wouldn't want to be preemptive in sort of
+    discussing those types of things until we've had a chance to think through those
+    issues. But, you know, the Treasury secretary is different than the Fed. The Fed is
+    talking about prices. The Fed is talking about price stability and full employment.
+    And what I do know, and we've historically been able to do this, is that we have a
+    goal, and we can achieve those goals through our policy implementation. And we will
+    find a way to do the job that Congress gave us, which is restore inflation to 2% as
+    our goal, as we define it, and do that price stability. So I think we don't want to
+    worry about the mechanics of how to do that as much as the commitment to achieve it.
+
+[00:07:55] SPEAKER_01
+    Forgive me for going there, but is it in conflict with what you're trying to
+    achieve? When you see the Treasury Department attempt to manage prices and yields?
+
+[00:08:02] SPEAKER_00
+    Ultimately, I think this is really important, but it's the Treasury secretary's job,
+    not the Federal Reserve's job. And we have our own job, which is very important, but
+    also we're not quite there yet, so I'm going to focus there.
+
+[00:08:14] SPEAKER_01
+    The Treasury secretary at the moment, and you'll forgive me for pushing, is actually
+    trying to influence financial conditions. You could see that yesterday, yields came
+    in. You could see the dollar weaken as well, given the moves happening elsewhere in
+    financial markets, particularly in crude. You do have to wonder, President Daley, if
+    that's an increasing challenge for the Federal Reserve that they might have to
+    confront.
+
+[00:08:35] SPEAKER_00
+    It sounds like that's something you're interested in, but again, I really am in the,
+    I work for the Federal Reserve, and I think importantly, you know, and I'm pushing
+    back in this. The important thing the American people need to know is that the
+    Federal Reserve cares about its independence and its credibility and sticks to its
+    remit. You know, we take in all the information. We look at everything, because
+    those are important inputs. But we know what our job is. And we focus on doing that.
+    And that, you know, if you want to talk about inflation compensation and
+    expectations and Fed credibility, I'm happy to talk about those things, the labor
+    market. But I really do think that with our job right in the importance area here,
+    and we aren't meeting our target yet, we really have to focus there.
+
+[00:09:16] SPEAKER_02
+    President Daley, how would you characterize right now the overall economy? I mean,
+    we've talked about how there is this sort of heat coming, but right now, do you
+    think that it's solid? Do you think it's expanding? Or do you think that it's
+    decelerating?
+
+[00:09:29] SPEAKER_00
+    You know, what I'm really seeing, and it's an interesting time, you know, I think
+    people say it's confusing. There's contradictory data. It is true that the typical
+    historical ways we think and measure the economy, the dynamics and the
+    interrelationships don't seem to be squaring up like they would typically do. So
+    then what do you think? What do you look at? When you talk to businesses, they're
+    cautiously optimistic. And they're cautiously optimistic beyond the AI sector, where
+    they're just optimistic. And they're optimistic. They think of this, they call it an
+    industrial renaissance. We are in the next industrial revolution. So they have all
+    that enthusiasm. But what I really watch is what are other businesses saying? What
+    are other businesses thinking? And they're focused on the fact that consumers are
+    trading down and feeling a little bit tighter in their pocketbooks and their
+    spending. But they're also focused on they keep coming to their business. They keep
+    wanting to do things. And importantly, I start to see these businesses, I'm seeing
+    these businesses. Using the AI. Using AI, really working hard to see how can this
+    technology, which is in the development stage, really, how can it affect their
+    business processes, even the physical world that they work in, and what can they do
+    to make things better? So I'd say that there's all this enthusiasm about the future
+    and a lot of anxiety about the present. And that is a colliding piece. Now, if you
+    talk to the consumer, they're still there. They're still spending, although it's
+    slowing and they're trading down. But they do feel more precarious. You can see that
+    in the sentiment surveys, either of confidence or workers. And I think it's in this
+    low-hire environment that they feel it's an uncomfortable stability. It's an
+    uncomfortable stability that we're not really accustomed to. But the policymaker, as
+    a policymaker, we have to ask, is it sending any weakening signals? Do we see any
+    sense that things are fragile? And I just don't see that yet. And you saw that in
+    the claims data today. You just don't see signs that the labor market is faltering.
+    You simply see signs that it's running around at a very low level. And the most
+    important question I'm asking CEOs right now about the labor market is, where are
+    your cutting-back plans? You were in a low-hiring, low-firing, but do you have those
+    plans moved to the front of your desk? And are you watching them carefully? And
+    right now, they're there. They know what they would do. But they still see that
+    cautious optimism of trying to meet. They see output growth where it is and be not
+    the last in line to do that, the first in line to do that.
+
+[00:12:02] SPEAKER_02
+    President Daley, you mentioned artificial intelligence and the idea that a lot of
+    these companies were trying to deploy AI tools in lots of creative ways. Right now,
+    is it still more inflationary, that it is disinflationary in terms of productivity?
+    Is that something that the Fed needs to combat or address? Or is that something that
+    the Fed can look through with the hopes that there will be more productivity on the
+    other side? This will all come down.
+
+[00:12:26] SPEAKER_00
+    Right. This will all come down to something that we have to watch, which is, is this
+    a relative demand shock? Is it changing the relative price of technology goods? Or
+    is it spreading more generally into, think of data center build-outs. Is that
+    pushing up the price of construction workers everywhere? Or is it simply, you know,
+    you're getting specifically trained people or people are coming to do those things?
+    Right now, I'm not seeing a broad spillover in the broader inflation measures. I am
+    seeing a rise in software and technology goods. Those are pushing up. But that's a
+    relatively small sector of the overall price indices. And so I haven't seen evidence
+    of that, but that's what we would have to watch. And so the investment growth is
+    very, very strong. And that's affecting interest rates, as you see, long-dated
+    yields. But you don't see that pushing itself into price inflation writ large,
+    although you definitely see it. If you're trying to buy a high-end technology good,
+    you see some effect there. So we'll watch that, whether that spills over into
+    consumer prices, consumer goods and services. So, far, haven't seen a lot of that.
+    But if your coffee maker starts rising in price because the chips that go in it, if
+    you buy one of those new fancy ones, then if that starts going up, that's a sign of
+    broader-based problems or automobiles. But yet, we haven't seen that of yet.
+
+[00:13:43] SPEAKER_02
+    President Daley, you've mentioned that policy is in a fairly good place right now,
+    as all the members look at the incoming data. Is there anything that's transpired
+    that makes you question that, or has the data been more of the same? To interest you
+    in this? indicate that the Fed is in a good place to keep watching the data for a
+    while longer?
+
+[00:14:02] SPEAKER_00
+    I'm on the latter point you made. I think we're still in a good place to keep
+    watching the data. As I mentioned, you know, the two prints that have come out on
+    inflation and the labor market didn't really clear much up for me. You know, I'm not
+    going to get on the bandwagon of, see, we had a softer inflation print. We should
+    stop worrying about the risks of higher inflation. I don't think that's right. And I
+    don't think the labor market print suggested that there's any, you know, impending
+    weakness there. But we have to continue to watch these things. And importantly, I
+    think with inflation elevated for as long as it has been, we have to constantly
+    discipline ourselves to watch what's happening to inflation expectations, what's
+    happening to producer instinct to raise prices. Are they able to? Right now they say
+    they're not. They're really not pushing all their input cost increases through to
+    prices, consumer prices. So those are the dynamics to watch. And continue to watch
+    the labor market. But if I look at the two, we are missing on our inflation goal
+    quite a bit. And the labor market is relatively stable. So a lot of my attention is
+    on that inflation miss and how to get this back down to 2%. And when do I have a
+    sufficient amount of confidence to say we're on our way? Right now, I think that's
+    the modal view, but I don't think it's so modal. The probability isn't so large on
+    that front that you can't watch these risks.
+
+[00:15:23] SPEAKER_01
+    Am I in the penalty box now? Like I might be.
+
+[00:15:25] SPEAKER_02
+    You could ask her. Like I might be. No, you could try. You know, this is what we do.
+    So you're not in the penalty box.
+
+[00:15:31] SPEAKER_01
+    You know, I always try. I'll always try. Mary, it's good to see you. Thank you. The
+    San Francisco Fed president, Mary Daly. Thank you. Thank you very much.

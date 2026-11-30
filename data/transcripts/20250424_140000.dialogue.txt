@@ -1,0 +1,246 @@
+# 20250424_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 31 turns
+# audio 00:12:15 | processed in 66s (11.2x real time)
+# generated 2026-08-14T00:48:04+08:00
+
+[00:00:00] SPEAKER_01
+    Chris Waller, thank you for taking the time to come in today. Yeah, thanks, Mike. I
+    appreciate having me on. You gave a speech a short time ago in which you said
+    tariffs are the elephant in the room. The elephant seems to have only gotten bigger.
+    You told me you were in St. Louis yesterday for a Fed Listens event, which is
+    supposed to be about your framework review, and all anybody wanted to talk about was
+    tariffs?
+
+[00:00:21] SPEAKER_00
+    Yeah, that's pretty much the talk of the town. It's kind of hard not to talk about
+    the economy without having to address it.
+
+[00:00:28] SPEAKER_01
+    Well, the Beige Book yesterday addressed it, used the word uncertainty 80 times in
+    that. Companies talking about not growing, but possible layoffs, getting ready to do
+    something to try to mitigate the effects of tariffs. Are you seeing, are you hearing
+    the same things from companies, that they're sort of stepping back and just sitting
+    on the sidelines?
+
+[00:00:49] SPEAKER_00
+    Yeah, and that's the general tone of every person I've talked to out in the private
+    sector, is that they're just kind of frozen. They're frozen by what's going to
+    happen with tariffs, and so CapEx, everything has just come to a stop. It doesn't
+    mean it won't happen later, when there's a little more clarity, but it has actually
+    just stopped. If the tariffs, the large tariffs, had stayed on or come back on, then
+    firms are trying to figure out how they're going to absorb some of that cost. And
+    the minute they do that, they're looking at other ways to cut costs, and labor's
+    obviously one way they do that. So it will, wouldn't surprise me that you might
+    start seeing more layoffs tick up. And the unemployment rate going forward, if the
+    big tariffs in particular come back on. The smaller tariff world of 10 to 12%, most
+    of the firms I talk to, they figure out, they can deal with it. They kind of often
+    give me this kind of formula, our suppliers will eat a third of it, we'll eat a
+    third of it, and we'll pass a third of it on to consumers. So if you're talking
+    about a 10 to 12% tariff, it's not a big price hit to the consumers, if that's all
+    they pass through.
+
+[00:01:53] SPEAKER_01
+    But economics tells us that tariffs, in general, are not good. So even if you're
+    talking about a 10 to 12% tariff, it's not a big price hit to the consumers, if
+    that's all they pass through. So even if we get the smaller tariffs, does that still
+    leave business on the sidelines and growth prospects lower?
+
+[00:02:05] SPEAKER_00
+    Well, it is a tax, and it's inevitable that it's a tax. But however, I've always
+    tried to tell people that given the fiscal situation we're in, we need to get some
+    better control of the budget deficit. And that means some combination of taxes and
+    spending. It's just an argument about what taxes you want to have to raise. So
+    nobody likes taxes. But if you're going to get any kind of fiscal situation, you're
+    going to have to have some tax revenue. And there's no obvious reason why tariffs
+    should be off the table, per se.
+
+[00:02:38] SPEAKER_01
+    We have some tariffs in place, even though the president goes back and forth about
+    other tariffs. But he put some on in March. When do we start to see that in the hard
+    data?
+
+[00:02:47] SPEAKER_00
+    Well, by taking off the April 2nd tariffs, you postpone that decision until July. So
+    we'll see some of the 10% tariffs. Some of the auto tariffs. Some of that will start
+    coming through particular sectors. But it's not likely to me that by July 1st,
+    you're going to see really big impacts from it. You will see, like I said, in CapEx
+    and things like that have just been put off to the side. So you'll probably see some
+    softening in the data. But you're probably not likely to see anything dramatic
+    happen before we get a better decision from the administration what they're going to
+    do with the big tariff package that they initially proposed on April 1st.
+
+[00:03:26] SPEAKER_01
+    Well, what will we see first? A big rise in inflation or a slowdown in growth,
+    perhaps, epitomized by the unemployment rate?
+
+[00:03:34] SPEAKER_00
+    I think you could see both of them almost happen at the same time. Just in the sense
+    of, like I said, that firms have to make a decision right away to pass through. Now,
+    a lot of firms told me they have price contracts. So they're protected for a little
+    while until they have to renegotiate those price contracts. But they're all
+    anticipating, particularly the bigger tariffs, they're all anticipating they're
+    going to have to cut back. So there's going to be that cost somewhere. And the
+    easiest thing to do when firms have 65% to 70% of their cost is labor is to start
+    shedding some labor. So you might see layoffs start to happen about the same time
+    you start seeing prices going up. So I'm not so convinced that it's going to be one
+    first and then the other. You can see them both happen roughly at the same time or
+    very close together.
+
+[00:04:16] SPEAKER_01
+    I assume that we're not going to see any move from the Fed on May 7th. But when
+    would you have enough data, you think, to be able to make a decision one way or
+    another? On whether you need to move rates?
+
+[00:04:27] SPEAKER_00
+    Well, as I was saying, the president has put off any decision on the large tariff
+    world that was proposed on April 2nd until July. So all you're going to see probably
+    until July is whatever the existing tariffs are in place. And as I said, I don't
+    think you're going to see enough happen in the real data in the next couple of
+    months until you get past July. When you get to the second half of the year, I think
+    we'll start having better ideas what's going to happen with the tariff world that
+    the administration is considering. And by then, you'll start seeing more in the form
+    of tariff price pass-through and also stuff on the real side. But there's not like
+    you're not going to see anything on the real side because of all the uncertainty in
+    terms of freezing decisions, spending decisions.
+
+[00:05:08] SPEAKER_01
+    Well, let's put some parameters around your thinking. On the employment mandate
+    side, what level of unemployment would bother you?
+
+[00:05:16] SPEAKER_00
+    Well, it's more the speed at which it would start going up. I mean, if it just
+    ticked up one-tenth, ticked up one-tenth, ticked up one-tenth. Kind of like that.
+    Kind of like what we saw last year. It would be concerning, but it wouldn't be a big
+    problem. But if it starts going up two-tenths, three-tenths a month, then that's
+    going to happen because you're seeing layoffs starting to take off. And if labor
+    market's in kind of a good spot, it's not like 2022 where you could reduce
+    vacancies. Now, if labor demand pulls back, it's going to be in terms of bodies. So
+    you'll see employment start to drop. So I'm more concerned about the speed at which
+    the unemployment rate starts going up. And if it's going to go up, I think, in terms
+    of the inflation and big tariffs, it could go up very quickly.
+
+[00:05:58] SPEAKER_01
+    Four and a half percent is, I guess, the SOM rule trigger.
+
+[00:06:01] SPEAKER_00
+    Would that be a trigger for you? You know, I gave a speech last September where I
+    kind of discounted the SOM rule as a mechanical description of the data and what it
+    really is capturing is shocks that hit the economy.
+
+[00:06:14] SPEAKER_00
+    A big tariff regime being put back on in July and being put in place for the
+    foreseeable future, that would be that kind of a big shock. I think it's going to be
+    a big shock to the economy. I think it's going to be a big shock to the economy
+    because the fact that the SOM rule is really always picking up some big shock to the
+    economy.
+
+[00:06:29] SPEAKER_01
+    And the big tariff regime, as it was on April 2nd, would end up being a big shock to
+    the economy. Well, on the inflation mandate side, since you expect some inflation
+    from tariffs, is it the speed with which it rises as well? Because we've seen a lot
+    of volatility in inflation numbers recently.
+
+[00:06:47] SPEAKER_00
+    Yeah, that's been the struggle for me for the last basically 18 months. I mean, the
+    way that we've made progress to our 2% goal has been this kind of seesaw. You're
+    making progress going down, but then you get a couple of bad months, and then it
+    comes back down. It's just slower than I ever thought it would have been, say, in
+    December of 23. But the tariffs are a one-time. I still strongly believe, just
+    economics tells me, that the tariffs are a one-time price-level effect that's going
+    to pass through. Now, it's one-time level doesn't mean it's small or big, it's just
+    a one-time. So I still think even if it was fairly large, you would see a one-time
+    price level. Yeah. It's a one-time price level effect. The demand slowdown would
+    offset some of that. As consumers back off, employment goes down, unemployment
+    rises, wealth continues, financial wealth declines, you will see demand effects from
+    that that will put downward pressure on inflation. So it may not be as high as
+    people think. But the critical thing is it's going to take some courage to stare
+    down these tariff increases and prices with the belief that they are transitory. I'm
+    not going to lie that we all have 2021 in our minds when we think about how we can
+    go forward. But the question is what are the things that will cause this inflation
+    to persist through the initial tariff increases? And I just have a hard time seeing
+    exactly what that would be.
+
+[00:08:09] SPEAKER_01
+    Well, do you think if we start to see the economy slow that you would be more
+    reluctant to cut rates because you expect that tariffs and higher inflation will
+    come down because of the demand effect?
+
+[00:08:23] SPEAKER_00
+    See, I'm willing to look through whatever tariff price effects there are, and I've
+    said that. So for me then, I'm not going to overreact to any increase in inflation
+    that I think is attributable to the tariffs. But if I see a significant drop in the
+    labor market, then the employment side of the mandate I think is important that we
+    step in and we would have to start, I said this last week in my speech, I would
+    expect more rate cuts and sooner once I start seeing some serious deterioration in
+    the labor market.
+
+[00:08:49] SPEAKER_01
+    Now, some people looked at your speech last week and said Chris Waller is on the
+    opposite side of all this from Chair Powell. Do you think there's division on the
+    Open Market Committee about what should be done?
+
+[00:09:00] SPEAKER_00
+    Well, that's the beauty of not having groupthink. People have different views about
+    how the economy is evolving and how policies should be done. I think that's actually
+    a healthy thing. As far as I've heard exactly that comment that Waller is outside of
+    consensus, away from the chair, and I've had other people tell me I didn't really
+    hear much different from what the chair said two days later. So this is always a
+    funny thing about communication. I can say something and people perceive it one way
+    to the left or they perceive it the other way to the right. So how people receive
+    what I say is not always one clear vision of what it is. So I'll leave it up to
+    people to decide whether there's a difference between the chair and I. But all I can
+    do is say what my views are and I try to be very clear what they are.
+
+[00:09:43] SPEAKER_01
+    A lot of people are thinking at this point that Trump being Trump, and Mercurial,
+    that the tariffs could change at any moment. Would you be reluctant to move rates
+    not knowing that you've got any certainty about what's going to be happening?
+
+[00:10:01] SPEAKER_00
+    Well, like I said, what we're going to look at is the data. I mean, that's how we
+    always determine.
+
+[00:10:05] SPEAKER_01
+    Does that leave you behind the curve?
+
+[00:10:07] SPEAKER_00
+    You know, there's always that risk. You're looking at these things like, is
+    inflation going to get worse? Is unemployment going to get worse? It's a balancing
+    act to make that decision. Hopefully you're not late. And I think if we saw, that's
+    what I said, if I saw enough movement in the unemployment rate to make me think that
+    things were going bad or growth prospects started tanking or consumer spending
+    started really going down, then I'd be ready to go. I wouldn't be sitting here
+    waiting to determine whether the inflation is transitory or not. It's time to worry
+    about the real side of the economy.
+
+[00:10:42] SPEAKER_01
+    I can't let you go without asking about Fed independence because it's obviously the
+    other elephant in the game. I mean, we've got a lot of people in the room these
+    days. Will the president backing off of his comments on firing Jay Powell make it a
+    little bit easier for you all to do your job?
+
+[00:10:56] SPEAKER_00
+    Well, I just try to ignore all this stuff and just focus on the data and focus on
+    doing my job. That's what I try to do every day. You know, criticism of what we do,
+    that's the job. If you don't like being criticized, don't take the job. And the
+    president's free to say whatever they want to, probably just like anybody else. But
+    central bank independence, as we saw, I think, on Monday, is critical to the well-
+    functioning of the U.S. economy. It has served us well. It allows us to do things in
+    a nonpolitical way. And it's something I worked on in my academic life research-wise
+    for 20 years about the value of it. And I don't think there's ever been anything in
+    the data that shows you that lack of independence is a good thing.
+
+[00:11:39] SPEAKER_01
+    Well, would ad hominem attacks like we've seen on the chair make it harder for the
+    next chair to do the job? Does the job itself get harmed?
+
+[00:11:49] SPEAKER_00
+    I think it's up to the, like I said, it's up to the person that's in the chair. You
+    know, you take the job knowing you're going to be criticized. From markets, from Fed
+    watchers, from average consumers, that's part of the job. And if you don't like to
+    be criticized, don't take the job. So it's really going to be a question of whoever
+    the next chair is. Are they going to come in and keep the tradition of central bank
+    independence, making policy in a nonpolitical way? And for me, that's critical for
+    whoever the next chair is. Yeah, that's exactly it. Thank you so much for the
+    interview and we look forward to seeing more reviews coming out. Good luck, Judy.
+    You're welcome.

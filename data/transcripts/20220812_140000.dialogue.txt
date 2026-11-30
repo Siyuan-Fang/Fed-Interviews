@@ -1,0 +1,85 @@
+# 20220812_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 14 turns
+# audio 00:03:52 | processed in 16s (14.6x real time)
+# generated 2026-08-13T23:26:56+08:00
+
+[00:00:00] SPEAKER_02
+    President Barkin, good to have you on this morning.
+
+[00:00:03] SPEAKER_00
+    Thanks for having me.
+
+[00:00:04] SPEAKER_02
+    Well, we've just gotten, obviously, a week of relief on some inflation measures.
+    Naturally, CPI, PPI index, University of Michigan sentiment, the inflation
+    expectations did moderate to some degree. That follows the New York Fed survey in a
+    similar direction. How does this all filter into your view of whether the Fed is on
+    course to get inflation back to target, what it means for policy in the near term?
+
+[00:00:29] SPEAKER_00
+    Well, Wednesday's data, the PPI data yesterday was all very welcome. So we're happy
+    to see inflation start to move down. And I'd like to see a period of sustained
+    inflation under control. And until we do that, I think we're just going to have to
+    continue to move rates into restrictive territory.
+
+[00:00:48] SPEAKER_02
+    A period of sustained declines in inflation, I guess you mean, so multiple months.
+    How are we going to know when we're there?
+
+[00:00:57] SPEAKER_00
+    Well, you'd like to see that. I'd like to see inflation running at our target, which
+    is 2% on the PCE. And so I'd like to see it running at our target for some time.
+
+[00:01:07] SPEAKER_02
+    You say we need to get shorter-term rates into restrictive territory. Do you agree
+    that at the moment we're in the zone of neutral? And I suppose, how do you think the
+    economy is set up to absorb that move into restrictive territory?
+
+[00:01:24] SPEAKER_00
+    Well, you know there's a wide range of estimates of neutral. And so a lot of
+    times... A lot of times you learn about it when you're doing it. But I think there's
+    still more to come to get into restrictive territory. The economy seems to be
+    weathering it well. There are obviously sectors that are more impacted than others.
+    But if you look at the jobs report and you look at the other data we've been getting
+    over the last several weeks, it still seems like the economy is in a fundamentally
+    sound place.
+
+[00:01:53] SPEAKER_01
+    Tom, that's my question there. It's this idea that if the labor market... If the
+    labor market is so strong, if there is such tight supply in the labor market, does
+    that present a floor and present a challenge to the Fed's ability to actually get to
+    that 2% level in controlling inflation? Even though wages haven't kept up with the
+    pace of inflation, it's still a very, very strong labor market right now.
+
+[00:02:17] SPEAKER_00
+    Well, I guess I'd just start with inflation. And a tight labor market doesn't have
+    to cause inflation. We certainly had a tight labor market in 2018 and 2019. And
+    inflation is being driven by commodity prices. As you know, it's being driven by
+    supply chain issues, as you know. And it's being driven by demand. And so as we move
+    rates and try to normalize demand, hopefully we'll get some help from those other
+    two lanes as well. And then it wouldn't be inconsistent with a tight labor market at
+    all.
+
+[00:02:43] SPEAKER_02
+    Tom, we've seen in recent weeks, obviously, that equities have rallied. Credit
+    spreads have come in. Absolute yield levels are also moderating off their highs. In
+    other words, financial conditions have loosened up significantly. In fact, some
+    measures in recent weeks... It's been a pretty extreme loosening of those financial
+    conditions. Does that itself influence Fed policy? In other words, do you feel as if
+    that's counterproductive to the Fed's effort to restrain inflation from here?
+
+[00:03:14] SPEAKER_00
+    Well, I think we are trying to influence financial conditions in what we do. The
+    metric that I look at is real rates. I want to see real rates across the curve
+    sustain in positive territory. And that has two pieces to it. One is obviously the
+    rate. And the second is the inflation expectation. So those things, I think, have to
+    move together. I think we're on the brink of moving real rates into positive
+    territory across the curve. We need to sustain it there. And we need to follow
+    through on some of the expectations that are out there in terms of rate path in
+    order to keep it there. But I think you have to look
+
+[00:03:48] SPEAKER_02
+    at what the market does in the context
+
+[00:03:49] SPEAKER_00
+    of inflation expectations.

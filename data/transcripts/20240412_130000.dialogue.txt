@@ -1,0 +1,205 @@
+# 20240412_130000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 24 turns
+# audio 00:12:34 | processed in 51s (14.7x real time)
+# generated 2026-08-13T23:54:45+08:00
+
+[00:00:00] SPEAKER_01
+    Susan Collins is the president of the Federal Reserve Bank of Boston and she joins
+    us now on Bloomberg Radio and television around the world. Thank you very much for
+    getting up in this lovely rainy day here in New York. Let's start with the elephant
+    in the room. CPI came in hotter than expected this past month and now you have
+    yourself and others suggesting we're not in any hurry to cut interest rates. Markets
+    seem to be taking this as a policy turning point. Is it.
+
+[00:00:30] SPEAKER_00
+    I wouldn't characterize it as a turning point. So let me. You're absolutely right
+    that the inflation numbers that came in this week were on what I would call the high
+    end of what was expected. And if you look at the first quarter certainly inflation
+    is elevated compared to where it was as we ended 2023. At the same time it doesn't
+    change my baseline outlook that inflation will continue to come down with a healthy
+    labor market. I just think it's it will take more time and it's premature to tell
+    whether the elevated numbers that we just saw are a bump along that path or
+    something more concerning. So I don't see it as a significant turn but important to
+    continue to continue to look at the data holistically and let the data tell us
+    what's really going on.
+
+[00:01:20] SPEAKER_01
+    Well the markets to go back to them have priced out everything except maybe one and
+    a half rate cuts by the end of the year. Is it fair to say that unlike them. You
+    really don't know what you're going to do.
+
+[00:01:33] SPEAKER_00
+    Well policy is not on a preset path. And I think that's important. I think there's a
+    maybe understandable desire to have us map out exactly what's going to happen. But
+    in the current environment what's really called for is patience being very
+    methodical and looking at the whole constellation of information not just focusing
+    on one data reading or another one. And so what I would say is that. We're
+    continuing to form our outlook recognizing that there are a lot. There are
+    uncertainties in their risk. So I call myself a realistic optimist in that sense.
+    Realistic about those risks and uncertainties but still for lots of reasons very
+    optimistic that we will see inflation come back down and that labor markets will
+    remain healthy.
+
+[00:02:20] SPEAKER_01
+    Well how unconvinced are you that inflation is not going to come down as rapidly as
+    you might have thought.
+
+[00:02:27] SPEAKER_00
+    So I do think that we're going to have to be patient. and it may take more time.
+    That is one of my takeaways from some of the data that we've seen. You know at the
+    same time the data are mixed Mike. So yes the most recent inflation numbers have
+    been elevated compared to what I might have hoped for. But at the same time if you
+    look at things like wage rates so wage growth has been faster than it was pre
+    pandemic. But once you factor in the past price increases and importantly the
+    productivity gains we've seen the wage growth that we're seeing is consistent with
+    that trajectory back down to 2 percent inflation. And I think that's good news for
+    workers as well. But my point is that you need to look at the range of data and not
+    focus too much on one piece and take the time to really see what the takeaways
+    should be.
+
+[00:03:21] SPEAKER_01
+    Well you said yesterday that the danger of overtightening is. Kind of moved out of
+    the picture at this point. Growth is strong. Unemployment remains low. Inflation is
+    at least sticky if nothing else. Why cut rates at all.
+
+[00:03:35] SPEAKER_00
+    So I wouldn't say that the that there is no risk of us you know waiting too long. I
+    do think that it's two sided. But to your point I certainly do see more reason to
+    focus on making sure that we don't start easing too quickly. We're resolute. I'm
+    certainly resolute about that commitment to bring inflation back down to 2 percent.
+    You know I do see policy as being moderately restrictive at this point. And it in my
+    view will be appropriate as we get closer to that trajectory. It will be appropriate
+    to begin easing. But we're not there yet. So I don't think that we would
+    indefinitely certainly want to stay where we are. My baseline would still have us
+    starting to ease later this year. But when I see as likely to be later than I had
+    been previously thinking
+
+[00:04:31] SPEAKER_01
+    I have to ask because everybody's going to bring up the question is does the
+    election interfere with timing.
+
+[00:04:40] SPEAKER_00
+    Absolutely not. You know as I've said a number of times focusing holistically on the
+    data is really what determines appropriate policy. And I have to say there's enough
+    of that to keep us very busy. So that is. My focus and that's the focus of the
+    committee.
+
+[00:04:57] SPEAKER_01
+    You mentioned policy is moderately restrictive. What tells you that. And how do you
+    know what level of restrictiveness you need.
+
+[00:05:06] SPEAKER_00
+    So in terms of the last piece that's where watching the data comes from. Are we
+    seeing the balance of performance that we're looking for over time. You know
+    certainly there is evidence of some restriction. We've seen housing market
+    reactions. We've seen some increase in delinquencies. We've seen some declines in
+    capital spending. And so there clearly is evidence in a variety of places labor
+    markets are coming into better balance and that's a really important one. At the
+    same time consumption and demand have remained perhaps surprisingly strong given
+    where interest rates are and what we might have thought based on history. But you
+    know we've seen in a lot of contexts the ways that the current context is somewhat
+    different. So I would characterize where we are as policy is having a restrictive
+    effect which is what we want. But it's perhaps moderately restrictive. And that
+    calls again for patience and being methodical as we look at all of the data.
+
+[00:06:09] SPEAKER_01
+    We've now got pricing basically for a December break. As markets move back and
+    forth. But my nerdy economist friends have spent the last two days putting PPI and
+    CPI into the PC calculations. And everybody is saying. PCE is going to come in much
+    milder than both of those. If that's the case can we say June might be back on the
+    table.
+
+[00:06:34] SPEAKER_00
+    So I don't want to speculate again. You know not a preset path. And I think we have
+    to wait to see what the data tell us. But to my earlier point the data had been
+    mixed and CPI and PCE don't always move in lockstep. They certainly are very closely
+    related. And so I think we have to wait and let the data tell us. What's happening.
+    And again it's not just the PCE although that is certainly the preferred method
+    measure that we that we are focusing on when we look at our 2 percent target. It's
+    all of it and how it comes together collectively. So wage data will be important.
+    When I look at the price data I also want to disaggregate and look at what's
+    happening to the different components because the dynamics there are different and
+    that's informative for trying to understand where we might be going not just where
+    we've been. The key question is where are we going. And what's that outlook like.
+    And trying to get to greater confidence before we change the policy stance.
+
+[00:07:33] SPEAKER_01
+    Former St. Louis Fed President Jim Bullard once said during the aftermath of the
+    financial crisis whatever you think the right rate for the country is this isn't it.
+    Are you anxious to cut. Do you want to cut. Do we need a cut. Or can we live with
+    rates at this level.
+
+[00:07:51] SPEAKER_00
+    Well in the you know in the near term I don't see urgency. I had been a bit
+    concerned earlier in the year very early in the year that there might be some signs
+    of labor market fragility. I'm seeing much less reason for concern. But that again
+    is why I see the risks as being two sided. So I don't see urgency and I see lots of
+    reasons for patience. And over the longer term I think we'll. My expectation is that
+    we will ease and that over the longer term inflation interest rates will be at lower
+    levels. But exactly what that looks like. It's really premature to be too too
+    specific.
+
+[00:08:27] SPEAKER_01
+    The data may be mixed. But what are CEOs in your district saying about both
+    employment growth and also about whether or not they're still having to raise
+    salaries and whether they're going to have to raise prices.
+
+[00:08:41] SPEAKER_00
+    So. And we do have many conversations with people throughout our district. Large
+    firms small firms throughout New England. And what I'm hearing is a couple of
+    things. One is quite a bit of optimism in terms of the economy. I mean it's
+    performance overall. I'm hearing information consistent with labor markets really
+    coming into better balance being easier to hire except in a couple of sectors like
+    health care where that can still be quite a challenge. So you know it's their
+    differences across different sectors and localities. But that firms have not been
+    expecting the same kinds of wage increases that they had needed before to retain
+    workers. Quit rates are way down. Much less turnover. And that helps with
+    productivity. Right. Because if you are focused continually on having to fill those
+    gaps because people are leaving and then you have to train people to come up to
+    speed. It's hard to maintain that productivity that firms really need. And that's
+    part of the good productivity story that we've seen that has helped with economic
+    growth and helped us to bring inflation down as much as we did in twenty twenty
+    three. Despite the fact that growth has been continued to be so robust. So there's a
+    strong supply side story there as well.
+
+[00:09:58] SPEAKER_01
+    Productivity is one half of potential growth and you're talking about productivity
+    being good. A lot of argument these days that we're seeing more immigration than
+    we're really accounting for and that basically potential growth is higher than we
+    thought it was. Do you agree with that.
+
+[00:10:14] SPEAKER_00
+    So I certainly have seen increases in labor supply as being a key part of that
+    supply improvement story that has certainly benefited the economy. And the labor
+    supply increases have included immigration. And there's been a lot of work which has
+    come from different people finding similar stories in terms of the increase in
+    immigration playing a role. But we've also seen an increase in labor force
+    participation particularly in prime age workers that was not anticipated. And really
+    notably among prime age women even though we know that the child care challenges
+    continue. And those are really quite stark. So there have been some surprising
+    supply improvement news and we'll have to see the extent to which those continue.
+    But it's certainly been an important part of the story so far.
+
+[00:11:08] SPEAKER_01
+    One last question for our money market desk friends. That is you had a staff
+    briefing in a discussion of whether or not and when to taper quantitative
+    tightening. The agreement apparently according to the minutes was that you should
+    announce it fairly soon. Can we expect something like that at the June meeting.
+
+[00:11:27] SPEAKER_00
+    So no decisions were made the minutes talk to summarize the discussion that we had.
+    And it really draws from lessons from the past period of quantitative tightening
+    from 2017 to 2019. And some of the key lessons from that experience are the
+    importance of doing the you know the tightening in other words runoff of the balance
+    sheet in a way that is smooth. and does not cause stresses you know that proverbial
+    should be like watching paint dry. Right. It shouldn't be unexpected. And so there
+    was broad agreement that slowing the pace which is currently about twice as fast as
+    it had been in that earlier period and doing so sooner to ensure that it continues
+    to be quiet and orderly and passive in the backgrounds. Broad agreement for that.
+    And also to start that sooner. But no specific decisions have been made yet.
+
+[00:12:25] SPEAKER_01
+    So we could get a taper before we get a rate cut.
+
+[00:12:29] SPEAKER_00
+    Those things are I see them as being independent. So that could happen.

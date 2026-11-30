@@ -1,0 +1,212 @@
+# 20250815_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 23 turns
+# audio 00:14:07 | processed in 62s (13.8x real time)
+# generated 2026-08-14T01:03:54+08:00
+
+[00:00:00] SPEAKER_00
+    Let's get some real expert analysis. Joining us now, Chicago Fed President Austin
+    Goolsbee. Austin, thanks for joining us this morning. Yeah, good morning, Steve. How
+    are you? We've now had three of the four inflation reports we get in this nation.
+    The most important coming at the end of this month, PCE, but we can kind of
+    calculate that. Take a step back. We know you don't react to any single inflation
+    report or any single report. Give us your picture right now or your sense right now,
+    Austin, of the inflation story in this country right now.
+
+[00:00:29] SPEAKER_02
+    Well, it's been a little mixed, it feels like. The first two of the four came in
+    quite mild, and we were feeling good. And I was saying here and elsewhere, if we get
+    several reports like that, I'm going to feel comfortable that we're still on the
+    golden path and things will be okay for rates to come down. We put in a note of
+    unease, I'd say, in the last CPI. CPI and now PPI with the inflation kicking up and
+    kicking up in categories that are not obviously going to be transitory, which is to
+    say the services inflation look to be turning up. So I feel like we still need
+    another one at least to figure out if we're still on the golden path.
+
+[00:01:22] SPEAKER_00
+    Were you looking, as I was this morning, into those import prices to see if they
+    were, the exporters were absorbing some of this, and now you don't see it? What is
+    your sense of this number this morning? Usually, I don't know, 23 years of doing
+    this on TV, I've maybe talked about import prices one or two times before, but now
+    it's kind of important, right?
+
+[00:01:42] SPEAKER_02
+    Yeah, look, we're out sniffing in all sorts of places that are not normal to have to
+    sniff. The thing about import prices, to remember, is they don't include the
+    tariffs. Right. Right. Right. Right. Right. Right. In most cases, the tariffs will
+    be on top of it.
+
+[00:02:03] SPEAKER_02
+    So if the foreign exporters to the United States are absorbing the cost, those
+    prices should be going down. If those prices go up and then you add the tariffs on
+    top of it, that's a little bit the scenario, that's the unease scenario where, uh-
+    oh, the costs are going up, and now we're in the business of trying to figure out,
+    well, how long are those price increases going to last? Let's not overreact to one
+    month of import price data, for sure. Let's not overreact to one month of CPI or PPI
+    inflation, but it's at least an area of concern.
+
+[00:02:40] SPEAKER_00
+    Austin, when it's come to rates, you've been maybe, uh, what do they say, St.
+    Augustine said, oh, Lord, let me be Chase, but not today. Your attitude has been,
+    um... I thought you were going to say brilliant and prudent, Steve.
+
+[00:02:53] SPEAKER_02
+    Brilliant and prudent. What is this? Yes, sir.
+
+[00:02:55] SPEAKER_00
+    And Chase. But the thing is that you've talked about rates will come down over time,
+    but you've been a little bit circumspect about the time over which they should come
+    down. Could you give us your sense of that right now?
+
+[00:03:07] SPEAKER_02
+    Well, I was pretty specific of the time frame in the run-up to April 2nd, and that I
+    thought over the year, they could come down a lot, because we're at pretty much full
+    employment, and inflation was headed to 2%, and that's the thing that the FOMC, by
+    law, is supposed to be looking at. What's happened is we've added a lot of
+    uncertainty, and we've added a lot of dirt in the air, which much of it has come
+    from tariffs, and the tariffs, the theory that tariffs are a one-time price
+    increase, that's true for won and done tariffs. And these haven't been won or done,
+    and so we're trying to grapple with this idea of, is this going to be a persistent
+    inflation shock? Is this going to be... Is this going to be stagflationary in
+    direction? Which is to say, it's going to be driving down employment at the same
+    time it's driving up prices. That's the worst thing the central bank has to think
+    through, because there's not an obvious playbook. You've got to sort of weigh off
+    which of these is a bigger miss, and how long is the bigger miss going to last? So,
+    you can't answer the question, when will we know that we're back or still on the
+    path, that we were on before April 2nd, without answering the question, is this
+    going to be the end of the stagflationary shocks, or are we going to keep getting
+    new policy administrations?
+
+[00:04:41] SPEAKER_00
+    So, when you say that, and you talk about this, it sounds like you need some time at
+    the least. And if you could, when you respond to that, also answer this question,
+    how much does the Fed's stance, about policy, play a role in figuring out whether or
+    not tariffs become a wider spread problem?
+
+[00:05:05] SPEAKER_02
+    Okay, you know the rules. I'm not allowed to speak for the Fed or anybody else on
+    the command. I can just talk about how I think about that. I think partly the
+    conventional wisdom for how should a central bank respond to a stagflationary shock,
+    which I think of tariffs as having a heavy stagflationary, which I think of tariffs
+    as having a heavy stagflationary component. The primary effect, the Fed can't pump
+    oil, the Fed can't adjust the supply side, but it can try to prevent the secondary
+    impacts, which could be wage price spirals, or if you start thinking about the
+    secondary impacts of tariffs on parts, components, supplies, and intermediate goods,
+    now it's a little more complicated than the Econ 101, the Econ 101 version, because
+    now the tariff isn't just staying in its lane, it's gonna be raising the cost of
+    production for domestic manufacturing and others. And that's a lot of times,
+    certainly during COVID and post COVID, took time to wind its way through the
+    economy. So I do think we're gonna be in the business of trying to figure out which
+    part of these price increases are we ignoring because we think they're transitory,
+    and which ones are we responding to? Now, that doesn't mean that we have to hold
+    forever or for as long as it takes for the prices to come back down. It all depends
+    on the data and what's the economic outlook. If we keep getting inflation reports,
+    like the ones we had, the first two of these four that you mentioned, I would be
+    very comfortable that, hey, the dust is out of the air. It looks like we're still
+    where we were, which is a strong economy with inflation coming back down. In that
+    circumstance, I think it's totally fine. It's expected. It's the right thing to do
+    to just bring the rates down to where we think they're gonna settle. We just, we
+    gotta get some clarity from the numbers.
+
+[00:07:17] SPEAKER_01
+    One thing we all hope for, no matter who we are, is that real wages go up or weekly
+    real wages keep going up. I mean, what else? What else are we doing anything in this
+    country, Austin? Right? And it's been pointed out, the Biden administration had a
+    problem for the first couple, two or three years because of the inflation rate. And
+    that was constantly harped on by critics that real wages, weekly wages haven't
+    grown. Now they're kind of stagnant again. And what you just described, I would
+    imagine if the labor market weakens, you're not gonna see people asking for more
+    money. And if inflation comes back, then we could be stuck. We're stuck in the muck
+    again. And that spells doom for current administrations when people feel like they
+    have less buying power than when they started.
+
+[00:08:08] SPEAKER_02
+    There's two parts to that. The political part, I joined the sworn member of Federal
+    Reserve, I'm out of that part of the business. But you're an expert on it, Joe. I
+    don't know what means doom. I do know that's a mess. That's the mess of something
+    moving in a stagflationary, direction. Is no one's happy, and they shouldn't be
+    happy. Prices going up, wages going up less than prices, incomes falling, but not
+    getting any relief on the inflation side. That's what we want to avoid. We're gonna
+    have to see where we are. I still think underneath all of this, we were in a strong
+    position on the economy going into April, and there are still a lot of strengths in
+    the economy. So if we can assure ourselves or get a hint for this meeting or the
+    meetings this fall, that we aren't on an inflationary spiral that looks to be
+    persistent, I still think it makes sense given the strength of the economy to move
+    rates more back to where we think they're gonna settle.
+
+[00:09:17] SPEAKER_00
+    Austin, I wanna be clear about what you were saying. I wanna make sure you finished
+    the thought. You said, if we get inflation reports like we got earlier, and by
+    earlier, I think you meant before the ones this week, then you'd be fine to do that.
+    But the ones this week, I just want to be clear, are they giving you pause about
+    reducing rates?
+
+[00:09:40] SPEAKER_02
+    They are in the space. You know I don't like tying my hands before a meeting,
+    especially at the hardest thing the central bank has to do as I always say, is get
+    the timing right at moments of transition. So I wanna get all of the data we can,
+    and I wanna hear from, from my colleagues, it seems like people have some different
+    views about what's happening. But the fact that services inflation for the single
+    month was coming in at a rate we haven't seen in a long time, very high services
+    inflation in that new data, that makes me a little uneasy because that's very
+    unlikely to be caused by tariffs. So I'm hoping that was a blip. If that wasn't a
+    blip, then that's an area of concern, and we're going to have to grapple with that.
+
+[00:10:33] SPEAKER_00
+    Austin, I want to have a conversation, a quick conversation, like we used to have
+    when you were just a professor and we'd meet at the American Economic Association
+    annual conference. Because one thing we don't talk about is what's happening on the
+    employment side of the mandate. And you've started to talk about this, and some of
+    your colleagues have as well. Which is, where's the break-even anymore? Given what's
+    happening in immigration and with deportations and what's happening with the labor
+    force, we used to say, oh, $100,000 is break-even for the unemployment rate. Right.
+    But now, if we did $50,000, would that cause you alarm as a Fed president that the
+    employment market is weakening? Do we need to move, I guess my question is, from
+    thinking about the levels of employment and thinking about ratios of employment,
+    because of all the changes happening on the labor force side? Look, I think a little
+    bit, yes.
+
+[00:11:32] SPEAKER_02
+    You know, as I say, I just try to be a data dog, and one of the main rules of the
+    data dogs is don't be too choosy about what you sniff. You know, whatever hits the
+    floor. And we had a moment, we've had long moments where the headline jobs created
+    number is the tentpole number that everybody wants. And that's something that we
+    have to look at as an indicator of where we are in the business cycle. We saw in 23
+    and 24, when you have uncertainties about population growth, especially coming from
+    immigration, but where you have those kind of uncertainties, you can get way off
+    from where you think the break-even is. And we had that in 24. We're coming in
+    $150,000, $170,000, $190,000 a month, and we thought the break-even was $85,000 at
+    Chicago Fed. But that wasn't a sign that the economy was overheating. It was a sign
+    that we were getting the population growth rate wrong. If we're in that environment
+    now, and immigration is going down, let's just be careful about over-indexing on
+    that monthly payroll. And my intuition is exactly what you said. Those ratios and
+    rates were a little bit better indicator of business cycle. So the hiring rate, the
+    layoff rate, the job open, the earnings rate, and the unemployment rate, those are
+    kind of the four horsemen of justice in this thing.
+
+[00:13:00] SPEAKER_01
+    And harking back to something we talked about earlier on the show, Austin, could you
+    ever foresee a Fed chairman with hair like Axel Rose, with like a David Zervos-type
+    ponytail? Is that in the realm of possibility? And not just because you'd be. I
+    don't know. You think they need to be bald?
+
+[00:13:23] SPEAKER_02
+    What is your? What is your position?
+
+[00:13:26] SPEAKER_01
+    I like bald as opposed to. You like bald. Yeah. I have a minute left for a question.
+    I'm not an anti-baldite. There used to be. In the Fed building, there used to be a
+    barber. Yeah. No. If he cuts it now, then he really wants it, right, Zervos? If he
+    suddenly comes on. Yeah, if he suddenly comes on and he's high and tight, you know.
+    Is he going to shave the beard too?
+
+[00:13:53] SPEAKER_00
+    Austin, thank you very much. Appreciate it. Yeah, great to see you guys. Please come
+    again. It's a pleasure and a privilege to have you come on from time to time. Thank
+    you, Mr. President. And walk us through
+
+[00:14:02] SPEAKER_01
+    these difficult times. Thank you, Mr. President. Happy birthday, Mr. President. No,
+    it's not.
+
+[00:14:06] SPEAKER_00
+    Thank you, Austin.

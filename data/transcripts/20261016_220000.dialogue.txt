@@ -1,0 +1,196 @@
+# 20261016_220000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 28 turns
+# audio 00:11:18 | processed in 58s (11.7x real time)
+# generated 2026-11-30T11:29:36+08:00
+
+[00:00:00] SPEAKER_00
+    Up next, how the economy looks from the farmlands of Illinois. We take a tour with
+    Chicago Fed President Austin Goolsbee.
+
+[00:00:15] SPEAKER_00
+    This is a story about the view from the ground. The U.S. economy is often measured
+    in big numbers, but it is lived in communities across the country, in factories, on
+    farms, and in the small businesses where Americans earn their living. For the
+    Federal Reserve, understanding that economy means getting out of Washington and
+    listening to what people are seeing and experiencing. The U.S. economy is often
+    measured in big numbers, but it is lived in communities across the country, in
+    factories, on farms, and in the small businesses where Americans earn their living.
+
+[00:00:53] SPEAKER_03
+    For the Federal Reserve, understanding that economy means getting out of Washington
+    and listening to what people are seeing and experiencing.
+
+[00:01:10] SPEAKER_03
+    Harvest is part of a family tradition stretching back nearly two centuries, giving
+    him a long view of the good years, the bad ones, and everything in between.
+
+[00:01:19] SPEAKER_04
+    Farmers in general are always optimistic, but have they had a rough two years?
+    Absolutely.
+
+[00:01:25] SPEAKER_03
+    Well, what's happened to the crop prices?
+
+[00:01:27] SPEAKER_04
+    So the crop prices are lower mainly due to tariffs. Anytime you look at a tariff, a
+    tariff is essentially a tax on a product. And it lowers our price because obviously
+    we have that competition coming in. And we have the... And we have the lack of our
+    demand because whenever you put a tariff on one country, they're definitely going to
+    put a tariff on one of your products. So the American farmer has been hit very hard
+    by tariffs.
+
+[00:01:51] SPEAKER_03
+    And with crop prices low, every dollar it takes to grow them matters. You hear that
+    noise?
+
+[00:01:58] SPEAKER_04
+    That is 10 gallon per hour at $6 a gallon. Right there. Farmers are struggling in
+    the rural economy right now. We've been hit very hard by inflation. Through the
+    price of diesel fuel, diesel fuel right now is roughly 80% higher than it was one
+    year ago. The combination of diesel fuel prices, the effects of inflation on our
+    seed fertilizer. And that goes back to your tariff question. So you go back to the
+    inflationary core and our prices has simply went up faster than what our commodity
+    prices have. So it's put the American farmer into a place where they don't have a
+    lot of profitability for the last couple of years. So it's put the American farmer
+    into a place where they don't have a lot of profitability for the last couple of
+    years. years.
+
+[00:02:41] SPEAKER_03
+    Those are the kind of numbers Troy Uphoff wants Chicago Fed President Austin
+    Goolsbee to hear, not from a spreadsheet but from the farm itself.
+
+[00:02:50] SPEAKER_04
+    Whenever President Goolsbee comes down, Austin will come in town with a thousand
+    foot view and I want to give him a boots on the ground, hands in the soil type
+    perspective. I'd like to talk to him about how lower commodity prices have affected
+    the balance sheets of growers. I want to share with him the fact that many growers
+    out here have been struggling economically and I want that boots on the ground. Mark
+    Dixon. Mark.
+
+[00:03:14] SPEAKER_03
+    That is in part the point of the Federal Reserve's regional system. The 12 reserve
+    banks were created to give different parts of the country a voice in a monetary
+    policy that ultimately applies to everyone. And despite the name, the Chicago Fed
+    covers far more than the city itself, stretching across a broad swath of the
+    Midwest.
+
+[00:03:34] SPEAKER_02
+    The 7th District is really hard of the Midwest. Illinois, Iowa, Michigan, Indiana,
+    Wisconsin.
+
+[00:03:44] SPEAKER_03
+    These conversations give the regional Fed President something national numbers can't
+    always provide. When you sit in the room with the rest of the committee members and
+    you're listening to everybody's presentation from all around the country, does that
+    sometimes lead your thinking or change your thinking?
+
+[00:04:00] SPEAKER_02
+    It can lead or change your thinking. And when we're out talking to people, they can
+    identify trends before they show up in the data. And that's that's very important.
+    It's not as though the reserve banks are going to the FOMC meeting and all they're
+    doing is representing what the what their own parochial district wants. But talking
+    to those local people is really quite fundamental in in developing a worldview. And
+    especially I always say that one of the hardest things that the central bank ever
+    does is. Get the timing right at moments of transition. And part of that is because
+    the data are lagged and part of that is because monetary policy takes a year to
+    work. That job is made easier by being in direct contact with with consumers, with
+    business people out in the regions.
+
+[00:04:58] SPEAKER_03
+    Well, when you hear what they were saying today, there was a lot of talk about
+    diesel prices, a lot of talk about fertilizer prices and other commodities going up.
+    Things that the Fed rate move won't affect one way or another. How do you fold that
+    into what
+
+[00:05:13] SPEAKER_02
+    you think you're going to do at the next meeting? Partly it's get used to
+    disappointment. You know, the it's always the nightmare of the central bank if
+    you're facing stagflationary shocks because there's not an obvious playbook. The
+    playbook for overheating demand is straightforward. You raise the interest rate to
+    try to reduce the demand back so that it matches. Supply.
+
+[00:05:40] SPEAKER_02
+    If you start to see inflation developing because of something happening on the
+    supply side, now you're in the business of figuring out how long is this going to
+    last? And historically, small to medium size supply shocks went away on their own
+    quicker than monetary policy affects the economy. You know, it takes a year plus for
+    money to go back. Yeah. Yeah. Yeah. monetary policy to work its way through. So if
+    the supply shock is going to last for three months or six months, it doesn't really
+    make sense for the Fed to try to respond. Increasingly, I've been a little concerned
+    that these bigger supply shocks that we've been facing the last five or six years,
+    starting with COVID supply disruption, then big tariffs, then big oil price, they've
+    had each one of them a pretty substantially more persistent impact on inflation than
+    at least the first estimate thought it was going to be. If it goes too long, if
+    there are going to be permanent inflation shocks coming from these supply things, I
+    do think even though the Fed can't pump oil, it can't ignore permanent inflation
+    shocks that threaten to drive inflation above the target. We've already been more
+    than five years above the 2 percent inflation target. We have to take that
+    seriously. So if they're persistent supply shocks, I do think the Fed has no choice
+    but to at least try to address and reduce the inflation. It doesn't have to be
+    exactly the same magnitude or of the same form that you would go after an overheated
+    demand, but it can't be nothing.
+
+[00:07:28] SPEAKER_03
+    At the Fed's Jackson Hole gathering, Chair Kevin Walsh insisted that the central
+    bank is still committed to getting inflation back to 2 percent. But its main tool
+    for doing that is raising short-term interest rates, which can make borrowing more
+    expensive for farmers already facing high costs. For President Goolsbee, that's one
+    reason for hearing directly from those farmers. You didn't just listen today. You
+    also spoke. You delivered your message to the people here. There is one well-known
+    critic of the Federal Reserve who has suggested that the Fed should take a step back
+    and take a step forward. Maybe Federal Reserve officials speak too much. What's the
+    advantage there? And do you disagree with that sentiment?
+
+[00:08:08] SPEAKER_02
+    I mean, I'm out here in the 7th District talking to business people all the time,
+    and I think that it's important for me, as the representative out here, to explain,
+    here's how I see the economy, and here's what I'm hearing from you about what's
+    happening in the economy. That demystification project, I think we could have used a
+    little more demystification of who the Fed is and what the Fed does, because then
+    when you run into bumps in the road, fundamentally, if people don't know what the
+    Fed does, we're back into this dynamic where most people say they're familiar with
+    the Fed, they don't know what it does, but they think it's doing a bad job. I guess
+    I disagree a little bit. If anybody's saying that the Reserve Banks not be out in
+    their districts, I think that's a mistake.
+
+[00:09:07] SPEAKER_03
+    And what President Goolsbee heard in central Illinois was that the cost of doing
+    business is rising. At the local grain elevator, the harvest tells a similar story.
+
+[00:09:17] SPEAKER_01
+    Grain prices are up right now. They've been down all year. Just in the last month,
+    corn's gone from $4.50 to $5 a bushel, so that's helped out. That offsets some of
+    the lower yield. But the... The expenses are so high that it's still going to be a
+    tight year. All right. Thank you.
+
+[00:09:34] SPEAKER_03
+    Those are the kinds of signals Goolsbee takes back with him, not instead of the
+    national data, but alongside it.
+
+[00:09:41] SPEAKER_02
+    We come to a meeting here today, and I'm trying to gauge, do they see weakness
+    coming down the pipe, or do they see strength? And what you heard across the board
+    from multiple sectors was nothing about, about demand drying up, all about cost
+    pressures, the cost of fertilizer, the cost of diesel, the cost of shipping, the
+    cost of all of these things. That adds texture to this question of, is what's
+    happening problems for just the inflation side of the mandate, or are we facing
+    stagflationary direction shocks?
+
+[00:10:25] SPEAKER_03
+    And for Troy Uphoff, that means the view from his fields becomes, is one small piece
+    of a much bigger economic picture.
+
+[00:10:32] SPEAKER_04
+    As a farm, we've been in this area since 1842, and we have always been faced with
+    challenges. We were faced with the Great Depression. We've been faced with droughts
+    in 1936, 54, 83, 88, 2012.
+
+[00:10:48] SPEAKER_04
+    We've had hyperinflation during the early 1980s. So we've always faced these
+    adversities head on, and yet every year we improve by technology, and we improve by
+    technology. We improve our farms, and we continue that optimism of growing food for
+    the world. It's a privilege. I have the privilege of growing food for the world.
+
+[00:11:07] SPEAKER_03
+    A privilege and a perspective, giving us another window into the world, one not just
+    of numbers, but of faces, not just of prices, but of people.

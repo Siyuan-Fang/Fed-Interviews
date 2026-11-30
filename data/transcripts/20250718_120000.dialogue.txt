@@ -1,0 +1,324 @@
+# 20250718_120000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 37 turns
+# audio 00:16:54 | processed in 78s (13.0x real time)
+# generated 2026-08-14T00:58:44+08:00
+
+[00:00:00] SPEAKER_00
+    Let's talk about why we're losing the luxury of waiting. Have we lost that already?
+
+[00:00:04] SPEAKER_02
+    No, I think we haven't. Like I said last night, the headline numbers for the labor
+    market, what we're seeing, are okay. But it's like when you get underneath and start
+    looking at the data, the private sector is not doing as well as everybody thinks it
+    is. Like most of the, half of the employment growth we saw last month was in the
+    public sector, and that means the private sector is not doing particularly well. So,
+    I was just joking that, you know, if you're walking on a lake and the ice is frozen
+    and it sounds safe, but when you start hearing cracks, and that's what I feel like,
+    it's too late once you go through the ice. So, you've got to start prepping in
+    advance before you have that happen.
+
+[00:00:43] SPEAKER_00
+    How do you square that with what we've heard from corporate America so far? What
+    corporate America has told Lisa, sitting down with Scott Kirby of United Airlines,
+    talking about a rebound in the second half. What we've heard from the big banks so
+    far this week. How do you square what you're seeing in the data with what we're
+    hearing from CEOs?
+
+[00:01:00] SPEAKER_02
+    Yeah, I mean, when I talk to CEOs, I get the same thing. We're in just hold pattern
+    in terms of certainly the labor market. They're not hiring, they're not firing,
+    they're just watching. And that's kind of what you see in this underlying private
+    sector data. There's not much happening. So, it wouldn't take much to sort of tip
+    it. Now, could I be wrong? Absolutely. I mean, last year, we got a couple of weak
+    labor market reports that led us to cut in September. And then everything kind of
+    reversed and went back. So, I'm not saying that couldn't happen again. But it's just
+    we've constantly seen little bits of data continually coming down. The Beige Book
+    yesterday came out. Some other stuff that we get out of the jolts, quits rates,
+    hiring rates. These things are not indicating a super healthy private sector labor
+    market.
+
+[00:01:43] SPEAKER_00
+    As you know, you're facing potentially, and I stress potentially, negative supply
+    shocks on both sides of the mandate. I want to sit on the labor market just for one
+    further note. Immigration. How are you thinking about that when you look at a labor
+    market? At the moment, when we have people coming on the program, on Bloomberg
+    Surveillance, on Bloomberg TV, every single morning, 6 till 9, coming on here and
+    saying, look at the data, unemployment could stay at these levels even with job
+    gains of 50 to 100,000 because of tighter immigration. How does that factor into
+    your thinking as you look at the U.S. labor market?
+
+[00:02:13] SPEAKER_02
+    Well, yeah, the labor market doesn't necessarily have to be affected by it because
+    if workers flow in and they get jobs at roughly the same rate as the existing
+    workers, the unemployment rate doesn't change even though the labor force is higher.
+    If they go back out, the same thing happens. If they leave the employment and leave
+    the labor force, you don't see a big change in the inflation rate. Now, it can
+    potentially affect the break-even rate that you would need to have the market going
+    well. And that's what we're still trying to kind of get a sense of because you
+    basically brought five years of immigration forward. And, you know, of that eight or
+    nine million, most of them haven't disappeared. So they're still here somewhere.
+    Whether they're going to work, they're not going to work, but they're still here. I
+    don't... Where I think the immigration stuff, if immigration was a big factor, you'd
+    be seeing shortages and you might see some in, you know, some industries. But like I
+    pointed out, if you look at the new college graduate unemployment rate, it's 7%.
+    It's much higher than it has. These are not jobs that are being opened up because
+    immigrants are not coming in. That should be just the opposite. If immigrants are
+    leaving and these jobs are open, then the unemployment rate should go the other way.
+    So that unemployment rate... To me, it's telling me that immigration is not the
+    source of the problem. Firms are just holding off on hiring decisions. Even if their
+    earnings are doing well. That's just what I'm saying they're doing on the labor
+    side.
+
+[00:03:36] SPEAKER_00
+    I wanted to say there's a mutual friend of ours that feels like he's missing out
+    this morning. So I wanted to catch up with you as well.
+
+[00:03:41] SPEAKER_02
+    He's out in Victor, Idaho. He's having a good time, isn't he?
+
+[00:03:43] SPEAKER_00
+    Mike McKee joins us now. Good morning, Mike.
+
+[00:03:48] SPEAKER_01
+    Good morning, John. And good morning, Governor Waller. I would say I'm sorry I'm not
+    there with you, but I bet you're sorry you're not here with me. You got it.
+
+[00:03:54] SPEAKER_02
+    I've been there before. It's a nice place.
+
+[00:03:59] SPEAKER_01
+    You've made the case now a couple of times for a July rate cut. But how committed
+    are you? Are you willing to dissent at this meeting if the majority votes the other
+    way?
+
+[00:04:09] SPEAKER_02
+    Well, I never want to commit to an action before the meeting. Otherwise, if
+    everybody committed before, you don't even need to have the meeting, have a
+    discussion. So the goal is to always go to the meeting, sit down, listen to all
+    sides. People will try to convince me of their view. I'll try to convince them of my
+    view. And in the end of the day, you make the decision on what you think is the
+    right outcome and how the data is coming in. And right now, I laid out my case last
+    night. I don't think I could be any more clear, I hope, as to what my position is
+    and why I think we need to do this. It's just how I read the data and how I think
+    about going forward, how you respond to anything that involves tariffs.
+
+[00:04:51] SPEAKER_01
+    There's a lot of politics in this decision coming up, more than usual. And I'm
+    wondering. Governor Bowman has also suggested she would prefer a rate cut in July.
+    If two of you vote for a rate cut, if two of you were to dissent, would you worry
+    about the market reaction to that?
+
+[00:05:11] SPEAKER_02
+    You know, one of the things that has always bothered me since I took this job is the
+    criticism that we are nothing but groupthink. All the meetings are the same. Nobody
+    dissents. Nobody does anything. And I think this is healthy. I think this is a
+    turning point in the way we want to think about policy. Some people don't want to
+    cut. Some do want to cut. But coming out and making the case either side, that's
+    good, healthy debate. Otherwise, if we're always going to do the same, the joke is
+    why don't you just have one person set policy and send the other 18 FOMC members
+    home? So this is healthy. I think this is what you want to see in a democracy. You
+    want to see policymakers have serious, open discussion about where policies should
+    go. It doesn't mean anything about politics or anything else. It's make the economic
+    argument and then see if you can convince others to go along with you. And that's
+    all I'm trying to do.
+
+[00:05:58] SPEAKER_00
+    We totally agree with you, for the record. We were sick of the groupthink, and it's
+    good to have dissent. Mike essentially is asking if you will dissent at the end of
+    this month. Is there value in dissenting on the FOMC?
+
+[00:06:09] SPEAKER_02
+    Well, I mean, it's often the case that you dissent if you make it very clear you
+    think at this moment in time this is an important thing to do. If you were to go in
+    and do kind of a jihadist, I'm going to dissent at every single meeting no matter
+    what happens, then you don't even have to show up.
+
+[00:06:25] SPEAKER_01
+    Everybody knows what you're going to do.
+
+[00:06:27] SPEAKER_02
+    So it is important to make sure that if you dissent, you do it carefully and you
+    have the right reasons, and it's not going to turn into a serial dissenting
+    potential case. I mean, that's how I take my job, seriously and responsibly. So I
+    only would think about doing this. I dissented on the balance sheet slowdown earlier
+    this year because I felt like that was not needed. And that's kind of the situation
+    we're in now.
+
+[00:06:57] SPEAKER_01
+    Chris, if you do cut. The markets will go one way. If you don't, they'll go another,
+    perhaps. How critical is it to get to a rate cut fairly quickly? You've mentioned
+    the danger to the labor market. But if you do wait until September, is that going to
+    be too late?
+
+[00:07:16] SPEAKER_02
+    Well, that's kind of the debate. What does it mean to wait six weeks? Is it that
+    critical? And the answer is probably not. It could be. But it's also the reverse.
+    Why wait until September if it's just six weeks? That's exactly the thing. It
+    doesn't kind of matter. Just start thinking about, do I want to wait and risk
+    something happening? This is what we saw last summer, by the way. We left July. We
+    left rates. And then, boom, we got a very weak, bad labor market report. The
+    unemployment rate jumped two-tenths. Payrolls went way down from where they were.
+    And people were screaming at us last August, you guys should have cut in July. So
+    one month can't. It always is one month. Just remember that. It's just one month.
+    But we live in a world in which we have to respond to real-time data to kind of
+    sense of where the economy is going. And I've always said if you worry about long
+    and variable lags, which everybody always talks about, the whole point of that is to
+    get ahead of it, not wait for it to happen, and then take a policy action that takes
+    quarters or months down the road to actually have any impact.
+
+[00:08:19] SPEAKER_00
+    The new worry is tariffs. We've just had a six-minute conversation with you about
+    monetary policy. You've built a case for lower interest rates, and no one's talked
+    about trade or inflation. Two assumptions in your speech yesterday, two important
+    assumptions. A large share of tariff increases won't be passed through to consumers.
+    Any increase would fade over the next year or so. What data underpins that
+    conclusion?
+
+[00:08:40] SPEAKER_02
+    Well, one, it's just, first, it's just economic theory. So you put on a tariff, as
+    long as it's a one-time tariff and that's it, that's a one-time price effect. I
+    mean, this is economic theory. You could not get in any serious economic model
+    persistent inflation from that. You would have to cook up some other amplification,
+    You would have to cook up some other amplification, You would have to cook up some
+    other amplification, You would have to cook up some other amplification, You would
+    have to cook up some other amplification, and that's what people talk about. Wages
+    will start going up and everything will get out of control. You're not seeing that
+    at all. This is just not those kind of amplification mechanism or wage price spirals
+    aren't happening. Tariffs are a tax and in public finance, you learn that you may
+    levy a tax on a firm, but who bears the incidence of the burden of that tax can be a
+    group of people or one person, not necessarily the firm. So this is what I've heard
+    from a lot of firms. If there's a 10% tax, they'll force their suppliers to eat some
+    of that cost. Workers may eat some of that cost in terms of less hiring and things
+    like that. The firm will take it out of their profit margins. And then lastly, some
+    of it will get passed on. And as I mentioned last night, I've heard this for months
+    now, like the rule is 10%. It's roughly rule of thumb is a third, a third, a third.
+    Suppliers will eat a third, firms will eat a third, consumers are going to eat a
+    third of that tariff. So if you eat a third of it and it's 10%, like I've been
+    arguing, this is like three times, three tenths of a three basis, three tenths on
+    the inflation rate for a few months. And that's it. And it'll persist. If you do 12
+    month over 12 months, that base effect will not go away for a while. And then it'll
+    just drop off a cliff. So that's why I've been arguing. You want to look at like
+    three months and six months to see if these tariff effects pop up and then go away.
+    And so that's more critical than looking at 12 months.
+
+[00:10:27] SPEAKER_01
+    Yes. But the way the president is putting these tariffs on might not match up with
+    theory, Chris. The Smoot-Hawley tax was passed and came into effect on a certain
+    date. The president has not yet put on most of these tariffs. They're in theory
+    still coming. And we still haven't seen the Section 232 tariffs for the most part,
+    the national defense tariffs that he wants to put on semiconductors and
+    pharmaceuticals, et cetera. So if the process is stretched out, consumers could be
+    hit by a series, an ongoing series of tariff increases. And given what they've just
+    been through, isn't there a danger that inflation psychology starts to seep in?
+
+[00:11:04] SPEAKER_02
+    Well, that's exactly the point. All my examples, Ben, is if you put the 10% uniform
+    tariff on and keep it roughly in that range, then what I've described is what will
+    happen. If there's constantly a sequence of higher and higher and higher tariffs,
+    then you are going to get this rolling potential impact on prices. That's true. If
+    it's still just a question of delaying it, that doesn't change my argument. Whether
+    you see the spike in July or it happens in June or August or September, when it
+    happens is irrelevant for the economics. That's a non-starter of an argument. Firms
+    could also just spread it out in smaller increments over several months. The total
+    effect still ends up being the same. They just get there in a later fashion, and
+    it'll be smaller amounts. So the bigger thing is if we just continually get another
+    wave of tariffs, another wave of tariffs, another wave of tariffs, that's when
+    things become more problematic, thinking about what's going to happen with
+    inflation.
+
+[00:12:01] SPEAKER_00
+    You don't think the Federal Reserve should wait. I just want to talk about the
+    experience of last year. I think Lisa's done a fantastic job of covering this over
+    the last six, seven, eight months. The move we saw last year, 100 basis point
+    reduction in interest rates on fed funds, and then we saw a corresponding move of
+    100 basis points higher at the long end of the yield curve. Yields down did not
+    happen. It was yields up and mortgage costs up as well. How do you think one
+    informed the other? And how might that shape your approach to cutting interest rates
+    this time around?
+
+[00:12:30] SPEAKER_02
+    Well, I think last September there was a lot of... Remember, the long-term rates
+    were going down through August and early September. This was not any contradiction
+    in what we were doing. It's just after the September meeting, the data just came
+    back in the opposite way. Growth was up. Productivity was up. Employment suddenly
+    took back off. And then you have real growth expectations being much higher. We were
+    seeing productivity growth and GDP growth at close to 3%. So in that case, long
+    rates go up anyway. So it's not necessarily there was some counterreaction to what
+    we were doing. I never saw inflation expectations adjust that caused all this.
+
+[00:13:06] SPEAKER_00
+    You don't think it was the market questioning your commitment to the inflation
+    mandate?
+
+[00:13:10] SPEAKER_02
+    If it would have been, you'd have seen inflation expectations in the market, not the
+    Michigan thing. But we didn't see it. I mean, inflation expectations stayed fairly
+    anchored all through this rise. So I think the increase in long rate was just all
+    the data was coming in for a better, stronger economy. Then we thought it was going
+    to be in September. That's fine with me. You know, sometimes you're going to do
+    these things taking a shot that I want to make sure we don't have a hard landing.
+    And as I said, with any kind of an insurance cut, sometimes you don't need the
+    insurance. It didn't work out. But that doesn't mean you go back and say, oh, that
+    was a stupid decision to make.
+
+[00:13:44] SPEAKER_00
+    Market-based expectations of inflation. Let's sit on this. There are clear and
+    obvious threats to the central bank's independence right now. Every single day on
+    this program, we're quoting the president, calling the chairman too late, and going
+    after lower interest rates. And I think a way that you and I can have this
+    conversation without addressing those calls directly is to think about what's
+    happening with inflation expectations. Do these threats threaten to de-anchor
+    market-based inflation expectations? And is that something you and the committee
+    might become increasingly sensitive to in the months to come?
+
+[00:14:15] SPEAKER_02
+    Well, like I said, I look at the... You know, after the tariffs coming on, everybody
+    was worried about de-anchoring expectations, particularly after some of these
+    Michigan surveys came out. But I always look at the market-based expectations
+    because money... People have money in the game. Firms are making decisions on what
+    their chief economists are saying. And if those things are wrong, they're going to
+    lose a lot of money. So I've always paid more attention. I haven't seen much in the
+    way of market expectations being unanchored in any ways you want to measure them,
+    any forward... Now, in the near term, of course they might go up because you would
+    see inflation in the short term. But in the longer-term ones, I'm not... I'm not
+    seeing it. So either the market is just dismissing all of this as chatter and noise,
+    or at some point, if something happens such that it becomes much more serious, then
+    you might see a discreet jump. And then, you know, that's going to be a problem for
+    everybody.
+
+[00:15:10] SPEAKER_01
+    One of the questions that we get all the time, Chris, from people on Wall Street
+    is... Or one of the posits they make is that all this criticism of the Fed is
+    hurting Fed credibility and that the next chairman's going to have a tough job
+    because there are going to be expectations for the next chairman set by the White
+    House rather than by the economy. Do you feel that inside the building? No.
+
+[00:15:35] SPEAKER_02
+    To be absolutely honest, we just do our job every day. I go in, I just focus on my
+    work on monetary policy payments and oversight of the reserve banks. That's what I
+    do. I let this stuff go and then just try to focus on my job. And I think that's how
+    all of us are proceeding with this. I mean, at the end of the day, the president
+    winning, whoever they choose, you're going to have to have somebody that has
+    credibility with the markets or you will see, as Jonathan was just talking about,
+    you're going to see inflation expectations spike. You will not get lower interest
+    rates. You will get higher interest rates. This is well known. We've seen this
+    everywhere around the world when this happens. And I know Scott Besson knows this.
+    So this is not something that is lost on anybody.
+
+[00:16:19] SPEAKER_00
+    You've been nominated by this president for the seat on the board. Yes. You were
+    previously director of research for Jim Bullard way back then. Is it a position you
+    would like?
+
+[00:16:28] SPEAKER_02
+    Is it something you would like to do in the future? Look, in 2019, the president
+    contacted me and said, would you serve? And I said, yes. If the president contacted
+    me and said, I want you to serve, I would do it. But he's not contacting me. Well,
+    say if he does. If he says, Chris, I want you to do the job, I'll say yes. But he's
+    not talking to me. So that's it.
+
+[00:16:49] SPEAKER_01
+    That might change.
+
+[00:16:50] SPEAKER_02
+    It's a hypothetical that isn't relevant. That might change, sir.

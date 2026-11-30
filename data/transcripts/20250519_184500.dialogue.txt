@@ -1,0 +1,195 @@
+# 20250519_184500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 22 turns
+# audio 00:10:52 | processed in 52s (12.6x real time)
+# generated 2026-08-14T00:52:03+08:00
+
+[00:00:00] SPEAKER_00
+    You've been on Bloomberg's Odd Lots and you were on another network this morning, so
+    we're going to stipulate that things are uncertain in the economy and you don't
+    exactly know where policy is going to be. And let me ask you a couple things in
+    different areas. Monetary policy works through the markets. And I'm not talking
+    about the judgment of market people, but do you think that market rates are
+    essentially where they should be given where your rates are at this point?
+
+[00:00:31] SPEAKER_01
+    That's all. First of all, good to have you here. I'm really always happy to speak on
+    Bloomberg. What I would say is this. The market is trying to process a lot at this
+    point. And where our rates are, I think, are mildly restrictive in the marketplace,
+    trying to get inflation back to our 2% target because it's been too high for too
+    long. I think the rest of it is really about perceptions of risk in the marketplace
+    and uncertainty and the volatility that might be present. And I think the rest of it
+    is really about perceptions of risk in the marketplace and uncertainty and the
+    volatility that might be present. The market in the market, I think, leads to there
+    being an extra premium on it. And so the market will decide what its price needs to
+    be. But it doesn't surprise me very much that we see it at a higher level relative
+    to the things that we've done with our rate in the last year.
+
+[00:01:15] SPEAKER_00
+    Well, we've got the downgrade now that pushed rates up early this morning and
+    overnight and then it started to fade back a bit. The same thing that sort of
+    happened after Fitch and S&P did their downgrades. Does it worry you that... they
+    are not pricing in more of credit risk to the United States, given that we're no
+    longer AAA.
+
+[00:01:38] SPEAKER_01
+    Well, you'll have to talk to the Raiders about sort of how they interpret these
+    things. What I would say is this. So much of our economy is based on faith that we
+    will deliver on the things that we say that we've promised for the future. When you
+    start to see the markets waver a little bit, I think people are asking the question,
+    do we still have that same level of faith? I think the sign that rates have started
+    to come back down and the markets are sort of returning back to a normal stasis, I
+    guess that they think there is that likelihood moving forward, and we'll just have
+    to see where it goes. I mean, I always want to make sure I understand what the price
+    of credit and debt is, but the markets will make a determination of that on their
+    own.
+
+[00:02:23] SPEAKER_00
+    Well, if they are higher and stay higher as they are right now, does that affect
+    your calculation? Does that affect your calculation of what you have to do?
+
+[00:02:30] SPEAKER_01
+    Well, it depends. You know, one of the things that will be interesting to see is how
+    businesses and consumers respond to the environment. What I'll say is, because of
+    the word that you said at the very beginning, uncertainty, we know that many
+    businesses and many families are really holding tight to see sort of how this all
+    sorts out. And we'll just have to see how the changes in pricing in bond markets and
+    other markets translates into different strategies, moving forward. I do think the
+    stasis that we have right now is one reason why I think it's appropriate for us to
+    be waiting on our policy as well. And we'll just have to see how this all plays out.
+    I'm hopeful that as we get through the summer, we start to get more clarity on
+    exactly where things are going to settle out in trade policy and other factors.
+
+[00:03:19] SPEAKER_00
+    Well, I know you've got your people working on this, but is it going to be hard, do
+    you think, do they tell you, to separate out tariff effects from just secular
+    movements? Do you think there's going to be a difference in both sides of your
+    mandate?
+
+[00:03:31] SPEAKER_01
+    Well, I'm not sure that you can really do it so cleanly. What I would say is, when
+    we talk to businesses, what they tell us is they've got a plan based on a projection
+    of where things would be. Tariffs have evolved over time and it looks like some of
+    those levels are going to be higher and we have to just see what they decide needs
+    to change in those plans. Today, they're telling us that if tariffs don't get too
+    high, that they can sustain with the level of employment that they have and they
+    don't necessarily have to turn to laying people off. But they say, you know, we
+    don't know and so we're going to wait and we're just going to watch. And on the
+    inflationary side as well, all the models say that the level of inflation that we
+    have is going to be upward, put upward pressure on prices. So we're just going to
+    have to see what the negotiations turn out to be and then at that point, we're going
+    to have to see what the negotiations turn out to be. And then at that point, we'll
+    have a better sense of how much we're going to have to do on our side to keep both
+    the employment mandate and the stable prices mandate close to our targets.
+
+[00:04:37] SPEAKER_00
+    You said this morning you thought it would be three to six months before you get
+    clarity. Does that mean that any kind of Fed action is going to be off the table
+    until at least September?
+
+[00:04:49] SPEAKER_01
+    Well, OK, there's an if and then a then. I would say, look, if it takes negotiations
+    a longer time to settle things out, we have another. The 90 days on China, for
+    example, that starts to push much further into the summer, in which case we won't
+    actually know what the true effects are going to be for several months after that.
+    If that's how it plays out, then that's then. Sure, I think. And right now, I would
+    say in my SCP, I have one cut only for this year because I think this is going to
+    take longer to resolve than it might have otherwise. But things could go faster. It
+    could be the case that these negotiations bear a lot of fruit. We know what the
+    numbers are. And they perhaps come in lower than people are expecting. In that case,
+    we may be able to pull forward some of our actions because there may not be as much
+    that we need to do in terms of managing the price level.
+
+[00:05:39] SPEAKER_00
+    Well, I know it's a surprise that the president keeps changing his mind about
+    tariffs. So what does clarity look like to you?
+
+[00:05:46] SPEAKER_01
+    So for me, I would say where clarity is, where businesses feel like they know what
+    the lay of the land is, what the rules of the road are likely to be and are making.
+    And I think that's where we're going to be moving forward based on that. You know,
+    when I talk to a lot of folks, when I do talk to chambers of commerce and the like,
+    I always ask the question, how many people here think that the rules we have today
+    are the rules we're going to have a month from now and no hands go up? That, to me,
+    says we don't have clarity. What I would look for is at some point all the hands to
+    go up. And then I know and I'll have some confidence that when they tell me what
+    they're going to do with their workforce, when they tell me what they're going to do
+    with their pricing, that's actually what will turn out. And at that point, then I'll
+    have a much better sense. I can come back with my team. We can figure out exactly
+    what we think an appropriate path the policy would be. And then we'll move forward
+    with that.
+
+[00:06:38] SPEAKER_00
+    Given that no hands are going up at this point, when we get an SEP from the Fed or a
+    dot plot or your argument for one cut this year, should we take any of that
+    seriously?
+
+[00:06:50] SPEAKER_01
+    Well, you take it as seriously as you want. I say, look, for most times, actually,
+    whenever I do the SEP, it's a point in time, it has a narrative about where the
+    where I think the economy is going to go. The economy goes that way and that's
+    exactly what we'll do. If it doesn't, then I'll pivot to something else. I think
+    that's really the way to look at it. But also recognize that in the SEP submissions,
+    there's a whole narrative in the back that most people don't pay attention to, which
+    tries to describe some of the things that are embedded in the narrative. And I think
+    those narratives will be particularly important moving forward to determine how much
+    to take on. I think that's very important for us to be able to turn our attention
+    and our views and our
+
+[00:07:31] SPEAKER_00
+    expectations on board as to an expectation about where our policy will go. Speaking
+    of unemployment, the chairman put out a memo on Friday saying that the system was
+    going to cut 10 percent of its workforce. How is that going to affect the Atlanta
+    Fed?
+
+[00:07:44] SPEAKER_01
+    And what kind of divisions are affected? Well, I would say we are always looking for
+    ways to find efficiency. And I when I took this job, I was committed to making sure
+    that we use our resources in the most efficient way possible. announced this on
+    Friday. I'm talking with my colleagues across the system. We've always been thinking
+    about ways to do efficiencies and we'll come up with a plan moving forward. But this
+    is something that, look, businesses come on Bloomberg all the time and tell us, and
+    tell you that where they're going to restructure. I would look at this not as
+    anything different than that.
+
+[00:08:18] SPEAKER_00
+    Is this in any way a response to the Doge cuts that are going through Washington?
+
+[00:08:23] SPEAKER_01
+    Well, this is the president, this is the chair's directive. You'll have to talk to
+    him about that. I would say I've been having discussions about efficiencies in our
+    bank and in the system for pretty much the whole time I've been here. And we'll
+    just, I'm looking forward to the discussions to figure out how we're going to do
+    this. I would also say, look, the 10% number is going to be moved on in a number of
+    different ways. So our annual attrition rate is about 8%. So we're going to take our
+    time. We want to do this in a strategic and intentional way so that we don't degrade
+    our capabilities. As we adjust our workforce level.
+
+[00:09:00] SPEAKER_00
+    Another subject, the framework review. The chair said last week at the conference in
+    Washington that the shortfall idea maybe didn't work as well as you thought. Are you
+    assuming that that's going to go away in the new framework?
+
+[00:09:16] SPEAKER_01
+    So I don't know about that. I think for me, one thing that I think would be quite
+    positive, and the chair said this as well, is that our framework statement has to
+    apply in a broad set of economic context. When we did the last one, there was a
+    belief, I think, that was widely held that inflation was going to be lower as a
+    baseline and that we would be close to the zero, effective zero bound for, as our
+    steady state. And it turned out that that wasn't the case. So I would look for
+    adjustments that allow us to allow actually everybody in the public to see the
+    framework and be able to apply it in a way that works for whatever circumstance
+    arises.
+
+[00:10:01] SPEAKER_00
+    One last question. And to steal a bit from a panel that's going to be here tomorrow,
+    as you look at the framework, you're talking about the policy, the way you look at
+    policy. But what about an operational change like to demand driven reserve levels as
+    opposed to ample reserve, something broader for the Fed?
+
+[00:10:23] SPEAKER_01
+    Well, that's going to be a much larger discussion. And I think the chair said pretty
+    clearly, he wanted to really focus on the things we're focusing on. How are we
+    talking about our addressing both the inflation approach, and the employment
+    approach to make sure that there was clarity on that. I expect in the years to come,
+    we'll have a lot more conversation about, you know, ample versus other types of
+    reserve regimes to implement our policy.

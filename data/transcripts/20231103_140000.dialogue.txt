@@ -1,0 +1,86 @@
+# 20231103_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 12 turns
+# audio 00:03:57 | processed in 17s (13.9x real time)
+# generated 2026-08-13T23:42:21+08:00
+
+[00:00:00] SPEAKER_02
+    Richmond Fed President Thomas Barkin joins us now to weigh in on all of it. We also
+    have our own Steve Leisman, of course, joining us at Post 9 as well. Good morning to
+    both of you. So, President Barkin, first impressions? Looks like a pretty weak jobs
+    report. What do you think?
+
+[00:00:15] SPEAKER_01
+    Well, I've been saying that there's been this disconnect between the data we're
+    seeing and what I'm hearing on the ground, and I really do believe in listening to
+    what I'm hearing in the economy. What I've been hearing is normalizing. Labor market
+    in better balance, supply's been getting better, demand's coming off, particularly
+    in places like professionals. It's still hot in skilled trades. You still hear a lot
+    of heat in skilled trades. But I wasn't surprised. Frankly, it was welcome to see
+    that the gradual lessening that we've been expecting is continuing.
+
+[00:00:46] SPEAKER_02
+    So, does that mean you can be done raising rates?
+
+[00:00:48] SPEAKER_01
+    Well, you went right to it, didn't you, Sarah? That's the question. I'm not going to
+    prejudge that. I value the optionality of seeing what we're going to see in the
+    data, and in particular, we're going to get two inflation reports between now and
+    the next meeting. And I think that's what's going to matter to me.
+
+[00:01:02] SPEAKER_02
+    Well, it feels like you guys want to be done. Like, you feel like you've done
+    enough, right, and you want to see it manifest in the economy. Is that accurate?
+
+[00:01:11] SPEAKER_01
+    What I'd say is we want to be done with inflation. But you want to try to do it. You
+    want to trust that, but you want to verify that. So, I'd very much like to see
+    inflation continuing to come down. That's what I'm focused on.
+
+[00:01:20] SPEAKER_00
+    Tom, I get to ask the Fed chair one question. So, you have the opportunity here to
+    answer the second question I would have asked him, which is, at least in the wake of
+    the meeting, and certainly even before the meeting, the market has begun to price
+    out an additional rate hike. Are you comfortable with how the market is priced in
+    that regard, in the sense that are you afraid you're losing optionality to come back
+    and hike again?
+
+[00:01:43] SPEAKER_01
+    Well, I'd like to think the market... I think the market's responded to the data.
+    And so, what we saw today was data that showed a gradual lessening of the job
+    market. I think that's what those who would like to not see another rate hike would
+    want to see. We'll see what the inflation comes in. And if the inflation comes in
+    relatively hot, the market will react, I'm sure.
+
+[00:02:00] SPEAKER_00
+    If it does come in hot, this idea of doing one more quarter point, it seems almost
+    superfluous, right? I mean, if you have inflation that remains high, another quarter
+    point ain't going to fix it, is it?
+
+[00:02:12] SPEAKER_01
+    Well, you could say that about every one of the things we do. I think the question
+    is, does 25 basis points matter or not? I do think the notion of expectations
+    matters a ton. And if you're going to not respond to inflation when it shows
+    elevated, I think expectations will respond to that. And so, I'm not sure 25 basis
+    points in the end is the answer to all the world's problems. But I do think if
+    you're going to take care of inflation, you've got to respond if it shows up.
+
+[00:02:35] SPEAKER_02
+    You want inflation to be over. How will you know when to declare victory? So, we're
+    at, what, almost 4% on core inflation. 2%. You're not going to wait all the way
+    until it goes down to 2% until you say you're done, right?
+
+[00:02:51] SPEAKER_01
+    Well, I'm focused very much at this point of trying to understand the behaviors of
+    price setters. And if you go back to 20, 30 years, price setters have been beaten up
+    by the combination of e-commerce, globalization, access to new supply, and the power
+    of big box retailers. And if you go to 2018, 2019, you talk to those folks, you
+    found people who really weren't into raising prices. Didn't think they had the power
+    to it. I'm out there talking to price setters now. And there are some who've taken a
+    step back and said, okay, we're on the back side of this. Apparel would be a good
+    example of that. But I still do talk to price setters who are looking to get more
+    price. Look at the big consumer products manufacturers. They're interesting to look
+    at their earnings. 2019, 2018, price up 1% or 2%, volume up 1% or 2%. In the midst
+    of the inflation area, price up 12%, 13%, 18%. Volume pretty steady. We're still
+    seeing price of those big manufacturers up 7%, 8%, 9%, 10%. Volume's starting to
+    come off. But I'm looking for the point where they're no longer taking outsized
+    price increases because they're worried the volume in the market won't sustain it.

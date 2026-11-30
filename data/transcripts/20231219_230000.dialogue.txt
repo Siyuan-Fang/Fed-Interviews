@@ -1,0 +1,141 @@
+# 20231219_230000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 17 turns
+# audio 00:07:50 | processed in 28s (16.6x real time)
+# generated 2026-11-30T10:04:36+08:00
+
+[00:00:00] SPEAKER_00
+    White House Press Secretary talking about the disconnect. Let's talk about the U.S.
+    economy with Austin Goolsbee, President of the Federal Reserve Bank of Chicago.
+    Austin, good evening. Thanks for coming.
+
+[00:00:10] SPEAKER_02
+    Yeah, it's kind of you to have me back, Brad.
+
+[00:00:12] SPEAKER_00
+    You know, we just heard some of this, the White House trying to deal with this
+    disconnect. Take a look at this. The economic gains under President Biden, the Dow
+    is up almost 20 percent, jobs added 9.9 percent, hourly wage average 14 percent, the
+    new median home prices up 9.7 percent. But then look at this poll. Biden economic
+    policy impact. Has it helped you? 14 percent. Has it hurt you? 46 percent. We've got
+    this Fox poll. It has these numbers. Have you been helped? I mean, that's a major,
+    major difference. Austin, how do you explain that?
+
+[00:00:51] SPEAKER_02
+    I don't know that I can explain it well. And I try to avoid the political context of
+    that in the case of the Fed. As you know, the Federal Reserve Act gives the Fed a
+    job to maximize employment, stabilize prices. So if you look at the employment side
+    of the numbers that you described. They've been extremely strong. If you look at the
+    inflation side, while we've saw improvement in 2023, they haven't been good. We had
+    inflation. We've been dealing with an inflation crisis similar to the crisis facing
+    a lot of the advanced economies. Normally, the Fed, since it's by law, has to care
+    about the actual numbers. That's where our main focus has been rather than on how do
+    people feel it. And the only thing I will say is we always cared about consumer
+    sentiment because it was a good leading indicator of actual consumer spending. But
+    over the last 10 years or so, its role as an indicator of consumer spending has kind
+    of broken down. So for whatever is the reason that's driving that divergence, which
+    has never been bigger between the actual numbers and how people feel. Right. It's
+    it's less on the front radar. It's less on the front radar screen for the Fed
+    because our job is to look at the at what the actual.
+
+[00:02:16] SPEAKER_00
+    Yeah, well, let's talk from Fed perspective about is it a concern that wages have
+    not kept up with inflation? And maybe this explains some of this, the feeling part
+    of it.
+
+[00:02:28] SPEAKER_02
+    Yeah, I look, I think there's there's an element of the cost of living that always
+    becomes an issue when there's inflation. And that for sure, over the last two, three
+    years has been the biggest negative in the economy. Has been that we missed so badly
+    on inflation. And like I say, that's a that's a dilemma that's facing all the
+    central banks and all the advanced economies of the world. I think the other things
+    that in the past have been correlated with people not feeling it are very public
+    prices like price of gasoline, price of groceries. They tend to have an outsized
+    impact on how people feel, tends to lag a bit, actual economic conditions. It takes
+    a while for that to work its way. Through and there is always a partisan component
+    that that has risen up when Donald Trump's the president, Democrats reporting they
+    don't feel it on the economy. When Joe Biden's the president, the Republicans say
+    and they don't feel it on the economy. So there are a lot of factors that are
+    floating around in there.
+
+[00:03:29] SPEAKER_00
+    If the Fed is still serious about meeting that two percent goal for core inflation,
+    is it helpful for the Fed and the chairman to be talking about as many as three rate
+    cuts in the next year in 2020? Yeah, I think that's a good question. Yeah, I think
+    that's a good question. Yeah, I think that's a good question. Yeah, I think that's a
+    good question. Yeah, I think that's a good question. Yeah, I think that's a good
+    question.
+
+[00:03:42] SPEAKER_02
+    I love that you've identified the Fed has an explicit target for inflation. We're
+    trying to get the inflation rate down to two percent. It got up as high, the
+    headline inflation, as nine percent. We made a lot of progress in 23. Hopefully
+    we'll continue to make progress in 24 to get down to target. We've had this euphoria
+    that broke out in the stock market when they perceived that the Fed was, was, was
+    deciding that it was going to be looser. I think maybe they got a little ahead of
+    themselves because what the Fed's decisions are about meeting by meeting. They're
+    not, we don't decide things in the future. We're going to see what the conditions
+    are. If inflation continues to come down to target, then the Fed can reconsider how
+    restrictive it wants to be. But if inflation turns around and starts going back up,
+    I, it just feels like people might have, might have got a little too ahead of
+    themselves.
+
+[00:04:44] SPEAKER_00
+    Well, and clearly it was perceived that you thought that because after the Fed
+    chairman, Jerome Powell talked and said it may become appropriate to begin dialing
+    back. And this is a topic of discussion. Reuters had a write up, says Goolsbee
+    confused by market reaction to Fed chiefs rate cut remarks saying we don't debate
+    specific policies speculatively about the future, which I guess is what you're
+    saying right here.
+
+[00:05:06] SPEAKER_02
+    Yeah, that's what I'm saying here. It's not a contradiction to what I saw. Jay
+    Powell's. Press conference. He didn't say anything that I disagreed with the
+    reaction to what the market, the market's reaction seemed to not be rooted in how
+    the FOMC actually works. Well, that is the open market committee decides on today's
+    policy. They don't decide on what are we going to do and commit ourselves six months
+    from now. That's not how it works.
+
+[00:05:34] SPEAKER_00
+    This is not this is on the edge of politics, but it still falls under the Fed. The
+    market's clearly getting this boost. From all the talk about possible rate cuts in
+    twenty four and critics would say that you're putting your finger on the scale in an
+    election year to affect how the economy looks. Kevin Hassett held your previous job
+    when you were at the Obama administration. Here's what he said on Larry Kudlow.
+
+[00:06:01] SPEAKER_01
+    Inflation is not under control, but what is under control is the Federal Reserve and
+    it's under control by the Democrats. You have to understand that. And so what's
+    going to happen is that they're going to. And so what's going to happen is that
+    they're going to reduce the economy in an election year by giving us rate cuts for
+    Joe Biden.
+
+[00:06:14] SPEAKER_02
+    Is he wrong? I don't think that's not you can see the minutes of the Federal Open
+    Market Committee and you can see it's not about politics. So I think he's wrong
+    alleging that that's a political moves. What drives the Fed's decision at this point
+    is we have met the employment side of our mandate and we have failed on the
+    inflation side of the mandate. Like I say, we've been. Making progress and the thing
+    that will determine whether we can loosen or be less restrictive and consider that
+    is whether we're getting inflation down. If not, you will not see, in my opinion, I
+    don't think there will be justified any rate cuts unless you see progress on the
+    inflation.
+
+[00:07:02] SPEAKER_00
+    Are you concerned the price of gold is going up to 2050 that may signal this uptick
+    in inflation?
+
+[00:07:09] SPEAKER_02
+    Well, from the market, I don't think that the market going up, that they're being
+    happy. We've got to be careful not to get in a circle. The market's going up because
+    they think they're going to cut. It's it's doesn't work the other way that we should
+    not be bullied at the Fed, in my view, by what the market wants. That's not in the
+    mandate. The mandate is get the maximum employment and get the inflation rate down
+    to two percent. Doesn't say anything about. Make the stock market happy.
+
+[00:07:40] SPEAKER_00
+    Austin Goolsbee, we appreciate your job different than a previous job that I've
+    talked to you about in this in this vein. But thank you for talking about the U.S.
+    economy.
+
+[00:07:49] SPEAKER_02
+    It's great to see you again, Brett.

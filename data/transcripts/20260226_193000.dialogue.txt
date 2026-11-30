@@ -1,0 +1,72 @@
+# 20260226_193000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 11 turns
+# audio 00:03:54 | processed in 15s (15.2x real time)
+# generated 2026-11-30T10:47:20+08:00
+
+[00:00:00] SPEAKER_00
+    the rates. As long as we're seeing the progress on inflation that people are
+    forecasting, I have some confidence rates can come down several more times this year
+    in 2026. I just don't want to front load it too much before we actually have the
+    evidence that the inflation is headed back where we want it.
+
+[00:00:22] SPEAKER_03
+    Well, I think we can overheat the economy. Let's not. And the kind of the argument,
+    it was before I was at the Fed, but the argument of back in the stimulus time
+    surrounding COVID was precisely that too much stimulus had overheated the economy
+    and that's where the inflation rate was.
+
+[00:00:55] SPEAKER_00
+    So, I want us just to be careful. As I say, I am, it looks like one of the more
+    optimistic folks on the committee of how much rates can come down in 2026. I just
+    don't want us to front load it and count on the inflation going away and being
+    transitory because the country got burned by that.
+
+[00:01:15] SPEAKER_03
+    I'm curious how you would, having known you for several years now, a little more
+    than that, I'm curious how you would characterize the current state of the economy.
+    Because obviously there are those who say that they'd like to see those prices come
+    down a whole lot more, but there are folks who are enjoying a record-breaking stock
+    market. Inflation has slowed greatly from the past few years, Austin. You've got oil
+    prices now under this administration down 15 percent, gas prices down 6 percent. A
+    lot of those food prices have come down. This was an interesting moment. I believe
+    this happened on The View earlier when a CNBC reporter was the guest host of The
+    View. And she seemed to have sort of shocked the host when she said this. Listen.
+
+[00:01:58] SPEAKER_02
+    I do want to ask you about the market because it seems that the market doesn't
+    really pay attention to who is president. The market does what it does.
+
+[00:02:07] SPEAKER_01
+    Actually, the market likes who's president, I think. Really? Oh, interesting.
+    There's a lot of upbeat sentiment from companies and from investors about policies
+    that are helpful for growth, you know, deregulation.
+
+[00:02:21] SPEAKER_03
+    This is, I note, that the U.S. stock market. It's up 14 percent since Inauguration
+    Day. It's up over 18 percent since Election Day. What did you think when you heard
+    that?
+
+[00:02:34] SPEAKER_00
+    Well, as I say, the Fed, by law, we're supposed to look at only two things when
+    we're setting interest rates, prices and employment. There's nothing in there that
+    says make sure the stock market is happy or financial markets. That said, I think
+    there's one group of people think that there is. Is a bubble and that AI data
+    centers and and everything in that space is what's driving the economy. And Sandra,
+    what I would say is I think the economy has been solid. It's growing. Growth is
+    decent. I think the job market has been stable and the strongest thing we've got
+    going is not AI data centers. It is the American consumer. If you look at consumer
+    spending, that was the thing that drove growth in twenty twenty five. And that's a.
+    Traditional source of growth that's hopefully a little less bubble oriented, a
+    little less bubble centric. So I see steadiness, though, with still continuing
+    uncertainty when we're out talking to businesses, particularly about some policies
+    like what is the tariff rate going to be in six months?
+
+[00:03:44] SPEAKER_03
+    Got it. Always interesting analysis and good to have you back on the show, Austin.
+    Good to see you.
+
+[00:03:50] SPEAKER_00
+    Yeah, it's always great to see you, Sandra. Thank you for having me.
+
+[00:03:52] SPEAKER_03
+    Yeah, thank you, John.

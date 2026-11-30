@@ -1,0 +1,177 @@
+# 20250620_200000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 19 turns
+# audio 00:09:40 | processed in 38s (15.4x real time)
+# generated 2026-11-30T10:16:44+08:00
+
+[00:00:00] SPEAKER_02
+    Thanks so much, Morgan. Yes, we are pleased to bring in San Francisco Fed President
+    Mary Daly. President Daly, thank you so much for joining us.
+
+[00:00:07] SPEAKER_03
+    My complete pleasure. Thank you.
+
+[00:00:10] SPEAKER_02
+    Well, great. Let's start off with this issue of inflation versus employment and
+    where you stand on the conflict or the contrast or the tension between both sides of
+    the mandate, given the tariffs that are coming and what you have seen in the
+    employment data.
+
+[00:00:28] SPEAKER_03
+    So, right now, I see that things are in pretty good balance. We have inflation
+    continuing to come down and the labor market remains solid. We're watching both
+    sides of that information, of course, but so far, the economy remains in a good
+    place and policy is in a good place. If you think about what could happen on
+    inflation, there has been quite a number of concerns that the tariffs will push up
+    inflation, but every day we get additional news that so far they're not seeing that,
+    that the tariffs are coming down. That, indeed, the announced tariff rates are
+    coming down. And then, indeed, what's happening is that firms are finding ways to
+    mitigate some of the impact on consumers. So, we still have to watch and make sure
+    that we don't see it in inflation, and my eyes are on that, but I don't think the
+    concerns are as large as they were when the tariffs were first announced.
+
+[00:01:19] SPEAKER_02
+    Well, give me your read, then, on the May inflation data. Did you feel like you were
+    out of the woods, stepping out of the woods in something of a clearing in the middle
+    of the woods? I know you like to hike, so give us your sense of where we were from
+    the May data, and then kind of a sense of, well, where are you going to be hiking
+    this summer?
+
+[00:01:37] SPEAKER_03
+    Okay, that's a great question, and I do like hiking, so the May data just confirmed
+    an ongoing pattern that in the services and other sectors we saw, housing in
+    particular, we saw inflation continue to come down. This is great news, both for our
+    inflation mandate, but also for American families. So, this is really good news. In
+    fact, the fundamentals of the economy, the ones that are absent looking forward to
+    the impact the tariffs might have, are really good. We would be considering, in my
+    judgment, starting to normalize the interest rate with the labor market slowing and
+    inflation coming down gradually. Of course, what we saw last month is not a
+    predictor of what we'll see in coming months, just because we do have the tariffs
+    and we do have immigration policy. We do have tax policy and deregulation. We do
+    have inflation, which can have some type of an effect on the economy and inflation,
+    and so we have to continue to watch that going forward. Now, again, I said the
+    predictions of what that might look like from models and history can be pretty dire
+    in terms of how much it will contribute to inflation, but there's also many things
+    that can happen, leakages, wedges that get in between what is the published
+    effective tariff rate and what actually passes through to consumers and households.
+    So, there's just more to watch, but we cannot... We can't wait so long that we
+    forget that the fundamentals of the economy are moving in a direction where an
+    interest rate adjustment might be necessary.
+
+[00:03:06] SPEAKER_02
+    Do you see a meaningful... I don't want to pick up on that in just a second, but do
+    you see, as the chair put it, a meaningful increase to inflation coming in the
+    summer months?
+
+[00:03:16] SPEAKER_03
+    You know, Steve, it's a great question, and it's certainly a possibility. So, I see
+    three possible scenarios as really driving the landscape of what we need to look at.
+    One is that this has just been a delayed effect. There's a meaningful increase in
+    inflation, and then the question there, is it going to be persistent and we really
+    have to lean against it, or is it going to be a one-time event that, you know, we
+    can look through? But the third possibility is really that, you know, perhaps it
+    won't have the big impact on inflation that we, you know, the models in history
+    would tell us, and that it will be less responsive, less impactful on inflation. For
+    that, we're just going to have to wait and see and collect more information. There's
+    a lot of information. We're going to have to wait and see. We're going to have to
+    wait and see. And then we'll be able to collect to make those decisions. And, you
+    know, we spend a lot of time talking to CEOs of businesses across the country, the
+    Reserve Bank presidents. That's one of the features of Reserve Banks is we're out
+    all the time. When I talked to CEOs just today, I heard a little more optimism,
+    cautious optimism, of course, but a little more optimism of just what will
+    eventually be the tariffs they have to pay and then eventually what they'll be able
+    to not have to pass on to consumers.
+
+[00:04:26] SPEAKER_02
+    So, could a July rate cut be on the table? Could a July rate cut be on the table for
+    you, President Daley?
+
+[00:04:30] SPEAKER_03
+    You know, I think we want to be thoughtful enough to collect the information, and we
+    do have these three scenarios that could unfold. So, for me, I'd look more to the
+    fall, and by then we'll have quite a bit more information. And businesses are
+    telling me that's when they're going to look to for some resolution to some of the
+    uncertainty. So, I think unless we saw a faltering in the labor market that was
+    meaningful and we thought it would be persistent, then I would say the fall looks
+    more appropriate to me.
+
+[00:04:58] SPEAKER_01
+    Mary, great to have you here on Overtime. You were mentioning immigration. I'm
+    wondering, are you yet seeing any impact of immigration policy on labor
+    availability, on wages? And if not, where and when would you expect that to show up
+    in the data?
+
+[00:05:14] SPEAKER_03
+    We really haven't seen an impact on wages. You know, wage growth is coming in line
+    with our long values of inflation and productivity growth. And we do hear of pockets
+    where there have been some disruptions to the ability to get labor. I think this is
+    something that's reported nationally as well on, you know, maybe hotels or other
+    entertainment venues. But right now, we haven't seen a broad impact, and that's so
+    far. You might continue to see it, but, you know, what's happening at the same time
+    that some of this immigration policy is taking place is that job growth is slowing.
+    And so we don't have a lot of mismatch there. The unemployment rate remains low, and
+    people are finding jobs. It takes a little more time to find them, but I don't hear
+    of a lot of shortages. In fact, firms... I think firms are telling me that they have
+    an easier time finding workers today than they did just last year.
+
+[00:06:04] SPEAKER_00
+    So if we stick with labor, Mary, and it's great to see you. It's Morgan. How about
+    the impact of AI, which I know you're studying and you are interacting with the
+    technology. We know Fed Chair Powell earlier this week said it's too soon to tell.
+    But how are you gaming that out?
+
+[00:06:22] SPEAKER_03
+    Absolutely. It's a good question, and we do study it, as you know. And what we're
+    hearing, you know, we talk to a lot of CEOs about this. We have regular roundtables.
+    And what they tell us is they are using it. What went from something that seemed
+    like it might work to something that's really affecting how they think about
+    implementing it in their businesses. But again and again, they repeat to us that
+    this is not a way to reduce their payrolls as much as it is the way to augment their
+    payrolls. They had a really tough time finding workers, and they want to make sure
+    that those workers can do very productive things. And so they're trying to take less
+    productive activities off. Things that they can do easily with AI and don't present
+    any risk to their profitability or their reputation. So we're not hearing of job
+    losses yet, but certainly a wait-and-see approach is a good thing. We've had history
+    of technology where specific people or sectors are affected. But I always remind
+    people there hasn't been a technology in the history of technologies that has
+    reduced net employment overall.
+
+[00:07:24] SPEAKER_02
+    President Daley, I just have a couple more questions for you. Do you feel confident
+    enough in some of the theories? There's a lot of chatter out there about the idea
+    that, well, a tariff is a tax and a tax you ought to look through. And you could go
+    ahead and cut rates even while inflation is higher because you're confident enough
+    in the theory that tariffs will pass through and not create a broader inflation
+    issue.
+
+[00:07:51] SPEAKER_03
+    You know, Steve, I've done this job long enough and I've been an economist long
+    enough that I never trust just the theory. There's really three things you have to
+    look at. The theory helps us. History. History also helps us. And then you have to
+    talk to people. People live in the economy and businesses are really sophisticated
+    at knowing when they can pass things through, when they can't. Consumers will tell
+    you, am I going to pay that or not? You know, right now I think there's a lot to be
+    said for it can be a one-time thing. You put the tariffs on, they find workarounds,
+    they move on, and we don't have a persistent inflation growth. But I think that we
+    just can't call that for sure. And I wouldn't be preemptive. I really look to
+    balance the two goals we have, which is inflation, bringing it gradually down to 2
+    percent, and the labor market. And both are at the top of my mind.
+
+[00:08:41] SPEAKER_02
+    President Dell, you've been a fan of using the phrase, which is also used by the Fed
+    chair, of policy being in a good place. But I'll just give you my observation that
+    it sounded to me like you're maybe a little less certain when it comes to the
+    employment side of the mandate that economy, that the policy is in a good place.
+    Could you just put some? Some detail on that for us?
+
+[00:09:04] SPEAKER_03
+    Well, I'm definitely not uncertain that policy is in a good place today, even with
+    the labor market considerations I've raised. What I'm saying is that if you ask me
+    where we are in the labor market, I would say we're at a point where additional
+    softening could easily turn into weakening, which I don't want to see. And we can't
+    allow for that to happen because we're waiting for inflation to pop up just around
+    the corner. You know, central banks are very good at fighting the last war. The last
+    war was. We missed on inflation because we said it was transitory. I don't want us
+    to lose on this one because we think it's coming, but it doesn't come.
+
+[00:09:44] SPEAKER_03
+    Thank you.

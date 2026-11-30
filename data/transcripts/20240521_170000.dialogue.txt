@@ -1,0 +1,127 @@
+# 20240521_170000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 18 turns
+# audio 00:05:44 | processed in 24s (14.3x real time)
+# generated 2026-08-14T00:02:42+08:00
+
+[00:00:01] SPEAKER_01
+    Kelly, thanks very much. I am here in Washington with Fed Governor Chris Wilder.
+    Governor Wilder, thank you for joining us.
+
+[00:00:05] SPEAKER_00
+    Thank you. Hey, by the way, I hear birthday wishes are in order. Oh, thanks very
+    much.
+
+[00:00:09] SPEAKER_01
+    That's not on the agenda here today. We've got a lot to talk about, but thank you
+    very much. Can we dive right in and talk about the inflation dynamic as you see it?
+    How was 2023 in terms of what has been called really the solid progress that was
+    made in inflation differed so far from 2024? And how is the dynamic going to work
+    this year?
+
+[00:00:29] SPEAKER_00
+    Yeah, so I would say 2023, the second half of the year, we really did see a lot of
+    unwinding of supply-side problems. We also saw a large surge in immigration that
+    wasn't really appreciated until much later, and that did a lot of things. One, it
+    had a very positive effect on growth, employment, but at the same time, prices were
+    coming down, which you typically would think would happen with a supply side. But
+    the first quarter of this year and what we're staring at now kind of looks much more
+    like demand side. So I've kind of argued in the past, a lot of supply-side stuff,
+    except for the immigration, is kind of unwound. And so what you're staring at now is
+    much more demand, and that's where policy is going to have to have bite to kind of
+    bring the economy back into a more moderate state and bring inflation back down to
+    target.
+
+[00:01:13] SPEAKER_01
+    So to the extent that you said this morning in your speech, you expect inflation
+    progress to continue. Is it from the demand side and the weakening demand that you
+    expect progress to happen?
+
+[00:01:21] SPEAKER_00
+    Yeah, and that is my view. Others may not, but that's my view. That demand, supply.
+    Supply stuff is pretty much running its course. It's kind of hard to appeal to
+    pandemic supply-side problems when every firm I talk to are like, no, supply-side is
+    not really the problem. So in that case, it really is demand, and in that sense,
+    it's just strong consumer demand. They're basing that off of a very good jobs
+    market. Their jobs are secure. Their real wages are rising. And that gives you
+    confidence to consume, particularly in the middle and upper groups. Now, some of the
+    lower groups, we're seeing a little more stress.
+
+[00:01:55] SPEAKER_01
+    But you've seen some weakening overall. April and that, you think, helped bring down
+    the inflation numbers?
+
+[00:01:59] SPEAKER_00
+    Well, the inflation numbers are kind of, you know, they're kind of middling around
+    the 0.3 monthly numbers. That's why I was joking this morning. The second digit
+    seems to be a big deal, whether it's above 0.3 or below 0.3. But I think it will.
+    Whatever we saw happen, we're going to see policy start to put more downward
+    pressure on demand. We're seeing it through the labor market. We're starting to see
+    it in surveys of manufacturing, non-manufacturing, things I mentioned. So I think
+    keeping the policy rate where it is, it's restrictive. That will continue to sort of
+    slowly grind down the economy, but not throw it off a cliff.
+
+[00:02:36] SPEAKER_01
+    Tell us how you measure restrictiveness in the policy rate.
+
+[00:02:40] SPEAKER_00
+    Well, I'm going to do the standard thing, which is I'm going to take the policy
+    rate, and then I'm going to take off, you know, expected inflation a year out. And
+    when you do that, and those are roughly around 2% or a little above, so you're
+    staring at a real policy rate of 2.5% to 3%. And I think that's by most. I think
+    that's by most kind of estimates restrictive stance. Now, if you think, you know,
+    R-star, the infamous R-star is much higher. The neutral rate. The neutral rate. Then
+    you're probably saying, well, it's not tight enough. But I think it is, and I think
+    we're starting to see the moderation throughout the economy.
+
+[00:03:14] SPEAKER_01
+    So baselines seem to have shifted quite a bit in the market. They shifted for
+    federal officials. Does your baseline still call for rate cuts this year?
+
+[00:03:24] SPEAKER_00
+    Well, I would say that. Well, I would say that. The data's not looking like we need
+    to raise rates. So, you know, like I said this morning, you never say never as a
+    central banker, but I don't think we're going to need to raise rates. So that means
+    either hold rates steady for longer, rate cuts get pushed out, and if the data were
+    to continue softening throughout the next three to five months, you could even think
+    about doing it at the end of this year.
+
+[00:03:47] SPEAKER_01
+    So towards the end of the year. So not multiple cuts necessarily, maybe one or a
+    few. Depends on the data. But it's got to be sort of consecutive, and it's got to
+    show clear progress.
+
+[00:03:57] SPEAKER_00
+    We have to be confident. You know, we thought we kind of had it through the first
+    last six months of last year, and then once again, you kind of get surprised. So we
+    just need to really make sure it's on its way down to target, and we think it'll
+    stay there.
+
+[00:04:11] SPEAKER_01
+    Do you think of rate cuts as a process, or is it possible to do one and hang out for
+    a while, do another one, or is it a process? And also, do you worry about the market
+    sort of overdoing it if you start to cut rates?
+
+[00:04:24] SPEAKER_00
+    Yeah, I think the idea you would say, cut once and then sit for six months, I'm not
+    really sure what you're trying to accomplish with that. So when you cut rates, it's
+    because you think policy needs to be loosened or doesn't have to be as tight. And
+    that typically doesn't one cut. Right. So it's usually you want to think about a
+    sequence of cuts, whether you want to do three or four consecutive meetings or go
+    every other meeting. But the idea of just doing it once and then sitting there for
+    six months just doesn't seem to make a lot of sense to me.
+
+[00:04:54] SPEAKER_01
+    How do you measure the downside? Are they balanced right now, or do you have concern
+    that if you hang around at this restrictive rate too long, that you create too much
+    momentum for the downside that maybe you can't control?
+
+[00:05:08] SPEAKER_00
+    I mean, that was what we were worried about the first three months. The first month,
+    January, you're thinking May is some weird seasonal thing, but we saw it again in
+    February. We saw it again in March. We finally started getting some evidence that
+    the economy was moderating on the real side and that we got a break on inflation if
+    we get some more. That's why I don't think there's a lot of time. Right. There's a
+    lot of upside risk. And like I said, things could change, and rate hikes could be on
+    the table under some scenarios in the world. But right now, I don't see that as the
+    case. More likely we stay where we're at for months. And then if we get enough data
+    going the right way, then we can think about cutting rates.

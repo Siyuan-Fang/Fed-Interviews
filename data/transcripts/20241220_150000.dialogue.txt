@@ -1,0 +1,67 @@
+# 20241220_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 9 turns
+# audio 00:03:53 | processed in 15s (15.6x real time)
+# generated 2026-08-14T00:28:42+08:00
+
+[00:00:00] SPEAKER_01
+    Our Steve Leisman joins us here at Post 9 with a very special guest, Steve.
+
+[00:00:03] SPEAKER_00
+    Hey, Carl. Thank you. Yes, we are joined, as we often are, on the first Friday after
+    the Fed meeting by Chicago Fed President Austin Goolsbee. Austin, thanks for joining
+    us this morning.
+
+[00:00:13] SPEAKER_01
+    Yeah, great to see you again, Steve.
+
+[00:00:15] SPEAKER_00
+    And it just so happens, I guess this happens around December every now and then,
+    that we have your favorite inflation gauge out this morning. It surprised the market
+    a little bit to the downside. What's your takeaway, Austin?
+
+[00:00:27] SPEAKER_01
+    Well, it's coming into the Christmas season, and it's nice to get a number that's
+    better than expected. And I've been feeling that we're still on path to get to 2%,
+    and at least for this new month, you don't want to make too much out of any one
+    month. But I'm hopeful that this suggests that the couple of months of firming were
+    more of a bump than a jump. A change in path.
+
+[00:00:58] SPEAKER_00
+    Yeah, I asked the Fed chairman about this earlier this week in D.C., whether or not
+    he was looking through it. You had maybe some hurricane effects in there, some other
+    things. Were you among the committee members, Austin, who raised his or her outlook
+    for inflation next year?
+
+[00:01:16] SPEAKER_01
+    For next year, as you know, the dot plots are anonymous, but I have been feeling
+    like there's a little more uncertainty. There's a little more noise. And so I raised
+    a bit the, what do you want to call it, the shallowness. I made the rate path a
+    little more shallow in 2025. But I've been saying that the overall thread is that
+    inflation is way down. I believe we're on path to 2%. And over the next 12 to 18
+    months, rates can still go down a fair amount. And whether that happens three months
+    earlier or three months later, I don't know. I don't think it's the most material
+    thing. The thing that's material is we've gotten inflation down. We need to keep
+    making some progress. We've gotten unemployment to a kind of a stable, full
+    employment basis. We want to keep that stabilized. And the way to do that is to have
+    the rates come down to something like neutral.
+
+[00:02:19] SPEAKER_00
+    The chairman on Wednesday, Austin, said the following things, not together, but
+    separately. He said, The Fed is significantly less restrictive than it had been, but
+    it's still meaningfully restrictive. Where do you come in on both of those sides?
+    Where do you put us between meaning we're still restrictive? Okay, give us an idea.
+    I agree with both of those. You think we're still meaningfully restrictive, putting
+    downward pressure on inflation, and yet we're significantly less restrictive than we
+    were, which means you sort of still think we're far from the neutral rate.
+
+[00:02:53] SPEAKER_01
+    Yeah, all three of those. I don't think. I don't think those are contradictory in
+    any way. We had raised rates 500 basis points in a year. If you looked at just the
+    real federal funds rate, it was the highest in decades. We're now down 100. We've
+    cut 100 basis points, and so we're significantly less restrictive than we were. But
+    if you just take as an approximation, where is the longer run neutral? Something
+    like the median of what comes out of the dot plots on the committee. They think that
+    the ultimate rate is around 3%, with inflation of 2%, a real rate of 1%. We're still
+    above that, so I still think it's meaningfully restrictive, and that's why I say
+    over the next 12 to 18 months, if conditions keep on the way that they have over the
+    last 18 months, I think rates come down a fair bit more. Thank you.

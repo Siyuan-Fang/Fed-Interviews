@@ -1,0 +1,218 @@
+# 20260827_170000 -- speaker-attributed dialogue
+# model large-v3 | language en | 7 speakers | 30 turns
+# audio 00:09:39 | processed in 44s (13.2x real time)
+# generated 2026-11-30T11:20:57+08:00
+
+[00:00:00] SPEAKER_02
+    Okay, let's turn to this now. The Fed's annual meeting in Jackson Hole is kicking
+    off today as investors await Kevin Warsh's speech. Tomorrow, Fox Business' Edward
+    Lawrence is there catching up with Cleveland Fed President Beth Hammack. Hi, Edward.
+
+[00:00:14] SPEAKER_05
+    Yeah, we got a, hey, Jackie, we have a very special guest here. Yeah, Cleveland
+    Federal Reserve President Beth Hammack is joining me here. She actually dissented in
+    the last meeting, so I wanted to start there, actually. First of all, thanks for
+    being here.
+
+[00:00:24] SPEAKER_04
+    It's great to be here, Ed. Thanks for having me.
+
+[00:00:26] SPEAKER_05
+    So you dissented in the last meeting, but since then, we've had a jobs report that
+    showed a loss overall of 23,000 jobs, and the revisions are down 103% for May and
+    June. Do you still think that we should have a hike?
+
+[00:00:39] SPEAKER_04
+    So I looked at that labor report, and I took something else away from it. Well, you
+    did see that drop in the jobs number, but if you look at the average jobs that have
+    been created over the past 3 or 12 months, you're looking at about 20,000 or 25,000
+    jobs that have been created per month. Also in that report, you saw the unemployment
+    rate tick down to 4.1%. Yeah. I think that, you know, there's a... There's a
+    confluence of numbers that I'll look at for any indicator to get a sense of the
+    health of the labor market, and certainly the headline payroll number is one of
+    them. The unemployment rate is another. The unemployment rate, in my opinion, is the
+    single best indicator on the health of the labor market, and so when I look at where
+    we are from a labor perspective, I see a labor market broadly in balance around my
+    estimate of maximum employment and generally stable. We've been between that 4.1%
+    and 4.5% for the past 12 months, so I see a labor market that looks pretty good. You
+    know well we have a dual mandate. We've got... Yeah.
+
+[00:01:26] SPEAKER_05
+    So the risk has shifted then for you from labor to inflation.
+
+[00:01:29] SPEAKER_04
+    Well, I've been focused on the inflation side of our mandate for a while now. You
+    know, we've been missing on that inflation side of our mandate for more than five
+    years. We made really good progress getting inflation from above 7% to below 3%, but
+    we've stalled out. You know, we've seen it tick back up. We've been over 3% now for
+    some time, and yes, there was some positive data that came in in the past couple
+    weeks. You know, the PCE data that came in yesterday was really in line with our now
+    casting that we have at the Cleveland Fed. And so when I think about where we are
+    overall, I think it's time to act. I think we've seen inflation above target for too
+    long. I'm not seeing tension in the mandate. Again, we're doing well on the labor
+    side, not so well on the inflation side, and I think we need to put some
+    restrictiveness back into policy.
+
+[00:02:10] SPEAKER_05
+    So then what would you need to see to back off of that, to say, okay, let's leave
+    rates where we are? What's your indicator for that?
+
+[00:02:15] SPEAKER_04
+    Well, I look at a variety of data is when I'm seeing that. Right now, my forecast is
+    that inflation is going to end this year around 3%, and I think we're not going to
+    make significant progress next year. I think we'll get to maybe mid-twos. And so
+    again, I have to think about how long is that inflation staying up there? How
+    persistent is it? And one of the things that I worry about is I worry about could an
+    inflationary mindset be starting to set in? When I'm out in the district talking
+    with people, I really try to get at how are they thinking about where we are from an
+    economic perspective. I was in Erie, Pennsylvania not that long ago, and I sat down
+    with a roundtable of workers. These are people who are coming in. These are good
+    jobs. They're good-paying jobs. And they're starting to feel a sense of despair that
+    they're coming in, they're working hard. That's a good thing. They feel like they
+    can't make ends meet. The inflation is continuing to ratchet up. They can't afford
+    an ice cream cone on the weekend with their kids. One fellow was saying that he
+    likes to go and travel to all of his son's games, but because of the cost of
+    gasoline, he's not been able to do that. And so I worry that when you hear that kind
+    of despair, that sentiment of like, what are we doing wrong, that we could be
+    getting to a place where you're moving away from having that anchored inflation
+    expectation.
+
+[00:03:17] SPEAKER_05
+    Maybe substitutions are happening, too, when people are buying. I want to ask you
+    about the new Federal Reserve chairman. You dissented. It was only his second
+    meeting. How's it going?
+
+[00:03:26] SPEAKER_04
+    I think it's been great. I think he brings a fresh perspective, which I welcome.
+    He's got a lot of bold ideas. I think it's always good for us to take a step back
+    and think about how we can do things better. That's one of my favorite things about
+    the committees. We've got 19 people with very different perspectives from very
+    different backgrounds. And by all of us putting it together, getting involved in
+    those good family fights, as he likes, I think we come up with the best policy
+    possible.
+
+[00:03:47] SPEAKER_05
+    But there has a school of thought, hey, let's give him a little bit of room to do
+    some work and see how it is. You want to act now.
+
+[00:03:54] SPEAKER_04
+    I feel like I need to go into every meeting. I feel like I need to go into every
+    meeting with an open mind and to make the decision that I think best will help me to
+    fill that dual mandate as set by Congress of maximum employment and price stability
+    for the American public.
+
+[00:04:07] SPEAKER_05
+    One of the things that the Fed chairman asked in the minutes, it says, is he talked
+    about going from eight meetings to six meetings because then you get two more data
+    or more data with two months in between each meeting. What are your thoughts on
+    going to six meetings?
+
+[00:04:21] SPEAKER_04
+    I'm very open-minded. Again, we do very thorough analysis at the Federal Reserve
+    when we look at making changes. I think we need to think about that because of the
+    implications. And so I'm looking forward to hearing more about some of the pros and
+    cons of it. I think there are a lot of other things that we'll need to think about
+    if we're going to shift the meeting calendar. You know, one is, are we going to, we
+    do eight page books on that same cycle. Are we going to shift that to six? Are we
+    going to shift the SEP? I know we have a communications task force that's looking at
+    that broadly. Would that be three times a year? Would that be six times a year? How
+    do we make sure that we're getting as much insight as we need? For me, whether it's
+    six times or eight times, I'm looking at the information and the data in the
+    district and across the nation all the time.
+
+[00:04:55] SPEAKER_05
+    Quickly, in less than 30 seconds, is that data enough, though? I'm hearing it's
+    maybe too backward-looking. Is the data real-time enough for you?
+
+[00:05:02] SPEAKER_04
+    Well, that's why I complement it with the visits that I do out in the district. So
+    just a few weeks ago, I was down in Dayton, Ohio, talking with people down there,
+    talking to businesses, hearing how the changes in both employment and inflation is
+    impacting them. How are they seeing things play out? I have a Northeast Ohio
+    business that I was talking to earlier this week who was telling me that he's seeing
+    double-digit inflation in some of his input costs, and that's really weighing on his
+    thought process.
+
+[00:05:24] SPEAKER_05
+    So you get it real-time data? I do. I appreciate it. Thank you. Thank you very much.
+    We'll toss it back to you guys there in the studio. Very interesting. Maybe we'd
+    like to see another rate increase out of here. I don't know. We're going to discuss,
+    or you guys can discuss, about how you see it going in the future.
+
+[00:05:37] SPEAKER_02
+    Great stuff. Edward Lawrence, thank you so much for bringing that to us. Thanks. And
+    I do find that fascinating, because while there are committee members who are going
+    to disagree with her perspective, I love hearing the voice of somebody who has a
+    seat at the table that is going to make the argument for that to the rest of the
+    members. And they have that kind of debate. I've always said. I would love to hear
+    that. I would love to kind of have the behind-the-scenes access to be able to see
+    how those conversations go. But obviously, based on the research that she's done,
+    the data that she's looking at, she feels like you need to act now. On the flip
+    side, others would say, Taylor, like you said, the fundamentals of the economy are
+    good. Let the growth kick in. Let the war go away. Let the oil price come down. This
+    is all going to work out.
+
+[00:06:17] SPEAKER_01
+    Great interview. I learned a lot, and I enjoyed listening to that, and I think
+    Edward did a great job. One of my concerns that I heard is... Brian always gets on
+    my case when I come with consumer sentiment surveys. Yes. And I heard a little bit
+    consumer sentiment there. Watch what I'm, like, saying and feeling, but not really
+    what I'm doing. Now, if a business leader is saying, I'm seeing double-digit
+    inflation in my input cost, that is real. But if it's also like, well, I can't
+    afford ice cream, or I was talking about how I can quote to the cent my power bill,
+    that's a lot of consumer sentiment-ish stuff. And that's not really, but I still
+    spent money despite how I'm feeling. So I think we just need to be careful about the
+    difference between the two.
+
+[00:07:04] SPEAKER_03
+    Inflation expectations about how lenders to the federal government, how consumers
+    react or will react to their expectations about future prices and inflation, that is
+    important. And those sentiment gauges, those are surveys that are... Data-specific,
+    and you can dismiss them or not, but they are done in a formalized way. But having a
+    chit-chat with people in the fine state of Ohio about the cost of ice cream is not
+    even the dismal science. It is useless. It's not data. And I just completely dismiss
+    that. And the fact that inflation, where is the CPI? 3.4. 3.4% CPI. The Fed is
+    already... It's going to be restrictive. The overnight lending rate is 3.5 to 3.25.
+    So you're going to raise the cost of credit for hardworking Americans to make the
+    ice cream cone more expensive if they're putting it on a credit card? That doesn't
+    make any sense. That doesn't make that inflation any better for the working man and
+    woman.
+
+[00:08:19] SPEAKER_02
+    Listen, that's an internal debate happening at the Fed, and you presented the flip
+    side of it. So we have to trust this. We have to trust the system, right, and the
+    process.
+
+[00:08:27] SPEAKER_03
+    Did you just ask us to trust the system? Yes.
+
+[00:08:31] SPEAKER_06
+    I have the same thought. I want a little less of this out of the Fed.
+
+[00:08:35] SPEAKER_03
+    Yeah, that's what it came across like. I want a little less of this.
+
+[00:08:38] SPEAKER_06
+    It kind of felt like I was listening to someone who's about to run for office in
+    Ohio. At the Fed, I want somebody who has no chance of running for office because
+    all they think about is good, hard data. Great interview.
+
+[00:08:54] SPEAKER_00
+    It's a great point, though, by the way. When politicians try, I'm on a listening
+    tour, I'm listening to voters, it hadn't changed in the last year. It's the same
+    thing. And to your point, Dagan, the data is the data. It doesn't lie. It doesn't
+    feel one way or the other. It doesn't have an anecdotal headache it had yesterday or
+    optimism that it felt and, you know, renewed optimism that came back. I do think,
+    though, by the way, because I listen to interviews and I'm like, what's the
+    headline? The headline were the three words, time to act.
+
+[00:09:25] SPEAKER_03
+    Yeah. Time to act.
+
+[00:09:26] SPEAKER_00
+    So what's that? As according to her. Yeah.
+
+[00:09:27] SPEAKER_03
+    And the longer the bond market's already tightened. I mean, financial conditions are
+    tighter based on what long longer term market treasuries have done. Yeah. What are
+    you talking?

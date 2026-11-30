@@ -1,0 +1,261 @@
+# 20220811_233000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 27 turns
+# audio 00:14:06 | processed in 65s (13.0x real time)
+# generated 2026-08-13T23:26:40+08:00
+
+[00:00:00] SPEAKER_01
+    The CPI, Consumer Price Index for July, the headline broke pretty significantly.
+    Then the very next day, producer prices, which is usually the kind of secondary
+    report, wholesale prices, was negative on the month, the first time since the
+    pandemic. When you look at these numbers, how significant to you are these latest
+    results?
+
+[00:00:20] SPEAKER_00
+    Well, they're significant in that they are saying we're seeing some improvement, but
+    they're not victory. Because remember that the headline CPI number is still 8.5
+    percent. I want to say it again, 8.5 percent on a 12-month basis. And that means
+    that consumers are paying 8.5 percent more this month than they were last year for
+    the same goods and services, and that's too high. Inflation is too high, but it is
+    always important to start seeing it come down a little bit.
+
+[00:00:51] SPEAKER_01
+    So, if I were to ask you, think of all those scales. You know, you have one thing on
+    one side and the other on the other side. So, one has 50 basis points for the
+    September meeting. The other one has 75 basis points. After you've seen these
+    numbers and anything else that's come out lately, like jobs, I guess, how do those
+    scales weight now? Does Mary Daly feel that 50 basis point rate hike a little bit
+    more or 75?
+
+[00:01:14] SPEAKER_00
+    Well, maybe the first thing I'll start with is the scale 50-75 doesn't just depend
+    on...
+
+[00:01:21] SPEAKER_00
+    Even an important one like the CPI. I like to say that we're data dependent. We're
+    not data point dependent. And so, really, how I think of whether it's going to be 50
+    or 75 is I look at a lot of things coming in. So, we have inflation numbers coming
+    in. We have employment numbers coming in. We actually spend a lot of time, I know I
+    do and my colleagues do, talking to businesses, households, community groups, people
+    in stores. What are you feeling? And are you seeing signs that the economy is
+    slowing down? So, all of those things, when I put them together, global risks,
+    global growth, I have a baseline case going into September that is 50 basis points.
+    That's where I've been since the last meeting. But I have an open mind about whether
+    75 is going to be necessary. And a lot of that will depend on the labor market,
+    inflation, and whether we start to... We see those things slow enough to say, wow,
+    we've got the momentum we need to really fight inflation.
+
+[00:02:16] SPEAKER_01
+    But 50 or 75 isn't about pivoting. It's not about ending this rate hike. So, I'm
+    still kind of curious, if you just were looking at those numbers, what would you
+    say? Do they support your baseline, for example?
+
+[00:02:26] SPEAKER_00
+    So, 50 or 75? Yeah. I think 50 supports the baseline. Think of where we need to be
+    at the end of the year. I mean, the numbers we just got. Oh, the numbers we just
+    got? The numbers we just got say that we have enough uncertainty about the path of
+    inflation. It looks a little bit improvement, but we don't want to be head fake, so
+    we want to wait for the next report. We have an inflation report and an employment
+    report coming out before the next meeting. It really behooves us to stay data-
+    driven. We want to stay data-dependent and not call it. But for today, with those
+    numbers in hand, I still think 50 basis points is the case, but I am open to 75
+    should the data evolve differently. So, we've got another inflation report and
+    another jobs report. We do, indeed.
+
+[00:03:03] SPEAKER_01
+    Now, I want to ask you, I want to hit some of the big points first. And the other
+    one is, in terms of recession and recession risk, there seems to be frequently a
+    sense in markets that, oh, once there's signs of a recession, if the risks are
+    rising, the Fed will pull back. So, is the Fed, are you willing to let those risks
+    materialize, if you have to, to risk a recession, if that's what it's, in the end,
+    takes to get the inflation rate down?
+
+[00:03:32] SPEAKER_00
+    Well, I'd like to start with this. We are a long way from evaluating those risks
+    right now. Look at the employment report. People in the labor market, whether
+    they're a firm trying to find a worker or workers trying to find a job, do not feel
+    like it's a recession. Right now, jobs are. They're plentiful. The main marker for
+    consumers about a recession is, are they finding a hard time finding jobs? Is it
+    hard to get a job? And are their incomes falling? You really don't see that right
+    now. So, I don't see the risks of inflation as our preeminent risk. I see the most
+    important risk we face in the economy as inflation is too high and has been too high
+    for too long. And we need to bring that down. So, when I'm balancing the risks, I'm
+    really balancing how quickly can we bring inflation down without tipping the labor
+    market over. And that's why. 50 basis points makes sense to me right now.
+
+[00:04:22] SPEAKER_02
+    Mary, does the stock market bullishness right now, is that challenging to the
+    Federal Reserve, given that, of course, that could relax financial conditions, which
+    is not what the Fed wants to see at this moment?
+
+[00:04:35] SPEAKER_00
+    So, we look at a broad range of financial conditions, and the stock market is simply
+    one of them. I'm also looking at mortgage interest rates and borrowing rates for
+    businesses and consumers for a variety of things. And I really do want. Those to
+    remain tight and tight and tightening as we go, because we don't want financial
+    conditions to relax. We want them to remain tight so that we can continue to bridle
+    the economy somewhat, take the accommodation out. Remember, financial conditions
+    have been so loose, in part because we were adding a lot of accommodation to get us
+    through the pandemic. Now, we want to pull that back and we want the economy to
+    slow, bring demand and supply back in balance and deliver a sustainable growth path
+    that delivers on price stability and full employment. It's achievable, but it takes
+    some time to work its way through.
+
+[00:05:23] SPEAKER_03
+    Mary, it's not the ideal scenario, but would you ultimately be comfortable or OK
+    with triggering a recession, even if it's a mild one, in order to get over
+    inflation?
+
+[00:05:34] SPEAKER_00
+    Well, let me just say what is true is that I think about what I want to achieve,
+    what Americans really are expecting us to achieve. And that is a smoother transition
+    that doesn't require a recession. Actually, it doesn't. I think what I want to
+    achieve is that the economy delivers on a slower economy that is still giving people
+    the jobs they need and the price stability they deserve. That's what I'm looking
+    for, and that's what I'm focused on 100 percent.
+
+[00:06:00] SPEAKER_01
+    So, Mary, I want to ask you about a story we just ran, senators suggesting that the
+    reserve banks need to provide information under the Freedom of Information Act.
+    They're mainly concerned about some of the what they consider trading irregularities
+    over the last year. Is there something that the reserve banks are holding back? Is
+    there any reason why you would? Is there something that is being miscommunicated
+    here?
+
+[00:06:31] SPEAKER_00
+    So let me start with the idea, first acknowledging we did receive a letter from
+    Senator Warren today, all the reserve banks did, and the Board of Governors. And
+    we're thinking about that. We're looking over that letter. We just received it this
+    morning. But here's the most important message for listeners. The Fed is dedicated
+    to being transparent. Because transparency is how we build trust, and trust is our
+    most important tool. And so us being transparent about how we run our businesses,
+    how we have our finances, and most importantly about what we're doing with policy,
+    because inflation is high, is how we assure every American that they can depend on
+    us to do the jobs we've asked to do, which is price stability, full employment.
+
+[00:07:12] SPEAKER_01
+    In terms of the labor market, how are you assessing its strength? And I'm guessing,
+    what is the reaction? Right now, the labor market is strong, and you're suggesting
+    that's one of the reasons you guys have got a soft landing. What are the triggers?
+    What are the signals from the labor market that would make you rethink that, that
+    would make you have a shift in policy, or just maybe worry more about getting a soft
+    landing?
+
+[00:07:39] SPEAKER_00
+    Sure. I really appreciate that question, because the labor market has, we have a
+    range of data, an entire dashboard of data. So it is too simplistic. It's too
+    simplistic to simply look at the unemployment rate, although that's an important
+    measure, but, you know, I look at quit rates, how many workers are quitting, how
+    many workers, how many job openings do we have? Right now, we see job openings
+    coming down. That's not the same as laid-off workers. So when I start to see workers
+    maybe getting laid off and those workers struggling to find jobs, then I would worry
+    more. But right now, I'm not seeing that. Right now, I'm seeing many workers finding
+    jobs, very few getting laid off, and mostly people feeling that. The labor market
+    has a lot of opportunities for them. Firms think that it's very hard to find
+    workers, and everyone tells me, literally everyone, that the salient risk, the most
+    important risk in the economy, is high inflation.
+
+[00:08:32] SPEAKER_03
+    There's a lot of criticism that through Fed policy, we've seen a lot of distortions
+    in the housing market that will be, that will have some level of longevity, even as
+    policy changes. Do you sort of address that? Because what we are seeing is the
+    stickiest parts of inflation is really in housing and shelter. And rental costs.
+
+[00:08:52] SPEAKER_00
+    So, you know, I think it's useful to start prior to the pandemic. We have had an
+    imbalance in supply and demand for housing for a long time. You know, housing units
+    just haven't been keeping up after the Great Recession, the financial crisis, which
+    was an important housing market crisis. So it was already where we were prior to the
+    pandemic. And then the pandemic just made it worse because people were trying to
+    move out, buy homes. They had cash to do it. Interest rates were low. As we change
+    the economy, we raise interest rates. The first thing we've seen is that the housing
+    market has slowed. That will slow home price appreciation. And then that, with a
+    lag, filters through to rental price inflation. So it will take some time for all of
+    this to work through the economy. But we are seeing the signs that it is working.
+
+[00:09:35] SPEAKER_02
+    Given those challenges in the economy, Mary, we have seen really Congress and the
+    White House step up with new legislation, whether it's the CHIPS Act or the
+    Inflation Reduction Act. When will those sort of filter through to the economy? And
+    do you really think? Of course. Of course. Of course. Of course. Of course. Of
+    course. Of course. Of course. Of course. Of course. Of course. Of course. So what's
+    the future of those measures right now, as the Fed considers where to go in the next
+    couple of years?
+
+[00:09:54] SPEAKER_00
+    So, you know, we take all the factors into account, including legislation. But the
+    most important thing that people should know about the Fed is we work with the
+    economy we have. And that is right now something that a variety of circumstances are
+    creating high inflation. So if there are factors that reduce inflation, whether
+    that's, you know, legislation that gets passed or slower global growth or the
+    removal of supply chain barriers, We're prepared to adjust policy to accommodate
+    those, but right now I think the unequivocal answer that everyone would have is
+    inflation is too high and we still have a lot of work to do.
+
+[00:10:29] SPEAKER_01
+    Speaking of inflation too high, I want to come back to the CPI report. Core services
+    are continuing to rise. That's one issue. In the productivity report on Friday, big
+    drop in productivity, big jump in unit labor costs. In terms of your inflation
+    outlook, is that one of the factors that suggests, sure, we saw a break in the CPI
+    headline, but some of the underlying forces are still going to push upward on
+    inflation, like shelter costs and other services?
+
+[00:10:57] SPEAKER_00
+    So when we look at the inflation projections that we get from this report, this is
+    one of the reasons I take, you know, it's good news that the inflation, it came
+    down. It's certainly some relief for consumers. But really, I'm looking at the
+    longer run. And the longer run is driven by things like core services. Remember,
+    services is a lot of what we buy. And if those prices are continuing to rise at a
+    rapid clip, then we still have a lot of work to do. The shelter inflation, you know,
+    part of what I see there is the prices will stay elevated. That price appreciation
+    will fall off gradually. So that's more anticipated. The core services I'm watching
+    very carefully because we don't want inflation pressures to spread. And importantly,
+    we want inflation expectations of consumers to remain well. And so I think that's
+    one of the reasons I take, you know, the longer run is driven by things like core
+    services. So I think that's one of the reasons I take, you know, the longer run is
+    driven by things like core services. So I think that's one of the reasons I take,
+    you know, the longer run is driven by things like core services. So I think that's
+    one of the reasons I take, you know, the longer run is driven by things like core
+    services. Which they currently are. I have to ask you about the yield curve.
+
+[00:11:45] SPEAKER_01
+    It's inverted. It's been a very powerful signal in the past. How concerned are you
+    about that? What are the signals you're seeing?
+
+[00:11:54] SPEAKER_00
+    So, you know, it won't be surprising to anyone that I watch all signals. And the
+    yield curve is one signal of financial conditions. But what I see right now is that
+    we're in an uncertain time. And there's not just uncertainty about what the Fed will
+    do, because I know there's a lot of conversation. What exact thing will we do in
+    September? But people pretty much know the path that we're on and our commitment to
+    bring inflation down. What is uncertain is what's going to happen in the global
+    economy. I think it shouldn't be overlooked that central banks across the globe are
+    tightening policy. So that synchronized tightening of policy is tightening global
+    financial conditions. And growth is slowing globally. And, you know, investors and
+    market participants are trying to. Figure that out and trying to figure out how the
+    Fed's going to react, but how central banks across the globe will react and how the
+    economy will fare.
+
+[00:12:42] SPEAKER_01
+    Seems that what's a message coming to the Fed, including you, is that you expect
+    about another hundred basis points of hikes this year and then possibly more next
+    year. Some people are more convinced you're going to get to four percent. So is that
+    sort of the consensus that that the data matter? But currently, the view is that
+    right now, where we are, where inflation is. We have to get to restrictive and we
+    have to get at least one hundred basis points, if not one hundred and fifty or more
+    to get not just to some kind of near term neutral, but to a restrictive stance that
+    will bring down inflation.
+
+[00:13:16] SPEAKER_00
+    Well, let me talk about my own view. I I see three point four, which is what it was
+    in the summary of economic projections, which we put out four times a year. That was
+    the June number that that's about right for the end of this year. So another hundred
+    basis points of the increase between now and the end of the year. That seems right
+    to me. If you think of the. Neutral rate of interest is roughly around three. That
+    means we're already in restrictive space by the end of the year. And then I do see
+    us going up more next year, be more restrictive to fully bring inflation down.
+    Another important feature that that markets didn't come in with is that I don't see
+    this hump shaped part where we raise interest rates to really high rates and then
+    bring them down. I think of raising them to a level that we know is going to be
+    appropriate and then holding them there for a while so that we can continue to bring
+    inflation down. Until we're well and truly done until we've restored price
+    stability.

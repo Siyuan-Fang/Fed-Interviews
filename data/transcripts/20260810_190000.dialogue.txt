@@ -1,0 +1,281 @@
+# 20260810_190000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 27 turns
+# audio 00:14:59 | processed in 61s (14.8x real time)
+# generated 2026-11-30T11:17:11+08:00
+
+[00:00:00] SPEAKER_01
+    You dissented at the last policy meeting. You preferred to have raised rates by a
+    quarter percentage point. How far behind the curve do you think the Fed is right
+    now?
+
+[00:00:10] SPEAKER_00
+    Well, Jennifer, the reason that I dissented at that meeting is because I think that
+    now is the time to act. When I look at policy broadly, I don't see any tension in
+    our mandate. We've been missing on the inflation side for more than five years, but
+    the labor market is right around my estimate of full employment. I don't think
+    policy is restrictive, meaningfully restrictive at this point. When I look broadly
+    across the financial markets, when I'm talking to businesses, I'm not hearing that
+    they're sensing any restraint from investments in growth based on where interest
+    rates are. And so to me, that says that now is the time to act. The longer that we
+    wait, the longer that we are missing on our inflation target, the harder it will be
+    for us to bring inflation back down to that 2% objective and the more costs that are
+    going to be incurred by the American public over that period of time.
+
+[00:00:54] SPEAKER_01
+    Well, and to your point, you said in a statement on July 31st, they quote, the
+    longer that high inflation persists, the more challenging and costly it will be to
+    bring it back down. So how much tightening is needed here right now? Is it just one
+    hike and wait, or do you see a gradual path of tightening?
+
+[00:01:11] SPEAKER_00
+    I walk into every meeting with an open mind to think about what the right stance of
+    policy is going to be. We're going to have a lot of data between now and our next
+    meeting. And so I don't want to prejudge an endpoint for where policy should go.
+    What I can tell you from what I see and what I hear in the district... is that I'm
+    not feeling that restraint. And with inflation having missed our objective for five
+    years, it's really important that we're able to bring it back down to that 2%
+    number. And so to me, we need to start the process. I think about it a little bit
+    like when you're driving your car. When you see that stop sign coming, you can
+    either slowly pump your brakes to glide into that stop sign, or if you're not paying
+    attention, you have to jam on the brakes really fast to make sure that you hit it
+    when you need to. I would prefer that. You know, my passengers are going to be in
+    the car. I would usually prefer when I've got that gentle glide into it. And so I
+    think that now is the time for us to start acting, to start bringing more restraint
+    into policy.
+
+[00:02:01] SPEAKER_01
+    But so it's at least 125 basis point right here. Could it be more than that? The
+    market's pricing in two hikes at the short end of the curve.
+
+[00:02:09] SPEAKER_00
+    I don't want to prejudge it. I don't know exactly where we'll end. I would say in
+    general, 125 basis point move probably doesn't do a whole lot for the economy. So
+    it's probably, you know, some number of movement. But I don't want to prejudge what
+    that number is going to be. We've had a week jobs
+
+[00:02:25] SPEAKER_01
+    report for the month of July. And I'm curious how you view the labor market now in
+    the context of achieving your dual mandate, if that's changed anything for you.
+
+[00:02:35] SPEAKER_00
+    Well, I would view that most recent report as a mixed report. We did have negative
+    payroll growth, negative twenty three thousand jobs. And so that's obviously very
+    impactful for people who've lost their jobs. That can be very difficult for their
+    families to find their way and to try to make ends meet. But on the other side, we
+    had a a headline unemployment rate that was four point one percent that actually
+    dropped by ten basis points from where it had been. And so when you put that all
+    together, when I look at you know, any one of those jobs numbers reports is very
+    volatile. Right. They move around. They're very noisy. And so I try to look at the
+    average over some period of time. If you look over the last three months or the last
+    twelve months, we've had job growth of about twenty thousand, twenty five thousand,
+    somewhere in that zip code. And so it's not a big number, but given some of the
+    changes that we've had, both with demographics, and immigration, that may be around
+    the break even number that we need to see. And I think that's what we're hearing
+    from that unemployment rate at four point one percent, four point one percent to me
+    is right around my estimate of full employment and we've been pretty stable around
+    that number for the past year. And so I'm still not seeing a problem when I look at
+    our mandate. I see inflation that's been missing for five years. We're at three
+    percent, which is well above our two percent objective. But we're at four point one
+    percent on the labor market side. And so, again, I'm not seeing inflation in the
+    mandate. I'm squarely focused because we have this stability in the labor market
+    that we can bring inflation back down to target.
+
+[00:04:01] SPEAKER_01
+    Well, let's dig into inflation a little bit, because to your point, if we look at
+    the Fed's preferred inflation gauge, the personal consumption expenditures index on
+    a core basis, excluding those volatile food and energy prices, sat at three point
+    three percent for June. If we look at another measure, the consumer price index,
+    that was two point six percent for June. We're going to get a fresh reading on CPI
+    on Wednesday, and the Cleveland Fed is actually penned down expectations for two and
+    a half percent on CPI, so that would be down a tenth of a percent and then two
+    tenths of a percent month over a month. If we were to get that print, that would
+    mark two cooling months of inflation in a row on CPI. If we were to get a third
+    month of that, would that ease your concerns on inflation? What would you need to
+    see, if not that, to give you confidence that inflation is coming back down to two
+    percent?
+
+[00:04:50] SPEAKER_00
+    Well, certainly I would be very happy to see inflation prints that are coming in
+    lower. Nothing would make me feel better than to be wrong, that we need to change
+    the stance of policy to help bring inflation back to target. But from where I sit, I
+    just don't see it coming back on its own. When I'm looking at inflation, PCE
+    inflation is our core objective. It's important that we have one that we hold
+    ourselves accountable to. And so that two percent headline PCE is that number that
+    we hold ourselves accountable to. But I look at a wide variety of metrics. So I look
+    at CPI, I look at PPI, I look at different cuts of all of these data. So I'll look
+    at services, I'll look at services, X housing, look at market based core services.
+    But I recognize that individuals are really experiencing headline inflation. That's
+    what's affecting consumers in their pocketbooks and their wallets at the end of
+    every day. And so it's important that I look across all these broader measures of
+    inflation, but ultimately our objective that we should be held accountable to is
+    that headline PCE.
+
+[00:05:42] SPEAKER_01
+    And when you look at inflation right now, when you look at the complex picture,
+    right, we've got the conflict in the Middle East that seems to be on and off again,
+    the straightforward moves may be a little bit more difficult. It's been thought to
+    reopen sustainably. You've got the potential for more tariffs. You have AI. When you
+    look at this picture, what is it that you're most concerned about?
+
+[00:06:05] SPEAKER_00
+    What I see is broad based inflationary pressures. So, yes, we've had a couple of
+    these one off shocks, whether it's from tariffs, from some of the energy issues,
+    some supply chain issues with the Strait of Hormuz being closed. But when I talk to
+    businesses, I hear that it's broader than that. I'm hearing about insurance prices
+    that are up. I had a business leader in Sandusky who was telling me that their
+    insurance prices have tripled over the past couple of years. I'm hearing about the
+    AI build out and I'm hearing about all the costs to to get materials for that and
+    energy prices. So even for people who are unrelated to the AI build out, a
+    supermarket chain was talking about how energy prices for them have been going up
+    significantly because of some of those other pressures. And so to me, it's not just
+    coming from one or two of these shocks that we've seen. It's a much more broad
+    based. Effect.
+
+[00:06:53] SPEAKER_01
+    Chairman Warsh said during his press conference a couple of weeks ago multiple times
+    that bond yields had moved higher than from the June policy meeting. And he
+    suggested that that was a good thing, implying that perhaps that could translate to
+    higher borrowing costs and translate to tighter policy through markets. Those
+    comments, though, have sowed a bit of confusion in markets and led to a loss of
+    confidence about whether the Fed has a credible strategy to bring back down. What do
+    you say to those concerns and what clarity could you provide?
+
+[00:07:27] SPEAKER_00
+    So I'll say I'll say three things about kind of markets and how I think about
+    markets. The first is that I do think about financial conditions broadly as a key
+    input into my framework about how restrictive or accommodative the economy is. So I
+    do look at where markets are pricing. I think business leaders, individuals think
+    about their borrowing costs, whether that's interest rates or credit spreads, equity
+    prices, all of those factor into financial conditions, and that is something that I
+    look at. But I also, as a former market participant, know that most market
+    participants are focused on making money for themselves and their clients. And they
+    do that by judging what we will do, not what we should do. So as a market
+    participant, you want to bet on what the Fed is going to do, not what the right
+    prescription for the economy is necessarily if those two things are out of sync. And
+    so that brings me my third point, which is really that the markets are a complement
+    for the Fed. They're not a substitute. We have to stand behind our words with our
+    actions when appropriate. And so certainly I'm going to factor in how markets are
+    performing, how they're interpreting what we're saying. But ultimately, that's not a
+    substitute for us taking action when it's necessary.
+
+[00:08:32] SPEAKER_01
+    To your point, Fed Chairman Warsh has repeatedly and fervently said that the central
+    bank will deliver price stability. But some former Fed officials and economists I
+    talked to on Wall Street say you can only say that for so long before taking action.
+    So if inflation does not come back down on a core basis by September, does the Fed
+    have an obligation to act to preserve its credibility?
+
+[00:08:58] SPEAKER_00
+    I think that Fed credibility has been built through transparency. It's built by us
+    being clear with the American public about what our intentions are, about how we are
+    going to go about managing our job, how we're going to go about delivering on that
+    commitment of two percent inflation. But that doesn't mean giving forward guidance.
+    That means helping to explain our reaction function. It means telling the public how
+    any new piece of data that comes in will impact our overall mosaic and will help
+    inform our decision making on the forward. There's a large body of research that
+    shows that when business owners and individuals understand our framework behind our
+    decisions, they're able to make better decisions for themselves. And so that's
+    really where I think the credibility comes in is being transparent and clear about
+    what our objective is. Our objective is to deliver that two percent inflation. And
+    so we need to make sure that we are able to do that. So, again, that's why I believe
+    that now is the time to be acting.
+
+[00:09:52] SPEAKER_01
+    But there is confusion right now in the markets. That's the issue about the reaction
+    function right now.
+
+[00:09:57] SPEAKER_00
+    There's there's a lot of uncertainty out there generally. I think, you know, markets
+    and the public can be uncertain about a number of different things that are going
+    on. I don't think it's just about the Fed, but all of that comes together and it
+    doesn't it doesn't relieve or increase the burden on the Fed to make sure that we're
+    delivering on both sides of our mandate and to your point on forward guidance.
+
+[00:10:16] SPEAKER_01
+    Chair Warsh has said we're not going to give forward guidance at this point. He
+    doesn't want to telegraph what's going to be the Fed decision until you actually
+    have what he likes to call a good family fight in those meetings. Do you feel like
+    that has helped monetary policy outcomes and decisions by by not telegraphing ahead
+    of time?
+
+[00:10:36] SPEAKER_00
+    I think preserving flexibility is smart for any central bank. I think there was a
+    moment when we were at the zero lower bound where using forward guidance was an
+    effective tool to help put more accommodation into the economy. But where we are
+    now, I think we need maximum flexibility given the uncertainty that's out there. And
+    one of the things that I do love is, you know, to the to the family fights is that
+    you've got 19 different people on the FOMC who come from all different walks of
+    life, all different perspectives. And so we're really able to have a thorough, deep
+    discussion. And I learned the most really from some of the people who grew up in
+    different different environments, some of the academics, and that's not my
+    background, but it's really helpful to hear their perspectives.
+
+[00:11:15] SPEAKER_01
+    There are some reports that Chairman Warsh floated the idea during the last policy
+    meeting of scaling back the number of FOMC meetings to six from eight and the other
+    two could be used for broader discussions. Is that true? And what do you make of
+    that idea?
+
+[00:11:30] SPEAKER_00
+    So I can't disclose anything that's discussed at an FOMC meeting. We will, of
+    course, release our transcripts five years from now. And so there will be some
+    conversation there about what was said. I think that we have a cadence of meeting
+    that has been suitable for some period of time. I think it's always good to
+    reevaluate. Is it the right meeting cadence? Should it be more frequent? Less
+    frequent? Those are good conversations. And I know the chairman is focused on making
+    sure that we're bringing in great insights. I think he's put together these five
+    task forces to give us some outside perspectives. So he's engaged with some
+    extremely well-respected experts, both from the academic and the business sectors,
+    who can help give us insights about a number of different areas and ultimately
+    they'll bring those those observations to the FOMC and the FOMC will make decisions
+    whether we want to adopt them or not.
+
+[00:12:21] SPEAKER_01
+    On those tasks. One of the areas that he's looking to explore is the Fed's inflation
+    framework. And some on Wall Street have said that could be a way to redefine away
+    inflation. And I'm curious, do you think the Fed needs a new inflation framework or
+    do you think that core PCE should remain the Fed's preferred measure of inflation?
+
+[00:12:41] SPEAKER_00
+    I welcome the discussion and I welcome doing deep analysis on it. I did have a
+    recent speech where I sort of broke down why the Fed had settled on 2% PCE inflation
+    as our, as our objective. And I think if you if you go back and look at the history
+    of it, there are a lot of good reasons why that brings in a lot of broader inputs
+    into what's going on in the economy. And 2% is a good number because you want
+    something above zero. If you're in a, you know, in a 0% inflation environment, that
+    can be a very difficult environment usually means there's not a lot of growth
+    happening in the economy, but you want it to be at a level where people aren't
+    really factoring it into their decisions in a material way. So I welcome the
+    insights that we'll get from the task force that will help us think about what we
+    should be using as that guide, if that's one of the things that they're looking at.
+    We in Cleveland have the Center for Inflation Research. And so our team spends a lot
+    of time thinking about all the various metrics for inflation and thinking about, you
+    know, what are the different things that we're learning from each of those different
+    indicators? Because, again, we have one objective that we're held accountable to.
+    But there's a myriad of other indicators that I look at to help me get a sense of
+    where we headed over the intermediate and longer term.
+
+[00:13:46] SPEAKER_01
+    President Trump said that he is now considering or there's a letter that the White
+    House has sent to the Federal Reserve, Governor Lisa Cook, telling her that he's
+    considering removing her again. This coming, of course, after the Supreme Court
+    ruled that the president needs to offer a certain amount of time for her to respond
+    to allegations. What's your reaction to that?
+
+[00:14:08] SPEAKER_00
+    I think the Supreme Court went through and was very thoughtful in their decision
+    making. They said that it's really important to maintain the independence of the
+    Federal Reserve. I firmly believe that. I think having policymakers, monetary
+    policymakers who are free from political pressures, as we are, is important to make
+    sure that we can set policy in a way that hits that dual mandate objective as set by
+    Congress for both maximum stability, I'm sorry, for both maximum employment and
+    price stability. And it's important that we're accountable. So we we are delivering
+    on that mandate as set for us by Congress and we are accountable to Congress. And so
+    I try to meet with different elected officials when I'm down in Washington and you
+    saw the chair was testifying in front of both the House and the Senate earlier this
+    year. So the transparency, the accountability, the independence, all of those are
+    really wrapped together.
+
+[00:14:55] SPEAKER_01
+    But thank you so much for your insight. So appreciate it. Thanks for having me.
+    Jennifer was great.

@@ -1,0 +1,329 @@
+# 20250411_120000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 29 turns
+# audio 00:19:22 | processed in 104s (11.2x real time)
+# generated 2026-08-14T00:39:16+08:00
+
+[00:00:00] SPEAKER_03
+    In the meantime, I want to get straight over to senior economics reporter Steve
+    Leisman. He's got a special guest for us this morning, sir.
+
+[00:00:05] SPEAKER_01
+    Andrew, thank you. We're pleased to be joined this morning by Neil Koscari, the
+    Minneapolis Federal Reserve president. Neil, thanks for joining us, and I can't
+    think of anybody better to be here because of your experience both at the
+    Minneapolis Fed over many years, but also from investment banking as well as your
+    role in the Treasury during a particularly interesting time, the great financial
+    crisis. So, Neil, I usually don't do it this way, but I just want to ask you
+    broadly, how are you feeling about the economy right now and financial markets given
+    all of the changes that are going on? I'm going to ask you the most open-ended
+    question I've ever asked a Federal Reserve official.
+
+[00:00:45] SPEAKER_04
+    Well, good to see you. Thanks for having me. It's hard to get a read of what's
+    happening underneath. You know, it's really important for the Fed. Obviously, we're
+    very focused on inflation and employment. Trying to understand we've got an uptick
+    in inflation expectations in the near term. It's our jobs to make sure that that
+    does not translate into a long-term increase in inflation expectations. And so I'm
+    paying attention to the same market moves you all are. The bond market, I'm paying
+    particular attention to to try to understand what is it telling us about the
+    underlying inflationary dynamics. And it's a complicated thing to analyze.
+
+[00:01:21] SPEAKER_01
+    Before you get to the inflationary dynamic of the bond market, Neil, one of the
+    remarkable developments has been this, that at a time when there's concern across
+    the globe, the general trade has been to trade into U.S. assets as a flight to
+    safety. That's not happening now. The dollar is selling off this morning against a
+    broad range of currencies. Yields have been elevated. Is it curious to you and what
+    is it telling you that there is no obvious or traditional, slight to safety in the
+    current environment?
+
+[00:01:58] SPEAKER_04
+    Yeah, I think your observation goes to the heart of the matter. And I always go back
+    to fundamentals. Why do we have a trade deficit in America for decades? It's because
+    this is just the math of economics. Investors around the world have viewed America
+    as the best place to invest. And if that's true, we will have a trade deficit. And
+    so now one of the ways that expresses itself is in lower yields across asset classes
+    in America. So if the trade deficits go up, the trade deficit will go down. So if
+    the trade deficits go up, the trade deficit will go down. So if the trade deficits
+    go up, the trade deficit will go down. deficit is going to go down. It could be that
+    investors are saying, OK, America no longer is the most attractive place in the
+    world to invest. And then you would expect to see bond yields go up. Now, it also
+    could be inflation. And that's why this matters a lot to the Fed. I'm not seeing
+    evidence yet that long run inflation expectations are climbing. And it's the Fed's
+    job to make sure that that doesn't happen. But you I would expect to see if
+    investors decide, hey, we want to invest elsewhere, all else equal, that ought to be
+    pushing up yields. And you'd see that in what we call the term premium.
+
+[00:02:57] SPEAKER_00
+    Neil, can I just throw one other possibility on that? These are pretty short term
+    moves. We hope they don't become longer term moves. Could it be a reflection of
+    hedge funds and others that were leveraged and needed to sell things as equity
+    markets dropped, selling the assets that are most liquid and trying to make sure
+    that they have the cash to pay whatever comes?
+
+[00:03:21] SPEAKER_04
+    Certainly, there's a lot of, you're right, Becky, there's a lot of complexity. The
+    basis trade has been getting a lot of attention. But I would just point to something
+    that Steve mentioned, which I think reinforces the story a little bit. And that is
+    that the dollar has been weakening. Normally, when you see big tariff increases, I
+    would have expected the dollar to go up. The fact that the dollar is going down at
+    the same time, I think, lends some more credibility to the story of investor
+    preferences shifting.
+
+[00:03:45] SPEAKER_01
+    Neil, let's talk about things that we never really want to talk about, which is this
+    idea that the dollar is going down. And I think that's the idea of what's happening
+    in the financial plumbing. And those are the calls that I make to people to say,
+    hey, how is this stuff happening? And when I say financial plumbing, what I mean is
+    the reason why you can have your paycheck direct deposited and then withdraw cash at
+    the ATM machine, the pipes that connect those two, that's the financial plumbing.
+    And it's all around the globe for the dollar. I made some calls to people, Neil, and
+    one guy said to me, we're not the story now, but we're getting closer. So give us
+    your idea or your sense at all what's happening inside the financial plumbing. Does
+    this rate in a way that was near or close to what happened in the pandemic? Or are
+    we still far away from that? And we shouldn't be worried about that.
+
+[00:04:36] SPEAKER_04
+    I think we're quite a ways away from that. I mean, during the pandemic, the pandemic
+    was so unique because the virus was so unknown and how dangerous it was was so
+    unknown that people fled all sorts of assets, stocks, bonds, everything, corporate
+    bonds, treasuries, and they just wanted cold, hard cash. And that's where the Fed
+    had to step in in a very profound way to flood the system with liquidity.
+    Ultimately, we have the ability to manage some of these transitions. So if there's a
+    dislocation, I'm not forecasting this, but if there were a dislocation, we have the
+    ability to smooth out that dislocation. But going back to the discussion on yields,
+    we're not going to be able to change where yields ultimately settle. All we can do
+    is make that transition path a little less rocky. But the settling of where yields
+    end up settling, that depends on trade policy and fiscal policy and U.S. economic
+    competitiveness.
+
+[00:05:28] SPEAKER_01
+    That's out of the Fed's hands. You don't want to stop the market from getting to a
+    new equilibrium that it wants to be at. You can only smooth the transition there.
+
+[00:05:39] SPEAKER_04
+    Correct. We don't have the ability to stop it settling wherever it wants to settle.
+    All we can do is smooth the transition if there are big dislocations in markets. But
+    I'm not seeing big dislocations yet. I'm seeing. Some stresses, but markets seem to
+    be adjusting OK so far.
+
+[00:05:54] SPEAKER_02
+    Neil, I didn't like either scenario for why what was happening was happening. You
+    know, one, inflationary expectations are going back up, or two, we're becoming less
+    attractive as the place to invest. Both sound. I can't even pick. That's like a
+    Sophie's Choice. Given the number we saw yesterday, you think that was an outlier,
+    the CPI number? Or does that make it even more troubling? That there probably isn't
+    a reason to ratchet up inflationary expectations. So then the only answer would be
+    that, you know, we're less attractive as a place to attract capital, which I don't
+    think we want that. I don't think the Trump administration, at least if it was
+    explained that way, I don't think they'd want it either.
+
+[00:06:41] SPEAKER_04
+    Well, when we dug into the CPI data, there was a lot of good news under the hood.
+    One of the biggest drivers of the high inflation of the past couple of years has
+    been housing. We've done a lot of analysis that said as new leases turned over, the
+    housing inflation ought to be coming down. That trend seems to be continuing as we
+    expected based on the new lease data. So I think the fundamentals of the soft
+    landing of inflation have been in place. It's been continuing. That's been good
+    news. But given the big moves in trade policies in the past few months and the
+    market dynamics that we've just been talking about, it's pretty stale pretty
+    quickly. And I think even the tariffs after the pause, the effective tariffs are
+    still 100-year highs. And so that suggests that inflation, at least in the short
+    term, will be going back up again. And it's our jobs to make sure at the Fed that it
+    does not lead to long-term inflation.
+
+[00:07:34] SPEAKER_01
+    Yeah. I mean, when you say that, people hear that in a kind of clinical monetary
+    policy way, the people who are very attuned to your speaking and Fed speak, which is
+    that given the concern about growth, both sides of the mandate, or the employment
+    side of the mandate and the inflation side, you're going to take care of the
+    inflation side first. Is that a correct read of what you're saying?
+
+[00:08:00] SPEAKER_04
+    That's my read of things. You know, if we hadn't had four years of high inflation, I
+    would be more comfortable taking this quote-unquote look through on inflation
+    policy, which is if there's a one-time consumption tax increase or one-time tariff
+    that pushes up the price level, there's an argument to be made that that's a one-
+    time effect on inflation and just look through it. I would be more sympathetic with
+    that view if inflation had been around our target for the past few years. But coming
+    into this with elevated inflation for four years, and it's still elevated today,
+    that makes me quite nervous about taking that one-time look-through approach,
+    because we have this possibility of unanchoring of inflation expectations, where
+    people lose confidence that we're really on the job. And I have heard many of my
+    colleagues speaking in the past few days also echo the focus of, we have to make
+    sure that long-run inflation expectations remain anchored. So, for me, that's got to
+    be job one.
+
+[00:08:53] SPEAKER_03
+    Neil, we've been having conversations all week about private credit. We spoke
+    earlier with the CEO of Apollo, Mark Rowan. I'm curious how you think about the
+    universe of private credit and loans through that mechanism, given the connection,
+    talk about financial plumbing, back to the traditional banking system, which is to
+    say that banks in the last couple of years have gone as much as they can into trying
+    to provide leverage, if you will. Into the private credit system. And how much we
+    should be talking about that or not.
+
+[00:09:26] SPEAKER_04
+    You know, I've dug into it quite a bit. Any time we see an asset class grow as
+    quickly as private credit has, it raises concerns as to some systemic risk building.
+    My analysis says that private credit funds generally are much, much less levered
+    than banks. Say, if a bank is 10 to 1, a private credit vehicle might be 1 to 1
+    leverage. And the sources of systemic risk are traditionally the intersection
+    between leverage and mature security transformation, so borrowing short and lending
+    long. The private credit funds that I've studied generally have much longer-term
+    funding. And so, right now, I'm not seeing a systemic risk building in private
+    credit, though it does represent leverage. And leverage across the economy is itself
+    a source of economic risk. But I'm not seeing as much evidence as a source of
+    financial stability risk that one might be worried about. So, you know, it bears
+    watching. I don't want to declare all clear. But I don't see the fundamental
+    kindling there. That would suggest that it's particularly risky.
+
+[00:10:23] SPEAKER_03
+    Now, let me ask you a different question, which maybe has to do with just the
+    strength of the economy and how you see these negotiations playing out and,
+    therefore, sort of what the Fed does or doesn't do about them, which is to say we've
+    now had a bunch of sort of deal-making conversations at the table about if you are
+    an ally of the United States or a supposed ally and you're supposed to be making a
+    deal, to the extent that some of these countries say, you know what? We're not going
+    to do this. Or we're going to take much more than 90 days. Or we're not going to
+    make a favorable deal. Whatever. And it just doesn't turn out the way you'd want.
+    I'm taking the most negative perspective of this, not from a political perspective,
+    just as we're sort of like trying to figure out the risks of all of this. And so the
+    question becomes, you know, is there a Fed put on those negotiations? Or is there an
+    administration put on those negotiations? Or neither?
+
+[00:11:20] SPEAKER_04
+    Well, I... I certainly, Andrew, can't speak to an administration's... what the
+    administration will do. That's obviously up to them. And as I... Steve and I were
+    talking about a few moments ago, you know, the Fed cannot change the ultimate
+    destination of where the economy is going to settle. All we can do is keep inflation
+    in check and try to keep dislocations from disrupting that transition period. And so
+    we're going to watch all of this very carefully and try to get inflation all the way
+    back down and keep the labor market strong, but, as you all have talked about for
+    many, many years. I agree. And I think that's what we're going to see. I think the
+    Fed is going to do more than we can do. I think it's going to be an incredibly
+    challenging position. I think it's going to be an incredibly challenging position in
+    the next few days or weeks. A tariff pushes up inflation, and the margin pushes down
+    economic activity. So it puts the Fed in a particularly challenging position. That's
+    what we have to focus on. And those are the only... Those are the only tools that we
+    have at our disposal.
+
+[00:12:05] SPEAKER_01
+    Neil, I'm interested in timing as to when and how the Fed can respond. I can count,
+    on one hand, minus three fingers, the number of times that I've gotten a call from a
+    Fed official saying they didn't say what they meant. And so, when there's a Fed
+    meeting, what does that mean? What does that mean? The Fed chair says something. I
+    think he means it. And what he said last Friday was inflation over the coming
+    quarters. And this question is about how long do you need for the inflation numbers
+    to clear before you are confident enough to address the growth side of the mandate
+    that you're sure that this is a one time increase in the price level? Because when I
+    hear coming quarters, that brings me to like October and I see the market priced in
+    with rate cuts in June. So is the market overestimating your ability or the timing
+    of your ability to feel confident that the tariff impulse is a one time increase to
+    the price level?
+
+[00:13:07] SPEAKER_04
+    Well, I think answering your question, Steve, goes back to Andrew's question and
+    Andrew's comment, which is it really is partly going to depend on how the
+    negotiations go. If we see that Biden's deals, attractive deals or whatever the
+    deals are, happen very quickly and we have some confidence of where the tariff are
+    going to settle the U.S. tariffs and our trading partners, then I think that would
+    give me more confidence that whatever these effects are, are going to be shorter
+    lived. If the negotiations take a long time and that there's tit for tat and back
+    and forth and this is going to be an ongoing negotiation, then it'll take me more
+    time, at least speaking for Neil, more time to reach that level of comfort. But you
+    heard over the past few days, most of my colleagues have come out and said inflation
+    is job one. We can't let inflation expectations get unanchored.
+
+[00:13:54] SPEAKER_00
+    Neil, let me ask you about something you were just mentioning. Inflation
+    expectations have tempered somewhat because of the housing component coming down.
+    But mortgage prices jumped pretty substantially this week. Our colleague, Diana
+    Oilick, who covers the housing market, had a story that lays out another potential
+    problem with this. The Chinese are big owners of mortgage back securities, they've
+    already been dropping their positions on that. I think as of the end of September,
+    it had dropped by more than 8 percent than where they started the year. By the
+    beginning of December, it was down 20 percent. If they decide to retaliate by
+    dropping mortgage back securities, what would that in turn mean for pressure on the
+    U.S. housing market and inflation along with that?
+
+[00:14:39] SPEAKER_04
+    Well, I think mortgages, you know, when we do quantitative easing, we've done both
+    the mortgage-backed securities and the treasuries, they tend to be quite linked and
+    not perfectly linked, but they are linked. So I think over the treasury market and
+    the mortgage market, you would continue to see yields continue to climb. And that'll
+    really put a continued freeze on the housing market. So we've seen a dearth of
+    activity in housing. It's been expensive for buyers to come in. There have been very
+    few transactions. I think you would continue to see that happen. And in some sense,
+    you know, you might push up inflation, a little bit. But if sales aren't happening,
+    it's not clear to me what that'll end up doing to prices. I think more likely you
+    just see less activity and it'd be somewhat of a drag on U.S. economic growth
+    because the housing market itself is an important sector of the U.S. economy in
+    terms of building homes and furnishing homes.
+
+[00:15:29] SPEAKER_00
+    For people who want to buy a house and have been saving and thinking they get to
+    that point. I mean, that's a deal killer.
+
+[00:15:36] SPEAKER_04
+    It is. It's a real challenge. And you end up just having a frozen housing market,
+    per se, the longer that it's going to be.
+
+[00:15:43] SPEAKER_02
+    You know, I guess I'm back to thinking about that number yesterday and on where the
+    risk really is now, whether, you know, with your dual mandate. And the response of
+    the markets to what some are, for lack of a better term, calling the Trump put,
+    backing away, it was, I think it'd be scary if the Trump put didn't work, if he was
+    unable, if the administration was unable to stop it. I also worry about times in the
+    past, you know, when people have been saying, you know, we're going to have to go
+    back to the past, when we thought we had a Fed put, and there have been times where
+    you gave the market what it wanted, and you know how the market goes down, you know,
+    the next day, sometimes that happens. But I think the combination of the Fed and
+    Trump, a Trump put, could do it. Why not do it preemptively? Why not? I mean, if
+    you're at three, and there's a possibility, it'd be bad to get to the point where
+    you have to come in. If the dollar gets worse, or if the market, you know, it's
+    Friday, things are okay so far. But I'm really, I think we're on 10 or 11. Hooks
+    that this could start to get out of hand. Why not do it now if we're not restrictive
+    anymore?
+
+[00:16:49] SPEAKER_04
+    You know, I'm, you know, again, just speaking for me, I'm not somebody, even though
+    I was at Treasury during the 08 crisis, and I led the TARP program. I think you
+    remember that. I think that the Fed or Treasury stepping in should be done
+    reluctantly, should be done when it's only truly needed, not all the time. And right
+    now, short-term inflation expectations have increased. We've had four years of
+    inflation. We've had four years of inflation. We've had four years of inflation. I
+    think we should be very cautious about taking moves that potentially could
+    demonstrate a weakening, which I don't believe is there, but a weakening of the
+    Fed's commitment to get inflation all the way back down. I think we need to finish
+    the job on inflation, and then we'll be able to get back to the traditional trade-
+    offs of the dual mandate goals. And for me, for one policymaker, I'm not there yet.
+
+[00:17:36] SPEAKER_01
+    Neil, I've been saying this out of what I think is my knowledge of the Fed, but
+    before you do anything on an emergency basis, is it fair to say that you guys feel
+    like you have a bunch of programs available that are already in existence that you
+    would prefer to see the markets or market participants turn to before you did
+    anything on an emergency basis? And I'm talking about standing repo facility. I'm
+    talking about swap lines and that kind of stuff. Do you feel like you're prepared
+    for any kind of thing? And is that something that should be thought as being helpful
+    for the market? I think it's a good question. I think it's a good question. I think
+    it's a good question. I think it's a good question. I think it's a good question. I
+    think it's a good question. that these things are already there.
+
+[00:18:15] SPEAKER_04
+    Oh, that's a great point, Steve. Absolutely. I mean, the discount window is always
+    there against a wide range of collateral. Just as you said, we have the new what we
+    call the ceiling facility, the SRF, that is there to provide reserves against
+    Treasury collateral if needed. So there are tools there to provide more liquidity to
+    the markets on an automatic basis that market participants can access. So that's an
+    addition to the swap lines that you talked about for global financial institutions.
+    Those tools are absolutely there. And we also monitor activity there. And I'm not
+    seeing much activity there yet either. And so that's a great point. Now, if you
+    remember, when Silicon Valley Bank blew up, there was a unique situation where the
+    risky assets that are normally not risky were the source of the instability. And
+    then, in that moment, the Fed was able to stand up what we call the BTFP, the Bank
+    Term Funding Program, designed specifically for that scenario. Now, we don't have
+    the ability to design a facility to offset the economic impact of tariffs. There's
+    just — there's no tool that does that, because tariffs put up — push up inflation
+    and push down activity.

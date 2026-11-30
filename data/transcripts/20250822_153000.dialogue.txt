@@ -1,0 +1,102 @@
+# 20250822_153000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 8 turns
+# audio 00:05:18 | processed in 31s (10.4x real time)
+# generated 2026-11-30T10:23:38+08:00
+
+[00:00:00] SPEAKER_01
+    Speaking on that point, we want to get back to Jackson Hole, where our Steve Leisman
+    joins us with Cleveland Fed President Hammock. Hey, Steve. Hey, Carl. Thank you. We
+    are here with the Cleveland Fed President Beth Hammack, celebrating her one-year and
+    one-day anniversary as the new president of the Cleveland Fed. Thanks for joining
+    us, Beth.
+
+[00:00:17] SPEAKER_00
+    Thanks for having me, Steve.
+
+[00:00:18] SPEAKER_01
+    How do you react when you see the market? I mean, it is figurative, but it's like a
+    literal sigh of relief or exhale here at the market. It was so, it's treating the
+    chair's speech as quite so dovish.
+
+[00:00:31] SPEAKER_00
+    The markets like to take a lot of different things out of these speeches, and they
+    like to read many things into it. I try not to focus too much on the markets. For
+    me, the market signals are really about financial conditions and how that's going to
+    feed through into the real economy. And so when I'm looking at what the markets are
+    doing, it's giving me some indication of how businesses and households will react
+    and how it will set the environment for them.
+
+[00:00:52] SPEAKER_01
+    I'll just be blunt about this. The markets seem to take this as a go-ahead for a
+    September rate cut. What did you hear?
+
+[00:00:58] SPEAKER_00
+    I heard... I heard that the chair is open-minded about what the right stance of
+    policy is going to be and what the right decision is going to be in September. What
+    you're looking at right now is we've got an economy where inflation is too high, and
+    it's been trending higher. We have an employment side that is reasonably close to
+    full employment and has been balanced and healthy for the better part of a year.
+    It's been pretty consistent in that 4% to 4.3% range. And what you heard from the
+    chair is that this is a challenging time for monetary policy. Our, my expectation,
+    and it sounds like... it sounds like his as well, is that we'll see inflation
+    continue to rise, we may see unemployment continue to rise as well, and that's a
+    challenging moment for monetary policy to think about what the right way to balance
+    things. For me, what the decision really comes down to is that inflation is too
+    high, it's been trending higher, it puts a real pinch on lower-income households,
+    we've been above our target for four years, and we need to get that under control,
+    and so to me, we need to maintain a modestly restrictive stance of policy to get
+    inflation back to target.
+
+[00:01:58] SPEAKER_01
+    I want to come back to that, but I just want to go back to... something you said
+    where the... you talked about the labor market being healthy. Were you not swayed at
+    all by that massive downward revision in June to think that there's more downside
+    risk to the job market?
+
+[00:02:09] SPEAKER_00
+    I try not to take too much out of any one individual report, and certainly between
+    the... that report and the revisions that we had, it's certainly something I'm
+    attentive to and need to watch. But right now, those headline numbers on the job
+    growth are not maybe our best indicator, because I think that the... the break-even
+    rate, the number of jobs that we need, has shifted pretty materially given the
+    changes in immigration and so that's really about the demand of labor but the supply
+    of labor has come down a lot and so though we did have a much smaller headline
+    number on payroll growth we also had an unemployment rate at 4.2 which is a
+    historically low number and consistent with where we've been over the past year so
+    you still would given the data today not be interested in cutting rates in september
+    given the data today we have a lot more data before we get to the september meeting
+    and i keep an open mind as we will wait and see where things are coming in and it's
+    both the data and it's the discussions i'm having with my contacts but right now i'm
+    squarely focused on the inflation side of our mandate we've got unemployment looks
+    to be around full employment to me and we're still missing quite significantly on
+    the inflation side come back to policy in a second but there is another issue
+    circulating around the Federal Reserve right now which is this call by the president
+    for lisa cook to resign um what is your take on this issue that perhaps there you've
+    committed mortgage fraud i know lisa cook to be an outstanding economist and a
+    person of high integrity and i think it's critically important that the fed
+    maintains its independence on monetary policy so we can ensure great outcomes for
+    the american public are you concerned that this is a serious thing that maybe was
+    done uh i would refer you to lisa's statement i don't have details you know beyond
+    what i've read in the press should we all wait until we hear from lisa before coming
+    to judgment i mean i thought her statement was a good statement that she put out
+    earlier this week okay let me move on um the chair said that um down the road um the
+    neutral rate may be higher um well first of all before i get there are you opposed
+    to removing the modestly restrictive time period over the course of the most
+    restrictive stance over the course of this year would you like to get to a place
+    where you could be cutting rates i'd like to be at a place where i see inflation
+    coming back towards target if i saw inflation headed back towards target that would
+    give me more confidence that we were back on that as people call it the golden path
+    we're back on this um steady path soft landing path and that we would be able to
+    deliver a good outcome and in that world you would want to get rates back towards
+    neutral i think we're only a very small distance from where we are right now to
+    getting to a neutral rate and so to me i think we need to be cautious about removing
+    that restriction right well that's the first thing i was going to ask which is the
+    chair talked about the idea given all the demographics and different things the
+    neutral level could be higher what's your sense of how far how far how restrictive
+    you are right now i think we're only very modestly restrictive so i think we have a
+    very small distance to go to get my estimation of the neutral rate is one of the
+    higher ones on the committee and so i don't really think we have that far to go
+    which is why i want to make sure we're maintaining that restrictive stance of policy
+    to get inflation back to target i don't want to i don't want to move us to a place
+    where we're being accommodative because i worry that if we're accommodative we could
+    reinvigorate the inflationary pressures

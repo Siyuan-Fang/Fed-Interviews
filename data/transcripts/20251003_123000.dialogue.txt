@@ -1,0 +1,230 @@
+# 20251003_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 6 speakers | 29 turns
+# audio 00:13:20 | processed in 79s (10.2x real time)
+# generated 2026-08-14T01:10:34+08:00
+
+[00:00:00] SPEAKER_00
+    All right, it's 8.30, no jobs report today, but we have something better. We want to
+    bring in our Steve Leisman and Chicago Fed President Austin Gouldsby. Steve.
+
+[00:00:08] SPEAKER_01
+    I don't know about me being better, but Austin certainly has the potential here.
+    Austin, thanks for joining us. Austin Gouldsby, Chicago Fed President. Austin, it's
+    8.33, 38, 39, and we don't have the jobs report. I want to know how confident you
+    feel right now that you know what's going on in the U.S. economy.
+
+[00:00:30] SPEAKER_03
+    Well, I will say two things. One, it's the first Friday of the month. We're sitting
+    here on the quietest jobs day. Something's wrong with the universe. We didn't get
+    the final countdown, walk-on music. And so the Chicago Fed, not because we knew
+    there was going to be a government shutdown, we didn't, but because we've been
+    trying to get better real-time measures of what's happening in the job market. We've
+    recently rolled out. The Chicago Fed Labor Market Indicators, and one of those
+    indicators, we turn to 11 different data sources. We take the official data plus
+    high-quality private sector sources, and one of the numbers that we keep is a real-
+    time estimate of what will be the unemployment rate. So barring getting an actual
+    unemployment rate, we released yesterday that the unemployment rate would have been
+    announced to be 4.3%. That is unchanged.
+
+[00:01:30] SPEAKER_01
+    So the data is going to be announced to be 4.3%. That is unchanged. So the data is
+    going to be announced to be 4.3%. That is unchanged. So the data is going to be
+    announced to be 4.3%. That is unchanged. Awesome. I looked at that data and your
+    methodology there, and it looks a little bit like you're California sober on that in
+    the sense that you have not really forsworn the official data. A lot of it's based
+    on the official data, so it seems like we're kind of cool in knowing what today
+    might have been.
+
+[00:01:52] SPEAKER_01
+    But we don't know about, let's say, next week when we don't get jobless claims,
+    although we are getting some state-level stuff. Goldman Sachs came out with a report
+    this month. This morning, estimating that in the absence of two states, they think
+    it would have been 224,000. But isn't it right as time goes by, we lose contact with
+    what we think is the reality?
+
+[00:02:11] SPEAKER_03
+    As time goes by, it will get worse. There's no question the best jobs data in the
+    world come from the Bureau of Labor Statistics. We need that data. We want that
+    data. We can use what we have, which are private sector sources. We can look at the
+    state unemployment. We can look at the state unemployment claims and plug those into
+    the formula. Over time, exactly as you say, Steve, it's going to get farther and
+    farther from the truth. Even the private sector sources rely on the BLS data to kind
+    of normalize it and make their samples representative. But we fight with the army we
+    have at moments like this where it's critically important that we're figuring out
+    whether the economy is in a moment of transition. This is what we have. Yeah. Thus
+    far, it still continues to point to a pretty stable labor market in my view.
+
+[00:03:04] SPEAKER_01
+    So does that keep you on the trajectory you were on? I'm trying to think, and I
+    don't love this metaphor because I hate, I don't even watch anything about planes
+    and problems. But, you know, you're at 36,000 feet. You're cruising at 562 miles an
+    hour with a nice, with some kind of tailwind, whatever you want to call it. And one
+    of your screens goes out. Do you keep on the same trajectory, which right now the
+    market believes is to cut interest rates?
+
+[00:03:31] SPEAKER_03
+    Well, look, you know that Paul Volcker used to tell me our job that the Fed is to
+    act and the market's job is to react and let's not get the order mixed up. So what
+    the market expects is not in the Fed's mandate. What should be in the decision of
+    the Fed are the economic conditions on employment and inflation. That raises the
+    degree of difficulty when we cover up. You know, I don't want to go into one of the
+    eyes or put a screen where you where you can't see the data. I think everyone on the
+    FOMC has to come to their own determination of what does it mean for the trajectory.
+    As you know, before we got into some of the dust in the air, I believe that the
+    underlying economy can afford rates, can afford to come down over time in a gradual
+    basis, a fair amount from where they are now. But this uptick of inflation.
+    Inflation that we've been seeing, coupled with the jobs and payroll jobs numbers
+    deteriorating, have put the central bank in a bit of a sticky spot where you're
+    getting deterioration of both sides of the mandate at the same time. If the
+    inflation looks like it's going to be transitory, and I say that word with with with
+    some fear, then I think the employment side of the mandate is going to be a little
+    bit more difficult. OF THE MANDATE WOULD BE DOMINANT BUT WITH THAT YOU SEE THIS
+    UPTICK IN INFLATION AND PARTICULARLY THE UPTICK IN SERVICES INFLATION WHICH IS
+    PROBABLY NOT COMING FROM TARIFFS I'M A LITTLE WORRY ABOUT FRONT LOADING TOO MANY
+    RATE CUTS AND JUST COUNTING ON THE INFLATION GOING AWAY ON WEDNESDAY AUSTIN WE HEARD
+    FROM ADP AND SOMETHING WITH THE OVERALL REVISIONS OF THE BLS WAS USED AS TO SORT OF
+    EXPLAIN WHY IT WAS SUCH A BIG MISS ON ADP IN THE PRIVATE SECTOR PAYROLL DID YOU HEAR
+    THAT CAN YOU EXPLAIN IT WAS IT A BIG MISS WAS IT AS BAD AS IT LOOKED OR WAS IT JUST
+    CATCHING UP WITH THE REVISIONS THAT WERE THERE THAT THE BLS NUMBERS THAT IT HAD
+    ALREADY TOLD US AND NOW WE CAN'T ASK FOLKS AT THE BLS BECAUSE WE GOT A GOVERNMENT
+    SHUTDOWN I DON'T WANT TO WEIGH IN ON THE REVISIONS EXCEPT TO SAY THE BLS IS THE BEST
+    DATA IN THE WORLD PERIOD AND ALL DATA PRIVATE SECTOR AND PUBLIC SECTOR DATA BECAUSE
+    PEOPLE DON'T LIKE ANSWERING SURVEYS AND THE RESPONSE RATE IS FALLING WE'RE GOING TO
+    HAVE TO DO SOMETHING ABOUT IT WE'RE GOING TO HAVE TO DO SOMETHING ABOUT IT WE'RE
+    GOING TO GET BIGGER REVISIONS THERE'S WE'RE GOING TO HAVE TO DO SOMETHING ABOUT IT
+    WE'RE GOING TO GET BIGGER REVISIONS THERE'S GOING TO BE MORE NOISE IN ALL THE DATA
+    SERIES SO THE FACT THAT WE'RE IN A MOMENT WHERE ON IMMIGRATION AND ON LABOR FORCE
+    PARTICIPATION WE'VE GOT SOME QUESTION MARKS THAT WE DON'T KNOW MEAN THAT PEOPLE
+    SHOULD BE WORRY OVER INDEXING ON MONTHLY AGGREGATES WHICH INCLUDES BLS PAYROLL
+    NUMBERS IT INCLUDES ADP IF YOU OVER INDEX ON THAT AS A MEASURE OF THE BUSINESS CYCLE
+    YOU CAN MAKE A BIG MISTAKE. YOU CAN MAKE A BIG MISTAKE. WE SAW THAT IN 2023 AND 2024
+    WHEN WE WERE GETTING VERY BIG MONTHLY JOB GROWTH NUMBERS AND IT WASN'T A SIGN THAT
+    THE ECONOMY WAS OVERHEATING IT WASN'T A SIGN OF MASSIVE GROWTH RATES IT WAS A SIGN
+    THAT POPULATION WAS CHANGING IN A WAY THAT WE DIDN'T UNDERSTAND.
+
+[00:07:08] SPEAKER_04
+    YOU HAVE A DOG ANALYSIS YOU GOT IT YOU ONLY GOT TWO IS THAT THE SUM TOTAL OF YOUR
+    YOU JUST HOW ABOUT THIS DID YOU HEAR THIS ONE.
+
+[00:07:18] SPEAKER_03
+    IF YOU WANT TO RUN WITH THE BIG DOGS IT'S ALWAYS THE SAME ANALYSIS BUT ONE OF THE
+    KEY RULES OF THE DATA DOGS IS SNIFF EVERY PIECE OF DATA THAT HITS THE KITCHEN FLOOR
+    BECAUSE IT MIGHT BE FOOL.
+
+[00:07:28] SPEAKER_04
+    IF YOU'RE IF YOU WANT TO RUN WITH THE BIG DOGS YOU GOT TO LEARN HOW TO PEE IN THE
+    TALL GRASS YOU EVER HEARD THAT ONE YOU THE TALL GRASS NO I'M NOT GOING TO LET YOU
+    GET ME IN TROUBLE AGAIN JOE YOU YOU YOU THAT'S A GOOD ONE ISN'T IT.
+
+[00:07:42] SPEAKER_00
+    IF YOU'RE A LITTLE DOG YOU CANNOT JUST I GOT A QUESTION FOR YOU AND HERE'S ANOTHER
+    ANALOGY THAT WE GET BACK TO WE HAVE HEARD THE ANALOGY THAT FROM FROM JAY POWELL THAT
+    THIS COULD BE LIKE DRIVING A CAR IN THE FOG AND WHEN THAT HAPPENS YOU SLOW DOWN AND
+    WAIT TO SEE WHAT'S GOING ON. WHAT YOU JUST JUST DESCRIBED SOUNDS LIKE YOU'RE DRIVING
+    IN THE FOG IN THE CAR AND NOT REALLY CLEAR ABOUT WHAT'S AHEAD.
+
+[00:08:03] SPEAKER_03
+    DOES THAT MEAN YOU'D BE INCLUDED TO SLOW DOWN OR STAY THE PATH I DO THINK THAT IF
+    YOU GOT DUST IN THE AIR IF YOU GOT FOG A LOT OF TIMES YOU MIGHT SLOW DOWN AND THE
+    REALLY THE FUNDAMENTAL THING IS WE GOT TO FIGURE OUT THE THROUGH LINE YOU'D FEEL
+    BETTER DRIVING IN THE FOG IF THE ROAD IS STRAIGHT. AND YOU KNOW THAT WITH THESE
+    WRINKLES COMING FROM INFLATION I THINK IT BEHOOVES US JUST AS WE SAID IN THE
+    MONETARY POLICY FRAMEWORK IF BOTH SIDES OF THE MANDATE ARE SLOWLY DETERIORATING AT
+    THE SAME TIME WE'RE WE SAID WE'RE GOING TO LOOK AT HOW BIG THE MISSES ARE ON EACH
+    SIDE AND HOW PERSISTENT WE THINK THEY'RE GOING TO BE.
+
+[00:08:52] SPEAKER_01
+    CAN I JUST I WANT TO INTERRUPT HERE FOR A SECOND WHICH IS THAT AUSTIN IS POINTING TO
+    SOMETHING THAT MAYBE THE MARKET DOESN'T UNDERSTAND. YOU'RE ABOUT TO NOT GET THE
+    INFLATION DATA TO RIGHT AND THE OTHER THING I WANT TO DO IS JUST IT'S NOT THAT BOTH
+    SIDES OF THE LEDGER YOU'RE GOING TO HAVE FOG ON BOTH SIDES YOU DON'T KNOW ABOUT THE
+    OTHER I WANT TO MAKE ONE POLITICAL POINT IF I COULD OH BOY WHICH IS THIS AUSTIN IS
+    ALSO POINTING OUT THE FOLLOWING THE PRIVATE SECTOR HAS NOT AND I BELIEVE CANNOT STEP
+    IN TO MEASURE TO REPLACE THE MASSIVE MEASURES THAT THE GOVERNMENT PRODUCES WHEN IT
+    COMES TO THE JOBS REPORT TRYING TO FIGURE OUT THE NETWORK. THE PRIVATE SECTOR CANNOT
+    AND HAS NOT STEPPED IN YET THERE'S OTHER DATA OUT THERE BUT AUSTIN ALSO POINTED OUT
+    ALMOST ALL OF IT IS RE-BENCHMARKED TO THE NUMBERS THAT COME FROM THE GOVERNMENT
+    AUSTIN I'M SORRY TO JUST TAKE YOUR TIME ON THAT BUT I WANT TO MAKE THAT POINT.
+
+[00:09:47] SPEAKER_03
+    LOOK THAT'S TRUE I DON'T CONSIDER THAT A POLITICAL STATEMENT THAT'S NOT A POLITICAL
+    THOSE ARE JUST STATEMENTS OF FACT THAT THE LONGER WE GO WITHOUT THE OFFICIAL
+    STATISTICS THE MORE WE GO WITHOUT THE OFFICIAL STATISTICS. THE LONGER WE GO WITHOUT
+    THE OFFICIAL STATISTICS THE MORE WE GO WITHOUT THE OFFICIAL STATISTICS THE MORE WE
+    GO WITHOUT THE OFFICIAL STATISTICS THE MORE BLIND WE'RE GOING TO BE OF WHAT'S
+    HAPPENING IN THE ECONOMY AND THERE ARE MORE PRIVATE SECTOR OBSERVATIONS THAT WE CAN
+    GET ON THE JOB MARKET THAN THERE ARE ON INFLATION THAT THAT MAKES ME NERVOUS WE
+    DON'T GET A LOT OF ADP EQUIVALENCE ESTIMATES OF OF THE ACTUAL PRICES THERE ARE A FEW
+    BUT BUT NOT A LOT.
+
+[00:10:20] SPEAKER_02
+    ALSO I HAVE A MAYBE A THIRTY THOUSAND FOOT QUESTION WE WERE JUST TALKING TO THE CEO
+    OF PERPLEXITY ABOUT AI AND WE'VE BEEN WATCHING ALL THE DIFFERENCES. WE'VE BEEN
+    WATCHING ALL THE DIFFERENCES. WE'VE BEEN WATCHING ALL THE DIFFERENCES. WE'VE BEEN
+    WATCHING ALL OF THESE TRANSACTIONS WITH YOU KNOW NVIDIA TAKING A STAKE IN OPEN AI
+    AND THERE HAVE BEEN ALL OF THESE QUESTIONS ABOUT WHETHER THE FOLKS WHO ARE
+    EFFECTIVELY BUYING OR COMMITTING TO BUY CHIPS THAT WILL ULTIMATELY BUILD ALL THESE
+    DATA CENTERS WHICH ARE POWERING SO MUCH OF THIS ECONOMY RIGHT NOW ULTIMATELY CAN
+    AFFORD TO DO IT. HOW DO YOU EVEN THINK ABOUT THAT.
+
+[00:10:48] SPEAKER_03
+    I MEAN WE THINK ABOUT IT FROM THE FED ON THE HOW DOES IT AFFECT EMPLOYMENT OR HOW
+    DOES IT AFFECT PRICES. IT COULD AFFECT BOTH BUT THAT FEELS LIKE A LONGER RUN VERSION
+    IF IT'S RAISING THE PRODUCTIVITY GROWTH RATE AND YOU SAW I'M DISCUSSING THAT IF THEY
+    COULD RAISE PRODUCTIVITY GROWTH AND SERVICES THAT'D BE THAT'D BE A TREMENDOUS BOOM
+    TO THE TO THE OVERALL GDP AND I AGREE WITH THAT. IN THE SHORT RUN. BUT IF YOU LOOK
+    AT THE DATA CENTERS AS WELL THE INSURANCE RATES PRODUCTIVE IN SOME OF THE MOST
+    INTEREST RATE SENSITIVE SECTORS INCLUDE EXACTLY THE THINGS LIKE BUSINESS FIXED
+    INVESTMENT WHERE THEY'RE BOOING THEY'RE NOT THEY'RE NOT GOING UP YOU THINK IF IF WE
+    WERE EXTRA RESTRICTIVE AND YOU WERE NERVOUS IF WE WERE EXTRA RESTRICTIVE AND YOU
+    WERE NERVOUS THAT THAT WAS GOING TO CAUSE A RECESSION YOU LOOK AT IT. INTEREST RATES
+    SENSITIVE SECTORS LIKE THE CANARIAN THE COAL MINE. BUT IF YOU LOOK AT DATA CENTERS
+    THERE THERE BOOMING. growth rate of AI is not as large as its biggest proponents
+    think, might we get over our skis a bit with overinvestment and have to clean up if
+    there were a bubble? I think we do want to think about that topic.
+
+[00:12:07] SPEAKER_01
+    Austin, thank you for joining us this morning. And we'll leave to later the
+    discussion of a big dog, small dog walking in tall grass or short grass. But we
+    appreciate your joining us.
+
+[00:12:19] SPEAKER_03
+    You don't want to go out in Joe's dog's lawn.
+
+[00:12:21] SPEAKER_01
+    No, I don't want to go there. And I didn't get back the time that he took to discuss
+    that. I'm going to
+
+[00:12:25] SPEAKER_05
+    take some more. Oh, no. You are so folksy. Have you ever copped to being born in
+    Waco? What do you mean copped
+
+[00:12:36] SPEAKER_03
+    to being born in Waco? What does that mean? You don't think I was born in Waco?
+
+[00:12:40] SPEAKER_05
+    No, I do. The whole, you know, Chicago, I'm so highbrow. You know, this is the whole
+    way, you know, the big city thing that you're pulling off now.
+
+[00:12:50] SPEAKER_00
+    Austin's always been a man of the people.
+
+[00:12:52] SPEAKER_05
+    Grew up in Whittier, too.
+
+[00:12:54] SPEAKER_03
+    Stick up for me, Becky. Where are you going with this, Joe? You think I'm a snob?
+    No, because you're very
+
+[00:13:00] SPEAKER_05
+    folksy like Dan. That's why he's so folksy and relatable and one of our favorites.
+    Now that you're, you know, can't say the things you really want to say. I think he's
+    doing pretty good. He does. What do you want? But he never takes it down that
+    horrible path he used to.
+
+[00:13:14] SPEAKER_00
+    That you used to try and drag him down?
+
+[00:13:16] SPEAKER_05
+    Yeah, yeah. I still do. See you. See you. Good job, Austin. See you, Austin. Thank
+    you, sir.

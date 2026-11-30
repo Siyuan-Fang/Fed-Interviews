@@ -1,0 +1,135 @@
+# 20240823_181500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 16 turns
+# audio 00:09:21 | processed in 27s (20.6x real time)
+# generated 2026-08-14T00:14:56+08:00
+
+[00:00:00] SPEAKER_01
+    You were not surprised. You've been calling for the Fed to cut rates soon for quite
+    some time. So basically, you got what you wanted today.
+
+[00:00:09] SPEAKER_00
+    You know the rules. I'm not to comment on what anybody else from the FOMC says. As
+    you say, I think we set a rate pretty tight more than a year ago. Inflation's kept
+    coming down. So in the real rate sense, we've been tightening. And when the
+    conditions are not overheating, you got to be really careful with that kind of
+    passive tightening. Seemed pretty definitive, the statements that Chair Powell made
+    there in his remarks. And I think that this reflects the reality of the economy,
+    that we've got to keep our eye on the employment side of the mandate now. This is
+    what the path down to 2% inflation looks like. You know, you got some bumps, but I
+    think that side's looking a lot better.
+
+[00:01:03] SPEAKER_01
+    As you say, you've been worried about being too tight for a while now. The chair did
+    not discuss how big of a cut might be coming for the first one. What do you think
+    the economy needs? Do you need to see 50 basis points?
+
+[00:01:16] SPEAKER_00
+    You know, I don't like ahead of time, as you know, picking out specific numbers. In
+    my view, the SEPs over the last year have made pretty clear that almost everyone on
+    the committee thinks that conditions will show inflation coming down, the
+    unemployment rate going up gradually and settling in, and that there will be
+    multiple cuts over calendar 24 and calendar 25. And that feels like what the path is
+    from conditions so far to me.
+
+[00:01:51] SPEAKER_01
+    Well, we start down the golden path, or as the chair would say, the golden road to
+    unlimited devotion. How fast do you move? Do you think you need to be gradual? Are
+    you open to bigger moves if the data suggests?
+
+[00:02:07] SPEAKER_00
+    Look, you've seen many times the size of the table. It's a big enough table in the
+    FOMC room that you can fit everything on the table. I think we should always put
+    everything on the table and what will warrant the speed at which we cut rates or how
+    much we pause on the cutting will be determined by how the totality of the
+    conditions show. I think there are definitely warning signs, though there are also
+    signs of strength. So on the warning category, the unemployment rate drifting up is
+    definitely a warning sign. If you look at the delinquencies on credit cards, if you
+    look at small business defaults, all of those are in a warning category. On the
+    stronger category, GDP growth has been pretty robust. Consumer spending still pretty
+    strong. Driven by, I think, this robust wage growth. So we just got to watch the
+    whole thing. And on the job market side, if you start to see an increase in direct
+    layoffs, that would be a clear warning sign from past business cycles that
+    unemployment rates rising from layoffs is a sign of recession.
+
+[00:03:26] SPEAKER_01
+    If you cut interest rates by 25 basis points, a quarter percentage point in
+    September, that's not going to do a lot right away. How far do you think you need to
+    go before it will really affect the economy?
+
+[00:03:39] SPEAKER_00
+    Look, I think this is the right way to think about it, that it's about the long arc
+    of both the conditions and the monetary policy. Monetary policy does not work
+    instantaneously. And if anything, this strange recovery has shown us that even the
+    normal rules of monetary policy transmission maybe don't apply exactly right now as
+    they have in the past, whether from excess savings or from mortgage rate lock-ins or
+    supply chain things had depressed manufactured durable goods consumption during the
+    pandemic. So there's some pent up demand. All of those are primary channels.
+    Normally, when we change the rates, that's the first place you look. But in each of
+    those cases, it's looked a little different. So I don't think we should. I don't
+    think it makes sense to get into a big debate of is 25 in this month or 50 at the
+    next meeting. Little gradations like that aren't what matters the most. What matters
+    the most is over the long arc from now to when we come back one year from now, would
+    we expect to see a lot of rate cuts if conditions keep evolving? And in this
+    positive way, my view, yes.
+
+[00:05:02] SPEAKER_01
+    Well, if we come back one year from now, and I presume we will, and we'll have you
+    sitting there, what do you think the rate would be? Where do you think neutral is
+    these days?
+
+[00:05:12] SPEAKER_00
+    It's far from where we are, I think. You're seeing unemployment continuing to rise.
+    And it's worth noting, as I say, the SEPs that come out every three months have been
+    saying that people thought unemployment would be settle in 4.1 or something like
+    that. And we're already pushing through. So the determination of what is neutral is
+    going to have to go off of the rough and ready guide of does it look like things are
+    settling in? Or does it look like conditions continue to worsen? You know, I've been
+    less of a fan of trying to use a model based estimate of our star in real time as a
+    monetary policy. I just think it's not that easy to do that. But that said, we're
+    very tight. So we know which way it should be going from this point if conditions
+    keep improving.
+
+[00:06:14] SPEAKER_01
+    But fair to say you're not going back to zero.
+
+[00:06:17] SPEAKER_00
+    I don't know. Everything's always on the table. You don't know. It certainly does
+    not seem if the borrowing crises, if you look at the SEPs, the long run interest
+    rates, are above that the members of the FOMC forecast, to be appropriate, are well
+    above zero. And it doesn't seem right now if conditions progress how they are, that
+    it would be that far down.
+
+[00:06:47] SPEAKER_01
+    What are companies in your district telling you about how they see the economy
+    evolving over the next six months to a year and how they see rate cuts affecting
+    them? Or do they in the short run?
+
+[00:06:59] SPEAKER_00
+    Well, our district is heart of the Midwest. It's more manufacturing intensive and
+    autos especially than than any other district can be sector specific. There are some
+    sectors that are feeling the pinch right now and in a tough way as spending shifts
+    back away from goods back towards services. There are manufacturing sectors that
+    that are suffering. But for the most part, we've heard a lot of steady as she goes.
+    It's not getting worse, but it's not getting better. So in a way, that's
+    encouraging, not expecting recession that in the job market, it's easier to find
+    people. The labor shortage mostly solved the supply chain crisis mostly solved. And
+    from the business perspective, some complaint that they don't feel like they can
+    pass cost increases on to customers anymore. That there's pushback from the
+    consumers from the central bank's perspective. That's good. That means probably
+    inflation is coming down. And overall recognition that we're tight. I mean, for for
+    companies that are out trying to borrow from banks, smaller businesses, etc. Credit
+    conditions are are as tight as you'd expect with the rates high like this.
+
+[00:08:25] SPEAKER_01
+    What about average Americans? What what do you sense? Do you pick up from them about
+    the their willingness to continue to spend?
+
+[00:08:33] SPEAKER_00
+    Well, a lot of that, as I say, I think is tied to wage growth and wage growth for
+    the last year has been robustly higher than the rate of inflation. So real incomes
+    rising. But for sure, you hear when we go out and talk to people in the community or
+    community leaders, hear a lot of fretting over the affordability, especially of
+    different like housing affordability, huge issue. And the price level upset that the
+    price level is is a lot higher than it than it was in previous years. So I'd say
+    there's some question mark on the strength of the consumer. That said, if you look
+    at actual consumer spending in these latest reports have been still fairly robust.

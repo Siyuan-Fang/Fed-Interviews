@@ -1,0 +1,307 @@
+# 20261008_174000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 36 turns
+# audio 00:20:29 | processed in 75s (16.3x real time)
+# generated 2026-11-30T11:25:19+08:00
+
+[00:00:00] SPEAKER_01
+    Audio Studios.
+
+[00:00:01] SPEAKER_00
+    Podcasts. Radio. News. Michael McKee is in conversation with St. Louis Fed President
+    Alberto Mucellum.
+
+[00:00:08] SPEAKER_01
+    We'd like to thank you for being here and thank all of you for being here and thank
+    all of our Bloomberg television and radio listeners around the world who are going
+    to hopefully take some wisdom away from the conversation if I ask good enough
+    questions. Now, I do bring you one of your own. You know that Alberto is the
+    president of the St. Louis Fed, but prior to that, he was the CEO and co-chief
+    investment officer of Events Capital Asset Management. He's also been managing
+    director, partner, and global head of research at Tudor Investment Corporation. So
+    he's a man who knows what you guys are thinking about, and hopefully he will give
+    you all the insight that you need to go home and have a profitable quarter.
+
+[00:00:51] SPEAKER_02
+    I don't want to put too much on you, but it's great to be here. Mike, thanks for the
+    introduction. I'm looking forward to it. All
+
+[00:00:58] SPEAKER_01
+    right. Well, let's start with the elephant in the room anytime you talk to a Fed
+    person. Obviously, what is your view of the state of inflation now and what the Fed
+    has to do with it?
+
+[00:01:12] SPEAKER_02
+    So in my view, inflation is elevated. It's above target. It's being driven by
+    inflation. Persistent demand pressures and recurring negative supply shocks. The
+    important thing at this point in time is to bring inflation back towards 2% in a
+    timely manner. And at this point in time, it's important to contain any further
+    broadening of inflation pressures or any second round effects, which could be coming
+    from the negative supply shocks or the persistent demand pressures.
+
+[00:01:49] SPEAKER_01
+    Well, you say in a timely manner. In a timely fashion. What does timely mean?
+
+[00:01:53] SPEAKER_02
+    So typically when I think about monetary policy, when I'm thinking about what the
+    path of rates ought to be, I have in mind somewhere between a year and a half and
+    two years, something like that. So 18 months or thereabouts.
+
+[00:02:07] SPEAKER_01
+    So does that mean that, well, let's put it in terms of your colleagues who have said
+    we don't have to be in a rush to raise interest rates. What kind of time frame would
+    you put on it? So my sense
+
+[00:02:18] SPEAKER_02
+    is that we... To bring inflation back to target in a timely manner, more monetary
+    policy firming will be required. You know, if a timely manner is something like 18
+    months, that kind of suggests that rates ought to be going up further in an
+    appropriate period of time in the next six to nine months. October 28th? You know, I
+    go into every meeting with a very open mind. I haven't prejudged what the outcome of
+    that meeting is going to be or what I'm going to do with that meeting. But I think
+    the general direction of rates require... Inflation requires us to be thinking of
+    further policy firming here.
+
+[00:03:08] SPEAKER_01
+    Well, let's explore the reaction function a little bit here. When you're looking at
+    inflation and you say you want to stop second round effects, I've been out around
+    the country over the last couple of weeks. And the word I... I've been hearing over
+    and over and over again is diesel, diesel, diesel. Diesel prices have been affecting
+    truckers and trucking companies. You know, you've got a lot of logistics companies
+    in your district. Is the diesel pressure, is the overall energy pressure starting to
+    creep into other sectors of the economy?
+
+[00:03:38] SPEAKER_02
+    So they're both supply and demand, as I said. So I'm going to talk a bit about both.
+    On the demand side, I hear... So first of all, I hear from folks in my district,
+    whether people or businesses or... Governments, the main problem is inflation right
+    now. Very little worry about the labor market. Folks, whether they're employers or
+    employees or community leaders, labor market's fine. You know, balanced and stable.
+    So all the conversations are around inflation. And there you hear demand side
+    stories and supply side. On the demand side, I hear frequently people that are
+    trying to build a hospital but can't find the electricians to build a hospital
+    because the electricians are working. Building data centers. And the wages of those
+    electricians have gone up something like 100% over the last two years. So you hear
+    things like that. You hear folks that have to use copper. You know, copper prices
+    are going up because of demand pressures, not supply pressures. And then you hear,
+    of course, the supply side of it, which diesel is one part of it. And there's a
+    generalized increase in commodity prices. So I hear from manufacturing firms, for
+    agricultural firms, transportation firms. I hear that they are experiencing double-
+    digit increases in input costs and also things like insurance.
+
+[00:05:03] SPEAKER_01
+    Well, as you travel through your district, how do you explain to people that you're
+    going to raise interest rates and that's not going to produce any more diesel or
+    copper or train any electricians?
+
+[00:05:15] SPEAKER_02
+    So the economy's pretty strong right here. And inflation's above target. And our
+    mandate is to deliver price stability for the American people. That's the best thing
+    we can do right now. If we bring inflation back down to target, when we bring
+    inflation back down to target, that's going to keep financing costs from increasing
+    for households and businesses, small and large, and for local governments and anyone
+    who's a borrower. It's also going to support real incomes. I hear a lot when I
+    travel in my district of low-moderate. I see a lot of middle-income folks and
+    actually middle-income folks, which are having difficulty making ends meet,
+    increasing difficulty making ends meet. When I speak to community organizations that
+    provide aid to folks, they're seeing an increasing number of calls for assistance
+    for utility bills, housing bills, insurance bills, things like that. So food also.
+    So it's important to understand the full picture. And again, our mandate. Our
+    mandate is an aggregate mandate, not a distributional mandate, and we need to bring
+    inflation down.
+
+[00:06:25] SPEAKER_01
+    They say the economy's in pretty good shape. Most people would say that the labor
+    market is stable. Are you seeing any real increase in demand for workers? And the
+    reason I ask is because if you raise rates to cool demand, generally that means we
+    lose workers. And so is the labor market strong enough? Is the economy strong
+    enough?
+
+[00:06:45] SPEAKER_02
+    The economy's very strong. The labor market is, in my assessment, balanced and
+    stable. There are parts of the labor market which are actually overheated. I just
+    mentioned construction, for example. There are other parts that are not. Layoffs are
+    stable. The employment is growing right around the break-even rate of employment.
+    Wages are growing at about 3.5% or so, which is consistent with inflation being at
+    2%, giving the high productivity, high labor productivity that we're seeing. So
+    we're not seeing an overheated labor. We're seeing a stable, balanced labor market.
+    There is no need here and now to cool the labor market to achieve the 2% inflation
+    target.
+
+[00:07:33] SPEAKER_01
+    Gasoline, well over $4. Diesel, well over $6. Mortgage rates back up well over 7%.
+    What are the average consumers telling you about how they feel? Because they keep
+    shopping, but the consumer confidence, numbers are terrible.
+
+[00:07:52] SPEAKER_02
+    What I hear from consumers directly and from bankers, there are a lot of community
+    banks in my district and regional banks as well, and they have consumers as clients,
+    and they observe that folks are taking out more credit card debt. They're taking out
+    more credit cards. Lower moderate income folks are resorting to buy now, pay later
+    more, not to buy the luxury vacation to Hawaii, but to buy food. And you hear
+    stories like that of people's real income growth being low. You hear people
+    accessing HELOCs more frequently to get spending power. And so there is definitely,
+    and if you look at the aggregate level, if you look at the savings rate of the
+    consumer, the savings rate is actually low historically. So the aggregate data, the
+    anecdotes, and the survey data, all suggest that there's a material reliance on
+    credit and at the higher end on wealth effects that is keeping consumption growing
+    very strongly.
+
+[00:09:05] SPEAKER_01
+    Do you worry that we could be coming to the end of this reasonably strong consumer?
+
+[00:09:12] SPEAKER_02
+    It is a risk. There is some concentration risk. The wealth effects coming from the
+    equity market, the equity market could take a turn in another direction, and the
+    wealth effects would work in reverse. So that's a possibility. So in my ledger of
+    risks and tailwinds and headwinds, a weak growth in disposable real income is in the
+    potential tailwind side of the ledger for me.
+
+[00:09:46] SPEAKER_01
+    I want to shift gears a little. Excuse me, headwind, headwind. Okay, shift gears a
+    little bit here. And talk about the market's chaos theory. Everybody always likes
+    the analogy of the butterfly effect. If a butterfly flaps its wings in Brazil, and
+    then that has an effect on the other side of the world. And I'm wondering if a
+    butterfly straddle on Wall Street is going to have an effect on the overall economy.
+    What's happening in the bond market these days? And what do you think the
+    implications are? Because it's certainly, the whole yield curve has moved up, even
+    without your help.
+
+[00:10:18] SPEAKER_02
+    Yeah. My sense is what's happening, the bond market is, nominal yields have been
+    rising. They have been rising because real yields have been rising. Real yields have
+    been rising, mostly because, almost entirely, because the expected real policy rate
+    has been rising, and less so because the real-term premium has been rising.
+    Importantly, what is not happening in bond markets is inflation expectations remain
+    anchored so nominal yields are not rising because there's any question about the
+    Fed's credibility or that inflation is becoming unanchored. Real yields are rising
+    for a variety of reasons. We have a very strong nominal growth of the economy. We
+    have a very strong real growth of the economy. And we have above target inflation.
+    The real growth is very high right now because there's a generalized expectation
+    that we are going to be living in a very abundant, AI future in a number of years.
+    And so companies are investing ahead of that bright future, and that's propelling
+    demand, so investment is rising. Consumption is growing very strongly because equity
+    markets and other assets are pricing that future back into the present, and that's
+    lifting wealth, and folks are feeling wealthier, so they're spending. And so real
+    rates are having to rise to equilibrate very strong consumption, very strong
+    investment, with the available savings in the economy, which we said earlier is
+    lower than the historical averages. As we all know, hyperscalers have switched from
+    positive free cash flow a year ago to negative free cash flow now. They're accessing
+    capital markets in large size. The government also has large gross financing needs,
+    so we have two large non-infrastructure, interest-sensitive borrowers coming to the
+    market. That's putting up pressure on interest rates, on real interest rates. And I
+    hear from investors that there are some concerns about long-term fiscal
+    sustainability of several countries around the world and also of the U.S., so that's
+    my interpretation of what's happening in the bond market.
+
+[00:12:42] SPEAKER_01
+    Do you see crowding out because the hyperscalers and the government are absorbing so
+    much?
+
+[00:12:49] SPEAKER_02
+    I think, you know, we have two large... So the answer is yes. The non-interest-rate-
+    sensitive issuers are likely going to be putting some financing pressure on the
+    interest-rate-sensitive borrowers, so households, small businesses, even large
+    businesses. So I think there is some competition for capital, for sure. Let me come
+    back to something that I wanted to say and I forgot to say. Inflation expectations
+    are anchored. So the bond market's not reflecting higher inflation expectations. And
+    inflation expectations are anchored because markets expect the real policy rate to
+    rise over the next six to nine months. And that is, in my assessment, an important
+    factor as to why inflation expectations are remaining anchored.
+
+[00:13:44] SPEAKER_01
+    What do you think the real policy rate is?
+
+[00:13:46] SPEAKER_02
+    The real neutral rate? The real neutral rate, has been rising. You have to think
+    about two real rates. What's the neutral rate, you know, 10 years from now when no
+    shocks hit the economy, so in a nirvana state? And then you have to think of, what
+    is the real rate that the economy requires today that is neither accommodative or
+    restrictive? Both of those rates have been rising. I believe that the short-term
+    real rate that would make the economy, a policy neither restrictive nor
+    accommodative, has risen more and is higher than today, the long-term neutral rate.
+
+[00:14:29] SPEAKER_01
+    So if the Fed is moving to meet expectations for a higher neutral rate, can you say
+    basically we've gone back to maybe a new old normal? That the days of the zero lower
+    bound are behind us and this is kind of where we're gonna be?
+
+[00:14:45] SPEAKER_02
+    Mike, the zero lower bound has been behind us for a number of years now. Where have
+    you been?
+
+[00:14:53] SPEAKER_02
+    I think, again, we're in a world where there's a material demand for capital on the
+    order of, in the U.S., on the order of three to four percentage of GDP per year.
+    Just to put that in perspective, that's equal to or larger than our current account
+    deficit. That's about two-thirds of our fiscal deficit. These are very meaningful
+    numbers in terms of a demand for capital. And all estimates that I've seen, these go
+    out five to 10 years. So it is a different world where the savings and consumption
+    are being supported, excuse me, the investment and consumption, which are very
+    strong, are being supported by savings, which are having to cater to all these
+    needs. So it's almost the opposite of the savings glut story that we're living in
+    now.
+
+[00:15:43] SPEAKER_01
+    Now, as we go forward, are we going to see a problem that would, fall under the
+    Fed's purview from the government debt, the national debt becoming such a high
+    percentage of GDP? There are, as you mentioned, concerns about fiscal
+    responsibility. Is it something that is actually going to be noticeable anytime soon
+    to the average person or to a businessman?
+
+[00:16:12] SPEAKER_02
+    The U.S. federal government has been on an unsustainable fiscal path now for the
+    better part of two decades over several administrations, and that over time, that
+    means higher financing costs for businesses and households. So there is a cost to
+    that. It's not free. That also could at some point in the future, I don't know when,
+    could pose risks to the economy, financial stability risks to the economy. I don't
+    know when that might happen or whether it will happen. But I think that's something
+    that we need to look at. And I think that's something that we need to look at. And I
+    think that's something that we need to look at. Thank you. But the risk is there. We
+    conduct monetary policy independently of debt management policy, as you know. Our
+    monetary policy is focused on delivering on the dual mandate, which is the
+    obligation that Congress gave to us on behalf of the American people. And that's how
+    we conduct monetary policy. We don't, at least I don't focus, we don't focus on debt
+    management. As you know, in 1951, we had the Treasury-Fed accord. After World War
+    II, the Fed and the Treasury were together engaging in debt management policy. In
+    1951, that changed. And the Fed's monetary policy was separated from debt management
+    policy. That was a foundational moment for monetary policy independence. That has
+    stood the test of time. And monetary policy independence is a valuable asset that
+    produces, on average, higher employment, more stable employment, lower inflation,
+    more stable inflation.
+
+[00:17:54] SPEAKER_01
+    There has been talk of a new Treasury-Fed accord that might align Fed purchases with
+    Treasury issuance. Would that go too far for you?
+
+[00:18:06] SPEAKER_02
+    I think it's really important to keep debt management and monetary policy separate
+    from each other so that monetary policy can deliver on the dual mandate. A reason
+    why the Fed and the Treasury got into an accord in 1951 is because inflation was
+    running very high when the Fed was, unacceptably high, when the Fed was
+    participating in debt management alongside with the Treasury.
+
+[00:18:34] SPEAKER_01
+    Now, there's an old saying I'm sure you know about good times make bad loans. Are
+    you seeing any credit issues on the horizon, in particular in any kind of
+    specialized, non-bank financial institutions in P.E. or P.C.? ?
+
+[00:18:52] SPEAKER_02
+    I'm going to be a bit more general than that, if I can. I'm monitoring financial
+    conditions closely. They have tightened modestly and in an orderly fashion.
+    Financial conditions remain accommodative and supportive of economic growth. The
+    amount of financing to the economy, if you add up all the bank credit plus all the
+    capital markets, financing to the economy is still very healthy. It has tightened a
+    slight bit over the last few weeks, but it's still at a very healthy level. I am
+    watching corporate credit spreads, particularly in the high yield, the triple Cs,
+    both in the private markets and in the public markets have widened. I'm watching
+    that. I'm watching, even though credit conditions remain solid and good, I am
+    watching at the margin a slight deterioration in non-accruals, a slight
+    deterioration in default rates. But, again, these are very slight. Non-accruals and
+    default rates remain very low. I'm also watching sovereign bond yields around the
+    world. And, yeah, that's the answer.
+
+[00:20:08] SPEAKER_01
+    Well, I was going to ask, as a former investment officer, what the best trade you
+    think these people should put on right now is. But, unfortunately, we're out of
+    time. So we're going to have to put that one aside. But thank you, Alberto, for
+    joining us. Alberto Mussolini from the St. Louis Fed. Thank you.

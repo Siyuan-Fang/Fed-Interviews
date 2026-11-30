@@ -1,0 +1,117 @@
+# 20231116_183000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 19 turns
+# audio 00:04:52 | processed in 19s (15.5x real time)
+# generated 2026-08-13T23:44:32+08:00
+
+[00:00:00] SPEAKER_01
+    We got a slew of disappointing data this morning. Jobless claims coming in higher
+    than expected last week. Industrial production contracted further in October, and
+    homebuilder sentiment hit its lowest level so far this year. And while Fed Governor
+    Lisa Cook says a soft landing scenario is possible as multiple factors work to curb
+    inflation, investors aren't so sure as both yields and equities are under pressure
+    today. Let's get another view from the Fed now. Joining us in an exclusive interview
+    is Cleveland Fed President Loretta Mester with our very own Steve Leismans. Steve?
+
+[00:00:32] SPEAKER_00
+    Hey, Kelly. Yes, welcome from the Federal Reserve Bank of Cleveland. We're actually
+    inside it, and we are with the president of the Cleveland Federal Reserve Bank,
+    Loretta Mester. Thanks for joining us, Loretta.
+
+[00:00:41] SPEAKER_02
+    Thanks for being here in our bank.
+
+[00:00:43] SPEAKER_00
+    It's been a number of years we've been doing this, and I'm always excited to come
+    out here to Cleveland, which is a beautiful city on a beautiful day, by the way.
+    Maybe not so beautiful on the data, but before I get to the data that Kelly talked
+    about, which didn't look that great, let's go back just a couple days to the CPI
+    data. How did you react to that?
+
+[00:01:00] SPEAKER_02
+    Well, it was another good data print. I mean, I was pleased with how it came in.
+    It's, you know, continuing sort of the view that we're making progress on inflation,
+    discernible progress. We need to see more of that continuing to be able to assess,
+    you know, whether inflation is still going to progress as we hope it will. But it
+    was a positive report.
+
+[00:01:22] SPEAKER_00
+    Was it an all-clear report? Did it tell you that inflation has been vanquished and
+    it's all going to be okay?
+
+[00:01:27] SPEAKER_02
+    No, I wouldn't interpret it that way at all. No, I think it's we're going to. We're
+    going to have to see much more evidence that inflation is on that timely path back
+    to 2%. But, you know, we do have really good evidence that it has made progress, and
+    now it's just, is it continuing?
+
+[00:01:41] SPEAKER_00
+    So you didn't take it that way. Did you watch how the market took it? Did you notice
+    that the idea of any future rate hikes was priced out of at least the futures
+    market, and that all of a sudden they brought ahead the probability of rate cuts
+    into the spring?
+
+[00:01:56] SPEAKER_02
+    Well, the market's going to react to data. They're reading the data prints the way
+    we are. Of course, I think our job is really to take the panoply of data out there.
+    We're not going to react to one data release. We're going to look at all the data
+    that's come in. And given where inflation was, we're going to need to be really
+    convinced that inflation is on that timely path back to 2%. And I certainly would
+    need to see more of continued progress the way we've seen to be convinced that we're
+    on that path.
+
+[00:02:24] SPEAKER_00
+    Do you think it was right for the market to take future rate hikes off the table?
+
+[00:02:28] SPEAKER_02
+    Well, the market's going to do what the market does. Who am I to say whether the
+    market's right or wrong? They're assessing data. I'm assessing data. We're all going
+    to be coming together at our FOMC to discuss what we're seeing, and then we'll make
+    a plan for what we think the next step is. So you're not going to say
+
+[00:02:42] SPEAKER_00
+    if the market's right or wrong here?
+
+[00:02:44] SPEAKER_02
+    I'm not going to say whether the market's right or wrong here.
+
+[00:02:46] SPEAKER_00
+    Can you talk to me about how you were looking at the impact of interest rates on Fed
+    policy? They were at 5%, which people came out and said that's something that's
+    doing the Fed's work for it. Is that still true at 4.5%?
+
+[00:03:00] SPEAKER_02
+    So you're talking about the long, yeah, the 10-year? The long run, yeah. I mean,
+    when you ever see those kind of measures, part of what the Fed does, right, is our
+    monetary policy affects financial conditions overall, right? So we're looking at all
+    of the parts of financial conditions, including, you know, what's going on in equity
+    markets, what's happening in the bond market, what's happening in the value of the
+    dollar. So, of course, we're going to look at those movements in those kind of
+    financial conditions. I think the rise in the Fed's position is going to be a big
+    one. The 10-year has a number of sources, right? Some of it was because they were
+    also, the bond market participants were also reassessing the strong economic data
+    that came in, just the way the Fed did as we went through the summer and then in the
+    fall, beginning of the fall. So part of it was that, but part of it also was the
+    term premium. And in that sense, right, we would, if that were sustainable, that's
+    going to have a dampening effect on the economy. So it would be part of the broader
+    financial conditions that we'd be looking at. In order to determine and calibrate
+    our policy appropriately, given our dual mandate goals that we're trying to achieve.
+
+[00:04:07] SPEAKER_00
+    So I'll ask, I guess, the question more directly is, a 4.5% long bond, along with
+    what's happened with the stock market, is that a welcome, unwelcome, or neutral
+    change in financial conditions?
+
+[00:04:19] SPEAKER_02
+    Well, it's a change in financial conditions, what we expected to happen when we were
+    raising our fed funds rate, our policy rate. That's what we are anticipating will
+    happen. Is that we'll get a tightening of financial conditions, that'll go through
+    the economy, you know, transmit, and that'll be what gets inflation back on that
+    path down to 2%.
+
+[00:04:40] SPEAKER_00
+    So at current levels of the market here, you still see them as helping the Fed in
+    terms of doing its jobs?
+
+[00:04:45] SPEAKER_02
+    Well, I think it's an appropriate way, it's indicative that the transmission
+    mechanism is working.

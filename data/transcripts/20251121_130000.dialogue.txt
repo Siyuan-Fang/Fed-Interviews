@@ -1,0 +1,221 @@
+# 20251121_130000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 31 turns
+# audio 00:11:29 | processed in 46s (14.9x real time)
+# generated 2026-11-30T10:32:00+08:00
+
+[00:00:00] SPEAKER_01
+    Andrew, good morning. I am here with Susan Collins, the Boston Fed President. Susan,
+    thanks for joining us again. Absolutely. Delighted to be with you. Yeah, nice place
+    to be. Let me start off by asking, before we get into the whole rate discussion,
+    which is obviously on the market's mind, about your outlook and how, say,
+    yesterday's jobs report did or didn't influence that outlook.
+
+[00:00:19] SPEAKER_00
+    So, you know, obviously, very good to get the data, but it was from September, and
+    it was mixed. It didn't significantly change what I'm seeing. What, you know, what
+    it showed is a, you know, a bit more job growth, perhaps, than I'd expected, with a
+    three-month average of about 62,000. Still really concentrated. At the same time...
+
+[00:00:48] SPEAKER_00
+    When the unemployment rate ticked up, that wasn't a big surprise, and some of that
+    seems to be higher labor force participation. So, I'm still really focused on the
+    weekly claims data, which I think helps to give a pulse of how things are evolving,
+    because that was September, but really helpful to have.
+
+[00:01:05] SPEAKER_01
+    I noticed what you're talking about, too. There was this period of time when the job
+    market was apparently stronger, where you'd have this influx of people into the
+    workforce. They wouldn't end up as unemployed, but a week, a month later, it looks
+    like they got employed. Is that what you were looking at when you... When you say
+    it's a result of the labor force growing?
+
+[00:01:21] SPEAKER_00
+    So, it's one of the factors, and, of course, you need to keep looking at the data.
+    Sure. And that does factor into the outlook, because we make policy based on where
+    the economy's going. And so, pulling all of the information together to develop an
+    outlook is really important. And, you know, with the uncertainty at the moment, with
+    the limited data, that, you know, I can tell you what my baseline is, but I do want
+    to say that there are other alternatives around it that I... You know, you can't
+    rule out.
+
+[00:01:50] SPEAKER_01
+    Well, there's not a few things that might go into that baseline. Yeah. For example,
+    there was a government shutdown, which apparently will subtract from GDP, but many
+    things will bring back...will come back in coming quarters. Give us your idea. Give
+    us your idea of the baseline and where the economy is right now, how resilient is,
+    for example, the consumer.
+
+[00:02:08] SPEAKER_00
+    Yeah. So, in terms of what I'm seeing for right now, and, again, limited data, but
+    pulling all of it together, I'm seeing economic activity continues to be relatively
+    resilient. And there's some more robustness in demand, on the demand side, both
+    overall for consumers and for firms. You know, at the same time, the labor market
+    clearly has softened, and that is slower, you know, job growth, but with the slower
+    labor supply growth also, the unemployment rate is still relatively low, and many of
+    the other indicators, the claims data, suggest it's relatively healthy, and
+    inflation remains elevated. Right. Largely goods, largely tariff-associated. So, as
+    I look forward, you know, I think that there's evidence that the demand got pulled
+    forward. So, growth is actually likely to slow a bit later this year, but I do think
+    it's likely to pick up with, you know, solid fundamentals, and as tariffs work their
+    way through. But that means unemployment might tick up. I think we're going to see
+    inflation continue before the disinflation, relatively benign scenario. And that's
+    something that... And that's something that I'm quite focused on.
+
+[00:03:20] SPEAKER_01
+    So, where does that put you in terms of policy? Let me just ask the first question,
+    which is, how restrictive do you see Fed policy now, and is a restrictive policy
+    appropriate policy now?
+
+[00:03:30] SPEAKER_00
+    I think a mildly, moderately, mildly restrictive policy is very appropriate right
+    now. And that is part of that relatively benign outlook that I just laid out, which
+    is my baseline, because it helps to ensure that as tariffs work their way through
+    the system, we really do see... Mm-hmm. ...a return to that overall disinflation
+    that we were seeing, you know, many months ago. And so, I do think mildly
+    restrictive policy is very appropriate right now. And, you know, and that makes me
+    hesitant as I look forward to think about what the next policy move should be. Of
+    course, I don't make decisions before the actual meeting. Right. There's still new
+    data coming in.
+
+[00:04:11] SPEAKER_01
+    But it sounds like you'd be reluctant to cut again in December, having already cut
+    twice this year.
+
+[00:04:16] SPEAKER_00
+    So, there's some reasons why I'm hesitant. Right. But, again, I'm going to feature,
+    factor in all of the different information. You know, one of them is that resilient
+    demand that I talked about that could put pressures on prices and cause firms to
+    pass more of the tariffs through. You know, at the same time, there is weakness on,
+    you know, for many consumers, especially lower income, watching that really
+    carefully. And what that really seems tied to is high price levels and that
+    continued inflation, inflation that's been elevated. And that's why I think we
+
+[00:04:50] SPEAKER_01
+    need to balance what the different risks are.
+
+[00:05:01] SPEAKER_00
+    And I think that the dialing down that we've already done helps to address the shift
+    in the risks that I had seen. And at this point, I think we're well positioned. So,
+    again, I'm going to look at all of the data. And if there's more evidence of
+    concerns on the labor market. I would certainly factor that in. But I do see
+    hesitancy. You know, the overall financial conditions are on the accommodative side.
+    And that's important to consider as well.
+
+[00:05:29] SPEAKER_01
+    How would you advise people who follow the Fed closely, asking for a friend, to
+    absorb all of the things that are out there? There are people out there who are
+    saying, among your colleagues, that we have to be cutting rates now because the
+    employment market is weak. There is no investment. There is no inflation. How do you
+    address that?
+
+[00:05:50] SPEAKER_00
+    I think a range of views is really healthy. And, you know, when you reach potential
+    inflection periods, when the data are less clear and there is more limited data, I
+    think it's not surprising that there's a range of views. And I think that hearing
+    from all of my colleagues is really valuable. And so I am listening carefully.
+
+[00:06:10] SPEAKER_01
+    Sometimes it depends on what you're focused on. I'm struck by the challenge that
+    that has now in addressing almost two disparate. Economies, you have this raging
+    investment in artificial intelligence and you have the older economy. You have
+    issues of housing where rates are high and hurting the housing market and the auto
+    market where rates are high and hurting the auto market. How do you address those
+    two very different things that are going on in addition to this notion of the
+    K-shaped economy where low income people seem to be struggling, but the wealthy are
+    doing just fine?
+
+[00:06:43] SPEAKER_00
+    The dynamics, there are a number of different streams to them and they're
+    interacting. And that does add to it. And that does add to the complexity of
+    developing an outlook, which is part of why I said I think different scenarios are
+    quite plausible, but that also reinforces my view that getting back to a price-
+    stable environment is actually an environment that helps to be able to sustain
+    maximum employment with broader benefits and addressing some of those factors and,
+    you know, that economic vitality. I will say that I am seeing a real focus on
+    efficiency. In the data for corporate non-financial firms, we've seen a real robust
+    productivity growth and that helps to reconcile the solid demand that we're still
+    seeing. Earnings calls have been surprisingly strong with the much softer labor
+    market. And so there's a number of things to watch, some near term and some that
+    will play out over time.
+
+[00:07:41] SPEAKER_01
+    And just to translate, maybe I'm making this more confusing, but you have an economy
+    with strong productivity, high efficiency. You could have strong growth numbers.
+    With low job growth numbers.
+
+[00:07:50] SPEAKER_00
+    Yeah. So that is one of the puzzles. And I see that productivity growth in a core
+    part of the economy as being key to helping with that. The uncertainty also does.
+    You have firms that have an efficiency mindset. I hear about that from all of my
+    contacts. Large firms, small firms. And it's not just AI, although that is part of
+    it and a growing part. It's also production processes and more traditional
+    automation. And that is happening. And that is helping firms to meet robust demand,
+    even though they're not necessarily hiring. And that's something we're watching.
+
+[00:08:26] SPEAKER_01
+    I want to get to the conference that we're here to cover today. But before I get
+    there, is it possible that productivity is so much higher that potential growth is
+    also much higher?
+
+[00:08:37] SPEAKER_00
+    So it's certainly possible that our potential growth rate will be somewhat stronger.
+    And that would be good news. That's an environment in which, you know, economic
+    vibrancy. Over time, would you say policy ahead of that?
+
+[00:08:50] SPEAKER_01
+    Or do you need to see that first?
+
+[00:08:52] SPEAKER_00
+    I think you need to factor in a range of different kinds of things. So I think
+    that's one of them that we're trying to assess. And it's a complicated context for
+    policy.
+
+[00:09:01] SPEAKER_01
+    So we're going to get there. Going to get there in a second. But real quick, you
+    sound like a person, a Fed official to me who says we need to eventually get down to
+    neutral. But maybe now is not that moment. Is that so? So certainly, certainly my
+
+[00:09:16] SPEAKER_00
+    baseline says that. Maintaining mildly restrictive policy is appropriate to ensure
+    that we get that disinflation. And then over time, I would absolutely expect to
+    normalize further. But I think doing so cautiously gradually is appropriate. And I'm
+    hesitant to get too far out ahead, given the moves we've already made and some of
+    the inflation concerns that I hear from all of my conversations around the district.
+
+[00:09:45] SPEAKER_01
+    And given the topic that we're going to be talking about today. Which is this issue
+    of how the global uncertainty and the things going on around the world are
+    influencing, for example, the inflation data or the growth data or the jobs data
+    here in the United States. Could you just give us your summary of all that? Happy
+    to. Absolutely. And this is
+
+[00:10:02] SPEAKER_00
+    our 69th economic conference. Are you kidding me?
+
+[00:10:05] SPEAKER_01
+    I feel like I've been to 68 of them. But yeah, that's amazing. Thanks for coming.
+    We're delighted. Not that old. Yeah, absolutely.
+
+[00:10:10] SPEAKER_00
+    So our theme this year is the U.S. economy in a changing global landscape. And it
+    really is changing. So some of the themes there. There are increases in global risk
+    and uncertainty, which we know plays out in a variety of ways, but also potential
+    increases in global fragmentation and trying to think through some of the
+    implications there. We'll have sessions on multinational firms. Yes, we will talk
+    about tariffs and a range of other factors as well with academics and policymakers
+    and business leaders. And so I'm looking forward to a robust competition.
+
+[00:10:44] SPEAKER_01
+    And this fragmentation theme means we're not all kumbaya around the world anymore.
+    Even in the Western alliance, there's fragmentation, and that has an influence on
+    economies all around the world.
+
+[00:10:55] SPEAKER_00
+    So I'm thinking of fragmentation of flows of trade, you know, so in terms of supply
+    chain fragmentation, in terms of flows of capital and labor, but also flows of
+    technology. So there's a range of reorganization that may be taking place, partly
+    related to uncertainty and risks and perhaps other factors as well. And so those are
+    things to try to address. I think it's important to try to understand better,
+    complicate it, some near-term implications and also medium to longer-term
+    implications. And so, again, I'm looking forward to learning a lot and delighted
+    that you're here with us.

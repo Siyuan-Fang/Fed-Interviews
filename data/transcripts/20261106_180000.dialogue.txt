@@ -1,0 +1,290 @@
+# 20261106_180000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 33 turns
+# audio 00:15:02 | processed in 74s (12.2x real time)
+# generated 2026-11-30T11:30:50+08:00
+
+[00:00:00] SPEAKER_01
+    So let's start right there with the Fed. San Francisco Fed President Mary Daly joins
+    us to kick things off this hour, respond to jobs, what's happening with the AI
+    trade, and so much more with our very own CNBC senior economics reporter, Steve
+    Leisman. Steve?
+
+[00:00:13] SPEAKER_00
+    Kelly, thanks very much. We have Mary Daly here on Jobs Friday, which happens to be
+    a labor economist and from San Francisco, the home of big tech. So you would think
+    we might have planned this this way. Thanks for joining us, Mary.
+
+[00:00:28] SPEAKER_02
+    Oh, I'm delighted to be here, Steve.
+
+[00:00:29] SPEAKER_00
+    Good timing. It beats everything else. Give us your thoughts on the way that Kelly
+    Evans presented those jobs reports. 165,000, over 100,000 more than the estimate.
+    What in your estimation is going on in the jobs market?
+
+[00:00:47] SPEAKER_02
+    Well, I think this is good news for American workers. The jobs are out there. People
+    are getting hired. We've been stuck in a low hiring, low firing environment. And
+    this is just a little more hiring, which I think, again, is good news. I think this
+    is good news for Americans. I also read from the jobs report that while the jobs are
+    good news, wage growth is not booming. So the job market remains stable and solid,
+    but not booming. And you see real wages falling because those wages are not really
+    keeping up with inflation. And I think that's the crux of this. Good news on the
+    jobs front, not so clear that Americans are going to gain ground in the labor
+    market.
+
+[00:01:23] SPEAKER_00
+    Mary, one of the ideas of why people have been estimating low jobs numbers is the
+    issue of labor supply. The thinking was we didn't have the workers to fill these
+    jobs, do those kind of numbers. Do you have a sense of where the labor is coming
+    from or whether or not we can continue on a sustained path like this?
+
+[00:01:42] SPEAKER_02
+    You know, if you look at our labor force participation rates, which are the real
+    crux of how we get labor supply, it's not only birth cohorts, it's how many people
+    are participating across their lifespan. And we're just seeing those numbers come up
+    a little bit. And that's good news, right? Americans want to work. When the job
+    market looks to be improving, more people come in. I think those two things are
+    consistent. Jobs are available, more workers come in. And I do feel hopeful when I
+    think about the American workforce. If you go back to the later part of the 2019,
+    2017, people were talking about, oh, there's no more jobs. People won't come in.
+    We've eked out all the gains from labor force participation that we can, and yet
+    people kept coming back. So good labor market conditions bring workers back in, and
+    I'm pretty optimistic.
+
+[00:02:27] SPEAKER_00
+    I'm afraid, President Delia, that was the easy part of the interview, because that
+    was the jobs part of the mandate. Tell me your views on the inflation side of the
+    mandate. Do things seem to be getting better to you? Do you have any confidence that
+    we are moving towards the 2% target?
+
+[00:02:43] SPEAKER_02
+    Well, I'd like my confidence to be higher, frankly, Steve. And you're right. This
+    isn't just the hard part of the interview. This is the hard part of equation for
+    Americans. They see that they can get jobs, that they continue to spend. They're not
+    out of their comfort zone. They're not out of the game. But they are on a treadmill
+    of high inflation. This has been high for too long, almost six years. And we're
+    really starting to feel the burden of that spread everywhere. It's been burdensome
+    for a long, long time. But people are just at the point where they say, inflation,
+    I'm doing well in everything, except I can't keep up with inflation. So that has to
+    be our number one priority. And the fact that we have a solid labor market gives us
+    the latitude, really, to just get that job done. So we have to be on that.
+
+[00:03:27] SPEAKER_00
+    How do you feel like, what is it you feel you need to do in order to get that job
+    done from this point forward?
+
+[00:03:33] SPEAKER_02
+    I think we are doing that. You know, I was really supportive. I completely thought
+    that that was the right move to move in September. I also think that it was good to
+    be on hold at the last meeting because the world is filled with uncertainty. We have
+    the uncertainty today of what will tariffs be, what will the war be, and what will
+    happen in AI. So that's important to think about. But we also have to be on hold. We
+    have to have underlying inflation that just is more stubborn than I would like it to
+    be. And we need to get that down. So my expectation is we're going to have to
+    tighten policy further. Exactly when and how much is still to be decided because we
+    just have to take all the variables that are coming in. You know, I heard Kelly talk
+    about how moving around, how volatile the world seems to be in many ways. Those
+    volatilities are something that you have to take into account, collect more
+    information and be deliberate, but more gradual in. You know, I heard Kelly talk
+    about how moving around, how volatile the world seems to be in many ways. Those
+    volatilities are something that you have to take into account, collect more
+    information and be deliberate, but more gradual in. You know, I heard Kelly talk
+    about how moving around, how volatile the world seems to be in many ways. Those
+    volatilities are something that you have to take into account, collect more
+    information and be deliberate, but more gradual in. you get there when you don't
+    know exactly where you're going to need to head. So but more is likely to be needed.
+    And certainly we're prepared to I'm prepared to do that if that's what the economy
+    calls.
+
+[00:04:37] SPEAKER_00
+    So let's layer in a third aspect of this, which is what happened in the market
+    yesterday, which was a pretty major downdraft in tech stocks. How do you process
+    that in terms of the outlook for the economy? When I look at the components of GDP,
+    I see an awful lot of AI in it. And I'm wondering if that cools off what that does
+    to your outlook, your outlook for rates and inflation.
+
+[00:04:59] SPEAKER_02
+    Sure. So if you think about the AI trade, you know, it did come dumbed down. It's
+    been building for the last several weeks. And we saw a lot of that. Come through
+    yesterday. But what people it's so far, it's been orderly. And what it does is it
+    reminds us that, you know, there's a there's a repricing when the enthusiasm and the
+    delivery of ROI doesn't seem to match up with investors expectations. But there's
+    still quite a bit of commitment to AI is an important technology and we want to be
+    in that game. And so if I'm in San Francisco, I'm in San Francisco. So I see this
+    every day. You know, maybe we are going to get a repricing, but we're also going to
+    get the. You know, maybe we're going to get a repricing, but we're also going to be
+    in that game. And so if I'm in San Francisco, I'm in San Francisco. So I see this
+    every day.
+
+[00:05:53] SPEAKER_02
+    And so if I'm in San Francisco, I'm in San Francisco. So I see this every day. It
+    signals a slowing of demand for those services or those goods. You might see growth
+    come down a little bit, but I'm not very worried about growth slowing substantially
+    because we're seeing businesses across the group, not just AI. But I'm also saying
+    the future. I'm cautiously optimistic. The future looks good, but we have to get
+    inflation down. And that's what businesses across the board are thinking. This isn't
+    simply AI optimism. AI is driving a lot of the numbers, but other businesses are
+    also cautiously optimistic about the future.
+
+[00:06:26] SPEAKER_01
+    Yeah, I'm I'm Mary. It's Kelly here. And I'm a little sympathetic to the point of
+    view, which, you know, is one that Barry Knapp and a few others have. But this idea
+    that rate hikes are exacerbating the K shaped economy. I mean, we see that real wage
+    growth slowing. So I'd hate to I'd hate to try to fix a problem, but make things
+    worse if the inflation problem was something that was going to kind of, you know,
+    not reaccelerate from here. But I just wanted to say that out loud kind of as a side
+    matter, because the question I'm actually curious about asking you is, is just kind
+    of how you feel about the changes at the Fed, you know, the Warsh era, so to speak.
+    You know, the family fights, the, you know, fewer meetings next year, fewer live
+    meetings in the year after. A lot of people are curious about what that's going to
+    mean for those intervals and making decisions like this. We're still waiting on the
+    task forces. How do you feel about all these changes?
+
+[00:07:20] SPEAKER_02
+    I think to change in an institution that's over, you know, 113 years old is a
+    positive development. We should be adopting, adapting and changing as our economy
+    changes. And the thing that's always durable and never changes. And this is really
+    important for, I think, your listeners to hear is that you've got people dedicated
+    to doing the job that Congress gave us. Price stability, full employment or other
+    core mandates. We're focused 100 percent on that. So those are details about how we
+    do things. But it's not anything about what we're doing. What we're doing is
+    focusing on inflation and our interest rate policy and the labor market. That's the
+    number one job that we have. And that's where all of our attention is. And on your
+    point about do rate adjustments exacerbate. Existing conditions, you know, Congress
+    was very clear price, stability and full employment. And we obviously are the full
+    employment looks pretty stable, but obviously missing on the inflation mandate and
+    getting that right. Not that doesn't just help, you know, the upper part of the
+    income distribution. It actually helps the most. The second, the bottom half of the
+    income distribution. That's where I hear the most hardship. It's not just
+    complaints. It's hardship. Hardship because they're on a treadmill of high
+    inflation. And rising inflation, oftentimes, and paychecks alone can't keep up with
+    that. So I think that's the most important problem we face.
+
+[00:08:41] SPEAKER_00
+    Just one more question. Going back to the tech situation, when you look at things
+    and the banks in your area, the financing around tech, are there concerns you have
+    for systemic risk and whether or not, you know, because I personally look, I don't
+    want anybody to lose money, but I don't want it to lose money. Look, I don't want
+    anybody to lose money, but I don't want it to lose money. And it costs the
+    government something or creates the need for a bailout. What is your assessment of
+    the systemic risk around what the financing of what's going on with AI right now?
+
+[00:09:14] SPEAKER_02
+    So, you know, Steve, I'll answer the question this way, that anytime something has a
+    lot of enthusiasm behind it and valuations rise, there's always a sense that maybe
+    this could come down. But what we look for when we think about systemic risk is the
+    number of things. We follow this considerably. at the Fed. But one of the things we
+    look for is the private sector pricing in the risk that they see. And I think in the
+    last several weeks, you've seen the private sector, the investors saying, well,
+    let's do some more evaluation of this. Let's see if the debt load is sustainable.
+    Let's see if the promises are going to come to fruition in the near term. Are these
+    companies going to be able to generate revenue that supports a cash flow they need
+    to continue to do well? And I think I haven't heard anything about a question of is
+    the actual technology and the actual importance of things like data centers and
+    cloud computing, is that something we're dismissing? I haven't seen anybody talk
+    about that. What people are asking is, do we have the valuations right? Do we have
+    the enthusiasm matched up with the deliverables in a way that supports the
+    continued, not investment, but rapid pace of growth of that? So I think when the
+    private sector does this and does it orderly, that's actually how the economy should
+    work. And so I think that's a thing to back up from. And look, when you step back
+    from the volatility, which I know is painful for people in the middle of it, but
+    ultimately, this is the kind of rebalancing that you would hope for if you want an
+    orderly outcome.
+
+[00:10:42] SPEAKER_00
+    OK, just give us a call when you get worried about it, Mary. I will do. I will do,
+    Steve. Thanks so much for your time on this and great timing coming on today. Thanks
+    so much.
+
+[00:10:51] SPEAKER_02
+    Thank you.
+
+[00:10:52] SPEAKER_01
+    I really appreciate it.
+
+[00:10:53] SPEAKER_00
+    Anyway, let's get back real quick to Mary Daly, who I think was very interesting,
+    very cool on the jobs front. Not seeing. Look, look at your screen. Oh, there she
+    is. She's still there.
+
+[00:11:02] SPEAKER_01
+    Oh, I didn't know that. I didn't know that. I'm a surprise guest, Steve.
+
+[00:11:07] SPEAKER_02
+    I'm a surprise guest.
+
+[00:11:08] SPEAKER_01
+    You heard our little tete-a-tete. Do you have a response? You don't have to wait. I
+    didn't know she was still there. I get it. Do you think it's a nominal GDP boom that
+    we're experiencing, basically, in a nutshell, Mary?
+
+[00:11:18] SPEAKER_02
+    You know, Kelly, I'm going to have to be probably on Steve's side here on this, not
+    to take sides, but seriously, Americans feel high inflation. They don't ask, is this
+    a nominal GDP boom? They ask, why is inflation so high? Why, when they go to the
+    grocery store, do things rise repeatedly, not just once, not just the price level's
+    high, but it keeps rising. That is ultimately the job that Congress gave us, and we
+    can't change the rules simply because we don't like the result. Ultimately, I
+    haven't heard people at the bottom half of the income distribution, when I'm out in
+    the communities, when I'm talking to small businesses, no one's asking me, why we're
+    raising interest rates. They're asking me why it's taking so long to get inflation
+    down. And that has to be our number one priority, and our interest rate is our tool.
+    That is the tool we have to do the job.
+
+[00:12:10] SPEAKER_01
+    By the way, there's some who say your number one priority right now is getting down
+    bond yields, whatever, you know, way, shape, and form.
+
+[00:12:16] SPEAKER_00
+    Since Mary's here, I want to come back. Mary, I just sat through a big presentation
+    at the Shadow Market Committee about targeting the fed funds rate to nominal GDP.
+    And without having a huge technical discussion, the idea that nominal GDP is running
+    5%, 6%, what does that tell you about how restrictive the Fed is right now and where
+    the funds rate ought to be?
+
+[00:12:36] SPEAKER_02
+    I was surprised you didn't ask me about the restrictiveness of policy. So let me
+    weigh in there. You know, I think if you looked at the calculation that often people
+    use, which is what's the neutral rate of interest in the longer run, then it looks
+    like policy is modestly restrictive. That's just the arithmetic of it. But if you're
+    looking at the economic variables, it doesn't seem like it's as restrictive as that
+    would say. So for me, I think it could be slightly restrictive to neutral. And
+    ultimately, it's why the kind of bias I come in with right now, looking at the
+    information we have and what it means for the forecast, is that we're going to need
+    to adjust policy further exactly when and how. Again, I will wait till I meet with
+    my committee members and we decide that. But it's hard to say that, you know, you
+    usually look at the level of the real interest rate through its works, through how
+    you experience it in the economy. And right now, the experience in the economy seems
+    to be that policy is not as restrictive as we need it to be.
+
+[00:13:33] SPEAKER_01
+    Yeah, but if this is an AI driven inflation, and that's a big if because, you know,
+    I'm not sure. But if this is an AI driven inflation, basically, Mary, did we just
+    unwind, I don't know, 30% of that with the election results Tuesday?
+
+[00:13:46] SPEAKER_02
+    Well, I think you're you know, there's a lot of policy uncertainty. And I wouldn't
+    put it just on AI, I would say. And I wouldn't put it just on the election. Look at
+    AI before. There were jitters in those markets before as people are just investors
+    are just asking, is this really going to deliver in the time frame? And can we
+    really support the the debt burdens in this in this time frame? The other thing,
+    though, is there's policy uncertainty about tariffs. We don't know what's going to
+    happen with the war. I think all of those things matter for the outlook for
+    inflation. And Kelly, you're right about this. And I've heard you say this before,
+    is that, you know, the typical way that macroeconomics would talk about this
+    monetary policy would think about this is that you look through shocks like tariffs,
+    oil, even the AI boom. But ultimately, I think we also have to ask ourselves, do
+    shocks that just come one after another, do they compound? And do we have a problem
+    with underlying inflation? So, you know, the thing I would point to is look at
+    services, inflation, ex-housing, that's supposed to be very interest rate sensitive.
+    We're not really seeing that come down in the way we would expect it to. And so
+    we've got to focus on those things. I think I honestly think the American people
+    deserve to have 2% inflation. And it's our job to deliver that.
+
+[00:14:56] SPEAKER_00
+    Mary, it was awesome of you to stick around and come back on. And it's my great
+    pleasure to thank you once again.
+
+[00:15:01] SPEAKER_02
+    Thank you, Steve. Thank you, Kelly.

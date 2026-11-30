@@ -1,0 +1,262 @@
+# 20250421_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 34 turns
+# audio 00:16:05 | processed in 76s (12.6x real time)
+# generated 2026-08-14T00:45:54+08:00
+
+[00:00:00] SPEAKER_01
+    Austin Goulds, we joined just now, Chicago Federal Reserve President. Austin, thanks
+    for joining us.
+
+[00:00:05] SPEAKER_04
+    Yeah, great to see you, Steve.
+
+[00:00:07] SPEAKER_01
+    So I don't know if you were listening to the last two guests. You got to be
+    listening to Squawk to pay attention to what's going on in the world today. We had
+    Jeremy Siegel on, arguing that the market-based surveys of inflation are down or
+    negative and you can cut all you want. It's not exactly what he said. But then we
+    just had a gentleman on who's making screws and fasteners and all kinds of things,
+    raising his price because of the tariff. So tell me how you balance this as a
+    policymaker, this idea there is not really long-term expectations out of control,
+    but you have people raising prices. What's the right call on policy in that context?
+
+[00:00:46] SPEAKER_04
+    I saw both the segments and the fastener, Dan. He's more like my people out here. I
+    think that highlights the dynamic that we've got short-run expectations about
+    inflation going up and people are expressing fear that we're going back to a kind of
+    a 21 or 22 environment where prices are getting too high and inflation is starting
+    to raise a little out of control. But the core long-run expectations are that we're
+    going back to a kind of a 21 or 22 environment where prices are getting too high and
+    inflation is starting to raise a little out of control. I think that highlights the
+    dynamic that we've got short-run expectations not rising, at least in the market
+    variants. I think that's a very important fact. And if you listened closely to what
+    Dan was saying about the fasteners, there was a lot to like about it in the sense
+    that he was talking about substitutability and adjustment and ways that they could
+    redo the supply chain to get away from some of the worst impacts of the tariff. And
+    if the more action like that takes place in the private sector, the less impact will
+    be on the hybrid market. tariffs would be on disrupting the supply chain.
+
+[00:01:56] SPEAKER_01
+    So can you cut preemptively to address potential economic weakness?
+
+[00:02:02] SPEAKER_04
+    Look, everything's always on the table, as I say, it's a huge table. But the Fed is
+    supposed to be the steady hand here. What we need to do is look through, get the
+    through line and where are things going to be, let's call it after the 90-day pause
+    and going through the year. Tariffs are one input, they're one shock that happens to
+    the economy, but conditions change all the time. We've got the productivity growth
+    rate has been surprisingly and lovely, in a lovely way, been very strong for a
+    couple of years. I would definitely want us to get a bead on whether tariffs or
+    supply chain disruptions are affecting productivity growth. And we just need to see
+    most of the U.S. economy is domestically driven, as you know. At the end of the day,
+    imported goods are only 11% of GDP. So unless it jumps out of just its own 11% lane,
+    the impact of tariffs on the macro economy could potentially be modest. Now, when
+    I'm out here in the Midwest and we at the Chicago Fed are talking to people, we're
+    the most affected district by tariffs because we're the most manufacturing oriented.
+    And folks have been saying for months that they were nervous about what potential
+    impact would be if the tariffs were too big, that it would kind of throw us back to
+    the 21-22 period or even back to the COVID supply disruptions. I kind of think the
+    through line is we've got to get our way through this. You know, out here, if the
+    storm signal goes off, people know go down in the basement and wait it out. And
+    that's kind of... Mm-hmm. Rit large onto the economy, that wait it out impulse is
+    the thing that we've just got to get through to figure out what to do.
+
+[00:04:01] SPEAKER_01
+    Austin, the dollar has been a little weaker, bonds a little weaker as well. Does it
+    matter that the president is talking about the potential to terminate the Fed chair?
+
+[00:04:14] SPEAKER_04
+    Look, I'm not going to get into the discussion on that. I know the secretary... I
+    agree with the Secretary of the Treasury when he said Fed independence. It's a jewel
+    box that we don't want to mess with. All economists... I've been at the Fed for a
+    little over two years. Before I was ever at the Fed, I would tell you, economists
+    are basically unanimous that Fed independence is critically important. And to see
+    why, just look at the countries where they don't have Fed independence. Inflation is
+    higher. Unemployment is higher. Growth is worse. So I think there's a lot of back
+    and forth that is outside the purview, of what the Fed, in my opinion, should be
+    doing, is following its legal mandate. Stabilize prices, maximize employment, and it
+    is the conditions that determine what Fed action are, not anything else.
+
+[00:05:07] SPEAKER_03
+    Mr. President, the recent numbers that... If I just were to immediately say, wow,
+    this number matters, it looks to me like inflation is less of a worry right now than
+    a slowdown. Tariffs can cause both. I'm more worried about tariffs causing
+    uncertainty, which becomes self-fulfilling with corporations, and that we really get
+    a possibility of a slowdown. I don't know about a recession. And then on the
+    inflation side, it just seems like a one-shot deal, unless there's... We get into a
+    tit-for-tat. It's the second derivative. It's not like the inflation we had three or
+    four... Three years ago. It's not the same. I think the risks are not equal now for
+    the dual mandate. And that's why I think... And I think you believe this in your
+    heart. It'd be nice to preempt the slowdown, because these last inflation numbers we
+    got were pretty tame.
+
+[00:06:09] SPEAKER_04
+    I don't know if I didn't have my coffee or what happened, but most of what you said,
+    Joe, I totally agreed with. That's what I mean. I don't know what's happening to me.
+    Because you are MAGA Austin now.
+
+[00:06:25] SPEAKER_04
+    The difficult part of a scenario for a central bank is if both sides of the mandate
+    start going wrong at the same time.
+
+[00:06:34] SPEAKER_03
+    If the inflation side does not start going wrong, then... What's more likely right
+    now?
+
+[00:06:41] SPEAKER_04
+    Seems like the slowdown is a bigger risk to me. It might be, but then it's also
+    about magnitude. So if you started to see inflation going wrong and unemployment
+    going wrong... Let's say, A, you would want to know how long is it going to last?
+    And B, you would want to know, well, how much is it getting out of whack on one
+    versus the other? If it was a theoretically pure tariff, let's call it, one time
+    increase in the price, no retaliation, no follow-up increases, very little in the
+    way of supply chain disruption, then I agree with you. That's a transitory inflation
+    shock. And I've been saying for a long time, if you could just keep it kind of in
+    its lane, most of the U.S. economy is domestically driven, is not dependent on
+    tariffs. I think our uncertainties at this moment and why, when for me personally,
+    when I hear Jeremy saying preemptive cuts, we're getting announced retaliation.
+    We're talking about revisiting the tariffs in 90 days, and we don't know what the
+    impact on the supply chain is going to be. So I think we want to be a little more of
+    the steady hand and trying to figure out the through line before we're jumping to
+    action.
+
+[00:07:58] SPEAKER_00
+    Austin, you point out that your district is the one that is the manufacturing hub of
+    the United States. You feel these things more deeply. Do you think that the tariffs
+    can do what the president has laid out as a goal, which is to reinvigorate
+    manufacturing, particularly in the Midwest? Do you see that happening?
+
+[00:08:20] SPEAKER_04
+    That's a longer run effort. And I applaud the effort that if we're going to increase
+    manufacturing, it partly, depends how this, how this negotiation chain with other
+    countries is going to go. You saw the secretary of the treasury say that he thought
+    when this period was over, it was going to reintroduce, he called it the golden age
+    of global trade. If on the back end of this, we got new agreements and the
+    productivity growth remained high, I think you could see a rebound of manufacturing
+    for sure. In the short run.
+
+[00:08:56] SPEAKER_02
+    Oh, sorry, go ahead.
+
+[00:08:57] SPEAKER_04
+    Yeah, I was just going to give the example of steel where we put in tariffs on
+    steel, which you would think would be fostering the domestic production of steel.
+    But you've seen a series of domestic steel producers actually start some layoffs
+    because the demand is not there because the tariffs are hurting their customers more
+    than they're helping their, their cost side.
+
+[00:09:21] SPEAKER_02
+    Austin, I wanted to ask you a separate question. You referenced Scott Besson a
+    couple of times now once. He talked about the independence of the Fed and other in
+    the context now of tariffs. But a different reference would be prior to President
+    Trump's election, he talked about putting in place effectively a shadow Fed chair,
+    or at least nominating somebody, naming somebody early, and that this idea that
+    somehow the market would look through it. This was his proposal, not somebody
+    else's. Of course, now he has to deal with Jay Powell every week. He's kind of
+    backed off, right? I know he's backed off of it, but he's the one who introduced it.
+    And so the question, though, now is given that the president is back to the idea of
+    terminating the Fed chair, whether you think there's a possibility that you would
+    nominate or that he could nominate somebody early. And what do you think that does
+    in terms of the way the bond market behaves?
+
+[00:10:21] SPEAKER_04
+    It sounds like you're asking for political scenario analysis from a guy with an
+    EECOM PhD. No, no, no. Is that a political? It's not a political scenario.
+
+[00:10:28] SPEAKER_02
+    No, no, it's let's say there was somebody that was announced in the fall, and that
+    person was sort of known to be dovish, if that's what the president wanted. Do you
+    think that it's possible that the bond market or bond investors would, quote,
+    unquote, look through whoever is there in the interim to somehow get to the other
+    side? It's not a political question. I would
+
+[00:10:55] SPEAKER_04
+    ask you. You know far more about what bonds. The bondholders and investors sentiment
+    is that I do. I'm just down here trying to fulfill the dual mandate, you know,
+    voting on stabilizing prices and maximizing employment. I don't want to get into all
+    the machinations that you're describing. Jay Powell is a Fed chair. I'm a strong
+    supporter of the FOMC as sitting at the table. I can tell you it's my opinion that
+    that is now the world's greatest. Awesome. One. One.
+
+[00:11:27] SPEAKER_02
+    Just real quick follow up, which is how important is the Fed chair themselves to the
+    conversations you have at that table? Meaning if somebody walks in the door and is
+    extremely dovish or is extremely hawkish and they are running that meeting, that
+    that ultimately would be the outcome.
+
+[00:11:47] SPEAKER_04
+    Well, I mean, it's a vote. And but the chair is by far the most important person
+    sitting around the table. And their their opinion. And their their opinion carries a
+    lot of weight. I think that's been hard earned from Volcker forward. You've seen the
+    chairs express their opinion and maintain credibility. So whoever is the Fed chair,
+    I imagine is going to be a strong name and and somebody that that will carry weight
+    for sure.
+
+[00:12:18] SPEAKER_01
+    Right. But I wonder if it might be worth to look at the real reasons for Fed
+    independence, which is not nothing to do really with. But I wonder if it might be
+    worth the short term call you make because you guys you get it right sometimes and
+    you get it wrong sometimes and maybe the president knows exactly what the right
+    interest rate ought to be right now. But isn't there a long term issue here in terms
+    of how Fed independence underpins the value of the dollar and the value of the whole
+    bond market in that if you get it wrong, you're going to correct yourself either
+    way. Whereas if you are subservient. You've got to make sure. Make sure. subservient
+    to an administration. And this is not theoretical because we went through these
+    bouts in the 70s where the Fed got it wrong and didn't correct itself until somebody
+    else was appointed and came in. So isn't that really the issue is the long term
+    credibility of the Fed, not the the way it operates within a cycle?
+
+[00:13:19] SPEAKER_04
+    Yeah, probably. I mean, for the most part, and I think that's a different way of
+    saying of explaining why we tend to look at long run inflation expectations and the
+    fact that when short run inflation was almost double digits a few years ago, but the
+    long run expectations that the Fed would get inflation back down to the two percent
+    target were critically important. Fed independence is critically important for that.
+    As you know, Paul Volcker was a dear friend of mine and his widow when he died gave
+    me that original two by four that they mailed to him that says, please lower these
+    insane interest rates. And I keep. That on the shelf right next to my desk to remind
+    me a when we go to the FOMC meeting, it affects the real economy. But B, sometimes
+    the Fed has to do the hard job. And that's if you look around the world, the reason
+    why in countries where there is not Fed independence or central bank independence,
+    the inflation rate is higher is because when there is interference over the long
+    run, it's going to mean higher inflation. It's going to mean worse growth and higher
+    unemployment, because there's just going to be a little less willingness to step up
+    and do the hard things when the moment is tough.
+
+[00:14:34] SPEAKER_03
+    Austin, do you like the new awesome? I mean, do you like is it a better place? Not
+    not talking? I mean, we used to talk politics all the time and you just you loved it
+    and you loved it. And you were so ready.
+
+[00:14:47] SPEAKER_04
+    I grudgingly accepted your terms, Joe.
+
+[00:14:50] SPEAKER_03
+    When you stop doing what you're doing now, are you going back to the old or are you
+    like St. Paul? Are you different? I think he had knocked off a horse and you just
+    are just totally. Did Joe just say I'm like a saint? Joe just said I was just saying
+    I'm impressed, Joe. You know that story? I think he was sold. Yeah, I know that.
+
+[00:15:09] SPEAKER_01
+    Just real quick. Austin, you had said before you didn't answer that. Yeah, I'm not.
+
+[00:15:13] SPEAKER_03
+    I'm bailing him out.
+
+[00:15:14] SPEAKER_01
+    I guess Austin RIPpeck, he likes a new Austin better that you think that rates 12 to
+    18 must be now will be lower from where they are today. Are you sticking with that?
+
+[00:15:26] SPEAKER_04
+    I think we're going to get through. There's a lot of noise, a lot of dust in the
+    air. But fundamentally, coming into April, we had unemployment right around 4%,
+    which is pretty much stable, full employment. And inflation was in the mid twos and
+    coming down. And if we can just get back on that path, I think that the long run
+    settling point for rates, you can see in the dot plot, is well below where we are
+    today. So I think we're going to get through the noise and can get back on that.
+
+[00:15:59] SPEAKER_01
+    Austin, thanks so much for joining us this morning.
+
+[00:16:01] SPEAKER_04
+    Yeah, it's great to see you guys again.

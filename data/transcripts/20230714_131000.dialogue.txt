@@ -1,0 +1,76 @@
+# 20230714_131000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 10 turns
+# audio 00:04:15 | processed in 15s (17.3x real time)
+# generated 2026-08-13T23:33:53+08:00
+
+[00:00:00] SPEAKER_02
+    More breaking news that happened 90 minutes ago. The Biden administration is
+    canceling $39 billion in student debt for more than 800,000 borrowers. Education
+    Secretary Miguel Cardona is saying this. For far too long, borrowers fell to the
+    cracks of a broken system that failed to keep accurate track of their progress
+    towards forgiveness. There's the statement from Chicago. Austin Goolsbee, our old
+    friend, Chicago Federal Reserve President, back with us on this Friday. Austin, good
+    morning. Steven Moore misses you, so don't be a stranger, okay? Good morning to you
+    in Chicago. What is this? I mean, two weeks ago, the Supreme Court ruled against
+    you, 6-3 against the administration. What's different this time, or are you just
+    trying to take another crack or a bite at the apple?
+
+[00:00:48] SPEAKER_01
+    Well, Bill, as you know, the Federal Reserve studiously stays out of, by rule and by
+    principle, stays out of the political fights. They have no insight or knowledge of
+    what their legislation is doing. This matter about student debt forgiveness is of
+    front-rate concern to those students, but if you take the macroeconomy, it's not a
+    materially large number that would make you think it's going to change the inflation
+    rate or change the unemployment rate, and the law gives the Fed that job.
+
+[00:01:30] SPEAKER_02
+    So there may be a legal question in here for that. We'll take it somewhere else,
+    understanding your position there in Chicago. Now to the economy. The Costco COO
+    just this week said Americans are changing their shopping habits, which indicates to
+    them, based on history, Americans still fear a recession could come their way. You,
+    however, seven days ago talked about a golden path, rising rates in the Federal
+    Reserve and no recession. Do you feel better? Worse or the same about that from a
+    week later?
+
+[00:02:04] SPEAKER_01
+    Yeah, probably all of the above. Now, I said the golden path so far, that's what
+    we're on so far, that the Fed's job by law is to stabilize the prices and maximize
+    employment, and if we can stabilize prices and get inflation down without a major
+    recession, it's rare to be able to do that, but there is a path, and that will be a
+    triumph if we can pull it off. Okay. The best part of the economy, as you know, has
+    been the job market, and the worst part has been inflation. It's at least promising
+    that this week we got inflation numbers that show inflation is coming down at a
+    pretty rapid clip, but it's still higher than where we want it, but it's making
+    progress.
+
+[00:02:44] SPEAKER_02
+    Okay, so the whole idea about changing habits, I mean, that's a telltale sign. When
+    people aren't buying meat and they're buying chicken, when they're buying cosmetics
+    and candles, but they're delaying a lot of the other expenses, that could have a
+    long-lasting impact on the economy. Quick answer on that.
+
+[00:03:04] SPEAKER_01
+    Indeed, it could be a sign of something slowing down, but remember that in the
+    pandemic, we couldn't spend money on services, so we shifted to spending on physical
+    goods, and now that's shifting back to normal. So if Costco's got a little less
+    spending on TVs, that wouldn't necessarily be unexpected.
+
+[00:03:21] SPEAKER_02
+    Okay, we're watching for more telltales there. The market's been on a tear. The
+    Federal Reserve is saying... The Federal Reserve is saying that Taylor Swift is
+    responsible for a rise in hotel revenue. I was thinking you should hire T. Swifty.
+
+[00:03:36] SPEAKER_01
+    We got to get him out here to Chicago. These Taylor Swift people, they like her so
+    much, they went out and spent so much money that it showed up on the radar screen of
+    the Philadelphia Fed and got in the Fed's Beige Book. So I don't know if Beyonce is
+    going to have a response or what we're going to do.
+
+[00:03:54] SPEAKER_02
+    Okay, maybe we do a marathon session. Thanks. Come on back soon, okay? We'll get you
+    guys back together and have our Money Friday sessions there. Awesome and Ghouls be
+    live there in Chicago, Illinois. I'm Steve Doocy. I'm Brian Kilmeade.
+
+[00:04:06] SPEAKER_00
+    And I'm Ainsley Earhart. And click here to subscribe to the Fox News YouTube page to
+    catch our hottest interviews and most compelling analysis.

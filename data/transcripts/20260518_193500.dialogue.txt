@@ -1,0 +1,92 @@
+# 20260518_193500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 9 turns
+# audio 00:06:14 | processed in 24s (15.8x real time)
+# generated 2026-11-30T11:10:11+08:00
+
+[00:00:02] SPEAKER_00
+    Fox Business Alert. We've now gotten official confirmation from the White House that
+    incoming Federal Reserve Chair Kevin Walsh will be sworn in this Friday in a
+    ceremony hosted by President Trump. So the Wall Street Journal puts it like this,
+    quote, Kevin Walsh is inheriting an economy that he did not want and that his desire
+    to lower interest rates could be impossible. So why is that? Well, the challenge is
+    right now, it's pretty obvious. I mean, just since Friday, West Texas Intermediate
+    Crude has gained nearly 5% and stands at $106 and change a barrel. And by the way,
+    earlier it was at $108.70. The surge in energy prices since the war with Iran began
+    to show up when we got last week key inflation reports. For the month of April,
+    consumer price index, the CPI, remained elevated for the second straight month. And
+    look at the year-over-year number, a gain at 3.8%, well above the 2% target that the
+    Fed is looking for. April producer price index numbers, this is the inflation at the
+    wholesale level, also spiked, and this one was even uglier, 6% for April, year-over-
+    year, with March figures revised higher across the board. Remember, the war began
+    February 28th. Are these price pressures enough for my next guest to push the... The
+    Federal Reserve to tighten its monetary policy. Joining me now in a Fox Business
+    exclusive is Chicago Fed Bank President Austin Goolsbee. Austin, great to see you.
+    Congratulations to Kevin Warsh. Yeah, great to see you again, Liz. So, Kevin Warsh,
+    you're excited about this? Tell me how you feel about him taking the helm.
+
+[00:01:42] SPEAKER_01
+    Yeah, pretty excited. Kevin Warsh and I, I feel like we were kind of foxhole
+    buddies. We went through 2009, 10, 11, the financial crisis when he was first at the
+    board. We had a lot of governors, and I was in the administration. I feel like I got
+    a window into his character at a time of a lot of stress. And I think coming in with
+    some new ideas, I'm excited for him to get there.
+
+[00:02:09] SPEAKER_00
+    What does he need to be prepared for when he walks in on his first official day as
+    chair? And that seems like a dumb question. I mean, you have not been Federal
+    Reserve chair, but you, of course, were on the Fed Bank of Chicago. You've been in
+    on many meetings. And right now... He faces inflation, and it's a rising inflation.
+    What do you expect he will really deal with when he walks in?
+
+[00:02:33] SPEAKER_01
+    Yeah, look, I think that's the key thing in this immediate term, is we've got
+    inflation too high. We've got an inflation problem. We've been above the target for
+    five years in a row now, but we were making progress. Then we stalled out making
+    progress, and now it's getting worse. So I think that's got to be front of mind,
+    that we've got to figure that out. We're always trying, as an FOMC, to balance the
+    two sides of the Fed's mandate by law, which are stabilize the prices and maximize
+    employment. The job market, to my eye, has been pretty stable. It might not be good,
+    but it has been stable. And the inflation has not been stable. It's rising. It's
+    rising. To the extent that that's just coming from oil prices, we can hope that the
+    war fades quickly, that the futures markets are correct, that the price of oil might
+    come down in the near term. But there were some warning signs in the PPI and in the
+    other parts that you cited there about inflation. Namely, services inflation is high
+    and rising, and that's probably not coming from oil. It's probably not coming from
+    tariffs. So I do think Chair Warsh is going to – there are going to be a lot of
+    things on the radar screen, and we could use some guidance here from the chair.
+
+[00:04:04] SPEAKER_00
+    Austin, what is the harm? Explain to our viewers. I know what it is, but what is the
+    harm of cutting rates just a quarter of a percent at a time like this?
+
+[00:04:16] SPEAKER_01
+    Well, I don't – we evaluate – as you know, Liz, it's a huge table, so everything
+    should always be – It's a huge table. It should always be on the table, in my
+    opinion. The danger in periods where inflation is high and rising is if you cut
+    rates too much, you ignite the inflation even more. If that inflation is a sign that
+    the economy is running a little too hot, that the hotter you make it, the more
+    inflation you would get. Well, people can borrow more. That's what we're trying to
+    weigh off.
+
+[00:04:50] SPEAKER_00
+    People can borrow more if rates come down, and then they spend more, and then you –
+    You just continue to stoke the fire. But, Austin, how is it possible? I mean, would
+    you recommend cutting rates at this point? You, the last time you were here, said
+    you wanted to be data-dependent. We just got two pieces of data that look very
+    serious when it comes to rising inflation.
+
+[00:05:11] SPEAKER_01
+    Yeah, I've been a little troubled by the inflation picture, and I'm not a voter this
+    year, but I was last year, and you saw me in the last meeting of the – I dissented
+    when they were cutting rates, and I said it feels too early to me to be doing that.
+    It feels like you want to be sure that inflation is headed back to 2% before you
+    front-load the rate cuts on just an assumption. I don't regret having that feeling
+    then. We haven't been getting good news. We've got to start getting some good news
+    on the inflation side.
+
+[00:05:49] SPEAKER_00
+    Okay. Austin, thank you very much for joining us on a busy news day. It's always
+    great to see you, Liz. It's great to see you, too. We look forward to having you
+    back again. We love your perspective. Thank you so much. We are coming right back.
+    Stay with us. NASDAQ has really cut a lot of the losses down. We're now down 141.
+    We're coming right back.

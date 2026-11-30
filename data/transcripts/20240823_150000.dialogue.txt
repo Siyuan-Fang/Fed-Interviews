@@ -1,0 +1,228 @@
+# 20240823_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 37 turns
+# audio 00:10:23 | processed in 50s (12.6x real time)
+# generated 2026-08-14T00:13:50+08:00
+
+[00:00:00] SPEAKER_03
+    Rumor has it you're going to cut rates. That's what I hear. You've been somewhat
+    reluctant.
+
+[00:00:07] SPEAKER_02
+    Are you on board? No,
+
+[00:00:09] SPEAKER_03
+    I said the last couple days that
+
+[00:00:11] SPEAKER_02
+    it's time to start a process. And I think it's a process. It's not about a
+    particular number. The process needs to be dictated by the data we see, but we need
+    to start moving rates down. No question about it.
+
+[00:00:25] SPEAKER_03
+    Well, if you start moving rates down, the one thing that didn't come through in the
+    speech is by how much.
+
+[00:00:31] SPEAKER_02
+    Yeah. And again, I think we need to let the data dictate this. I think what matters
+    more than a particular number. Now, I've been out and about my district all summer
+    talking to contacts. And one thing I heard is 25, 50, that doesn't matter so much as
+    commit to a process, be methodical about the process. In particular, because what
+    I've heard particularly from the bankers is they need time to absorb the changes. So
+    don't just stop and start. Don't just do a large decrease and then stop and then
+    start again. Just start a process and keep it moving.
+
+[00:01:04] SPEAKER_01
+    This to me really underscores what Loretta Master was saying, formerly of the
+    Cleveland Federal Reserve, where it makes sense for the Federal Reserve to go by 25
+    basis points to begin with and then potentially cut more significantly later on
+    because then you're not signaling to markets that you're going to go much further.
+    Is that what you agree with?
+
+[00:01:21] SPEAKER_02
+    Yeah. And we'll see how things, you know, there are a lot of risks still out there
+    in the economy and the global economy. So we start with 25 and we just let it run
+    and keep moving. And we're already seeing it, right? We're seeing the long end of
+    the curve start to come down. That's been good. The mortgage business is back. You
+    talk to bankers, they're starting to write mortgages again. That's all good news for
+    the economy.
+
+[00:01:44] SPEAKER_00
+    I've got to ask the engineer the question. Susan Collins was channeling Patrick
+    Harker here the other day. She says we need to lose the pessimism. We need to be
+    more optimistic about where we are right now. What do you, you more than anyone I
+    know, listens to business. What do you hear from business about investment next
+    year, about their confidence forward?
+
+[00:02:05] SPEAKER_02
+    Yeah, they're cautiously optimistic, I would say right now. I think they are
+    optimistic, but depends on the industry and depends on where they are in their own
+    business cycle, right? But yeah, generally we're seeing, take housing, for example.
+    Housing is a good example. We know that a lot of developers are sitting on their
+    hands waiting for rates to come down for this process to start. I think that's a
+    good thing because we need them to build affordable houses, low, moderate income
+    houses. And I think they will do that as we start this process.
+
+[00:02:39] SPEAKER_03
+    When the chairman spoke today, he suggested that the balance of risks has changed.
+    Inflation is coming down and it's probably not going to shoot up again because of
+    the rising unemployment rate. But the rising unemployment rate in turn is a bigger
+    risk at this point. How much of a risk do you see of downturn from unemployment? So
+    I don't see
+
+[00:02:59] SPEAKER_02
+    a large outside risk. Unemployment can go up some, right? And it probably will go up
+    a little bit. It will definitely, in our view, not peak above, say, 5%. I mean, it
+    will be below that for sure. No, not for sure. Nothing's for sure. But you've got to
+    look at the totality of the data, too. It's not just about that number, right? It's
+    about what we're hearing from our contacts, the claims data, the job-to-job
+    transition data. There's a host of data you have to look at.
+
+[00:03:29] SPEAKER_03
+    Well, this is a confidence question. Recessions are always a confidence question.
+    You're talking about confident CEOs that the business is going to be okay. But what
+    do you hear from the average person who could pull back if they see the unemployment
+    rate going up?
+
+[00:03:44] SPEAKER_02
+    It really is a tale of two consumers. To simplify things, those who have the money
+    or spending the money, they're not that concerned. Low, moderate income households
+    are really still feeling the pain. They're feeling the pain of housing prices, food
+    prices, you name it. So they are very concerned. So it really depends. It's not one
+    size fits all. It's not the average consumer. That person doesn't exist in our
+    economy.
+
+[00:04:09] SPEAKER_01
+    So everyone's talking about this process, right? You talked about that, too. This is
+    the beginning of a process. One thing that Neil Dutta noticed was missing was the
+    word gradual from Jay Powell's speech. We can get to that in a second. Do you have a
+    sense of where we're heading?
+
+[00:04:23] SPEAKER_02
+    Yeah, so I like the word methodical. That's what I'm hearing from my contacts.
+    Please just make it so that we know where you're going in a very clear way. And then
+    you start that process. And don't just stop and start, as I said earlier.
+
+[00:04:37] SPEAKER_01
+    So where are you going?
+
+[00:04:39] SPEAKER_02
+    Well, we're going to go back to whatever that new neutral rate is.
+
+[00:04:42] SPEAKER_01
+    Do we have an idea of what that could be?
+
+[00:04:44] SPEAKER_02
+    Yeah, I mean, we don't know exactly what it is. We'll know it when we get there.
+    Let's be honest. You can't know it a priori. But it's probably around something
+    around 3%-ish or somewhere around there. But we don't know that for sure.
+
+[00:04:57] SPEAKER_00
+    One of the new things with social media is there's a guy named TripleNet Investor
+    that's out there revealing empty office buildings trading for next to nothing. I got
+    good news. Philadelphia is not on the latest list of this city, that city, and the
+    other city. From where you stand and from all your contacts, and Philadelphia's led
+    on this, where are we on the washout and cleanout of commercial real estate?
+
+[00:05:22] SPEAKER_02
+    Again, commercial real estate isn't a one-size-fits-all thing. So downtown office is
+    what we're talking about. The dentist in the suburban office mall is doing just
+    fine. It's that downtown office space. We are starting to see that cleanout some.
+    Again, it's going to take some time, whether it's new businesses moving into that
+    space at much lower rents or conversion. We're seeing a lot of conversion activity
+    as well.
+
+[00:05:47] SPEAKER_00
+    Do you have a confidence that the banking industry is resilient to that conversion?
+    So far, yes, I do.
+
+[00:05:55] SPEAKER_02
+    But it's something we clearly need to keep our eye on.
+
+[00:05:58] SPEAKER_03
+    Sticking with real estate, let's talk about the residential side. You were
+    optimistic at the start of the interview here talking about mortgages coming back.
+    There's been a lot of criticism of the Fed maybe breaking the mortgage market
+    because interest rates rose above what the majority of people had for their mortgage
+    rate. Do you have an idea of what level it takes for housing to come back? And is
+    that figuring into your calculations of where neutral should be?
+
+[00:06:26] SPEAKER_02
+    Yeah, so we had to do, what we did to get inflation under control. So I don't know.
+    Apologies that we took rates up quickly. I think about my generation, the baby
+    boomers, the largest generation to go into retirement. We're sitting on these low
+    mortgages. We want to move. We don't want that big house anymore. That lock in
+    effect. It will start to ease as rates come down. We're already starting to see a
+    little bit of that. Again, I talked to the bankers. They're writing mortgages again,
+    not just refis, but they're writing new mortgages again. That combined with the new
+    supply that will come on the market, I'm pretty optimistic that we can get there.
+
+[00:07:05] SPEAKER_00
+    This is a critical statement from Mr. Harker. The idea of when the rate comes down,
+    where does the fever step in again? Are you looking in Jackson?
+
+[00:07:15] SPEAKER_03
+    It would take a lot. It would take a lot for that to happen. Another question that
+    comes up now that you're essentially starting the path to rate cuts is what do you
+    do about the balance sheet? Because in theory, they work in opposition to each
+    other. And in theory, they work in opposition to each other. And in theory, they
+    work in opposition to each other. And in theory, they work in opposition to each
+    other. And in the sense how this has been sort of the Fed's policy that we wouldn't
+    do them simultaneously, but it looks like you're going to be doing that.
+
+[00:07:35] SPEAKER_02
+    Yeah, that's OK. I think again, we have always been in the camp of putting the
+    balance sheet on autopilot, especially starting the process, letting it run until we
+    get there. We definitely don't know exactly where that's going to end. The data will
+    dictate when we end that process. I'm OK with doing that because it's in the
+    background. It's running. We need to get back to ample reserves. We don't know what
+    that number is, but we'll know.
+
+[00:07:59] SPEAKER_03
+    know what when we get an estimate of about when that might be. I do. But I'm like,
+
+[00:08:07] SPEAKER_02
+    it's so uncertain. It's we have an estimate last time we did this. Right. And we're
+    off. So I'm cautious about that.
+
+[00:08:13] SPEAKER_01
+    If he told you he'd have to kill you. I think that there's this question right now
+    about heading into year end. And Adam Posen was really highlighting this earlier.
+    There's this anxiety about what the fiscal backdrop will do to derail some of the
+    calm, the methodical aspects of the Fed policy. I don't know that you can or want to
+    comment on on basically what that policy could be. But how much does that keep Fed
+    officials up at night? How much is that part of the discussion? What you have to do
+    to respond to any potential expansion of the deficit that could be inflationary next
+    year?
+
+[00:08:49] SPEAKER_02
+    So I stay out of fiscal policy, obviously. You have to respond. We have to respond
+    to it. Exactly. And so I can't speak for the Fed either. But for myself, what keeps
+    me up are many risks. That's one of them. Right. There's also if we see what we're
+    seeing around the world, these conflicts get worse. I mean, that would be tragic.
+    The humanitarian tragedy alone. But the tragedy also to the economy, the hurt to the
+    economy. So there are a lot of risks that keep me up at night. That's just one of
+    them.
+
+[00:09:18] SPEAKER_01
+    Well, do tariffs worry you more or the deficit?
+
+[00:09:21] SPEAKER_02
+    Depends. It depends. The devil's in the detail. Like what's specific about the
+    tariffs? What specifically we're investing in in terms of deficit. You know, I'm a
+    simple guy. I think if we're investing in something that's improving the
+    productivity of the American economy, that's a good thing. If we're spending money
+    that doesn't do that, that worries me more. So again, it's not just one one thing.
+    It really depends on what we're doing.
+
+[00:09:48] SPEAKER_03
+    You mentioned productivity. We had the big revision to the nonfarm payrolls this
+    week. But that should raise productivity. You view that as good news offsetting the
+    bad news of lower jobs? That's right.
+
+[00:09:59] SPEAKER_02
+    That's an interesting way of thinking about it. We were expecting this adjustment.
+    We looked at the Philly Fed. We've been looking at this, the payroll adjustments.
+    And we knew this was coming. It was a little larger than we expected, but we knew it
+    was coming. So that wasn't a surprise. And it's still a good number overall. If you
+    average out over 12 months, we're still doing just fine in the American economy. But
+    there's risk there. That's why we need to start to take action now.

@@ -1,0 +1,172 @@
+# 20251218_202500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 21 turns
+# audio 00:10:45 | processed in 51s (12.7x real time)
+# generated 2026-11-30T10:35:50+08:00
+
+[00:00:00] SPEAKER_00
+    It has been a week since three Federal Reserve members bucked the group's decision
+    to cut interest rates by 25 basis points. Newly appointed Fed Governor Stephen
+    Myron, well, he voted for a jumbo cut. He wanted 50 basis points chopped off the
+    interest rate. But Kansas City Fed President Jeffrey Schmid and Chicago Fed
+    President Austin Goolsbee both voted for a pause in rate cuts. Goolsbee specifically
+    noting he wanted more clarity on inflation data before another cut. Well, we just
+    got it. The November Consumer Price Index, as we've been telling you this hour, it
+    showed annual inflation still rising, but at an unexpectedly cooler pace of 2.7
+    percent versus an estimated 3.1 percent, and is heading, as you just heard Rick
+    Reeder of BlackRock say, closer to the Fed's 2 percent target. Is that enough to
+    sway at least Goolsbee's mindset? He's here. Let's ask him now. He's live from the
+    Federal Reserve Bank of Chicago in a Fox Business. It's exclusive. Austin, this is
+    your first chance exclusively to any media outlet to tell us. You got your answer on
+    inflation, or did you? I don't know. How much, you know, oomph do you put into that
+    November number? And if we had a meeting tomorrow, would you vote to cut interest
+    rates?
+
+[00:01:17] SPEAKER_01
+    Well, look, if we had a meeting tomorrow, we'd be in a blackout period, and I
+    couldn't be talking with you. But there's a lot to like in this CPI report, for
+    sure. There's a lot to like. And if we get, if we keep getting reports like this, I
+    realize it's just one month, and you never want to hinge too much on a single month,
+    but that was a good month. And if we get clarity that we are, in fact, headed back
+    to the 2 percent inflation target, as you know, I've been saying for a year or more,
+    I thought that underlying there, after we could get past this uncertainty, we could
+    get back on that golden path, rates could come down, if we get stabilized full
+    employment and we're on path to 2 percent, I would be comfortable with rates being a
+    fair bit below where they are today. I just am uncomfortable front-loading the rate
+    cuts before we're sure that we're actually back headed to 2 percent. This is a lot
+    to like from this month's report. Mm-hmm. But we... We are going to want to see
+    progress in services and progress in a couple of places on a sustained basis.
+
+[00:02:34] SPEAKER_00
+    How concerned are you about what appears to be a little bit more sluggish jobs
+    picture at the moment? And I say that because, yes, we got a 4.4 percent
+    unemployment rate most recently for last month. And Rick Reeder, I asked him, I
+    said, what would you ask Austin Goolsbee? And he wanted to know, how can you balance
+    inflation? And the concerns about that versus the labor market and the worries
+    regarding the slowdown and get rates lower to where they are today?
+
+[00:03:07] SPEAKER_01
+    That's what he asked? Yeah. Well, look, I agree with that in spirit. I mean, he's
+    highlighting when you get into moments where the two sides of the mandate are kind
+    of fighting each other, that's an unusual moment. And there's not an obvious
+    playbook of what you do. No. I think that... Most measures of the job market, other
+    than payroll employment, but the rate kind of based measures, the unemployment rate,
+    the vacancy rate, the hiring rate, the layoff rate, those have shown pretty steady,
+    cooling mildly, but fairly steady. And that's why I say, if we can get, if I get
+    more assurance like what's in the CPI today, that we're headed back to 2 percent. I
+    think Rick's observation, I have no problem with. I believe rates can go down a fair
+    bit from where they are now, as long as we know we're on path back to 2 percent and
+    that what we've seen, these blip-ups in inflation, are not stallouts. They're not
+    going the wrong way. They're going to truly prove to be transparent.
+
+[00:04:19] SPEAKER_00
+    Okay, so one more. If you got one more CPI December, would that be enough?
+
+[00:04:27] SPEAKER_01
+    It's not. It's not an individual report. You also want to look at the components.
+    What we need is some assurance that this thing is transitory. If what you saw, for
+    example, was dramatic improvement on goods, but some escalation of services
+    inflation, given the fact that services inflation historically has proved a lot more
+    persistent, you would be nervous, even regardless what the headline was. Okay. If
+    you started to see the components were looking good, and the headline was showing
+    going back to 2 percent, and it really looked like this was going to be a transitory
+    thing that happened from tariffs, but not lasting, you'd feel a lot better about it.
+
+[00:05:15] SPEAKER_00
+    I misspoke. I mean, the inflation rate, actually, most recent print was 4.6 percent,
+    not 4.4 percent. The unemployment rate was
+
+[00:05:22] SPEAKER_01
+    4.6, up from 4.4.
+
+[00:05:24] SPEAKER_00
+    That is hotter than what was higher, than what was expected. So I get that that is a
+    little bit disconcerting. But let me bring it to the leadership at the Fed. The
+    president has been very public in his discussion about interviewing people for the
+    new position when it does become available in May when Jay Powell moves out. He said
+    his next Fed chair will believe in lowering interest rates drastically. He
+    complimented Chris Waller, the Fed governor, just in the last two. Hours when Edward
+    Lawrence said, ah, did you have the meeting? And he said, oh, he's great. Chris
+    Waller is great. He also is very positive about Kevin Haffset. We've heard that he
+    told The Wall Street Journal Kevin Walsh's quote at the top of the list. But tell
+    me, tell me how you envision working with a new Fed chair, because it would be the
+    first management change for you.
+
+[00:06:23] SPEAKER_01
+    I imagine all of those names. I've worked with Chris Waller for the last three years
+    that I've been at the Fed. I'm a great. I'm a great admirer of his, and he's very
+    capable. I've known both Kevin Haffset and Kevin Walsh for a lot, a lot of years. I
+    don't think that around the FOMC table, people take the job extremely seriously.
+    Everybody comes to these rate decisions with exactly their brains oriented around
+    the dual mandate. It's all about stabilizing prices, maximizing employment. Looking
+    at the economic data, looking at the economic outlook. I don't think that there's
+    going to be any management intrigue in that sense. Everybody comes with a real
+    seriousness of purpose.
+
+[00:07:12] SPEAKER_00
+    President Trump obviously has been mentioning these three names, but he also said
+    there's a fourth. I asked Rick Reader and Rick Reader has been mentioned as one of
+    the possibilities. So yeah, I've seen Rick's name.
+
+[00:07:27] SPEAKER_01
+    What did he say? Well, I mean, I'm not sure. I mean, I'm not sure. I mean, I'm not
+    sure. I mean, I'm not sure. I mean, I'm not sure.
+
+[00:07:28] SPEAKER_00
+    I mean, I'm not sure. I mean, I'm not sure. I mean, I'm not sure. I mean, I'm not
+    sure. Oh, what do you think he said? He's like, listen, it's an honor to be
+    nominated for this Oscar for this political Oscar. But of course, he's being he's
+    taking the classy route and he says, listen, whatever the president decides. But
+    that said, when you talk about, say, for example, the newest Fed governor, which is
+    Stephen Myron, Jay Powell said that in the most recent meeting, it was very, very
+    respectful discussion. Was that true? Or were you arguing with Stephen Myron because
+    you were both on opposite sides?
+
+[00:07:58] SPEAKER_01
+    Well, look, you're going to see you're you're going to see when the transcript comes
+    out, it comes out with a leg. You can see from the minutes and you'll see in the
+    transcript. Like I say, people take the job extremely seriously and they're coming
+    to the committee from very different backgrounds. You've got some academics, you've
+    got markets people, you've got economists, you've got bankers, you've got business
+    folks. They come to it with different worldviews, but they take the job with the
+    utmost seriousness. And looks as you look at Governor Myron, he's come from the CIA,
+    where a lot of folks have come to the Fed from the CIA, and he's taking the job very
+    seriously. He's making arguments. He's coming from a from a different perspective.
+    And I think you'll see you'll get to read word for word what the what the discussion
+    is. It's very civil. It's very informed.
+
+[00:08:52] SPEAKER_00
+    Yeah, but but the readout doesn't say that that you kind of stuck your foot out and
+    tried to trip him over. Yeah. And he jumped on you and
+
+[00:08:59] SPEAKER_01
+    so exactly there's no yelling. There's no yelling in the minutes, but there's not
+    going to be yelling in the in the transcript of Austin Fed Funds Futures.
+
+[00:09:07] SPEAKER_00
+    This is the market's prediction mechanism about how many rates are going to occur
+    next year. It's showing two. And right now, when you look at March, that looks like
+    possibly the first of next year. Listen, 26 odds for 26 percent odds for January.
+    But for March, it looks like 58 percent. So talk to me about what what you think.
+    And you're not a voter next year. You are an alternate.
+
+[00:09:37] SPEAKER_01
+    I thought you were going to say, what are you going to what are you going to say as
+    of March? Look, you know, I don't like tying our hands or tying my hands before the
+    next meeting, much less two, three, four meetings in a row. I said and I still
+    believe and I have remained consistent. And we're still in the middle of the process
+    of moving forward. So my honest view is that the settling point of rates is a fair
+    bit below where it is today and that by the end of next year.
+
+[00:10:10] SPEAKER_01
+    We can as long as we are hitting our marks on getting inflation back on path to two
+    percent.
+
+[00:10:20] SPEAKER_01
+    I think that it's realistic that rates can come down a fair amount. The farther up
+    to the front you make it. To me. The higher. Is. The standard. Of. Which.
+
+[00:10:27] SPEAKER_00
+    you still got to prove and we got to be comfortable that we are on path back to two
+    percent inflation austin a happy holiday to you and uh might be a little bit of a
+    relief that you're not a full blown voter so you don't have to answer questions like
+    that with me but thank you

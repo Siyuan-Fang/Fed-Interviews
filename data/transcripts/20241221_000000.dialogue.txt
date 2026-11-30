@@ -1,0 +1,105 @@
+# 20241221_000000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 15 turns
+# audio 00:05:51 | processed in 21s (16.5x real time)
+# generated 2026-11-30T10:11:20+08:00
+
+[00:00:00] SPEAKER_00
+    Breaking news. As Congress avoids a shutdown just before the deadline, one thing
+    that's not in tonight's bill, any mention of killing the debt ceiling. That was the
+    demand from President-elect Donald Trump, who wants to outright eliminate the debt
+    ceiling or at least suspend it until after his presidency. Out front now, Austin
+    Goolsbee, president of the Federal Reserve Bank of Chicago. Thank you for being here
+    on a Friday night. Austin, do you agree with Trump that Congress should eliminate
+    the debt ceiling for good?
+
+[00:00:30] SPEAKER_04
+    Well, once you move over to the Fed, you're kind of out of the fiscal policy and
+    fights about debt business. Before I was ever at the Fed, I noted the United States
+    is one of the only countries in the world that has a debt ceiling of that form. Most
+    countries, the debt ceiling is determined by the market. So it is a kind of a
+    strange setup that we have.
+
+[00:00:56] SPEAKER_00
+    What is it supposed to do? Is it just a cudgel for Republicans and Democrats to hit,
+    you know, each other over the head with? Or is there a real purpose for the debt
+    ceiling in your estimation?
+
+[00:01:07] SPEAKER_04
+    Well, I don't know the whole financial legislative history of where it came from,
+    why it's as unusual as it is. The Fed, as you know, has got a law that tells us what
+    we're supposed to do, maximize employment, stabilize prices. Right. Right. And so
+    when we see fights about taxes, about spending, about fiscal policy and government
+    actions like the one that we've seen playing out over a couple of days, we don't
+    weigh in on who's right or who's wrong. We just try to evaluate, is that going to
+    affect prices? Is that going to affect employment? If so, we've got to think through
+    the scenarios. If not, we just take it, as I say, the Midwest motto is there's no
+    bad weather. There's only bad clothing. You tell us the conditions and then we pick
+    the right jacket. And that's kind of how we've tried to approach these shutdowns.
+
+[00:02:05] SPEAKER_00
+    Here's a fun fact. 17 Senate Democrats just reintroduced legislation to do what
+    Donald Trump wants his Republican colleagues to do and the Democrats to end the debt
+    ceiling, which this is something Democrats have been pushing for years. Take a
+    listen.
+
+[00:02:21] SPEAKER_02
+    I want to see us get rid of the debt ceiling. It's time to abolish the debt ceiling.
+
+[00:02:25] SPEAKER_03
+    We do not need to have. Debt ceiling.
+
+[00:02:28] SPEAKER_02
+    Abolish the debt ceiling.
+
+[00:02:30] SPEAKER_01
+    I think that we have to get rid of the debt ceiling issue.
+
+[00:02:36] SPEAKER_00
+    So you just mentioned, you know, your job is sort of to try to make sure the economy
+    is going along as it should. What would it mean for the economy if the debt ceiling
+    were actually abolished?
+
+[00:02:49] SPEAKER_04
+    I don't think in the short run it means much. There's a political dance that you
+    kind of talked about whenever they get close to the debt ceiling. But. But the thing
+    to remember is the debt ceiling is after the fact. The thing that they that they
+    argue about and vote on is the budget. The debt ceiling is after you've incurred the
+    bills and said that you're going to spend the money. Will you actually pay the bill?
+    That's kind of what the debt ceiling comes to. I think everybody can agree. You do
+    not want to play games with defaulting on the U.S. debt. That would put it straight
+    back into the world of the Fed of financial crises if there was some threat to the
+    full faith and credit of the U.S. Treasury bonds. But if they're going to fight
+    about the budget, all power to them. You know, that that's the that's the purview of
+    Congress and the president. And they're going to have to figure out what the what
+    the priorities are going forward.
+
+[00:03:55] SPEAKER_00
+    It is highly possible, likely that the debt ceiling fight. It will end up coming up
+    again in March, you know, when the current bill expires. So I'm curious, the chaos
+    in Congress, how much does that affect markets and affect you and your concern for
+    the country?
+
+[00:04:18] SPEAKER_04
+    Well, you've seen in the past that fights about government shutdowns and fights
+    about debt ceiling and things like that can definitely have a pretty serious impact.
+    On consumer confidence in a short period of time when the government shuts down,
+    those have been some of the largest drops in consumer confidence on record, you
+    know, bigger than 9-11, bigger than some some other major economic events. If that
+    affects people's behavior, then over at the Fed, where, like I say, the law tells us
+    we got to maximize employment, stabilize prices. If you start to see consumer
+    spending. Dropping because people are nervous, we got to take that into account.
+    We've got to think through those scenarios and likewise, the financial aspect of
+    government shutdowns, if they're long and extended, that they could affect the
+    overall economy or short run fights about the debt ceiling, where there's going to
+    be some question about can can we make payments? Then we got to think about that,
+    too. I mean, these are just the realities. That we have to think about without
+    judgment. Like I say, Congress can choose whatever tax policy, debt policy spending
+    that they want. That's not the Fed's business, but it's the Fed business to just try
+    to keep keep the economy going.
+
+[00:05:43] SPEAKER_00
+    All right. Austin Goolsbee, thank you so much for hanging out with us on this
+    Friday. Appreciate your time.
+
+[00:05:49] SPEAKER_04
+    Yeah, it's great to see you, Sarah.

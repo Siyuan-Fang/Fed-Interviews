@@ -1,0 +1,232 @@
+# 20250626_123500 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 29 turns
+# audio 00:14:40 | processed in 74s (11.9x real time)
+# generated 2026-08-14T00:55:20+08:00
+
+[00:00:00] SPEAKER_01
+    Chicago Fair President Austin Goolsbee joins us now exclusively here on CNBC.
+    Austin, you heard the data, and I don't need you to comment on the details of the
+    data, unless, of course, you want to, but everything looks like it's doing a little
+    better. You know, the Desert Island Indicator jobless claims, it just really fails
+    to go up, and maybe it's green going to yellow, but it's just barely so. What's your
+    take on this data?
+
+[00:00:28] SPEAKER_03
+    I mean, I thought two things. One, I got to get Rick over to the bank and take him
+    to lunch. We're both here, and it's been a while since I've seen him. You still owe
+    me lunch.
+
+[00:00:43] SPEAKER_03
+    Look, the thing about the job market, Steve, is, look, we're really going to go back
+    into this, the money you owe me and the meals you owe me, but now you can't pay me
+    because the FOMC. The FOMC's rules forbid it. But one of these days, Joe, I'm
+    getting over there.
+
+[00:01:03] SPEAKER_02
+    I would like to go with you now with the new Austin. I would. I love you now. I
+    don't know what happened. Someone dropped you on your head or something.
+
+[00:01:12] SPEAKER_03
+    So, look, here's the thing about the data. On the job market, it feels to me like we
+    get continuous months that emphasize we're a pretty steady, stable, full employment
+    kind of circumstance. Middle of last year. When things were getting worse, cooling
+    at a steady pace, you could make the argument that most of the time when the
+    unemployment rate rises, let's say one full percentage point over a year, that's
+    usually an indicator of something of the business cycle, and it's going to get
+    worse. But what we've seen in the last year is stable, full employment. And nothing
+    has changed with the... UI claims or with the broader measures of the job market, in
+    my mind, that have bumped me off that view.
+
+[00:02:07] SPEAKER_01
+    What about inflation when it comes to the concern that some have that tariffs will
+    raise inflation, but it didn't show up in the main numbers? Do you think it's
+    coming?
+
+[00:02:21] SPEAKER_03
+    That's the big question, Mark. I mean, I think the most important thing to figure
+    out is the through line of where are we going. And I said... Before April 2nd, on
+    dual mandate grounds, we were doing pretty well. Stable, full employment. And I felt
+    inflation coming down in the mid twos and coming down toward the 2% target. And in a
+    circumstance where that's prevailing, I believe that the rates will go down a fair
+    bit more from where they are today. And you can see that in the dot plot. If you
+    look at what the members of the committee, where they think the settling point is,
+    there's pretty wide agreement. It's well below where we are today. The tariffs and
+    other uncertainties in the economy threw a bunch of dust in the air. So I do think
+    it's important that we get clarity, A, that there's not going to be an increase in
+    inflation, or B, if there is going to be an increase in inflation, that it's not
+    going to be a lasting increase in inflation, that it is, in fact, going to be
+    transitory. Now, like you say, Steve, we've had three, but nine months of inflation
+    readings. And for a month and a half of that, we had the beginnings of tariffs. So
+    if tariffs stay in their lane, which is to say imported goods are only 11% of GDP.
+    So if people don't freak out and change their behavior, and if we don't get a lot of
+    retaliation from other countries, and if we don't jack up the rates on raising the
+    cost of domestic production, then my hope would be that we don't see the inflation.
+    But we got to get a few months of clarity before I'm ready to say that they didn't
+    have an impact.
+
+[00:04:15] SPEAKER_01
+    When you say a few months of clarity, that sounds like it would be difficult for the
+    data to meet that criteria as soon as next month.
+
+[00:04:25] SPEAKER_03
+    I don't know. You know I don't like tying our hands or restricting our actions
+    before we've gotten all the information. We can and you've been to the room where
+    the FOMC meeting takes place. It's literally the biggest table I've ever seen in my
+    life. So everything is always on that table. It fits on that table. But we're still
+    have tariffs coming with July 9th. We're going to get another announcement. We've
+    got the the China deadline. So just on the tariff part, we still have uncertainties.
+    And we've got to see how many of these. There's play out, whether it's oil prices
+    and geopolitics or what's happening with productivity. So I'm optimistic that we've
+    been getting good readings and maybe the impact of tariffs will be held just just in
+    their lane. But we want to be sure. And at moments where there's lots of
+    uncertainty, as I say, you just got to get some of the dirt out of the air.
+
+[00:05:29] SPEAKER_00
+    Hey, Austin, politics always. Kind of looms around what's happening with the Fed.
+    It's so important to the economy. It's so important to consumers. But this president
+    has been particularly outspoken with this Fed chairman. Yesterday, he he called the
+    chairman stupid. It's been this ongoing barrage because he wants to see rates
+    brought down. You're able to probably speak a little more freely because you're not
+    the direct target of a lot of these attacks on what comes on this. But how do you
+    think that changes? Things how much pressure does it put on anybody to feel like
+    they're not bowing to the political pressure that's come?
+
+[00:06:10] SPEAKER_03
+    Yeah, hopefully it has no effect, as you know, economists are basically unanimous on
+    the importance that central banks be free from political interference when setting
+    monetary policy. And the reason why economists are unanimous about that is if you
+    just look at places where they do not have that inflation is winning. sees no
+    effect, as you know, economists are musician. And I think what you have to do is
+    understand that growth is worse and unemployment is higher. And I think what you
+    have to do is understand that growth is worse and unemployment is higher. I think
+    it's a mistake if we're gonna start messing with the political interference part.
+
+[00:06:45] SPEAKER_03
+    You can look at the minutes and then eventually you'll be able to see word for word
+    transcript. What is on the minds of the Open Market Committee when we make the
+    decision? It's not politics. It's not what people are saying outside. It's the
+    economic conditions. And the and the outlook that that, you know, we all have to
+    see. And the and the outlook that that, you know, we all have to see. drive the
+    decisions
+
+[00:07:04] SPEAKER_02
+    hey austin how uh mr president uh how uh surprised or um i don't know the the recent
+    inflation numbers can you explain them to me is it is it oil there's been an offset
+    or or something or um listening to wall i can't plus yeah it's harder listening to
+    waller he's i think he's always thought that it's a one-shot deal if it's not a
+    trade war and it's not the same as sort of a systemic uh inflationary pressure or
+    something i think he would have done it he would have cut either way but are you you
+    think we're still getting some next month or the month after it will get a bad
+    effect from the tariffs or is it possible it's just been a you know something that
+    we've just been fearful of and you turn the lights on in the abyss and there's
+    nothing there
+
+[00:07:56] SPEAKER_03
+    well that was four different questions but i'm going to try to address them all okay
+
+[00:08:02] SPEAKER_02
+    possible that there's nothing coming from from tariffs and that or that it's offset
+
+[00:08:07] SPEAKER_03
+    it is possible like i say tariffs are that all imported goods is only 11 percent of
+    gdp so if it stays in its lane it can have a modest impact i'm a friend and fan of
+    governor waller's we get along very well my and i do think in a theoretical he's
+    right that a one-time tariff is not enough to drive a full tariff i'm just going to
+    ask you what's the live report for you to tell us what's happening with the price
+    and what's the situation with the price one thing we've been talking about
+    throughout the state is that inflation is going to continue to be in theory a
+    transitory inflation shock but like i said i gave a speech at the big oil symposium
+    in in january which went just went through the thing that everyone knows that was
+    literally the same logic at the time of covid that said this is going to be
+    transitory hit to the there isn't inflation that comes from the tariffs, though. And
+    if we want to explain the data, if you look at the data, the non-tariff affected or
+    less tariff affected parts like services, like housing, they've been particularly
+    encouraging. And you've seen inflation coming down. If we can keep inflation in the
+    range of 2 percent so it's clear we're on this path back to target, then I think the
+    uncertainties resolved, we were on a path to getting rates down. And I think we will
+    go back to that path. At the time I said it, I said 12 to 18 months. Well, that was
+    three and a half months ago. So what is that, eight and a half to 15 and a half
+    months or so, 14 and a half months? I still think over a longer time frame, it's
+    likely rates come down. If we can get some resolution.
+
+[00:09:57] SPEAKER_02
+    I mean, we still argue about what part of the pandemic caused the inflation, whether
+    it was the supply chain shock, which was transitory, or whether it was all keeping
+    on all the spending and then keeping it going. Maybe it's probably a little bit of
+    both. But so that's sort of different. I agree with you.
+
+[00:10:16] SPEAKER_01
+    OK. All right. Austin, what would it mean for the Fed if the president were to
+    announce a replacement for the Fed? The Fed chair early, like in the next couple of
+    months?
+
+[00:10:31] SPEAKER_03
+    I don't I don't know. I don't think anything that would have no effect on the FOMC
+    itself. I mean, we have a chairman of the Board of Governors that's confirmed by the
+    Senate as Jay Powell. And then we have a chair of the FOMC itself, which the FOMC
+    votes on every January. And that's Jay Powell. So what somebody who's not the chair,
+    thinks about monetary policy, they can have whatever opinion they want.
+
+[00:11:03] SPEAKER_01
+    I mean, we have to go every six weeks and have votes. There's no shortage of
+    opinions right now anyway. Austin, I wonder if you might address a bunch of
+    political charges have come up against the Fed chair and the Fed itself. One was the
+    50 basis point rate cut before the election. And the second is the idea that the Fed
+    chair has been and other Fed officials have been happy to weigh in on the
+    possibility of a reduction in inflation from tariffs, but didn't really weigh in on
+    the possible inflation from all the spending from the Biden administration. Are
+    those fair political charges against the Federal Reserve?
+
+[00:11:39] SPEAKER_03
+    A, I wasn't at the Fed when the in the Biden administration. So I'm not I'm not
+    going to weigh in on the history. What determines as I say, just look at the minutes
+    and look at the transcripts. You could see word for word what the rationale are in
+    making the decisions. And they're not about elections. And they're not about
+    partisan politics. They're about the economic conditions. The period in which there
+    was a cut before the election, there were then two more cuts after the election. And
+    so what determines what determined policy then is the same thing that determines
+    policy. Now, we were having a dramatic drop in the inflation rate. And monetary
+    policy works, with a lag of one to two years on the economy. So you got to take what
+    everyone should be taking a long view when you're trying to figure out.
+
+[00:12:37] SPEAKER_02
+    I mean, Joe, I'm still trying to find no, but often you're saying they say nothing
+    about the Green New Deal, and trillions of dollars that almost went through, but
+    they all of a sudden, they're, you know, they're clutching their pearls about what
+    may or may not happen with tariffs. That's weird,
+
+[00:12:52] SPEAKER_03
+    wasn't it? Joe, as you know, the rules of the FOMC say, I'm, I don't weigh in on
+    what anyone else thinks. I can only talk about what I think. I don't weigh in and
+    say, tariffs should or should not be passed. I say, at all times, our job at the Fed
+    is to take in the wisdom of Congress and the President, they can pass any laws they
+    want. What we have to figure out is what will be the impact of these policy changes,
+    and the other geopolitical changes. That's how we do it, and I believe that's how
+    we've done it at the Fed before I got there, evaluating if they're going to pass a
+    Green New Deal or not.
+
+[00:13:38] SPEAKER_01
+    I've been unsuccessful. I've been unsuccessful in trying to find the voter who
+    changed their vote in November because the Fed went 50 instead of 25.
+
+[00:13:47] SPEAKER_02
+    Austin, did you go from a lifelong Cubs fan to a White Sox fan just in the last six
+    months? Did that change too with you? No, I do love the White Sox. You just, who are
+    you?
+
+[00:13:58] SPEAKER_03
+    I do love the White Sox, but I haven't been a lifelong Cubs fan but 30 years. When I
+    first moved to the city, I used to live right by the park. Austin, really quick
+    before we go, serious question.
+
+[00:14:08] SPEAKER_01
+    Austin, before we go, if we can get through the tariff stuff, if it proves to be one
+    time, how much can the Fed cut?
+
+[00:14:18] SPEAKER_03
+    How low can you go? I find reasonable that the SEP dot average is something around
+    3% with inflation of 2%, a real rate of 1%. That's a reasonable estimate.
+
+[00:14:33] SPEAKER_01
+    Thanks, Austin. Thanks for joining us today and taking all of our questions. Yes,
+    all of them. All of them. Great to see you.

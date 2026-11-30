@@ -1,0 +1,271 @@
+# 20230927_120000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 38 turns
+# audio 00:12:47 | processed in 46s (16.6x real time)
+# generated 2026-08-13T23:42:04+08:00
+
+[00:00:00] SPEAKER_03
+    In his latest essay, Minneapolis Fed President Neal Kashkari says that the central
+    bank will need to raise rates one more time this year to keep policy tighter,
+    longer, if the economy is stronger than expected. Neal Kashkari joins us this
+    morning along with our own Steve Leisman. I can handle one more. You guys were doing
+    75. You did three or four of those, so another 25 I can handle. What I love about
+    the Fed is that you can institutionalize words. You remember conundrum? No one used
+    it until the Fed started. Then there was significant or was it substantial? And then
+    if you say substantial versus significant, that makes a difference. Now there's two
+    I want to talk to you about. What's a lag, and can you define it, and can you tell
+    me how long it takes for it to happen? And the other is restrictive, because that's
+    what I'm focused on right now. Are we restrictive right now? Sufficiently
+    restrictive. That's the phrase. That's another good one. Are we sufficiently
+    restrictive? Are we sufficiently restrictive right now or not? I don't know. Very
+
+[00:00:54] SPEAKER_04
+    unsatisfying. I know, very unsatisfying, but you're asking the most important
+    question. So the definition of restrictive is in my mind is where are long-term real
+    rates relative to the long-term neutral rate? And we can't observe the neutral rate.
+    We can kind of estimate it. I thought before the pandemic, the neutral rate was
+    around 0% real. We're at plus 200 basis points relative to that now. But it's
+    possible, given the dynamics of the reopening of the economy, that the neutral rate
+    may have moved up. So one thing that makes me cautious that we might not be as
+    restrictive as we think is that consumer spending has remained robust. GDP growth
+    continues to outperform, and the two sectors of the economy that are traditionally
+    most sensitive to interest rate hikes, autos and housing, have both indicated some
+    signs of bottoming, and in some cases are starting to show some recovery. That makes
+    me cautious that we might not be as restrictive as we otherwise would think.
+
+[00:01:46] SPEAKER_03
+    But on the other hand, John Ford, referencing John Ford, on the other hand, since we
+    don't know about lags and how long they take, when I cook a steak on the grill, I
+    put it in tinfoil, because when it comes off the grill, it may not be... You leave
+    it there for five minutes, it cooks more. It cooks more. And you overcook it if you
+    just... Maybe we're already too... Steak lags and monetary policy lags. I like that,
+    Joe. Isn't it possible that it's getting more restrictive day by day without you
+    doing anything?
+
+[00:02:17] SPEAKER_04
+    It is possible. That's correct. And that's why we have slowed the pace of our hikes.
+    As you said, we did four 75 basis point hikes. Then we took a gap. We did 25. We
+    took a gap. We did 25. We didn't do anything this past week. We are allowing the
+    data to come to us to try to figure out how much effect are we having in the economy
+    and whether or not we need to do more. So that's... We agree with that. And as
+    inflation continues to come down, and we've made a lot of progress, I hope it
+    continues, if policy stays where it is, real rates get tighter. But that's another
+    fact.
+
+[00:02:47] SPEAKER_01
+    What if oil stays where it is? I mean, Joe did all the highfalutin questions, which
+    I normally do. I'm done. I'm exhausted. What about high oil prices? Is that
+    something that you think in order to higher rates?
+
+[00:03:00] SPEAKER_04
+    By itself, I mean, it can have an effect on consumer spending because it crowds out
+    other things that households have to buy. But as you know, we look at core inflation
+    because energy prices tend to move around a lot. And so I wouldn't look at energy
+    price moves and say that's definitive and what inflation is going to do. But it is
+    something that affects the economy.
+
+[00:03:18] SPEAKER_00
+    Neil, just getting back to the places where you're seeing rises again, energy prices
+    being one, housing being another. I mean, those are supply issues that you don't
+    have any control over. So you can raise rates to infinity and you might not be able
+    to fix those things. But don't. But those are, I mean, it's a pretty blunt tool to
+    try and fix those issues with higher rates.
+
+[00:03:39] SPEAKER_04
+    I understand. Monetary policy is absolutely a blunt tool. But when we've seen such
+    high inflation as we had over the past few years, we have a job to do, get inflation
+    down to 2%. We've made a lot of progress. I feel very good about that. We need to
+    finish the job. And whether we have to go higher from here, we'll see what the data
+    tells us.
+
+[00:03:55] SPEAKER_02
+    What is the prevailing view in the room about all of these strikes? And the union
+    efforts and the increases in wages across the country and what you can and can't do
+    about it and what you should or shouldn't do about it and what it means immediately
+    for inflation and longer term?
+
+[00:04:10] SPEAKER_04
+    I mean, I think my view is we want to see workers enjoy higher wages. I mean, that's
+    absolutely true. The labor share of income has been declining for 40 years. That's
+    an economic conundrum. I don't think it's a healthy thing. At the same time, we
+    model out what do we think the strikes mean for the U.S. economy or a potential
+    government shutdown for the U.S. economy. Traditionally, these strikes have been
+    shorter lived and there's not been a big imprint on the economy as a whole, but it's
+    something that we're watching. It's scenario planning.
+
+[00:04:38] SPEAKER_02
+    But when you see the sort of significant increase that will likely result from at
+    least some of these strikes, do you say to yourself that's a good thing because you
+    want higher wages or do you think that's a bad thing because it's going to make your
+    job that much harder?
+
+[00:04:50] SPEAKER_04
+    Well, it's something that I looked at, especially a year or two ago when inflation
+    first took off. I started paying a lot of attention to union contracts and whether
+    they were adding back in the cost of living adjustments. In the 70s, almost all
+    union contracts had cost of living adjustments built into the contracts because high
+    inflation was so present everywhere. Over the next 20 years, they sort of fell away.
+    Then they started creeping back in. So we do pay attention to these contracts for
+    what they mean about the future of inflation and whether or not inflation
+    expectations are getting embedded in the economy or not.
+
+[00:05:20] SPEAKER_03
+    What I worry about is it looks like the dual mandate, one side of it is totally
+    under control. So it gives you freedom to go after inflation because the job is
+    done. The market has stayed so strong. So I would say, so you would say that the
+    risk is that inflation is not conquered at this point. But I think you need always
+    in the back of your mind to realize that if we don't need to cause a recession,
+    there's no reason to be responsible for one and stay too long, stay tight for too
+    long. Don't forget, even though it seems like the unemployment is not, you're not
+    worried about it. You could be worried about it very quickly and you could stay too
+    long and you don't have a crystal ball. And, you know, just like you didn't know
+    inflation was going to be stated zero. That's the criticism for too long. You could
+    stay tight longer than you need to. And suddenly the soft landing is a, you know, a
+    fantasy that didn't happen.
+
+[00:06:13] SPEAKER_04
+    So these are these are the exact debates that we are all having with each other. I
+    can speak for my colleagues. We all want to avoid a hard landing. 100 percent of us
+    want to bring inflation back down to 2 percent. And we want to preserve a strong job
+    market. And we're all very happy with the progress that we have made and how robust
+    the job market has been. But we also know we need to complete the job. And so we
+    have to go all the way there. And hopefully we've done enough. But we just don't
+    know right now.
+
+[00:06:38] SPEAKER_01
+    You know, there's been a measurable change in the tone and the reality, I think, of
+    what's been happening with higher rates and their impact on the economy. Every day,
+    it seems like in The Wall Street Journal, in the lead position is some impact of
+    higher rates on the real economy. You know, we've seen a lot of people over of debt
+    yesterday about how it's beginning to bite and hit people. And I want to really pick
+    up on Joe's question. Are you satisfied? Was it the intention of the Federal Reserve
+    last week to give a much more hawkish message that resulted in additional tightening
+    of financial conditions in terms of higher long term yields? Is that what you guys
+    want right now? Are you beginning to be you have any concern at all that you have
+    gone too far that that stake is going from medium rare to well done?
+
+[00:07:33] SPEAKER_04
+    Yeah, well, I don't think that it was anybody was making a decision to say I want to
+    try to tighten financial conditions using the summary of economic projections. That
+    is a collection of 19 individual forecasts, for lack of a better word or projections
+    of optimal policy. And you look at the data, look, look at this in June, the SEP had
+    around a 1% real GDP for 2023. In September, the median was now 2.1. That is a
+    monster revision in three months. The economy has been much stronger than any of us
+    appreciated. We one would think the policy is going to respond.
+
+[00:08:08] SPEAKER_01
+    I can argue back with you, Neil, that the essential mistake you made in that
+    forecast there was that GDP doubled and inflation came down more than you expected.
+    So you got the result you wanted without having to bring GDP down to 1%. Why not let
+    it ride? Instead, you're trying to quash the economy and create a recession.
+
+[00:08:30] SPEAKER_04
+    Well, we're certainly not trying to quash the economy or create a recession. Some of
+    that progress has been energy prices, which, as we discussed, are volatile. Core has
+    been stickier. Services has been quite sticky. And the fact that by some measures,
+    housing is ticking up again. I know you mentioned, Becky, that it's supply. No
+    question. But there's also demand matching that supply. Gives me reason to be
+    paused.
+
+[00:08:52] SPEAKER_00
+    I mean, there's a lot of pent up demand. There's a lot of pent up demand. Rents are
+    going up. And by the way, everything you do to try and fix inflation makes housing
+    more expensive. Which makes rents go higher, because you can charge more for rent
+    when people can't afford to buy. It's a crazy cyclical thing that just catches
+    people who happen to be in a position to have to move right now.
+
+[00:09:09] SPEAKER_04
+    Yeah. We nonetheless have a job to do to get inflation back down to our target. And
+    if we simply said, well, there are all these factors and let's just call it good,
+    then all of a sudden we said 2% and now it's 3%. And that absolutely undermines the
+    credibility.
+
+[00:09:24] SPEAKER_00
+    So you have to take a much higher level perspective on all of these things. There's
+    going to be problems that pop up all over the place. That you don't love, but you
+    have to live with to keep your eye on the bigger ball, which is making sure
+    inflation doesn't get out of control. We had an investor here earlier this morning,
+    Mel Lagomacino. And she cited what you have been saying, what you wrote, as a reason
+    that she thinks a recession is coming. She's like, listen to what Kashkari says.
+    She's really worried that a recession is coming because of what you've been saying.
+    Is that the intended effect that you have, that you wanted to have by saying these
+    things, that you think we're going to have to keep rates higher for longer?
+
+[00:09:59] SPEAKER_04
+    Well, it's a funny thing. If we have to keep rates higher for longer, it's because
+    the economic fundamentals are even stronger than I appreciate and the flywheel is
+    spinning. It isn't obvious to me that that means that a recession is more likely. It
+    just might mean that we need a higher rate path to get inflation back down to 2%.
+
+[00:10:15] SPEAKER_03
+    Why couldn't it be normalizing from the rates where they should be finally after,
+    I've heard people say that. You go back to the great financial crisis. What were
+    yields the years before that leading up to the financial crisis? Well, it's not
+    where they are now. So maybe we're here. Maybe we're here. Maybe the next move is a
+    little higher, maybe a little lower, but we're here permanently. And we've lived
+    with rates. And you're never cutting. What if you don't cut in the next five years?
+    Is that possible?
+
+[00:10:46] SPEAKER_04
+    If the neutral rate has gone up, because what determines the neutral rate? It's the
+    balance between the supply and demand of investment capital. Investors and savers
+    meeting, that sets the neutral rate. So if there's big demand for- If there's big
+    demand for investment capital in America, that's a good thing.
+
+[00:11:02] SPEAKER_03
+    Good. And it should cost money to get capital. And it should cost money.
+
+[00:11:05] SPEAKER_04
+    And it costs money for high-end PV projects. So if that was one of, hey, there's
+    strong economic growth and a lot of investment, and that causes the neutral rate to
+    go higher, that's a good reason.
+
+[00:11:14] SPEAKER_01
+    So Neil, what's your best guess at where the funds rate is this time next year?
+
+[00:11:18] SPEAKER_04
+    Or even the summer? Who are the biggest hawks and biggest doves? Who do you argue
+    with? Bob, I'll tell you this. My seatmate, for a variety of reasons, I sit next to,
+    I have assigned seats to Austin Goolsby. You do? Yeah. So Austin and I are, have
+    become good buddies.
+
+[00:11:33] SPEAKER_00
+    Is it alphabetical or is it based on geography? I'm not sure.
+
+[00:11:36] SPEAKER_04
+    When I got here, I've got the St. Louis Fed, Sir Jim Bullard next to me. GK.
+
+[00:11:39] SPEAKER_03
+    It could be. I could be. Have you been arguing with Austin lately? More than normal?
+    We argue- Have you called him an ignorant- No. No. No.
+
+[00:11:48] SPEAKER_01
+    Austin's a good guy. So tell us where you think the funds rate will be.
+
+[00:11:50] SPEAKER_04
+    I had in my SEP projection the funds rate basically holding flat next year. Flat.
+    Basically saying, go up one more tick, basically hold flat.
+
+[00:11:57] SPEAKER_01
+    Doesn't that mean if inflation comes down that you're going to be tighter and more
+    restrictive next year?
+
+[00:12:01] SPEAKER_04
+    Yes, it does. Why? In that scenario, we will all look at that. And if it makes sense
+    to dial back a little bit to keep the restrictiveness constant, we can do that. But
+    you're having to write something down. You're having to pencil in a forecast with a
+    lot of economic uncertainty. You can't play out every different scenario and say,
+    this is exactly how it's going to play.
+
+[00:12:22] SPEAKER_03
+    You've got to write something down. How shocked would you be if you guys orchestrate
+    a perfect soft landing, like Nadia Komanich or something? Would you, is it- I mean,
+    do you just say it's too good to be true? Do you think it's too good to be true?
+
+[00:12:34] SPEAKER_04
+    I would say, I would have said it's too good to be true a year from now. Over the
+    last nine months to a year, things have really moved in our direction, which I'm
+    feeling better about.
+
+[00:12:42] SPEAKER_03
+    You know what? That would be non-consensus because no one believes you can do it.
+    Maybe you will.

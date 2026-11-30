@@ -1,0 +1,99 @@
+# 20240307_181500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 8 turns
+# audio 00:06:20 | processed in 42s (9.0x real time)
+# generated 2026-08-13T23:51:20+08:00
+
+[00:00:00] SPEAKER_00
+    I want to ask you, Fed Chair Jay Powell in the last couple of days sitting before
+    Congress said he needs what he said was a little bit more evidence to be confident
+    inflation is falling. And he said, we're not looking for better inflation readings.
+    We just need to have more of them. I wonder, does that describe your what you would
+    need or your test for being confident to be able to reduce rates?
+
+[00:00:22] SPEAKER_01
+    Yeah, thanks Steve for having me. I mean, I would like to see inflation move down a
+    couple more data points so we can be confident on that sustainable path to 2%. And
+    whether that's a little bit more evidence or a little bit more evidence, you know,
+    that's in the eye of the beholder. But I want to feel comfortable that the January
+    inflation reading, which went up a bit more than the markets were expecting, that we
+    can revert that and inflation coming back down. And I do think that if the economy
+    evolves the way I anticipate, which is a little bit more moderation on the demand
+    side, in terms of a little bit more moderate employment growth, and, you know, not
+    as strong as spending as we saw last year, but that moderating, that we'll be in a
+    position later this year to begin taking back some of the restrictive policy that we
+    had to put in place to fight inflation.
+
+[00:01:17] SPEAKER_00
+    Do you feel like you have time to make this decision? Or are you worried about the
+    idea that the economy could weaken in a way that's not going to happen?
+
+[00:01:23] SPEAKER_01
+    No, I mean, my forecast is that the economy is going to remain pretty solid, you
+    know, growth will moderate, we had like 3% growth last year, I think we'll be below
+    that this year, and employer growth will moderate. But I think the goal here of the
+    Fed, to my mind now is, let's ensure that inflation is on that sustainable path back
+    to 2%, while labor markets remain healthy. And that's kind of this balancing and
+    risk management. And I think we're going to be really is going to characterize
+    policy this year is how do you balance the risk? I mean, early, early on, it was all
+    focused on inflation, because we had to labor markets are strong, and inflation was
+    way, way above 2%. And so we rightly focused on that part of the dual mandate. I
+    think this year, we do have to now with inflation coming down is really take into
+    account the risks around both parts of our mandate, and calibrate policy to achieve
+    both parts.
+
+[00:02:24] SPEAKER_00
+    President Mester, I have to listen to the congressmen ask and congressmen and women
+    ask questions of the chair. And they don't necessarily get to the questions I want
+    to ask. So thankfully, I've got you here. One of the things I would have loved to
+    have seen them ask is, how much restraint do you really feel is being put on this
+    economy? There are ways of looking at it and say, you know what, this economy
+    doesn't look like the fed funds rate at 538 is restraining it at all. On the other
+    hand, there's this theoretical construct, which is how much higher you are relative
+    to the long run neutral rate. So what is your best guess to the extent to which how
+    much restraint is being put on the economy?
+
+[00:03:00] SPEAKER_01
+    Well, I think policy is restrictive. I think we have seen it on the demand side. If
+    you think about the most interest rate sensitive parts of the economy, business
+    spending and investment, you know, was down last year. I think it'll moderate
+    further this year, the housing market, we've seen also the effects there in terms of
+    sales and starts. So it is affecting the economy. I think in real time, the long run
+    neutral rate probably isn't the right benchmark to be looking at. It's what is the
+    short run neutral rate. And we saw in the pandemic that because of the supply side
+    disruptions that that had gone up. So over time, you know, I think the job of the
+    Fed is going to be to try to normalize or bring rates into a more neutral stance
+    over time, realizing that we want to do it in a way that's very respectful of both
+    parts of our mandate, i.e. inflation coming back down to 2% on that path and the
+    labor market side of the economy remaining healthy. And over time, I think the
+    short-run neutral rate will be coming back as the supply side heals. And we need to
+    navigate in that environment. So it could very well be that over the longer run, we
+    have a higher neutral funds rate. I think a lot of people are thinking about that.
+    We've seen very strong productivity growth numbers. If they last and trend
+    productivity is higher than before, maybe potential growth is higher and maybe the
+    long-run neutral rate is higher as well. But we don't need to know that today. What
+    we need to know today is, is inflation coming back to 2%? Are labor markets
+    remaining healthy? And navigate to that.
+
+[00:04:47] SPEAKER_00
+    President Messer, one of your colleagues talked about something that he called pent-
+    up exuberance, his concern that once the Federal Reserve starts cutting rates, that
+    you would have this windfall of investment or avalanche of investment and other
+    behavior that might be push-up inflation. Is that a concern of yours as well?
+
+[00:05:06] SPEAKER_01
+    Well, you know, we talked to a lot of businesses and, you know, a lot of them say
+    like, well, the higher rates did make me put some of my plans on hold. I don't think
+    I'm very concerned about that. Still, again, we've been talking about those sort of
+    internal policies like inflation and inflation. And I think the reality of that is
+    when we start making policy less restrictive, it's still going to remain
+    restrictive, that we'll see a big boost in a lot of projects that will put pressure
+    on inflation moving back up. But this is the normal sort of pandemic period, it was
+    a lot of supply side that we're not used to seeing move as much as it did. And we're
+    attuned to the demand side. And we'll navigate that as we go forward. I'm not
+    hearing from a lot of our businesses that they're, you know, have a lot of activity
+    they plan. But I do think they say, you know, when interest rates begin to move
+    down, you know, some of the things we put on pause, you know, we'll be rethinking
+    them. And we'll have to just be cognizant of that as we go forward and navigate
+    that, which is why I think when we begin, you know, to move the fed funds rate down,
+    we'll probably do it in a gradual way so that we can be very respective and do that
+    risk balancing that we need to do going forward.

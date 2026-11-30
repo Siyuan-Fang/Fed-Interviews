@@ -1,0 +1,93 @@
+# 20250606_170000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 13 turns
+# audio 00:04:52 | processed in 20s (15.0x real time)
+# generated 2026-08-14T00:54:07+08:00
+
+[00:00:00] SPEAKER_00
+    To CNBC's senior economics reporter, Steve Leisman, with a very special guest this
+    hour who's been very vocal about Fed independence, Steve.
+
+[00:00:08] SPEAKER_01
+    Yeah, Kelly, thanks very much. We are joined by Patrick Harker. He's the
+    Philadelphia Fed president and concluding this month a decade-long career as
+    president of the Philly Fed. President Harker, thank you for joining us.
+
+[00:00:22] SPEAKER_02
+    Thanks for having me, Steve.
+
+[00:00:27] SPEAKER_01
+    So, I guess we start where the president perhaps left off. Well, actually, before we
+    get there, let's talk about the jobs report this morning. How did you, what was your
+    takeaway from it? Did you see weakness in the jobs report? Did you see steadiness in
+    the jobs report? What's your take?
+
+[00:00:42] SPEAKER_02
+    Yeah, I think steadiness is a better answer. We're coming down, right? We knew we
+    were going to be coming down to whatever this new normal is in terms of jobs per
+    month. So, it was a solid report. And I was pleased with it.
+
+[00:01:00] SPEAKER_01
+    What about this notion of where are the tariffs in the hard data? We've heard so
+    much talk anecdotally, for sure, about executives saying they're on hold, about
+    concern about uncertainty. But as you say, the jobs numbers look, you know, pretty
+    much what you would expect given this economy.
+
+[00:01:20] SPEAKER_02
+    Yeah, I mean, I hear the same thing from all my contacts, that they're anticipating
+    changes due to tariffs. But they're... They don't know how to factor it in exactly
+    because we don't know exactly what the tariff policy is. It changes all the time.
+    And so, what I'm hearing from my contacts over and over again is they just want
+    policy certainty, as much as they can have it. Just tell us what the rules are, and
+    we'll figure out how to deal with those. But right now, the rules are very unclear.
+
+[00:01:52] SPEAKER_01
+    So, Patrick, I was put on the spot this morning after the jobs report. I'm going to
+    put you right back on that same spot, which is, okay. Is the tariff effect... Are
+    the tariff effects to come in the data? Or do you think we're at a point now where
+    we can say, you know what? It's not going to be that bad?
+
+[00:02:07] SPEAKER_02
+    Yeah, we don't know that for sure. They're definitely coming, right? Because there's
+    definitely a delay. You see it in the ports now that are... The ships aren't there
+    like they used to be. There's a lot of things happening. It will take time for this
+    to work through the economy. We know, for example, that people did load up on
+    inventory in anticipation of this. How much of that they can... Can burn through
+    before they have to raise prices or limit supply? We just don't know the answer to
+    that exactly right now.
+
+[00:02:39] SPEAKER_01
+    So, let's go to where the president was. If you have what looks like low inflation,
+    modest, although perhaps potential impact from tariffs, what can you do with policy?
+    I know the president wants you to take 100 points off yesterday. But is policy... Is
+    the rate level something you feel you can be bringing down in the current... Current
+    environment?
+
+[00:03:02] SPEAKER_02
+    So, where are we? Let's look at where I think we are. We are moderately restrictive.
+    Moderately restrictive. And I think that's appropriate. Yes, inflation's come down,
+    but it's not hit 2% where we want it to be. And there are risks to the upside, clear
+    risks to the upside with the tariffs. How deep that risk is, how... We don't know
+    for sure. But clearly, we're not where we want to be yet. Second, you look at the
+    jobs numbers and you look at some of the other output numbers, it's solid. Now,
+    there are risks there, too, to unemployment. But we're not seeing those show up, as
+    you said, in the hard data. So, for now, I am strongly of the belief we sit here,
+    let some of this uncertainty resolve itself. I just think taking a preemptive action
+    right now on hypotheticals, as opposed to what the hard data is telling us, is a
+    mistake.
+
+[00:03:55] SPEAKER_01
+    I mean, I got to press you on that because you're always going to be, to some
+    extent, creating policies. You're always going to be creating policies based on a
+    forecast, right? There's always going to be... You look in the rearview mirror at
+    the data, you look ahead at your forecast, and you say, well, my best guess is we're
+    going to be here. Is this something you feel like in the second half there might be
+    some opportunity? Is there a clearing period in your head for this tariff stuff to
+    work through the economy? And you'll be, okay, I'm all right making a choice now.
+
+[00:04:24] SPEAKER_02
+    So, I have one more FOMC meeting, so I can always speak one more FOMC meeting ahead.
+    But I do think that... Sure. ...we'll be sitting... Sure. ...we'll be sitting
+    here... ...we'll be sitting here for a little while in terms of where we are. But I
+    could see in the second half of the year, if things resolve themselves and we start
+    to see more clarity and we continue to see inflation coming down to 2%, I could
+    definitely see a cut in the offing, but not right now, not in my view.

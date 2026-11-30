@@ -1,0 +1,230 @@
+# 20241220_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 25 turns
+# audio 00:12:04 | processed in 60s (12.1x real time)
+# generated 2026-08-14T00:28:27+08:00
+
+[00:00:00] SPEAKER_01
+    I am pleased to be here at the New York Fed, continuing a long-running tradition of
+    the interview that we do. John Williams, the New York Fed president, sits down with
+    CNBC after the December meeting. And it isn't often, but sometimes I guess this
+    happens, that the inflation number comes out right when we're sitting down. So,
+    John, it came in a tenth lower than expectations.
+
+[00:00:21] SPEAKER_00
+    Your reaction to it? Well, first of all, Steve, welcome back to the New York Fed.
+    Great to be here. We're celebrating our centennial here at our headquarters, 33
+    Liberty Street. A beautiful building here. So, in terms of the data, I think what
+    we're seeing is, you know, encouraging news. It's been a bit of a bumpy kind of
+    journey. I've seen the disinflation process, especially over the past 12 months. But
+    we've seen really sizable movement down in inflation in the last couple of years.
+    We're still not to our 2% goal. We're going to make sure we get there. But
+    definitely seeing further progress towards that goal.
+
+[00:00:55] SPEAKER_01
+    Yeah, I should probably say that I misspoke. When I was telling you the number, I
+    said, what's the target for the committee at the end of the year? And you said 2%. I
+    meant what the actual forecast was. So, but you're coming in more or less on
+    relative to what the forecast was. It's pretty close, right?
+
+[00:01:12] SPEAKER_00
+    Yeah, so I think that the recent data are consistent with what we've been seeing
+    and, you know, what we saw in the economic projections that were just published this
+    week. So, yeah, again, disinflation process is continuing and a little bit of good
+    news on inflation. This last month, John set us up for 2025 with your outlook for
+    growth and unemployment, that inflation. So the economy is in a very good place. We
+    had really solid growth. It looks like the GDP growth this year is about two and a
+    half percent unemployment rate around 4.2%. And we talked about inflation coming
+    down closer to but not there yet at 2%. So for next year, I expect growth to slow
+    somewhat to around 2% GDP growth. I expect the unemployment rate to kind of stay
+    about where it is around 4%. And, you know, I think the disinflationary process
+    hopefully will continue. There is a lot of uncertainty now for a number of reasons,
+    including uncertainty around some of the policies that may happen next year. But
+    right now, I think we're in a really good place. I think the economy is a good
+    place. And most importantly for me, monetary policy is well positioned. I think
+    we've got monetary policy in a somewhat restrictive stance to make sure we get
+    inflation all the way to 2%. That's our goal. But also in a way that balances out.
+    It balances the risks to our goals of maximum employment and price stability. So
+    that's how I see it. But, of course, there's a lot of uncertainty. We're going to
+    have to be data dependent as we adjust policy going forward. John, there's a bit of
+    head scratching going on
+
+[00:02:40] SPEAKER_01
+    among people who watch the Fed closely on Wall Street. You raised your inflation
+    forecast, the committee did, but also cut interest rates.
+
+[00:02:49] SPEAKER_00
+    How do you square that? Well, again, we have seen very good progress in terms of
+    inflation already. The inflation data. Overall, since our September projection, it's
+    been a touch higher than we saw. The economy has been a touch stronger than we
+    expected, especially the GDP growth this year has been very good. So I think it's
+    really a matter of, you know, the data have been good. We're trying to focus on
+    maximum employment price stability goals, keep the balance of those risks well
+    balanced, and then, you know, get monetary policy in a good position. This is the
+    recalibration of policy from very tight policy or restrictive policy. So it's really
+    about getting policy well positioned for whatever may come next.
+
+[00:03:39] SPEAKER_00
+    Did you raise your inflation forecast for next year? Well, my view is that there is
+    a lot of uncertainty around inflation. You know, again, I think that some of the
+    inflation data relative to September has been a little higher. So there's some
+    reason to raise your inflation forecast. I think some of the risks to inflation are
+    also. You know, higher because we just don't know what's going to happen next year.
+    That said, I do feel that, you know, we're on the right trajectory. There's just a
+    lot of uncertainty about what's going to happen next year.
+
+[00:04:08] SPEAKER_01
+    One of the questions that the chairman fielded at the press conference was the
+    extent to which members of the committee folded in their outlook for fiscal policy
+    changes next year.
+
+[00:04:19] SPEAKER_00
+    Where do you stand on that? Well, first of all, I completely agree with the chair's
+    remarks. There's just a lot of uncertainty. We don't know. I don't you know. A lot
+    of a lot of analysis is going on. A lot of studying scenarios and possible policy
+    actions that may or may not take place. So I would start with, you know, we don't
+    know. We're going to have to learn what policy actions Congress or the
+    administration will choose to do. And then obviously study those, analyze those and
+    fold those in. Right now, I think some things, you know, look, we're already seeing
+    some slowing already in immigration into the U.S. and labor force growth. You know,
+    I expect that to continue. And, you know, we will see about other things such as,
+    you know, fiscal policy or trade policy. Right now, I feel like we just don't know
+    the answer. I think directionally, you might expect there to be some some forms of
+    tariffs or something. Right. But it really matters exactly what happens and what
+    those policy actions are. And then we can really. But have you begun the process
+
+[00:05:19] SPEAKER_01
+    of folding in some of that expectation into your forecast?
+
+[00:05:21] SPEAKER_00
+    So in my own personal forecast, I have. You know, incorporated some, you know,
+    thinking about where fiscal policy may be, immigration and other policies, because
+    those are important drivers to thinking about the economic outlook. But I would just
+    emphasize just a lot of uncertainty about what those effects will be.
+
+[00:05:40] SPEAKER_01
+    John, one of the interesting things is you guys have been cutting interest rates,
+    but sort of longer term yields, things like mortgage rates have gone up. Is that a
+    cause of concern for you? And do you understand that dynamic that's happening?
+
+[00:05:51] SPEAKER_00
+    Well, you know, I think it is happening for reasons. You know, I think it is
+    happening for reasons that are separate from monetary policy, you know, interest
+    rates, short term interest rates have come down. We've, you know, we've seen that,
+    you know, 100 basis points of cuts this year. But other things are happening that
+    are pushing up longer term yields. I think a big driver of that has been the
+    strength of the U.S. economy. GDP growth has exceeded expectations for this year. I
+    feel, you know, the labor market has done very well. So our economy is doing well
+    and and that has pushed up longer term yields along with other factors. So, you
+    know, mortgage rates have gone up. Right. Right. Right. Right. Right. Right. Right.
+    Right. Right. Right. Right. Right. Right. Right. Right. Right. Right. Right. Right.
+    Right. Right. Right. Right. So I think that that's what's driving it. I do expect
+    that over time, as interest rates get back to normal, eventually, that, you know,
+    we'll see mortgage rates come down. But that's not a forecast of any, you know, any
+    particular time. Is it a reason of concern to you?
+
+[00:06:42] SPEAKER_01
+    Is it a cause of concern to you that rates are higher while you have been reducing
+    the short term rate?
+
+[00:06:48] SPEAKER_00
+    Well, we have to take into account all financial conditions when we think about the
+    transmission of monetary policy to the economy. And I always think about is how is
+    financial conditions affecting maximum employment or employment in inflation? So
+    it's not just what's happening with long-term rates, which is obviously very
+    important, but it's also what's happening with equity prices, real estate prices,
+    and more generally in financial conditions. So it's really looking at the whole
+    constellation of financial conditions of how they're affecting the economy. So I
+    think, yes, longer-term rates have been one of the factors tightening financial
+    conditions. But, of course, we've seen a big run-up in equity prices that's offset
+    that.
+
+[00:07:24] SPEAKER_01
+    John, you are one of the world's experts on the neutral rate. And so I would talk to
+    you for 30 minutes about this if we could, and I would understand about three
+    minutes of the conversation. But in any event, could you tell us where you think we
+    are relative to the neutral rate? You have a model that you've created that becomes
+    the basis for thinking about the neutral rate. It really hasn't changed much, but
+    people are saying we may be at the neutral rate now. What's your view on all that?
+
+[00:07:50] SPEAKER_00
+    I don't think we're at the long-run neutral rate, real interest rate at all. I think
+    we're still in a restrictive stance of policy, given where the fed funds is, where
+    inflation is. So we think about the neutral rate. We tend to think of real interest
+    rates, so adjusted for inflation. My model estimate is that's around three-quarters
+    of our percentage point. The real rate, plus inflation. So it's two and three-
+    quarters percent for a long run. I should emphasize long run. This is where real
+    rates would be expected to move towards to over many years. Now, a lot of people
+    have brought up factors that could be influencing real rates. Hi. Thank you for
+    having me. I'm going to go back to the question about the neutral rates, whether
+    neutral rates are higher or lower. My view on that is a lot of the factors that
+    pulled down the neutral rate before the pandemic, we saw neutral rate estimates go
+    from about two and a half down to about a half a percent before the pandemic.
+
+[00:08:42] SPEAKER_00
+    Those are still there. It's really around trends in global productivity growth, in
+    demographics, and other factors.
+
+[00:08:49] SPEAKER_00
+    So those trends are still in place. I think the one thing that my head is maybe
+    moving up the neutral rate a bit is, you know, we're seeing really good prices.
+    We're seeing productivity growth in the U.S., productivity trends over the past five
+    years have been, you know, significantly above what we saw during the pandemic. So
+    as you can see, maybe the neutral rate is a little bit higher. Again, my estimate is
+    around three, the model estimates around three-quarters of a percentage point, a
+    little bit higher than before the pandemic, but nothing, nowhere near where we are
+    today.
+
+[00:09:12] SPEAKER_01
+    So you are still good with your model, add inflation to that, and that means you
+    think we're, you are pretty restrictive at this point.
+
+[00:09:20] SPEAKER_00
+    I do think we're pretty restrictive, but I don't just look at the neutral rate. I
+    look at the real interest rates. You know, we look at, I look at labor, what's going
+    on in the labor market. You look at job vacancies. You look at quits rate. You look
+    at the unemployment rate. You look at a lot of measures of what's going on in the
+    labor market. Over the past two and a half years, we've seen a pretty steady cooling
+    of the labor market from, you know, very hot labor market to now something that
+    looks, something like what we saw in about 2017 or 2018, a good labor market, but
+    not an overheating labor market, not one that's, you know, adding inflationary
+    pressure. So I think that that's another indicator. The monetary policy has been
+    restrictive and I think actually continues to be restrictive because that cooling of
+    the labor market is still in train.
+
+[00:10:03] SPEAKER_01
+    So all of that leads me to conclude that you still think there's scope for rates to
+    come down in the coming year?
+
+[00:10:09] SPEAKER_00
+    I, that's a forecast or kind of that's what I think. I do think that we will, we're
+    still, I think the baseline trajectory is moving down towards neutral rates, but we
+    need to be data dependent. And we have, we have time to, to really assess. Right.
+    Assess the data, assess what's happening and, you know, come to the best judgments
+    based on the data, based on the outlook and the risk to achieving our goals. I think
+    we're in a great place, well positioned. Right. We just need to keep
+
+[00:10:33] SPEAKER_01
+    doing what we're doing. I would like to leave it there. Apologies, people in the
+    background. There's one more thing I have to ask you about, John. As head of the
+    operations at the, for the Federal Reserve System, really, you are, have this
+    responsibility for financial stability. We had a hiccup in the repo market at the
+    end of September. We're coming towards the end of the year, which is a time of
+    pressure. In the financial system, how much concern do you have for the turn of the
+    year and whether or not there's ample liquidity to see the financial system through?
+
+[00:11:01] SPEAKER_00
+    I think there's ample liquidity to see the financial system through. I think we will
+    see a little bit more pressures in the repo markets, as we were referring to at the
+    end of the third quarter. We'll probably see that year end. What I'm seeing right
+    now is more of the pattern we saw before we had just, you know, super abundant
+    reserves. A little bit more short-term volatility in repo markets. One, it's not
+    spilling into the market. It's not spilling into the fed funds rate. It's not in any
+    way affecting the interest rate that we're targeting at the FOMC. And the second is
+    these are very short-lived. So I feel that we will probably see some pressures, but
+    probably the kind that we saw, say, at the end of the third quarter or maybe a
+    little bit more. One sign that things are, you know, kind of gives me some
+    reassurance is clearly market participants, in anticipating some pressures there,
+    have been preparing for that. You know, taking term repo, other things, to make sure
+    they're well positioned for the year end and not caught off guard. But we'll watch
+    and see. But, again, I feel like we're well positioned in terms of the liquidity and
+    the tools that we have.

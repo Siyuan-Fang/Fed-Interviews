@@ -1,0 +1,247 @@
+# 20250923_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 39 turns
+# audio 00:13:13 | processed in 64s (12.4x real time)
+# generated 2026-08-14T01:07:33+08:00
+
+[00:00:00] SPEAKER_03
+    The Chicago Fed introducing new labor market indicators this morning that can
+    combine private sector data with official labor statistics for a real-time view of
+    hiring, layoffs, and other job information. And joining us now, Chicago Fed
+    President Austin Goolsbee. How are you doing, Mr. President? It's good to have you
+    on.
+
+[00:00:20] SPEAKER_02
+    We got some new data. I'm excited.
+
+[00:00:23] SPEAKER_03
+    And you know why I like it? Because, you know, say what you will about, you know,
+    the big kerfuffle with the BLS firing and all that stuff. It did highlight that in
+    recent years, it's been hard to collect the data. People just maybe after the
+    pandemic or whatever. And anything that gives us more data and gives the Fed more to
+    work with to make decisions is a good thing. What do you got?
+
+[00:00:49] SPEAKER_02
+    Look, I totally agree. With that, I'm a proud member of the data dogs there on the
+    FOMC. And one of the first rules of data dogs is sniff everything that hits the
+    floor, you know. And so what the Chicago Fed has done is go get 11 different data
+    sources, private sector, public sector, state level information, and national level
+    information to make these three labor market statistics that we can measure. One is
+    a has a review of our data. One is a real-time estimate of what will be the
+    unemployment rate when it comes out eventually. One is the layoff and other
+    separations rate for workers. And one is what's the hiring rate, again, in real time
+    for unemployed workers. And it is, you know, in real time. And it will just give you
+    a sense of where we are in the job market. And the statistics that are coming out
+    now show a lot of stability that we have, kind of, a low hiring, low layoff and
+    separation rates that we'll be paying these there. But there's an interesting
+    situation that's occurring. Yes. All right. operations, job market, which is
+    unusual, but it looks pretty different than if you were just looking at payroll
+    employment, where you've seen big swings in the aggregate numbers.
+
+[00:02:06] SPEAKER_03
+    I had deja vu, Austin, because you have mentioned some other really good dog analogy
+    about, like when you're going on a walk, it takes a walk, because they're sniffing
+    each other.
+
+[00:02:18] SPEAKER_00
+    This is a reference, I think.
+
+[00:02:20] SPEAKER_02
+    There's a time for walking, and there's a time for sniffing, and we need to know the
+    difference.
+
+[00:02:25] SPEAKER_03
+    You've used that before, and this one you said was anything that hits the floor,
+    you're going to... Sniff everything, yeah. You're like Dan Rather, or something.
+    You're slicker and snot on the doorknob. Because he came up with all these really
+    Texas-like sayings. Oh, I got you. Austin, let me ask you, maybe you got another dog
+    thing to say. Did you guys... Did you guys move the target, the inflation target?
+    Did you move the goalposts to 3%? Because you're cutting at 3%. People would
+    criticize that.
+
+[00:02:57] SPEAKER_02
+    You know the rules, I'm not allowed to speak for anybody else. But for me, heck no,
+    we did not move the target. The target is 2%. We have to get inflation back to 2%,
+    period. We must get milder inflation numbers looking forward. It's not a monthly 2%.
+    It's over the long run, what's the through line. But anybody saying that we're
+    raising the inflation target, I think that's dangerous talk. Uh-oh.
+
+[00:03:27] SPEAKER_03
+    Okay, because I think I might have... I was just asking a question. I wasn't saying
+    that you're doing... We still... Are we still... Can you tell me that we're still in
+    restrictive mode, or do we need to wait and see?
+
+[00:03:42] SPEAKER_02
+    If we're still in restrictive mode, or we need to wait and see. I think a little of
+    both. I think we are restrictive. Mildly restrictive. It's worth noting, if you hold
+    the rate at some level and inflation creeps up, you're passive cutting. So I don't
+    see that the real rate is as restrictive as it was before we started getting this
+    inflation. But I still think in the period before April 2nd, before we started
+    getting some of these shocks, I thought we were on the rate down. As inflation comes
+    down to 2%, we could still go down a fair amount. With the rate. What's neutral, I
+    think, is below where we are now by 100, 125 base points, something like that.
+
+[00:04:27] SPEAKER_03
+    Were you asking him about another dog thing, or what? I thought you wanted to ask
+    him something. No, no. No, no. I was talking about... Uh-oh, it was a dog. Because I
+    like... You know, I got three of them, and one of them is three months old. It's a
+    nightmare German Shepherd. But... And actually, when Glenn said that about a
+    teenager every day growing... I mean, the dog... I just wish... It's housebroken. I
+    don't know what... I keep trying to show him. Austin.
+
+[00:04:53] SPEAKER_00
+    Here's how you do it. Yeah,
+
+[00:04:54] SPEAKER_03
+    here's... He doesn't have thumbs, though. You know, he can't flush.
+
+[00:04:57] SPEAKER_02
+    Joe's neighbors are upset when he goes out to try to demonstrate for the dog.
+
+[00:05:04] SPEAKER_00
+    It's like...
+
+[00:05:05] SPEAKER_03
+    Yeah, there's a visual. That's a visual that you can't...
+
+[00:05:08] SPEAKER_00
+    Thank you, Austin.
+
+[00:05:09] SPEAKER_03
+    Would you... Did you ever think you might say, I wish we did 50? Was there any
+    thought in your mind... Did you ever think you might say, Did you ever think you
+    might say, Did you ever think you might say, Did you ever think you might say, Did
+    you ever think you might say, that you could have been one of them?
+
+[00:05:23] SPEAKER_02
+    Not right now. No. I'm still... I'm okay with moving to be in a better spot. And I
+    think eventually, at a gradual pace, rates can come down a fair amount if we can get
+    this stagflationary dust out of the air. But with inflation having been over the
+    target for four and a half years in a row and rising, I think we need to be a little
+    careful with getting overly upfront aggressive.
+
+[00:05:57] SPEAKER_00
+    Hey, Austin, that kind of brings to mind a question I've been kicking around since
+    yesterday when Stephen Myron spoke at the New York Economic Club. Or the Economic
+    Club of New York. He said that he would dissent in the future, too, just like he did
+    this time. That tells me that he kind of read the room and his opinion is nowhere
+    near where the rest of the voters are. Is that a safe assumption?
+
+[00:06:22] SPEAKER_02
+    Well, again, I'm not allowed to opine about what other people on the committee think
+    or what the committee thinks as a whole. For me, I think the neutral rate of
+    interest is somewhere below where we are right now. And if we're on path to get
+    inflation back down to where it's supposed to be and where we promised we're going
+    to bring it, I think rates can come down some. If you look at the dot plot, where
+    everybody gives an opinion of where do they think rates are going to settle, there's
+    a big mass of almost everyone on the committee saying that rates can go down
+    something, as I say, that ultimately the rate might settle around 3% with inflation
+    at 2%. And I'm comfortable with that as a marker.
+
+[00:07:11] SPEAKER_01
+    Hey, Austin, I've got a different question for you. For a long time, folks in your
+    position and others have talked about the independence of the Fed and suggested
+    that, if the Fed is going to settle, if the independence of the Fed were put into
+    question, the bond market would react, that the stock market would react, that it
+    would have a demonstrably deleterious effect. Why has that not happened? I like what
+    you did there. Why has that not happened? Alliteration.
+
+[00:07:39] SPEAKER_02
+    I don't know. You definitely don't want to get in the head of... It's forbidden to
+    try to get in the head of the other members of the FOMC, but it's very difficult to
+    get into the head all the time of the market. But I will say, I absolutely believe
+    that if you look at other countries or if you look at times in the United States
+    when there is not monetary independence from political interference when setting the
+    interest rate, inflation comes back, the unemployment rate is worse, job growth and
+    economic growth are worse. So I think it's critically important that we maintain
+    monetary independence, maybe the market believes that ultimately there will remain
+    monetary independence, that nobody would go mess with a good thing that we have had,
+    or maybe they think that conditions are going to make clear that the people calling
+    the shots are the FOMC and not anyone else. that the people calling the shots are
+    the FOMC and not anyone else. are the FOMC and not anyone else.
+
+[00:08:41] SPEAKER_03
+    Rarely does the worst case scenario ever come to pass. Rarely does the worst case
+    scenario ever come to pass. A lot of hand-wringing. I mean, we're in the media. It's
+    a lot of hand-wringing. I mean, we're in the media. It's a lot of hand-wringing. So
+    we've got to do these things. But how about... Oh, yeah, we just had a couple of
+    people. Jim Bullard, who you know. Yeah, the old buddy of mine. Yeah, and later Mike
+    Wilson on saying that we're going to re-accelerate, that we're past the low point in
+    labor and economic activity. Is that possible? And why would we be cutting them? But
+    then he said, Mike Wilson said, we still need to cut to make sure we get a real
+    recovery. But the low point has already passed.
+
+[00:09:26] SPEAKER_02
+    It's possible. I will say, if you look at these new Chicago Fed labor market
+    indicators, they don't totally suggest that. So the labor market continues to cool
+    at sort of a mild to modest pace. If you look at the aggregate jobs numbers, they've
+    turned decidedly sour compared with where they were, say, a year ago. But my caution
+    on just looking at that, of course, is that the supply side is moving all around
+    with immigration and some other things. So it is possible. And one of the things
+    that we compute in the Chicago Fed labor market indicators is what's the probability
+    of movement of a various size in the unemployment rate. There is the possibility
+    that the unemployment rate goes down. It's a little lower probability than it stays
+    the same or rises for the coming month. You've got to manage the risk. And so I
+    think to the extent that Bullard or others are highlighting that the economy doesn't
+    have to just deteriorate, it could be getting hotter. And if it got hotter and
+    inflation's already been above the target for almost five years, you would need to
+    think about that. Right.
+
+[00:10:51] SPEAKER_03
+    You know, Austin, all politics are local. They always say, and I live in New Jersey,
+    thank God. But in New York, we talk about the possible next mayor a lot, Mamdani.
+    And as a trained economist, I don't know if you have any viewpoint. This guy is very
+    charismatic. I don't know what kind of political future he has, but maybe you could
+    just weigh in. Maybe he'll be president someday, and you just don't know. He served
+    in one socialist administration. Would you serve in another socialist? No.
+
+[00:11:23] SPEAKER_02
+    Look, Joe, you know that when you become a sworn member of the Federal Reserve,
+    you're out of the elections business. Oh, my God. You can't even talk about the
+    mayor. You're dead off my lawn in nature in politics. I know I could just be a
+    consumer of it.
+
+[00:11:41] SPEAKER_03
+    Well, okay. Can you talk about... You don't want to talk about Mamdani at all.
+    You're not going to endorse him, are you?
+
+[00:11:48] SPEAKER_02
+    Of course not. What is that? That's not the Fed. Look, the Fed's job by law is
+    stabilize... I know, but we're all trying to...
+
+[00:11:55] SPEAKER_03
+    We're all grappling in New York. This is the financial capital of the world. It
+    still is. And it's just a very strange juxtaposition that... Is there any way out of
+    this, Sorkin, at this point? There's no way out of it. It's like 90%, Austin. And
+    we're going to be dealing with it, probably. Are we not? Is it 90%?
+
+[00:12:15] SPEAKER_01
+    At the moment, if you believe the betting markets, you look at the polls, he looks
+    like he is going to be the mayor of New York City.
+
+[00:12:21] SPEAKER_03
+    I mean, Austin, it could get so bad that the Fed might have to do something because
+    New York is that important. We've got a job.
+
+[00:12:30] SPEAKER_02
+    You've got to cut rates for what's happening in New York. Cut rates for New York. We
+    stabilize the prices, maximize employment. If anything's affecting prices or jobs,
+    then we've got to think about it. Other than that, you've got your own problem. If
+    you want to move out here to Chicago, we've got plenty of space. Real estate is
+    good, too.
+
+[00:12:49] SPEAKER_03
+    Oh, I thought you were going to say we've got plenty of problems there, too. You're
+    right. You do. All right.
+
+[00:12:53] SPEAKER_00
+    There's another new headline for that. Fed to New York, drop dead.
+
+[00:12:58] SPEAKER_03
+    Yeah, Fed to New York, drop dead. Goolsbee to New York. Fed to
+
+[00:13:02] SPEAKER_02
+    New York. You don't get your own interest rate.
+
+[00:13:05] SPEAKER_03
+    Yeah, okay. We might. I don't know. All bets are off. Thank you, Austin Goolsbee.
+    Mr. President. Great to see you guys again.

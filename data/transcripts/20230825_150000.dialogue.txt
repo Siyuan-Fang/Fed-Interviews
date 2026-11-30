@@ -1,0 +1,253 @@
+# 20230825_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 38 turns
+# audio 00:11:44 | processed in 48s (14.8x real time)
+# generated 2026-08-13T23:36:57+08:00
+
+[00:00:00] SPEAKER_03
+    Let's start right here. Not what Chairman Powell said, but what your colleague over
+    at the Boston Fed said in the last 24 hours, that this resilience of this economy
+    suggests maybe we might have to do more. You take a different view. Why?
+
+[00:00:11] SPEAKER_01
+    So, look, we have to get inflation down to 2%. We all agree on that. I mean,
+    everybody is, we're all committed to that. The question is just how to get there. We
+    are at a restrictive stance in my view, and we're putting pressure on the economy to
+    slow inflation. The question is whether we need to increase the pressure or just
+    keep pushing, pushing, pushing. And I'm in the camp right now, just keep the
+    pressure going, let this work through. Again, the data may dictate that we change
+    course, or I just... But for right now, what I'm seeing and what I'm hearing,
+    particularly the soft data, what I'm hearing, I've been around my district all
+    summer talking to people, is that the plea I hear is you've done a lot very quickly,
+    right? You've taken a lot of pressure quickly. Now let us work through that. Let the
+    banking system work through it. Let the corporations work through that. So that, I
+    agree with that. I think we just keep the pressure on and see how things turn out.
+
+[00:01:07] SPEAKER_02
+    Jay Powell didn't really say anything new. No. But he did sort of cast it in a
+    hawkish light. And he talked about how the economy is perhaps growing faster than
+    anticipated, and that could increase inflationary pressures. So what would it take
+    to get you to change your view and think we need to raise rates more?
+
+[00:01:24] SPEAKER_01
+    If we saw that the decreases in inflation were stalling, right, that we weren't
+    making that progress that we need to make.
+
+[00:01:31] SPEAKER_02
+    But what would that... How would that manifest itself? Because people who calculate
+    CPI, the analysts, suggest we're... We're going to see it go back up just
+    essentially for mechanical reasons. On the headline
+
+[00:01:43] SPEAKER_01
+    side, yeah, for sure. But we're going to see shelter inflation come down, right?
+    It's coming down now. You see this with real-time rents. So if service inflation in
+    particular, or core service inflation, whatever you want to call it, super core, if
+    that continues to stall, then I'd say we have to do more. But again, I really want
+    to emphasize, we are doing something right now. It's not as though keeping rates
+    where they are. It's doing nothing. We're actually continuing to put pressure on the
+    economy.
+
+[00:02:13] SPEAKER_00
+    You said, and Jay Powell just said, that it was important to get inflation back down
+    to 2%. That was unequivocal. Correct. Does it matter when? I mean, right now, I can
+    see in the dots that it's not until after 2025. If it takes till 2030, does it
+    matter?
+
+[00:02:25] SPEAKER_01
+    Oh, yeah. 2030 is a long way off. 2026, 2027, and when's this sort of sense? Our
+    view is we're going to get under 4 this year, under 3 next year, and then get to 2
+    in 2025. So, yeah, it's going to take some time. But what really matters, what I
+    hear all the time, is not just a headline, not just super core, but think about the
+    essentials of life. The things that people really need. Shelter, food,
+    transportation, energy. As long as they're moving in the right direction, Americans
+    are better off. And we need to be committed to that.
+
+[00:02:53] SPEAKER_03
+    You clearly think we're sufficiently restrictive. Other people think we don't. So
+    let's go through that point. Unemployment is still 3.5%. Growth this quarter could
+    come in at about 3%. Yep. What is the evidence that we're sufficiently restrictive?
+    What can you actually point to beyond the soft data? Let's talk about the real hard
+    data.
+
+[00:03:09] SPEAKER_01
+    Inflation is starting to soften. We are hearing story after story, I'm hearing,
+    of...
+
+[00:03:14] SPEAKER_03
+    And you think that's connected to where interest rates are right now? Yeah. What's
+    the channel for that?
+
+[00:03:18] SPEAKER_01
+    Labor markets are definitely easing up. We're hearing this over and over again. It's
+    easier to get employees. And the retail numbers I'm a little suspicious of. Because
+    what we're hearing, for example, from a major supplier to the back-to-school market,
+    is sales are not what they expected. So we are starting to see these early signs,
+    but they're early, right? So I don't think we need to react either way right now.
+    Just let this ride a little bit. Let's just keep putting the pressure on.
+
+[00:03:48] SPEAKER_02
+    Well, if you keep the pressure on, but even don't raise rates, how long do you need
+    to keep the pressure on? When would you see moving away from the peak?
+
+[00:03:59] SPEAKER_01
+    Clearly not until next year at the earliest. And when next year? Again, the data
+    will have to dictate that.
+
+[00:04:04] SPEAKER_02
+    Well, there is a question about if inflation keeps coming down, real rates continue
+    to rise, and put additional pressure on the economy. Would you see the Fed
+    recalibrate its peak rate to keep the pressure steady as opposed to letting it grow?
+    I realize this is a fine point for the markets. And if you say this the wrong way,
+    they're all going to start pricing in rate cuts.
+
+[00:04:28] SPEAKER_01
+    Look, it's possible, right? But at this point, we really need to see inflation
+    moving down. And we're seeing early signs of that, again. And I'm getting story
+    after story from all our contacts. And it is starting to happen. But I want to keep
+    rates where they are right now. And then we'll decide later what we do.
+
+[00:04:45] SPEAKER_02
+    What do you think is happening with labor market wages at this point? Because that
+    was the big concern, especially with J-PAL's non-housing services. These guys were
+    talking about the United Auto Workers negotiations going on. Have we broken the back
+    of wages rising at too fast a pace?
+
+[00:05:04] SPEAKER_01
+    Too early to tell right now. But it does seem like, what I'm hearing from all our
+    contacts, is that it is starting to ease, right? I mean, we're not where we were,
+    where mid-year increases are there. Nobody's considering that. So we are starting to
+    see some easing, particularly in the service area, you know, hotels, restaurants,
+    and so forth. We are starting to see it getting a little easier to get the table at
+    the restaurant. And, you know, and one of the things that I think about, one of the
+    potential risks is that when student loan payments come back in, I don't think it's
+    a big economic issue. I mean, when you run the numbers, it's not, but it's a
+    psychological issue. Here, I've not gotten that $300, $400, $500 bill. Now, I get
+    it. And so I've been talking to a lot of people of that generation who are saying,
+    yeah, you know, I may have to back off some of my spending.
+
+[00:05:56] SPEAKER_00
+    Well, but this goes to this question of, okay, well, the savings are going to get
+    borne down, and then we're going to start to see the real economy expose itself,
+    right? A lot of people have questioned that. But I am wondering, what kind of
+    neutral rate, what kind of, you know, what kind of, you know, what kind of, you
+    know, what kind of, you know, sort of longer-term expectation for the Fed do you
+    expect in the new normal? What does it look like?
+
+[00:06:16] SPEAKER_01
+    Yeah, so we don't know for sure, right? Let's start there. We don't know exactly
+    what that new normal looks like. But one of the things I think about is what's
+    fundamentally shifted in the economy between before the pandemic and now. Remember
+    before the pandemic? Hard to remember for all of us, right, given what we've been
+    through. But we had low interest rates, low unemployment, and low inflation. What's
+    fundamentally shifted? There have been a lot of things. Supply, we're going to talk
+    about this in this meeting. There's supply chain issues that are shifting and being
+    re-engineered. But fundamentally, I don't, I think it's plausible that we can get
+    back to that. No, I'm not predicting that right now, but it is plausible. So I think
+    we have to realize that we lived in that world. We've proven that that can happen.
+    And so could it happen again? Yes.
+
+[00:07:10] SPEAKER_03
+    Sounds like a base case when I listen to you. Is that your base case? Maybe. I don't
+    know.
+
+[00:07:13] SPEAKER_01
+    I mean, at this point, we're not, I'm not quite sure. But clearly, we're going to
+    get rethinking. We'll get back to trend growth in a couple of years. We'll get
+    inflation under control in a couple of years. And inflation and unemployment will
+    tick up. But really in the four-ish range, back to the neutral rate.
+
+[00:07:28] SPEAKER_03
+    You've offered example after example in the last eight minutes. It's highly
+    anecdotal. Is the Beige Book now more important to us than U.S. retail
+
+[00:07:36] SPEAKER_01
+    sales? When I step back and I think about myself, and I can only speak for myself,
+    right? When we were going through the early part of the pandemic, and we were saying
+    that inflation was transitory, it was just used vehicles and so forth. What we're
+    hearing, what I was hearing from my contacts, was now really it's more persistent.
+    And I didn't factor that in. The mistake I made, if I made a mistake, was I didn't
+    factor that really soft data, that anecdotal data. But it's more than anecdotal
+    data. It's what people are really feeling real time. In the economy. Now, we've done
+    a lot of things like done real-time pulse surveys and so forth to get our get ahead
+    of that now. I don't want to make that same mistake twice. And so what I'm hearing
+    right now from those same contacts, is things seem to be slowing more than the data
+    is showing. That could be wrong. That's why we have to, as Chair Powell said, risk
+    management is an important issue here. But if they're right, if that soft data is
+    right, then I think it really then just solidifies my view that, we stay putting
+    pressure on, not necessarily increasing right now, to see how that all resolves
+    itself.
+
+[00:08:45] SPEAKER_02
+    Nerd question for our friends on the trading desks out there, especially the bond
+    guys. The balance sheet has been coming down, but very slowly because of the caps
+    and the way that works. You haven't hit maximum reduction yet on a month-by-month
+    basis. And at the same time, we have seen financial conditions remain easier than
+    you would expect. So the question is, do you do more? With the balance sheet,
+    because it has an effect on how tight the policy is.
+
+[00:09:15] SPEAKER_01
+    At this point, I don't see us changing course on how we're reducing the balance
+    sheet. Again, circumstances could dictate something else. But for right now, I think
+    we just stay the course, keep that on, as I've said many times before, on autopilot.
+    Just let it run. And if we need to adjust policy, we adjust that with the fed funds
+    rate.
+
+[00:09:34] SPEAKER_02
+    Well, there has been a question on the other side of how close you are, to stopping
+    balance sheet reduction when you reach the level of demand.
+
+[00:09:44] SPEAKER_01
+    Yeah, I don't think we're there yet, but we do clearly have to monitor that. If you
+    go back to the last time we did this, we knew we were at that point where we needed
+    to stop when we saw the market indicators, the volatility in the markets. We've not
+    seen that yet, but we could.
+
+[00:10:01] SPEAKER_00
+    We have seen real yields climb significantly. Today, five-year real yields,
+    inflation for adjusted yields rose to the highest levels, going back to 2000. 2008.
+    Are you watching that closely as an indication of the transmission mechanism of the
+    balance sheet runoff?
+
+[00:10:15] SPEAKER_01
+    Sure. Yeah, I mean, that's one of many. It's also just simple trading and things
+    like the fed funds market and so forth. Not at this point. I mean, but it is clearly
+    something we need to keep watching.
+
+[00:10:25] SPEAKER_03
+    Can I finish on this? It's slightly provocative. Have you destroyed the mortgage
+    market in America for a generation?
+
+[00:10:32] SPEAKER_01
+    I don't think so. I mean, why not? Well, it is clearly tough when you talk to
+    bankers, but it's beyond tough. People are locked into mortgages at two handles for
+    the rest of their lives. It's really tough, particularly for a first-time homebuyer,
+    really, really hard because there's no inventory, right? Even if they could afford
+    the mortgage, they can't find a home because people are locked into that low
+    mortgage rate, you know, in their existing home. That's why I think we don't keep
+    going with rates, right? It's that we can stay steady. And at some point, as we
+    reduce rates, we can bring those mortgage rates back down. There's no question
+    that's an issue.
+
+[00:11:07] SPEAKER_03
+    But we're not going back to 2% mortgages over 30 years, are we? Yeah. So that
+    inventory is offline, maybe for a generation.
+
+[00:11:16] SPEAKER_01
+    Less. You're not there yet? Yeah, because what we're hearing from some of the
+    homebuilders is they keep selling houses. Oh, they're having a great time. Yeah,
+    yeah.
+
+[00:11:23] SPEAKER_03
+    They're having a great time. You've done them a huge favor.
+
+[00:11:25] SPEAKER_02
+    Yeah, yeah, yeah.
+
+[00:11:26] SPEAKER_03
+    I'm talking about whether this housing market can really recover in the next several
+    years, given that this feels quite generational. This feels like a really tough
+    time. Yeah, but there's a
+
+[00:11:33] SPEAKER_01
+    lot of inventory coming online. I can tell you, in Philadelphia and across many
+    cities I know, in Philadelphia, for example, a lot of multifamily is coming online
+    in the next few years. So we are increasing inventory.

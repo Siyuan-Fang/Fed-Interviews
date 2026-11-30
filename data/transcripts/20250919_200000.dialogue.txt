@@ -1,0 +1,158 @@
+# 20250919_200000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 19 turns
+# audio 00:07:10 | processed in 28s (15.1x real time)
+# generated 2026-08-14T01:06:29+08:00
+
+[00:00:00] SPEAKER_00
+    All right, joining us now, great pleasure, newly confirmed Federal Reserve Governor,
+    Mr. Stephen Myron. Steve, thank you for coming on this set. And you know, I said
+    yesterday I thought you were a hero for dissenting and pushing for a 50 basis point
+    cut. On the dissent, 50 basis point cut, just tell us your thinking. Tell us why we
+    need a 50. Thanks,
+
+[00:00:20] SPEAKER_01
+    Larry. It's great to be here. Look, you know, my view is that there's a number of
+    disinflationary forces in the works that are, I would say, you know, sort of that
+    are coming into play that will be bringing inflation down in the near term. For
+    example, lower immigration. My view is that the supply of housing adjusts only very
+    sluggishly. And if you throw millions of new residents, millions of immigrant
+    residents into a relatively fixed supply of housing, you get lots of shelter
+    inflation. Rents go higher. We've stopped that. The border is closed. And, you know,
+    probably we're going to have to wait and see. Well, over a million migrants have
+    gone home in the first half of this year alone. That, to me, is profoundly
+    disinflationary and it's in the pipeline. I also disagree with, I think, you know,
+    sort of a lot of other analysts out there in that I don't see any material inflation
+    from tariffs. I see no evidence there's been inflation from tariffs whatsoever. To
+    me, if I were going to look for evidence of inflation from tariffs, I would think
+    that import intensive core goods would be inflating more than overall core goods.
+    Not the case. And I would think that U.S. goods inflation would diverge in some
+    meaningful sense from goods inflation in other countries. Again, not the case. So as
+    a result, I don't see any material evidence of tariff-driven inflation. So in my
+    view, monetary policy is pretty restrictive. And the longer it stays there, the
+    bigger the risk that you get some significant downside risks to the employment side
+    of the mandate.
+
+[00:01:34] SPEAKER_00
+    Here's the part. When Chairman Powell said he talked about risk management or risk
+    preference, I don't think he solved any of those problems with one quarter of a
+    point. So you're sitting around the table now with other governors and Reserve Bank
+    presidents. What was their argument against half a point?
+
+[00:01:50] SPEAKER_01
+    I think a lot of folks, you know, have publicly said in the past, and so to be
+    clear, I'm only speaking from my own views, but I think a lot of other folks in the
+    past have publicly said they're very worried about inflation from tariffs. And as I
+    said a moment ago, that's just not my view. I just don't think that's consistent
+    with the evidence we have to date. I don't think it's consistent with the evidence
+    we have from 2018, 2019, during when President Trump was raising tariffs on China.
+    What is their evidence?
+
+[00:02:14] SPEAKER_00
+    I mean, you're sitting around, you're a professional economist or economic thinkers.
+    There have to be facts.
+
+[00:02:22] SPEAKER_01
+    Yeah, I think the evidence that a lot of people use, a lot of analysts use when they
+    think that tariffs are driving inflation is they compare what's been happening in
+    goods inflation, say this year, relative to long-term trends that prevailed before
+    the pandemic. But to me, that's the wrong counterfactual to use. I mean, if you
+    think about a long-term trend before the pandemic, you're talking about China
+    entering globalization, entering the world stage, exporting lots of deflation to the
+    world. And I think that's just not the comparable. That's just not comparable to
+    today's. I don't think it's appropriate to say, OK, anything that's different about
+    today versus long-term trends before the pandemic must be due to tariffs. I think
+    that's an inappropriate comparison to be making. And I don't want to sort of say any
+    individual is making this type of analysis, but I think that there's a number of
+    analysts who do make that type of argument. And to me, I just don't find it
+    convincing.
+
+[00:03:12] SPEAKER_00
+    So why is it that year in and year out, let me say, month after month, quarter after
+    quarter, year in and year out, the Fed publishes these dot plots. So why is it that
+    year in and year out, let me say, month after month, quarter after quarter, year in
+    and year out, the Fed publishes these dot plots. And they always have less than 2
+    percent economic growth, no matter what's happening in the world. So now you've got
+    and you're not in a political job here at the moment. You're a Fed governor. But the
+    fact is, the administration has tax cuts, deregulation, more energy production.
+    You've also got a lot of analysts that believe the the AI revolution is promoting
+    productivity, which is counterinflation. But why why doesn't anyone think the
+    economy could grow at 3? percent or better without inflation? You've you've been on
+    this show talking about disinflationary pressures from supply side policies, right?
+    I'm sure you're continuing that conversation with your new colleagues. Why? Why
+    doesn't the rest of the Fed, why are they so high bound in their ways? Well, I don't
+    know.
+
+[00:04:09] SPEAKER_01
+    You know, I can't explain the views of other folks, but my views are consistent with
+    what you just said, that pushing out the supply side of the economy pushes out
+    growth. Right. It increases growth. It increases GDP growth. But not only does it
+    increase GDP growth, it increases GDP growth. It doesn't increase growth, but it
+    increases what economists would call potential growth and an actual growth at the
+    same time, meaning there's no inflation as a result. And if you push out the
+    potential, the supply side of the economy at the same pace that demand and actual
+    growth are increasing, then you get a lack of inflation. As a result, there's not
+    really a reason for monetary policy to respond to it. And I think that that might be
+    a difference in my view versus that of many other analysts.
+
+[00:04:43] SPEAKER_00
+    What's your economic outlook now, let's say, till the rest of the year?
+
+[00:04:46] SPEAKER_01
+    Yeah, my my economic outlook is pretty positive. Look, I mean, I think the first
+    half. The year was not as strong as I would have hoped. But as I've said in other
+    places, you know, I think a lot of it was due to uncertainty. We had uncertainty
+    that we might have the biggest tax hike in history. We had uncertainty as we had a
+    massive change in trade policy. That uncertainty is dissipated. Right. The tax bill
+    was recently passed by the Congress, which a limit which avoided that that large tax
+    hike. By and large, trade deals are made with most of our important trading
+    partners. That uncertainty is gone. So I expect the second half of the year to be
+    better. But also the incentives for investment that will kick in from fiscal year to
+    fiscal year. So the full expensing, in my view, my reading of the economics
+    literature is that the full expensing was the most powerful bang for the buck in
+    terms of incentivizing investment. Absolutely.
+
+[00:05:29] SPEAKER_00
+    I've made the same case myself. Last one. So the outlook for interest rates in
+    general, you might. Can you persuade your colleagues to be faster and maybe make
+    larger steps towards lower interest rates?
+
+[00:05:41] SPEAKER_01
+    Well, that's what I'll be trying to do, Larry. You know, my view is that we're quite
+    a far away from neutral and the policy is quite restrictive. And the longer we stay
+    there, the more we're bringing on unnecessary risks of of higher unemployment to the
+    employment side of the mandate. And so my view is we need to get back towards that
+    area, you know, very quickly rather than.
+
+[00:05:58] SPEAKER_00
+    Which would be what they're saying. The Fed's tradition is three percent.
+
+[00:06:02] SPEAKER_01
+    Yeah, maybe. Might be lower than that. Yeah, maybe I'm a little bit lower than that.
+
+[00:06:06] SPEAKER_00
+    But excuse me. Get your colleagues to go along with that.
+
+[00:06:10] SPEAKER_01
+    Well, I hope to I hope to convince some of them in coming weeks and months.
+
+[00:06:15] SPEAKER_00
+    Are we in an easing cycle? Do you think at this stage an easing cycle is going to go
+    on for several months?
+
+[00:06:20] SPEAKER_01
+    I think so. I think so. And I think, you know, and I think that, you know, there are
+    a lot of folks that are quite focused on the tariff inflation. I think people have
+    been moving in the direction that tariff inflation is less than they initially
+    thought it might be. It's less persistent than they initially thought it might be.
+    And to be clear, I think that's true across forecasters. Right. If you look at if
+    you look at forecasts from investment banks, if you look at, you know, if you look
+    at a variety of forecasts, you'll see that you'll see that type of analysis. And,
+    you know, I think that's a widespread view. I think that folks will eventually
+    continue to come around to the view that any inflationary spike that you get from
+    tariffs is just is not significant enough to be a significant driver of monetary
+    policy.
+
+[00:07:01] SPEAKER_00
+    The Myron view. I'm going to call it the Myron view. Thank you for coming on set. We
+    appreciate it. Congratulations on your new appointment. Thanks for having me, Larry.
+    You bet, Steve. I appreciate it very much.

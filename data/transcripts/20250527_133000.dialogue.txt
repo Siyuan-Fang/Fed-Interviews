@@ -1,0 +1,167 @@
+# 20250527_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 18 turns
+# audio 00:09:05 | processed in 37s (14.6x real time)
+# generated 2026-08-14T00:53:47+08:00
+
+[00:00:00] SPEAKER_01
+    We've heard from Bostic and Kashkari that this data from Trump's trade war hasn't
+    really told us all that we need to know quite yet, and maybe it won't until
+    September. What are you seeing in your district?
+
+[00:00:16] SPEAKER_03
+    Well, I'll agree with you that the published data shows an economy very much on the
+    same trajectory that we've been on for the last year or two. Low unemployment,
+    inflation settling toward Target. There's a lot of questions about what happens.
+    When these tariffs are imposed. But you know how it is. There's a bunch of companies
+    that advance ordered their product. They may have warned about price increases, but
+    they haven't yet passed on the prices. The customers may accept the price increases
+    or they may not. So we'll just have to see how it plays out. I've been describing
+    this when I'm talking to businesses, which you know I do every day. I've been
+    describing this as driving through fog. It's just very hard to drive when it's
+    really foggy. And businesses are afraid to accelerate because they don't know what's
+    around the next curve. And they're also afraid to put on the gas because you don't
+    want someone crashing into you. And so by and large, they're they're pulling over
+    and putting on the hazards.
+
+[00:01:11] SPEAKER_00
+    Well, to that point that you're constantly speaking to businesses, is anyone making
+    big investments at this point or hiring decisions from your conversations? Do you
+    get the sense that firms are close to announcing layoffs?
+
+[00:01:24] SPEAKER_03
+    Well, so on the hiring side, you're definitely not seeing that. Lots of hiring
+    freezes of lots of deferred hiring and and you see that in the data as well. In
+    terms of investment decisions, investment moves that were already underway seem to
+    be continuing. I've heard very few cancellations. But some of the big things that
+    you might expect to happen when the terms of trade change, I think people are still
+    waiting to get whatever they think is final. In terms of layoffs, you clearly hear
+    and see about it in the government sector and in those sectors related to government
+    spending. But outside of that, I just think people have the hazards on.
+
+[00:01:59] SPEAKER_02
+    How long are companies telling you they can hold out before they have to make some
+    sort of decision as to whether to go ahead and invest or to cancel plans?
+
+[00:02:09] SPEAKER_03
+    Well, I think people are pretty patient on the investment. A lot of these are growth
+    investments and they're waiting to see what the terms are. If if you're thinking of
+    moving, building a new facility somewhere, you kind of know what to know what the
+    rules are before you before you build it. And so I think there's a lot going in
+    there. I also don't think there's much case for for canceling. Nothing's really
+    changed in the economic environment. You just have policy uncertainty. And I think
+    people are just going to wait policy uncertainty out. They do think there's a light
+    at the end of the tunnel, that there will be some certainty that whether it's the
+    tax bill or some of the trade terms. But I think they're just waiting it out.
+
+[00:02:46] SPEAKER_01
+    Hey, Tom, I was on Saturday. I went down to Fredericksburg to purchase a used
+    motorcycle and I drove it all the way back here to New York through much of your
+    district, I imagine, through Washington, D.C., of course. And I was thinking about
+    Doge, the Department of Government Efficiency, the cuts that Doge made. Have they
+    had any specific impact on the companies, on the on the constituents in your
+    district?
+
+[00:03:12] SPEAKER_03
+    Well, first of all, congratulations on making it through the Fredericksburg to D.C.
+    95 district. That's a place that's that I travel a lot and it's not very easy to
+    travel it. There's no question that what we're seeing happen in terms of government
+    spending cuts is affecting especially the D.C. metro area part of my district. You
+    see it in both announced job losses. If you look at Challenger job announcements in
+    February and March, they were quite significant, particularly government side. We
+    see it in the in the week to week government spending numbers in retail spending,
+    particularly discretionary retail spending in the D.C. metro area. Job postings are
+    down about a third. We're even seeing listings come up in the in the residential
+    real estate area. So you're definitely seeing that impact in D.C. metro.
+
+[00:03:58] SPEAKER_00
+    I also want to get your your opinion on the what's going on with the relationship
+    between hard and soft data. It's something that we talk about on the show quite
+    frequently because you have the soft data suggesting that things look a lot more
+    stagflationary than the hard data actually shows. And I'm wondering whether the
+    sentiment data, the survey data that we receive is still a reliable indicator of
+    what the hard data will eventually reflect.
+
+[00:04:21] SPEAKER_03
+    Well, I separate business and consumer sentiment on that. I think business sentiment
+    is a very good indicator of what you're seeing and what you're hearing, what you're
+    seeing in the business sentiment is the surge in optimism that came anticipating
+    pro-business policies after the election has backed off and you see hesitancy to
+    invest, hesitancy to hire. And that's the same thing you're seeing, you know, as you
+    talk to businesses. And so I think that's very consistent. By the way, we saw the
+    same thing in 2019 and I think it played out in a very similar way. Consumer
+    sentiment seem which historically has been strongly correlated with consumer
+    spending has not seemed to be for the last two or three years. I think that's pretty
+    simple. Inflation is a big bugaboo in people's minds. As you know, everybody hates
+    inflation and the prospect of inflation drives sentiment down significantly. And,
+    you know, in today's always on media environment where people look at notifications
+    all day long, the notifications they're seeing are tariffs, tariffs, inflation, and
+    they're anticipating that. You can see that in terms of the consumer sentiments
+    expected inflation five or 10 year, one year, five or 10 year, whatever. And that
+    takes sentiment down. There's no evidence yet that that inflation driven drop in
+    sentiment drops spending and nothing I'm seeing in the real time spending data
+    suggests that spending is dropping. But that that's why I say there's the disconnect
+    on the consumer side. Sentiment seems very, very clearly moving things on the
+    business side, less clear on the consumer side.
+
+[00:05:49] SPEAKER_02
+    Tariffs, tariffs, tariffs, as you mentioned, is what we've been talking about for
+    some months. But now we have the budget bill on the horizon, the fiscal side of it.
+    What are people telling you in your district? And you have a lot of rural areas as
+    well about the potential effects on the economy from the bill. Some see stimulus
+    from no tax on tips, no tax on overtime. Maybe that's an inflation problem going
+    forward. And others say maybe there's a problem with consumer spending going forward
+    because people are losing income from Medicaid and other cuts. How do you see that
+    affecting the economy?
+
+[00:06:23] SPEAKER_03
+    Well, I was in rural Virginia, as I was telling you earlier last week, and we had a
+    lot of conversations about how they're seeing policy. I don't think this has reached
+    the level of much focus in the small towns, at least in my district. I think people
+    are focused on on the basics. The places people do worry about health care, rural
+    health care is a is a pretty big issue in the small towns. And people wonder about
+    how this any changes to health care is going to affect rural hospitals. And I think
+    people just wait to see where Washington lands on this.
+
+[00:06:58] SPEAKER_01
+    We had a question from a viewer who was wondering about this. Hi, Tom. I wanted to
+    ask you about a drop in GDP that surprised me last quarter. I talked to the experts
+    here at Bloomberg about it, and they told me that's okay. It's because we were
+    pulling forward so much ahead of President Trump's tariffs. And now that he's
+    pushing those tariff dates back, I wonder if you think companies and consumers are
+    going to continue to pull forward and bring so many imports in that we get another
+    big drop in GDP. Tom, could we have a technical recession because of this? I don't
+    know. I don't think so. I don't think so. I don't think so. I don't think so. I
+    don't think so. I don't think so. I don't think so. I don't think so. I don't think
+    so. I don't think so. I don't think so. I don't think so. I don't think so. I don't
+    think so. I don't think so. I don't think so.
+
+[00:07:29] SPEAKER_03
+    I INVESTMENT IN THE FIRST QUARTER?
+
+[00:07:36] SPEAKER_03
+    THE BUSINESSES WHO ARE FACING THESE TARIFFS GO IN ONE OF TWO DIRECTIONS. THERE IS
+    SOME SET OF PEOPLE WHO PULL FORWARD, AND YOU CERTAINLY SAW THAT IN PHARMACEUTICALS
+    IN THE FIRST QUARTER, STOCKPILE INVENTORIES IN ADVANCE OF TARIFFS, BUT THERE IS
+    ANOTHER SET THAT ARE ACTUALLY PULLING BACK, AND WE SAW THAT IN CHINA IF YOU LOOK AT
+    THE SHIPMENTS OUT OF CHINA, OUT OF THE PORTS, WE ARE NOT SEEING MUCH MOVEMENT IN
+    TERMS OF SHIPMENTS OUT OF CHINA. I THINK IT TAKES A FEW WEEKS TO GET THAT GOING. I
+    JUST THINK WE ARE GOING TO SEE SOME BACK AND FORTH ON THIS, THIS QUARTER, NEXT
+    QUARTER, AND WE ARE GOING TO HAVE TO GET THE OTHER SIDE OF IT. IT IS PART OF WHY I
+    SAY THERE IS SO MUCH FOG HERE, BECAUSE YOU MIGHT SAY WE HAD A GREAT CONSUMER
+    SPENDING MONTH IN MARCH BECAUSE AUTO SALES BOOMED, OR YOU MIGHT SAY PEOPLE BOUGHT
+    THEIR CARS BEFORE THEY SAW PRICE INCREASES.
+
+[00:08:26] SPEAKER_02
+    AS WE WRAP THIS UP, WE ARE GOING TO HAVE TO TALK ABOUT INFLATION. WHEN YOU LOOK
+    FORWARD, WHICH PART OF THE MANDATE DO YOU
+
+[00:08:37] SPEAKER_03
+    THINK WILL SEE AN EFFECT FIRST, ON THE INFLATION SIDE OR THE EMPLOYMENT SIDE? I AM
+    MORE BALANCED THAN A LOT OF WHAT YOU READ. I COULD DESCRIBE TO YOU HOW SOME OF THESE
+    FORCES LIKE TARIFFS MIGHT BE INFLATIONARY. I CAN DESCRIBE TO YOU HOW OTHER FORCES
+    LIKE LOWER GAS PRICES MIGHT BE DISINFLATIONARY. I CAN DESCRIBE TO YOU HOW LESS
+    GOVERNMENT SPENDING MIGHT BE LESS EMPLOYMENT, AND THAT HAS BEEN THE CASE FOR 18
+    MONTHS.
+
+[00:09:04] SPEAKER_03
+    I AM WAITING TO SEE WHAT HAPPENS.

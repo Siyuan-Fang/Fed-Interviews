@@ -1,0 +1,116 @@
+# 20260217_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 16 turns
+# audio 00:06:31 | processed in 35s (11.1x real time)
+# generated 2026-11-30T10:44:36+08:00
+
+[00:00:00] SPEAKER_00
+    Joining us now is Chicago Fed President Austin Goolsbee. Austin, thank you for
+    joining us this morning.
+
+[00:00:06] SPEAKER_01
+    Great to see you again, Steve.
+
+[00:00:08] SPEAKER_00
+    Okay, so let's talk about this inflation report that came out. 2.4% on the headline,
+    2.5% on core. Austin, what is not to like?
+
+[00:00:19] SPEAKER_01
+    Well, there's some stuff to like, but there are a few things, a little bit warning.
+    Remember, when the inflation number comes out, that's a backward 12-month moving
+    average. So one month fell out from 12 months ago, and that was a really bad
+    inflation report. So this thing went down, but that doesn't mean that the new
+    information was great. We've seen progress on the shelter side, but that's not to
+    like. There's a little statistical pollution still going through that, and the part
+    not to like is that services inflation is not tamed. And core inflation, which is
+    what we think is a steadier measure, that came in at around a 3.6% annual rate. So
+    we saw some progress, but we saw some warning. I want to get some more information.
+
+[00:01:14] SPEAKER_00
+    Yeah, so Austin, I hate to take things out, but what... The top line, we look at
+    commodities, less food and energy. We want to know how tariffs are affecting
+    inflation. That came in at a big goose egg. But if you take out that big decline in
+    used cars, you do see some upward pressure from the tariffs. How do you look at
+    this? What's your assessment of how tariffs are affecting it and whether or not it's
+    something the Fed ought to be looking through?
+
+[00:01:41] SPEAKER_01
+    Well, that's different questions. I think you never want to use one month and hang
+    it all on that, as I always say. One month is no months. If you take a six, seven,
+    eight month trend here, goods prices, which had been... Inflation had been low. They
+    jumped up. If you just break out commodities by the percent tariffable content in
+    them, you see a pretty clear relationship on goods prices that those goods where
+    there were more tariffs have tended to have higher prices. higher inflation. My hope
+    is that that's a one-time thing and that that proves to be transitory. And certainly
+    that's been the argument that maybe the Fed can look through that. Yes, if it
+    doesn't spread to services and if it goes away. So my thing has been, I do think
+    that if this proves to be transitory and we can show that we're on path back to 2%
+    inflation, I still think there's several more rate cuts that can happen. happen in
+    2026 but we've got to see it so far I think we've been basically stalled out around
+    three percent with some positive signs but also some warning signs and we're
+    supposed to see this progress Austin several is a interesting number you could be
+    two it can't be one it could be two three four how much do you think do you have
+    neutral in your head at three percent do you have in your head that the Fed can and
+    should be at neutral do you think it could be below neutral I I loosely think that
+    around three percent with two percent inflation and a one percent real rate is is a
+    loose target and that's that's approximately what comes out of the from the dot
+    plots where every month every quarter they they ask the committee where do they see
+    rates in the long run but there is an important point there which is if inflation is
+    running steady at around three percent PCE inflation around three percent I don't
+    even know how restrictive we are in in that environment with rates where we are now
+    the the r-star the kind of definition of neutral is a real concept is a take the
+    interest rate minus inflation so if inflation runs persistently high we're we're
+    loosening we're we're being looser than than we otherwise would so that's why I say
+    got it I want some evidence that we're back to headed back to two percent and then I
+    think smoked consensus so whatever whatever he says he said I don't want to see more
+    meetings since I'm going to be getting too much evidence so whatever all of that
+    will come down and mon遠 than we otherwise would so that's why I say got it I want
+    some evidence that we're backed to headed back to two percent and then I think rates
+    can keep coming down yeah Austin Kevin Worsh we've had some people that worry about
+    a lot of things say that there are members of the Fed that just don't like him and
+    he's going to get it back if investors share low interest rates because it was too
+    much to market consensus so whatever whatever one whatever he said you loved in on
+    him a lot of theрок he wants to do, it's not guaranteed that he's going to be able
+    to get the consensus that he needs to do what he wants to do.
+
+[00:04:55] SPEAKER_02
+    Can you comment on that at this point, how you feel that you rat some other people
+    out that don't like him?
+
+[00:05:01] SPEAKER_01
+    I've known him for a very long time. In 2009, 2010, back in the financial crisis,
+    when I was working at the Council of Economic Advisors and he was at the Fed, we
+    would, the CEA and the Fed meet regularly. And I'm a big fan of his and have known
+    him for a long time. So I don't know the intricacies of the negotiations that you're
+    talking about. I think he's a reputable guy and I look forward to working with him.
+
+[00:05:34] SPEAKER_02
+    Some of your colleagues, when they found out, were they going, oh, and rolling their
+    eyes?
+
+[00:05:41] SPEAKER_01
+    I haven't seen that. But, but, it seems like Fed chairmen get their way. We're not
+    supposed to be talking about what other people think anyway.
+
+[00:05:48] SPEAKER_02
+    We used to just assume the Fed chair gets, gets his way.
+
+[00:05:51] SPEAKER_00
+    We got to go. Can you do what Kevin wants to do, which is to slash the balance sheet
+    and cut rates? Can you take a trillion off the top of the balance sheet and cut
+    rates by one percentage point? Do those two things work together like that? Leave
+    the sides, more off the top.
+
+[00:06:05] SPEAKER_01
+    It sounds complicated, but we'll, we'll, we'll have to just look through them as, as
+    they come through.
+
+[00:06:13] SPEAKER_02
+    You're, you're, you're only the second best looking guy now on the Fed, now, now,
+    now, Paulson.
+
+[00:06:19] SPEAKER_01
+    You, you, you, you're, you're trying to appeal to my better natures, Joe. Right.
+    You're better angels.
+
+[00:06:28] SPEAKER_00
+    Paulson, thank you for joining us this morning and we will see you soon.

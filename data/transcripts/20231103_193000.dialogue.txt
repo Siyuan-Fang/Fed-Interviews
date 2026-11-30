@@ -1,0 +1,228 @@
+# 20231103_193000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 27 turns
+# audio 00:12:11 | processed in 47s (15.4x real time)
+# generated 2026-11-30T10:03:37+08:00
+
+[00:00:00] SPEAKER_01
+    We're happy to be joined by Raphael Bostic, who is the president of the Federal
+    Reserve Bank of Atlanta, which, if you could see over my shoulder, is right over
+    there. We thank you for coming into our offices, however, and we thank you for
+    warming it up from yesterday.
+
+[00:00:15] SPEAKER_00
+    I was a little chilly. Well, the pleasure is mine, and welcome to Atlanta.
+
+[00:00:19] SPEAKER_01
+    You were the first on the FOMC to say the economy didn't need any more rate
+    increases. Did the jobs report today basically vindicate your view?
+
+[00:00:27] SPEAKER_00
+    Well, I wouldn't say vindicate. This is a journey, and we're going to be on this
+    journey for a while. What I will say is I'm pleased with the number. It came in at a
+    level that is consistent with what my outlook has been, and it really tells me that
+    our policies are really starting to work through the economy in a way that can help
+    us get to our 2% target for inflation with minimal pain, is what I'm hoping for.
+
+[00:00:49] SPEAKER_01
+    Well, what drove the decision on Wednesday to leave rates unchanged? You came into
+    the meeting with inflation up a little bit. The last jobs report was very strong.
+    Consumer spending was very strong, and yet everybody decided to go with the Bostick
+    view and hold. What was behind the thinking there?
+
+[00:01:08] SPEAKER_00
+    Well, I'll tell you what was behind my thinking on this. In addition to looking at
+    the data, I do a lot of on-the-ground intelligence, and in a period that was really
+    unusual for me, everybody was saying the same thing, which is that things are
+    slowing down. We are seeing... We are seeing the economy start to, quote, normalize,
+    is a thing that people have been saying relative to this hot pandemic period. When I
+    get unanimity on that, that tells me that there's something that's happening on the
+    ground that is probably stronger than what I might see in the data. And then the
+    data, even though they did come in very strong in September, if you looked over a
+    longer-term trend, it still said that the economy was moderating. And those two
+    things together made me very comfortable with the notion that... We still have time
+    to, like, watch, be patient, and be cautious, and make sure that we understand the
+    trends and don't overreact to any single data point.
+
+[00:02:06] SPEAKER_01
+    Well, barring some exogenous shock, would you say you're basically at the peak now
+    that you don't need to raise rates anymore?
+
+[00:02:14] SPEAKER_00
+    So what I would say is this. There are three possible outcomes. Either inflation is
+    going to stall out in this trajectory, it's going to continue slow and steady, or
+    it's going to go off a cliff. I have all of those possibilities. I have all of those
+    possibilities in play, and I'm going to stay on that. Today, my outlook is that
+    we're going to stay on that slow and steady. And if we continue to do that, then I
+    think where we are now will be sufficiently restrictive to get us to the 2% level
+    for inflation. But there's still a lot that's going to happen. And between now and
+    even the next meeting, we're going to get a couple of jobs numbers, we're going to
+    get a couple of readings for inflation. And that will tell us and give us more
+    signals as to what's going on in the economy.
+
+[00:02:53] SPEAKER_01
+    You mentioned talking to a lot of people in your district who were telling you
+    things are slowing. Can you characterize that? Because not long ago, the question
+    was, did the Fed go too far? And we're not just slowing, we're going to fall off a
+    cliff, as you mentioned. And others are saying the soft landing narrative. Where do
+    the business people see it?
+
+[00:03:10] SPEAKER_00
+    You know, the business people are in an area of moderation back to normal. They
+    understand that they've gone through a period where they've had sales that are at
+    levels that, frankly, they didn't expect. And the decline in those sales and that
+    activity over time has compounded. They've come in slower than they expected, but it
+    is continuing. And that's really the dynamic that really governs. You know, the
+    thing that I think people need to just keep in mind is that through this pandemic
+    period, through this high inflationary period, we've had exceptional demand.
+    Consumers have been continuing to spend. And once that gets back to a normal level,
+    then we'll be back in a more normal environment where inflation will be at 2
+    percent. And so we needed to work through that. And another thing that's been quite
+    interesting is that supply has really gone up. Right. And that's really responded as
+    well. We've seen labor force participation be much higher than I think I had my
+    outlook for sure. And that's been another moderating force to help us get to where
+    we are today.
+
+[00:04:08] SPEAKER_01
+    A lot of questions about long and variable lags, and maybe they're hitting the
+    economy right now. You guys got the senior loan officer survey this week. Is credit
+    still tightening the way it has been?
+
+[00:04:19] SPEAKER_00
+    Credit is definitely tight, and there is still stuff to happen there. We know that a
+    lot of corporate bonds, for example. They're about to reset, and those resets are
+    going to come in at an interest rate levels that are two or three percentage points
+    higher than they were previously, and that's going to be a drag. I hear the same
+    thing in commercial real estate, where there are a lot of people who are expecting
+    some of these buildings to struggle to hit the valuations that were projected in the
+    previous lower interest rate environment, and that's going to be some disruption as
+    well. So there is still stuff that's going to come from our policy. But I think that
+    ultimately will contribute to us getting ourselves to that two percent level. And
+    right now is really just let the time pass. Let's let the economy work through all
+    of this and see where we are at that point.
+
+[00:05:08] SPEAKER_01
+    Well, you and others at the Fed have made the case that now that you're higher, you
+    can go longer, that you'll leave rates at this elevated level for quite some time.
+    You must have modeled out some idea of how long it would take at this level to bring
+    inflation down to the target.
+
+[00:05:23] SPEAKER_00
+    So we have a projection. Like for me, I would say it's going to be in the second
+    half of next year. Of course, that's still eight months from now, 10 months from
+    now. A lot's going to happen. So I don't try to get too precise in exactly it's
+    going to be this meeting where something happens. But it is still a ways off. And we
+    still have a lot to watch and monitor as we think about understanding how the
+    economy is evolving.
+
+[00:05:48] SPEAKER_01
+    And you think the economy will do fine at this level of interest rates until that
+    time?
+
+[00:05:54] SPEAKER_00
+    So fine. Fine is, you know, the very subjective word. I do think we can get to
+    inflation to the levels that are close to our target without seeing a recession. I
+    do not have a recession in my outlook, but I don't also see us growing continuously
+    at five and six percent in the quarterly basis. We're going to be in sort of a slow,
+    steady growth that's methodical. It won't be exciting a lot of folks, but it will be
+    one that sort of is doesn't feature a lot of additional pain and disruption for
+    American families.
+
+[00:06:31] SPEAKER_01
+    Chairman Powell has talked about growth needing to be either below a trend or
+    potential, depending on the day we discussed that at his news conference. But do you
+    see that as necessary, that it needs to come down significantly? And do you still
+    believe that unemployment needs to go up significantly in order to bring inflation
+    down?
+
+[00:06:51] SPEAKER_00
+    So I don't know what I would say is this. There are many states of the world where
+    we can get to inflation to where we need it to be, where we don't see a wholesale
+    and widespread disruption. Part of that is how strong the supply side continues. I
+    saw a report today that suggested that the supply chain disruptions are fully a
+    thing of the past. We might actually be looking for additional supply to be able to
+    fill in. If that happens, then you can get the strong growth, you can get the
+    minimized unemployment and still see the price level fall, the rate of the price
+    level increase and decline. So that's what I'm hoping for. But of course, I've got
+    to be ready and prepared for any kind of eventuality and we'll just have to see how
+    it plays out.
+
+[00:07:39] SPEAKER_01
+    Well, the the economy growth and especially unemployment have not performed as
+    anticipated by the Fed going forward. So what is it that would get you to change
+    your view of what needs to be done? Is it basically just watching? Is inflation and
+    whether it comes down or starts to go up again?
+
+[00:07:58] SPEAKER_00
+    So to me, there are two things and I might add a third. But the first is just what's
+    happening with the trajectory of inflation. If it continues to progress towards our
+    two percent target, to me, that's a very positive sign. And it says, let's let our
+    policies working. Let's keep it working. The second thing that I'm really I've been
+    looking at from the beginning of the pandemic is inflation expectations. And if we
+    find that consumers or businesses are really starting to feel like that long term
+    level of inflation, that's going to be the baseline is creeping up. If that's their
+    expectation, we've got to act and we've got to take that under control. But that's
+    not what's happening right now. And in the long run, expectations have stayed
+    relatively steady throughout the pandemic and the short run, the expectations have
+    fallen significantly. The third one that I'm looking at also is the wage level. And
+    everyone's talking about this. To me, I think that is that's been a very welcome
+    development in terms of how it's evolved and that the businesses I talk to are
+    saying we are getting to a place where we're back to our old style, that, you know,
+    the 10 and 15 percent increases in wages that we've had to do the last couple of
+    years. They're not on the table. They're not necessary. And there's what I'm
+    starting to hear more and more. The increase we're going to do this year is very
+    similar to what we were doing in twenty eighteen and twenty nineteen, and that's
+    very welcome news.
+
+[00:09:18] SPEAKER_01
+    Well, you said probably see progress on inflation the second half of next year. So
+    at that point, what do you do? Did you start looking
+
+[00:09:28] SPEAKER_00
+    at rate cuts? Well, I would say I'm going to I'm hoping an expectancy inflation
+    progress throughout until the next year, and then we'd have to really start to think
+    about what's our long run neutral level. I don't think I think we're in restrictive
+    territory today. And as we get closer and closer to our target, we're going to have
+    to think about moderating the level of our policy stance. But that's down the road.
+    And, you know, I actually it's interesting. I talked to a lot of business people and
+    they ask, like, how are you thinking about this? For me, if we're restrictive now,
+    we can't wait till we're at exactly two percent to start reducing rates. It's got to
+    be before that. But the dynamic in that precise moment will really depend on the
+    context. So I can't say for with any degree of certainty exactly when that will
+    happen. But as we get closer and closer to that two percent, I think that'll be
+    something that I'll have to take on board a lot.
+
+[00:10:23] SPEAKER_01
+    Well, your background is in housing. And so this raises the question of what happens
+    to housing. People do not want to sell a seven percent mortgage at this point and
+    take out one and sell their three percent. So is housing basically in the dumper now
+    for years to come?
+
+[00:10:41] SPEAKER_00
+    Well, I hope it's not years to come. But look, we've had we've had an extraordinary
+    period with incredibly low interest rates. And a lot of people were fortunate enough
+    to be able to buy homes and get mortgages at those low rates. That is our reality.
+    And so there is going to be some rebalancing that needs to happen. And that will
+    happen over time. I don't think this is all going to happen in a six month period.
+    But my my objective right now is to get inflation under control so that our policy
+    rates can get back to something that's lower than where it is now. And I'm hopeful
+    that mortgage rates will follow that and then we'll be back to a more normal housing
+    market where people will transact and move and buy and sell as their life
+    circumstance determines.
+
+[00:11:24] SPEAKER_01
+    Well, then a last question. When you get back to whatever normal is, should people
+    expect it to be higher than in the last 10, 12 years? A higher interest rate,
+    perhaps a little bit higher inflation rate, maybe growth, a potential growth a
+    little bit higher?
+
+[00:11:40] SPEAKER_00
+    Well, I would expect, yes, higher than the last 10 years. We've basically been at
+    zero. Zero, I don't think, is a reasonable long run expectation for where our
+    interest rates should be. So it'll be higher than that. But I really don't think
+    inflation will be higher than our 2 percent target. We want to get there and that'll
+    be the goal. And if we get to that level, I think that sets up the U.S. economy for
+    pretty solid growth over the next several years.
+
+[00:12:06] SPEAKER_01
+    All right. Raphael Bostic, thank you very much. President of the Atlanta Federal
+    Reserve.

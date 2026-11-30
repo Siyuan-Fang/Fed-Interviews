@@ -1,0 +1,129 @@
+# 20240403_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 16 turns
+# audio 00:07:19 | processed in 32s (13.7x real time)
+# generated 2026-08-13T23:53:02+08:00
+
+[00:00:00] SPEAKER_00
+    President Bostick, can you hear me? Are you there, sir? I am here.
+
+[00:00:03] SPEAKER_01
+    Can you hear me?
+
+[00:00:06] SPEAKER_00
+    I got you. Great. Great to hear you. It would be better to see you, but we'll take a
+    rain check on that. I don't know if you heard, but I told Becky what my first
+    question was going to be to you, which is given what's happened with the Atlanta Fed
+    GDPNow, given what's happened with the economic data we've seen, do you feel like
+    the economy is accelerating here?
+
+[00:00:26] SPEAKER_01
+    So I don't know if I would say accelerating. I think it's maintaining the strong
+    momentum that it's had really for the second half of 2023. I think everyone has been
+    expecting it to slow at a faster pace than it has, and so it might feel like there's
+    some extra energy, but I'm not hearing from my context that things are getting
+    faster or stronger, that demand is moving in the other direction. It's really to
+    stay strong where it was, and if there's any weakness or weakening, it's just at a
+    very incremental level.
+
+[00:01:01] SPEAKER_00
+    We were talking just a minute ago about this idea that we had thought that the
+    economy, Fed Chair Powell said it several times going back to, I don't know, 2022 in
+    Jackson Hole, the economy needed to slow in order to bring inflation back down to
+    target. That did not end up needing to be true in 2023. Do you feel like it's needed
+    now? Does the economy need to slow to hit that 2% target?
+
+[00:01:27] SPEAKER_01
+    Well, I think over the longer arc, the economy does need to slow to get to that
+    longer-run potential. At some point, there's going to be just too much energy in the
+    economy, and you'll start to see upward pressure on prices. But right now, the
+    supply has responded quite well, both in terms of supply chain and labor for us, and
+    there's evidence to suggest that productivity is elevated as well. So as long as
+    those things are in place, I think you can still get, and, you know, we're going to
+    see inflation continue to come down. Now, I will also say, though, in that
+    environment, we should expect inflation to come down much slower than what many have
+    expected. And that's one reason why I've really tried to pull back my expectations
+    on when we'll need to move, because if that trajectory slows down in terms of
+    inflation, then we're going to have to be more patient than I think many have
+    expected.
+
+[00:02:26] SPEAKER_00
+    Rafael, I really want to come back to this productivity story, but I do want to do a
+    little nuts and bolts. Fed business. You said you've pulled back when, but you've
+    also pulled back how much? Are you still thinking just one rate cut this year?
+
+[00:02:38] SPEAKER_01
+    Yeah, so I am. And I'll tell you, that's where I was probably six or eight months
+    ago. And then the strong performance of the economy at the end of 2023 caused me to
+    think, well, maybe things are actually going to be moving in a way so that we can
+    move sooner. I've actually gone back to where I was before, because we've seen
+    inflation, you know, inflation kind of become much more bumpy in its trajectory. And
+    it just says to me that we're just going to have to watch and wait and see how
+    things evolve.
+
+[00:03:11] SPEAKER_00
+    So if it's one cut, do you care to share with the audience here when you might think
+    of doing that one cut?
+
+[00:03:19] SPEAKER_01
+    So, sure, I'm happy to do that. Look, if the economy evolves as I expect, and that's
+    going to be seeing continued robustness in GDP and employment, and a slow decline in
+    inflation through the course of the year, I think it'll be appropriate for us to
+    start moving down at the end of this year, the fourth quarter. And we'll just have
+    to see whether the data come on. But my outlook right now is that inflation is
+    really just going to drop incrementally through the course of 2024. And that
+    incremental progress will continue into 2025. And we won't get to our 2% target. So
+    sometimes, you know, we'll see. in early 2026. So with that outlook, I think that we
+    have time to be patient and we can just watch the economy and see if that's how
+    things actually play out.
+
+[00:04:10] SPEAKER_00
+    So you're confirming what I've suspected of you all along, which is I would not have
+    wanted to be a student in one of your classes because the bar was so high for
+    success. Some of your colleagues only want to see a couple more months of improved
+    progress, but you want to see what amounts to what? Almost a half a year of better
+    progress before you're willing to come. Why are you more hawkish on this issue?
+
+[00:04:31] SPEAKER_01
+    Well, you know, you'll have to ask others why they feel where they are. But to me, I
+    think there are two things going on here. So one, the road is going to be bumpy. And
+    I think if you looked over the last several months, inflation hasn't moved very much
+    relative to where we were at the end of 2023. And if we continue on that pace,
+    that's something we got to keep an eye on. But the second thing I would say is that
+    there are some secondary measures in the inflation. Numbers that have got me a bit
+    concerned that things may move even slower. If you look at the share of goods in the
+    market basket for both the CPI, mainly the CPI we look at, but the PC as well, the
+    number, the percentage of those goods that have inflation that's growing up higher
+    than 3% and higher than 5%, those are much higher now than they were before. And
+    they're starting to trend back to what we saw in the high inflation period. And so
+    I've got to make sure that those aren't hiding some extra upward pricing pressure
+    before I'm going to want to move our policy rate.
+
+[00:05:40] SPEAKER_00
+    Let me ask you the same question, though, but from the complete other side, which is
+    unemployment below 4%, GDP running, at least for now, it appears above trend,
+    according to all the best forecasts that are out there. Why cut it all? This seems
+    like the economy, does it seem to you as if the economy is, you know, doing just
+    fine at the current rate and the current rate may not be that restrictive?
+
+[00:06:02] SPEAKER_01
+    Well, you know, there's a lot of debate right now about how restrictive our rate is.
+    But what I would say is this, I actually agree with you. An economy that's growing
+    strong, that's creating a lot of jobs, that's putting Americans to work and getting
+    them the salaries, those are good things. And I'm not in a rush to try to disrupt
+    that dynamic as long as inflation is moving closer to our target. And so it's that
+    dual picture, which really informs, how I'm viewing what an appropriate policy path
+    is. And it's one reason why I'm willing to be quite patient here. The one caveat
+    would be that if employment starts to degrade, then we're going to have, then I'll
+    have to take that on board. But I'm not getting reports about that from anybody that
+    I talk to outside of highly interest rate sectors like mortgages and realtors.
+
+[00:06:51] SPEAKER_00
+    President, Professor Bostic, so good to talk to you this morning. I'll speak for my
+    colleagues and say that, we'll appreciate the next time you'll be around the table
+    with Joe and Becky and Andrew and myself, and we'll have a longer conversation. In
+    the meantime, thank you so much for your time.
+
+[00:07:07] SPEAKER_01
+    Well, you're very much, you're very welcome. And listen, given what just happened
+    this morning, I need to become an engineer as well. And I'll have you to be in
+    there. Go in and see you in person. I'll look forward to that.

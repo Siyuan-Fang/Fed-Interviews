@@ -1,0 +1,214 @@
+# 20260106_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 21 turns
+# audio 00:11:11 | processed in 56s (12.1x real time)
+# generated 2026-11-30T10:37:58+08:00
+
+[00:00:00] SPEAKER_01
+    Welcome back. The Federal Reserve starting the year with a tougher policy path
+    ahead, including balancing inflation, a cooling labor market, and a looming
+    leadership change after three consecutive rate cuts last year. Federal Reserve
+    officials signaling caution. Minneapolis Fed President Neil Kashkari said rates may
+    now be closer to neutral right now, while Philadelphia Federal Reserve President
+    Anna Paulson is warning that additional cuts, quote, could take time. Markets
+    echoing that restraint. Futures traders are now pricing in an 84% chance that the
+    central bank holds rates steady at the next meeting, which is January 28th. Joining
+    me now is Federal Reserve Governor Stephen Myron. Stephen, good to see you. Thank
+    you so much for being here. Can you give us a sense of your expectations of Fed
+    policy evolving through 2026?
+
+[00:00:44] SPEAKER_00
+    Happy New Year, and thanks for having me. Look, you know, I can only speak for
+    myself. I can't speak for the other members of the committee. But I expect the
+    economic data to continue coming in line with additional cuts. Additional cutting
+    being the appropriate response. You know, if you look at the inflation data, you
+    know, almost all of the excess inflation over the Federal Reserve's 2% target is due
+    to statistical quirks of how we measure inflation. It relates to a housing inflation
+    crisis that we had three, four years ago, not to how the housing market is now. If
+    you look at the housing market today, if you look at the rent data today, market
+    rents have been growing at a 1% rate for a couple of years now, right? Like, there
+    is no material inflation in housing, and yet that's driving stagnation. So much of
+    the measured excess inflation over our target, just because of some quirks of how
+    the data are measured, and they're very backward-looking.
+
+[00:01:30] SPEAKER_01
+    Well, we just spoke with Larry McDonald. He's the founder of the Bear Traps Report,
+    and he zeroed in on a specific issue that's bothering him, and that is the banks. He
+    believes that the banks are going to be holding the bag for loans gone bad for data
+    centers. You know, we're expecting all this data center build-out with this AI
+    enthusiasm. Somebody's got to pay for it. The banks are lending out money to do so.
+    And Larry's expecting them to be facing default. Your reaction?
+
+[00:02:00] SPEAKER_00
+    So, delving into the economics of data centers, the financial loans that have
+    supported them, isn't really, you know, sort of our core expertise here. You know,
+    we sort of take what financial markets are doing as an input into our process, and
+    we're thinking about what the appropriate setting of monetary policy is, and where
+    is inflation going, where is the labor market going, but we don't try and, you know,
+    we don't try and think, potentially, you know, three, four, five steps ahead about
+    what financial markets might look like, you know, six months or a year or three
+    years from now. What Larry's saying very well might happen, but it also very well
+    might not. And so, you know, I'd rather respond to something like that if it were to
+    occur rather than to try to set policy ahead of time to anticipate it.
+
+[00:02:41] SPEAKER_01
+    Given your expectations for the macro story and inflation, Stephen, would you be
+    poised to endorse cutting interest rates this year by 100 basis points?
+
+[00:02:52] SPEAKER_00
+    I think we've got to cut more than 100. We've got to cut more than 100 basis points
+    this year. I mean, look, you know, underlying inflation, once you adjust it for
+    quirks like the housing thing I was describing before, once you adjust it for quirks
+    like the portfolio management services contributing 25 basis points to core PCE
+    inflation, despite, you know, continual cuts in fees that are actually charged to
+    investors, once you adjust it for those things, underlying inflation is running
+    within noise of our target. I gave a speech about this about a month ago at Columbia
+    University. And so inflation, underlying inflation is already running reasonably
+    close to our target. The unemployment rate has been very gradually and slowly
+    creeping up. I think it's very difficult to argue that policy is about neutral. I
+    think policy is clearly restrictive in holding the economy back. And with underlying
+    inflation, basically within noise of our target, I think that, you know, well over
+    100 basis points of cuts are going to be justified this year.
+
+[00:03:41] SPEAKER_01
+    So, Governor, that takes me to my next question because I'm reading a report from
+    Jarrett Seberg over at TD Securities. And he writes this. Our view continues to be
+    that Kevin Warsh. is the likely pick for the next chairman of the Federal Reserve,
+    although much of Washington expects Kevin Hassett to get the nod. We believe the
+    probability has risen that neither Hassett nor Warsh will be the pick because we do
+    not see either of them committing to cutting rates by 100 basis points or more this
+    year. Lower rates matter to President Trump, not just because they could boost the
+    economy, but also because they will bring down mortgage rates in advance of the
+    election. This could help with housing affordability, which is why we believe one
+    has to seriously consider Stephen Myron, who is on leave as Trump's counsel and
+    economic advisor's chair to serve as the Fed governor. Myron is the only one to
+    argue that the Fed should cut rates at least another 100 basis points. Have you
+    spoken with President Trump about the potential chairman's job?
+
+[00:04:42] SPEAKER_00
+    You know, I have not. I have not. It's not something I've put myself forward for. I
+    think the president has a slate of extremely qualified candidates in front of him. I
+    think all of the names that that have been that have been floated. That have been on
+    his list that he's been conducting interviews with. I think all of those names are
+    extremely credible. They're all extremely talented. And I think they'd all be
+    extremely capable policymakers. And we'd be very lucky to have any of them.
+
+[00:05:04] SPEAKER_01
+    When are you expecting the announcement?
+
+[00:05:07] SPEAKER_00
+    Well, I think he didn't. You know, you probably are as aware of this as I am. But I
+    think the president signaled that he would be making an announcement that he
+    expected to make an announcement sometime in the new year. Well, we're in the new
+    year. So, you know, I don't know when he will when he will make it. But I am. I
+    imagine that when he's made a decision, you know, coming to let us know.
+
+[00:05:26] SPEAKER_01
+    So all eyes, of course, are on the other major decision that we're waiting for. And
+    that's the Supreme Court decision on President Trump's tariff authority. This ruling
+    could shape how much leverage the White House has on trade prices, growth going
+    forward, because it could sort of end or land on whether or not the U.S. has to pay
+    back money to importers. President Trump is talking about a strong economy, pushing
+    this affordability message, pointing to faster than expected growth in tariff
+    revenue. The president's also promising the largest tax refunds ever this year ahead
+    of the midterms. Got regulatory rollbacks, a lot to talk about in a good story about
+    the macro story. Do you expect the Supreme Court decision to throw a wrench into all
+    of that?
+
+[00:06:10] SPEAKER_00
+    Well, look, I mean, I think you mentioned a couple of things that are that are
+    important for thinking about the outlook. I think that the tax refunds that are
+    coming out and some of which are related to what happened with the one big,
+    beautiful bill. I do think that they're going to that they're going to support
+    growth as we go forward. The other provisions like the full expensing on equipment
+    and various investments are also going to be a tailwind to growth as we turn the
+    corner into the new year going forward. With respect to tariffs, you know, that's
+    not something that we at the Federal Reserve really deal with. I have spoken about
+    how tariff revenue has about how tariff revenue can play a very important role in
+    affecting the fiscal deficit. And through that, the national savings versus national
+    borrowing balances, which then matter for interest rates, because if we are
+    borrowing less, and we're saving more because we're getting all this tariff revenue
+    basically from countries that export to us, that revenue comes in and it lowers our
+    interest rates both sort of further at the yield curve, but also it lowers what we
+    at the Fed call the neutral interest rate, the interest rate that's neither
+    stimulative nor restrictive for the economy. So I do think that the tariff revenue
+    plays an important role for things that we have to think about for monetary policy.
+    But look, I mean, I'm not a lawyer. I'm not involved in those cases. It's not
+    something that we at the Fed handle in terms of thinking about what's actually going
+    to happen with the legal outcome.
+
+[00:07:21] SPEAKER_01
+    Stephen, the Federal Reserve has been gathering feedback on a plan for a limited
+    master account. Can you tell us about that? I think these payment accounts would be
+    an alternative to master accounts for crypto and fintechs. And analysts say that
+    this would be a positive for crypto entities and fintechs, as they'll be able to
+    settle their own accounts directly rather than having to partner with a bank. What
+    are what is your sense of these limited master accounts?
+
+[00:07:46] SPEAKER_00
+    Yeah, absolutely. So so I'm really excited about this. So so the what what the
+    limited account? Do is they give innovative payment systems like crypto a means of
+    having access to to a range of Federal Reserve services. Now, they're limited
+    because they don't come with all of the access that a that a that a full master
+    account that a full master account would give. There are some limits on account
+    balances. There are some limits in terms of in terms of when payments can can occur.
+    But beyond some some modest limitations like that, they do give access to a range of
+    payment services offering offered by the Fed, which will then facilitate innovation,
+    because I think, look, you know, anyone, any economist will tell you that innovation
+    is the most important driver of long run growth and long run prosperity and long run
+    long run American well-being. And I think there's there there has been and remains a
+    lot of exciting innovation occurring in the payments space, in the crypto space. And
+    I think that it's really important the Federal Reserve move forward with
+    implementing these these limited master accounts so that that innovation can
+    continue to continue to flourish.
+
+[00:08:44] SPEAKER_01
+    Well, we'll see if the banks try to derail the proposal because, of course, it's
+    going to be a big positive for things like stablecoin. issuers. Real quick before
+    you go, Stephen, Goldman Sachs is expecting the economy to accelerate in 26, GDP of
+    around 2.6 percent. But we spoke with Louis Navalier, who is talking about 5 percent
+    growth at some point. Do you see 5 percent growth at some point this year?
+
+[00:09:10] SPEAKER_00
+    I don't see growth that high. I mean, look, I'm optimistic on economic growth, as I
+    said a moment ago. You know, I'm delighted that Goldman has come closer to my views
+    on growth. I'm also very close to Goldman's views on where inflation is heading. If
+    you look at my inflation forecast and theirs, I don't think there's that much
+    daylight in the overall numbers. You know, I have a lot of agreement with them on
+    some issues. And so I do think that economic growth is going to pick up and be
+    decent this year. I do think it's important that we get monetary policy into a
+    position to actually accommodate that economic growth. If monetary policy remains
+    too tight, as I believe it is, then, you know, we might nip that growth in the bud
+    before it materializes, which would be a good thing. It would be very unfortunate,
+    considering that underlying inflation is running pretty close to our target, and we
+    are in a position to be able to allow the economy to grow.
+
+[00:09:57] SPEAKER_01
+    So if we do see this kind of an economic boom and, you know, we see a GDP, even if
+    it's just a quarter, of 5 percent, like Louis Navalier is talking about, or even 4
+    percent or 3 percent, like you're talking about, do you worry that cutting interest
+    rates too aggressively will heat things up a bit too much?
+
+[00:10:18] SPEAKER_00
+    Well, you know... Of course, if you cut interest rates too aggressively, it will do
+    so, but I don't think that the interest rate forecast that I've—the interest rate
+    prescription that I've written down is too aggressive. Look, it all comes down to
+    supply and demand. And if you—if supply is being held down while you stimulate
+    demand through something like interest rate cuts, I think that we've seen that many
+    times through the course of American history. However, if the supply side is
+    expanding because of technological innovations, because of tax policy, because of
+    regulations, then you're in a position in which demand can expand, and because
+    supply is expanding also, you don't get inflation. And so I think it's really
+    important that we do a really good job analyzing the supply side, and that's what
+    I've attempted to—that's what I've attempted to do in my time while I've been here
+    at the Federal Reserve. And so there—this is part of the reason why I don't really
+    expect a lot of inflation moving forward.
+
+[00:11:03] SPEAKER_01
+    Well, it's important to look at the supply side 100 percent. Stephen, it's great to
+    talk with you this morning. Please come back soon. Thank you, sir.
+
+[00:11:10] SPEAKER_00
+    Thanks for having me.
+
+[00:11:10] SPEAKER_01
+    All right. Stephen Myron.

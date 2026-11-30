@@ -1,0 +1,162 @@
+# 20250626_124500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 14 turns
+# audio 00:09:05 | processed in 52s (10.4x real time)
+# generated 2026-08-14T00:56:13+08:00
+
+[00:00:00] SPEAKER_01
+    I want to start with this data and maybe we can spend some time on the palace
+    intrigue later on. Jobless claims, initial claims lower than expected, continuing
+    claims higher than expected and creeping higher over the past few months. From your
+    vantage point, President Daley, how much weight would you put on one versus the
+    other and what's the labor market picture look like in your point of view, your
+    opinion?
+
+[00:00:20] SPEAKER_02
+    Well, the labor market shaping up to be solid and the data today confirmed that. Now
+    continuing claims are going up because it takes a little longer to find a job that's
+    consistent with the hiring numbers just being slower as the economy comes to a more
+    sustainable pace. But when I look at the labor market, there are really no warning
+    signs that it's weakening. We'll continue to watch that, but right now it's
+    progressing solidly, although more slowly than before.
+
+[00:00:46] SPEAKER_00
+    President Daley, a lot of people have said that it is a data dependent Federal
+    Reserve and yet we haven't seen enough data to really understand whether inflation
+    is the primary objective or whether it really is. Some of the weakening that we've
+    seen in the labor market, I'll come back to that later. But the question is, if
+    you're going to be able to get the data from a strong place, when will you have
+    enough data to really make that determination?
+
+[00:01:05] SPEAKER_02
+    Well, one of the challenges of central banking that you just have to accept is that
+    we never have perfect data, so you're always making judgments and you want
+    sufficient data to make a judgment that is really going to be best for the American
+    people. So right now we have incoming information on the labor market which does not
+    signal real weakness, it just signals slowing. So we'll continue to watch that. And
+    then on inflation, the data have been good so far coming in. If we can get some data
+    that's consistent with the trend, we can get some data that the American people
+    want, and it's difficult to predict. And I would say if we were only backward
+    looking, we would say, oh, it's time to adjust the interest rate. But we have to be
+    forward looking and then you have to make judgments about how you think inflation
+    will shape up going forward. And there I really see three scenarios, and I'm leaning
+    towards one that I'll tell you more and more, but the one scenario, of course, is
+    that it's just delayed. The tariffs are going to have some impact on inflation. It
+    is, after all, an increase in costs, and that will be a more persistent effect. The
+    second opportunity or possibility is that it's going to affect the inflation rate.
+    It's going to affect the inflation rate delayed but it will be a one off. And then
+    the third of course which I think is increasingly possible. It's not my modal but
+    it's increasingly possible is that this just doesn't amount to as much as the models
+    in history would tell us because businesses find ways to absorb the costs and they
+    split it down the production chain and ultimately consumers pay less of that. So I
+    think those last two scenarios it's delayed but it's a one off or it doesn't
+    materialize to the extent that the models would suggest. Those are where you know
+    I'm putting increasing probabilities and we'll just have to collect some more
+    information to make a decision. But you know ultimately we can't wait for perfect
+    information or we'll be behind and we can't do that to the American people.
+
+[00:02:41] SPEAKER_00
+    It sounds like President Daley you're leaning toward a sooner rate cut if it is
+    confirmed that this this tariff impulse isn't as inflationary as people expected. Is
+    that correct.
+
+[00:02:51] SPEAKER_02
+    Well sooner than what. I mean my modal outlook has been for some time that we would
+    begin to be able to adjust the rates in the fall and I haven't really changed that
+    view. It does seem like that. Of course if the tariffs are one off you can look
+    through them and if they're just not going to materialize then you have to watch
+    both sides of the mandate. And I think that's really important. It's not one or the
+    other. It's both sides of our mandate that have really come into frame since we
+    brought inflation down from the really high levels to something that's closer to our
+    target. Ultimately we have to watch both sides and that's what I'm doing. And then
+    the fall looks promising for a rate cut. I don't know. For sure. I mean we have to
+    be open about what we don't know. Humble is I think the word that comes out of the
+    inflation run up. And so but we will. You know there's a lot of differences of views
+    on the committee. I see that as a real positive right now because people bring their
+    perspectives and the data will guide us to what is the one that ultimately looks
+    like reality.
+
+[00:03:47] SPEAKER_00
+    President Daley John was talking about the palace intrigue. And I do wonder about
+    how the increasingly political overlay to the Fed has complicated your messaging
+    given that there is this debate about the duality. How much has it affected the way
+    that you communicate.
+
+[00:04:03] SPEAKER_02
+    You know not really. One of the things that I recognize on a regular basis is if I
+    go out and talk to the people who live in the 12 Federal Reserve District so that's
+    nine states very diverse states in the West. They don't actually bring this up at
+    all. What they bring up is what do you think is going to happen to inflation. Will
+    you be able to restore inflation to 2 percent. Will you be able to restore price
+    stability. Do you think the labor market is going to be preserved. During it because
+    ultimately I really want both jobs and lower inflation. I want to be able to get
+    ahead. And so far the people in my district are are cautiously optimistic overall
+    thinking that the economy is weathering some of the worst concerns and the
+    uncertainties but continuing to move along so cautiously optimistic is where they're
+    where they are. And I think that reflects what's on top of their mind. Less about
+    what's happening in in Washington and more about what's happening in their lived
+    experience in their communities.
+
+[00:04:58] SPEAKER_00
+    So President. Daly would you dismiss some of the discussions around shadow Fed and
+    all of that is simply palace intrigue and not necessarily affecting what would
+    happen on the Fed. Are you concerned about that.
+
+[00:05:08] SPEAKER_02
+    You know ultimately what I'm concerned about is the two mandates Congress gave us
+    full employment price stability. There's work to do there. That's where all of my
+    focus is. And the Federal Reserve is an institution. It weathers a variety of
+    different points in time ultimately because we only think of one thing how our work
+    can further the American people. In their lives and livelihoods and how we do that
+    through our congressional mandated goals. So that's what we think about. We've had a
+    durable history since 1913 and I would consider that to be continuing to do our job
+    well.
+
+[00:05:40] SPEAKER_01
+    President Daly one argument we've heard to reduce interest rates sooner than maybe
+    say the fall as you indicated is that basically the labor market right now is no
+    longer a source for inflation. And with that in mind there is space to reduce
+    interest rates because the Fed believes that the policy rate is still restrictive.
+    Does that not convince you enough right now.
+
+[00:06:00] SPEAKER_02
+    Not completely because remember inflation has been above our target for some time.
+    Well below above our target during periods of time. And there's a sense where people
+    really want us to get that down. Inflation is a tax on people. And every time we let
+    people continue paying that tax it erodes their well-being. So I'm very focused on
+    getting inflation down to 2 percent. Us being sure that we're on that sustainable
+    path as long as the labor market doesn't show signs of weakening is really
+    important. So you have to make a view. You have to have a view about what you think
+    tariffs will do to inflation. Now my own view is that they will potentially raise
+    inflation. That's my modal outlook. But they should dissipate over the period. It's
+    not going to be something that builds into inflation expectations and and thus we
+    really have to lean against it. But we can't just be assuming we know just because
+    that's our modal outlook. We have to really collect the information and understand
+    remember data dependence isn't a backward looking activity. It's a forward looking
+    activity. Right now we're looking forward by talking to our contacts and they still
+    feel uncertain about what they will do. They're going to try to pass some along. But
+    they as you as a number of people you've had on your show have mentioned firms don't
+    have all those abilities whether they're managing their brand or just they have
+    exhausted consumers who can't take any more. That's what we're waiting to find out.
+    But I don't think we're behind in our waiting. We pop policy in a good place. The
+    economy is in a good place. And that's what we'll get. Continue to monitor President
+    Daley.
+
+[00:07:30] SPEAKER_00
+    How much of a lesson was it last year when the Fed cut by a hundred basis points
+    only to see long term yields rise significantly in the face of growth and inflation
+    expectations. Is that something that you worry about could happen now.
+
+[00:07:43] SPEAKER_02
+    You know really. Financial markets are an input to our to my decisions not an output
+    that I'm worrying about. And ultimately we want to see financial conditions align
+    with what we're trying to do for the economy and we'll adjust as needed. But you
+    know we make policy. There's many Things that affect yields. We make policy that we
+    believe will be with the lags in monetary policy supportive of both of our goals.
+    And so I haven't don't spend a lot of time wondering what the bond market will do
+    especially given there's so many things going on in the bond market right now. It's
+    been quite volatile. So really it's about what financial conditions overall do and
+    what does that do to growth and activity and inflation. Does it restrain it or or
+    support it. And that's that's where my focus is. So is it an input to actually 19 of
+    us. And we don't think about who is in what role. It's really how do we debate
+    discuss bring our best thinking and our best disagreement to bear so we can make the
+    right decision at the right moment for the people we serve.

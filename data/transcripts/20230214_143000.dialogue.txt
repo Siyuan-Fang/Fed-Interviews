@@ -1,0 +1,455 @@
+# 20230214_143000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 58 turns
+# audio 00:22:02 | processed in 100s (13.2x real time)
+# generated 2026-08-13T23:30:35+08:00
+
+[00:00:00] SPEAKER_00
+    Your response to that CPI print we got a little bit earlier.
+
+[00:00:02] SPEAKER_01
+    It's about as expected. Inflation is normalizing, but it's coming down slowly. And I
+    just think there's going to be a lot more inertia, a lot more persistence to
+    inflation than maybe we'd all want. Part of that is still COVID factors, excess
+    money in people's pockets, supply chain issues in places like cabinets and
+    switchgears. Part of it is business factors. There are businesses out there still
+    trying to recover lost margin. But I think the biggest thing is that after the
+    experience of the last couple of years, businesses have now understood that pricing
+    is a lever again. And as I talk to the folks in my district, I'm hearing people
+    still out there pushing price and trying to test where the levels of inelasticity
+    really are.
+
+[00:00:43] SPEAKER_00
+    So one thing we've heard from Fed officials, including the chairman, is that the
+    disinflationary process has started. Is that something you agree with? Do you see
+    much evidence of that? And where do you find that evidence? Well, if you look at the
+    12-month numbers, you can see they peaked.
+
+[00:00:56] SPEAKER_01
+    Several months ago, and they're coming down steadily. But that's one part of the
+    puzzle is inflation coming down. The other part is actually hitting our target. And
+    so it's going to take a while to get to there.
+
+[00:01:06] SPEAKER_02
+    Do the latest data that have come in, not just today's CPI, but the jobs report, et
+    cetera, change your view of how far the Fed will have to go beyond perhaps what was
+    in the SEP for December? And does it change your view of inflation dynamics?
+
+[00:01:24] SPEAKER_01
+    Well, I try not to get too wound up. In any particular data read, particularly a
+    January data read, large seasonality factors, all that sort of stuff. But I do think
+    what we're now in a position to do is to react to multiple months of data as they
+    come in. We may or may not choose to take rates up further if inflation continues to
+    persist. But we'll have to see what happens.
+
+[00:01:46] SPEAKER_02
+    Well, based on what you're seeing right now in terms of the path of inflation, the
+    dot plot said 5.13 percent in December. Do you think that's enough?
+
+[00:01:57] SPEAKER_01
+    I think we'll see. We're going to get a PC at the end of the month, another CPI
+    before the next meeting. And then I think as the meetings go on this year, we'll see
+    what happens to inflation. If inflation settles, maybe we don't go quite as far. But
+    if inflation persists at levels well above our target, maybe we'll have to do more.
+
+[00:02:13] SPEAKER_02
+    Do you think that maybe you and the markets are on a different time frame? You're
+    going meeting to meeting and they're looking out towards the end of 2023 saying you
+    should be cutting rates by then?
+
+[00:02:25] SPEAKER_01
+    I'm not sure I understand markets. You guys are much better than I am. I'm very
+    focused on what's happening in the demand in the economy. I'm very focused on what's
+    happening to inflation. And I think the way to think about my view on on rates is
+    where inflation to persist. We might have to do more inflation doesn't persist.
+
+[00:02:42] SPEAKER_00
+    Maybe not. How do financial conditions factor into that call into that view? How do
+    you think about financial conditions? Well, there's lots of definitions of
+    financial. How would you define it?
+
+[00:02:52] SPEAKER_01
+    I think that as we raise rates. The market and all markets, you know, sort of
+    respond to how we're doing thing in the path that we forecast. There are people who
+    are out there saying financial conditions are back where they were a year ago. And I
+    say, I don't know, it looks like rates are higher than they are a year ago.
+    Certainly, if you're trying to get a mortgage, that's what you think. And so the
+    financial markets make their forecasts and, you know, lending conditions, whatever,
+    work off of that. I think you can try to manage it, but I'm in the world. I've tried
+    to define your response function, try to live to your response function, and I think
+    markets will catch up to what you're doing.
+
+[00:03:30] SPEAKER_00
+    If we can dig a little bit deeper, we've had a decent equity market rally here
+    today. Credit spreads are, I think, something like 200 basis points tighter than the
+    wides of of last year. Do you see that as complicating your ability to tighten
+    financial conditions and bring inflation back towards target? Is it something that's
+    on your mind a lot? I think trying to manage markets,
+
+[00:03:49] SPEAKER_01
+    at least for me, is a fool's errand. And so I'm in the world of trying to manage
+    what we can control. If demand stays hot, if inflation comes in elevated, have rates
+    move more. There are lots of other scenarios of what happens in the economy, and
+    we'll respond to those.
+
+[00:04:03] SPEAKER_02
+    Well, one of the questions that people are asking is, does it make it harder? Is the
+    market pushing back against you, and do you see inflation maybe stickier because of
+    that? And is it a question of you have to raise rates higher or leave them in place
+    longer and wait for the cumulative weight of tightening to hit?
+
+[00:04:24] SPEAKER_01
+    Well, I think there's a very good case for leaving rates higher for a longer period
+    of time to allow that tightening to hit. I do think the lesson of the 70s was very
+    clear, which is don't give up too early. And anything I've read, and I've talked to
+    lots of other people who seem to have understood that market, they say, you know, if
+    you go back to the Arthur Burns years, it was raise rates, economy weakens lower
+    rates, inflation comes back stronger, raise rates, economy weakens more lower rates.
+
+[00:04:51] SPEAKER_00
+    That doesn't seem like a path that makes a lot of sense. Does history weigh on you?
+    When you refer back to the 70s, do you really feel the weight of that?
+
+[00:04:57] SPEAKER_01
+    I've done a lot of reading about it, and I think for better or for worse, we've got
+    a really good episode where our predecessors did the right thing and got inflation
+    back under control. And I think that's certainly an aspiration for me and for us.
+
+[00:05:10] SPEAKER_00
+    You understand the view of market participants that when they hear things like the
+    disinflationary process has started, they get the sense that we're moving away from
+    that language, that we want to learn from the lessons of the 1970s, we want to be
+    tighter for longer. They see that as new information. The first step. And you'll
+    hate this word. The first step towards a so-called pivot. Why isn't it that? Why
+    isn't this a pivot? The first step towards what? By acknowledging the
+    disinflationary process has started, for some people, market participants that speak
+    to us on a daily basis, they view that shift in language as a step away from the
+    Chairman Powell address we got in Jackson Hole, Wyoming, which was eight minutes
+    down the camera, super blunt. It's going to be pain. It's going to be painful. But
+    if we don't do this, it's going to be even more painful. Four or five months later,
+    with an equity market. Four or five months later, with an equity market. And a bit
+    of deceleration in inflation data, it's now the disinflationary process has started.
+    And that's the focal point for so many people. Why isn't that the first step towards
+    a pivot that says, okay, we can back away?
+
+[00:06:08] SPEAKER_01
+    Shoot, I just try to keep it simple for myself, which is nobody really knows how
+    inflation is going to play out over the next year, over the next two years. And so I
+    think what I can do is talk about how I think about it. The way I think about it is
+    if inflation stays elevated, if it persists, we'll have to. We'll have to do more.
+
+[00:06:25] SPEAKER_02
+    Well, you struggle with what the markets are thinking, but you're probably very good
+    on what companies are thinking because, of course, that's your background and you
+    talk to CEOs all the time. What are companies thinking? You mentioned that some are
+    still pushing the envelope on prices. But what's their outlook for growth and
+    particularly employment and wages over the next six to nine months?
+
+[00:06:48] SPEAKER_01
+    So the way I put it is everybody's got a recession playbook. It's in the drawer.
+    They've taken it out. They've dusted it off. They've updated it, right? They have a
+    very clear sense of if things were to turn south, what they'd do. For the most part,
+    they haven't turned the pages of the playbook. And the reason they haven't turned
+    the pages is that their business actually remains pretty sound. Now, that's not true
+    if you're in mortgage lending. That's not true, obviously, recently in the tech
+    world. But in most of the businesses I talk to, it's still not the point where they
+    pull that. And part of it is they've really fought hard for 18 months to get
+    workers. And they're really reluctant to shed workers. If it turns out. If it turns
+    out that they didn't need to. And so I think there's still a reluctance. And when
+    you see things like the recent jobs report or some of the consumer spending data
+    we've seen for January, you start to see that in the business's actual demand set.
+    And they're saying we're not there yet. But, of course, we all know the world could
+    turn and they could get there. I just don't think they're there yet.
+
+[00:07:42] SPEAKER_02
+    Well, that brings up an important question about your reaction function. When you're
+    predicting that unemployment is going to rise significantly because you're trying to
+    clamp down on demand. Right. And if it doesn't happen, how do you incorporate that
+    into your thinking about where you are?
+
+[00:08:00] SPEAKER_01
+    Well, I think we've taken rates to where we've taken them. We've signaled or at
+    least I've signaled that if inflation persists, I'll continue to respond
+    appropriately. You do know that there are long and variable lags with rates. And so
+    you're watching the demand side, not because the objective is to manage demand, but
+    because the objective is to manage inflation. And so you're looking for signals that
+    inflation comes down. You're looking for signals. Demand is weakening, softening in
+    places where that would be relevant to inflation coming down.
+
+[00:08:29] SPEAKER_00
+    And you play it out. Can you explain long and variable lags to us? Because some
+    people have come on in the last 12 months and they've said to Mike, they've said to
+    myself, to Lisa, to Tom on Bloomberg TV and radio and said they're not that long at
+    all. They're pretty short. Financial conditions will price it all in immediately.
+    They'll tighten and you'll feel it pretty quickly. Are they that long? Are they that
+    variable? You didn't like financial
+
+[00:08:49] SPEAKER_01
+    conditions a second ago. And so we'll work on that. I do think we've seen in a
+    number of sectors, particularly interest sensitive sectors, particularly sectors
+    where the strength of the dollar matters. You've seen demand move very, very quickly
+    and well before we started increasing rates, mortgage rates increased. And that, of
+    course, meant the lag in that sector was less than the world where we used to hide
+    what we're doing. Yeah. On the other hand, if you go in lots of other places, think
+    health care for a second, a big part of the economy. It's not at all clear that the
+    rate stuff we've done or doing is having that much impact on demand. I think that's
+    where it takes. More time. And the what the studies I've seen suggests that there's
+    a period of time to go from raising rates to the impact on demand. But I think the
+    real issue here is from impact on demand to impact on inflation. And that's really
+    when you talk about the long and variables to inflation. And then I get back to
+    where I started. And I would just say, you know, there's the sales department, the
+    finance department, the finance department loves raising prices because, you know,
+    it's the fastest way to move the bottom line. The sales department historically has
+    been very nervous about doing it, either because of incentives or market. Share
+    whatever. After the experience, the last couple of years, the finance department has
+    a lot more sway in that conversation than they used to.
+
+[00:10:00] SPEAKER_00
+    So how would you characterize the balance of risk at the moment with all of that in
+    mind that it's tremendously difficult to confront as a policymaker? Chairman Powell
+    said repeatedly a few times last year that the risk of doing too little outweighed
+    the risk of doing too much. Is that still the case? It is for me.
+
+[00:10:13] SPEAKER_01
+    I mean, we're still in a three point four percent unemployment economy with
+    inflation, depending on which measure you want to look at a well over our target
+    five, six, six percent on a 12 month basis. It feels to me like the risk is on the
+    inflation side at this point rather than the economy side.
+
+[00:10:29] SPEAKER_02
+    We are talking with Richmond Fed President Tom Barkin on Bloomberg Television and
+    Radio. Thank you to all of our viewers and listeners around the world. What is your
+    view in terms of the growth outlook at this point? It seems like we went through a
+    phase of recessions inevitable. Then we're going to have a soft landing. You have
+    people saying no landing. Where do you come down
+
+[00:10:52] SPEAKER_01
+    on all of that? You know, I keep trying to look at past recessions or past economic
+    down, you know, tightening cycles and ask the question of which this is most like.
+    And, of course, the ones that are most recent in our memory are all recessions where
+    something winged in from left field, whether that be 9-11 or the financial crisis or
+    the pandemic. And so I think we may be looking at it more like the one that I
+    remember back in the early 90s where there was a tightening cycle. And different
+    sectors. We've got to hit one at a time. It seemed like much more of a rolling
+    situation. And so the overall numbers perhaps aren't going to be as negative. Again,
+    I'm assuming nothing comes in from left field, but aren't going to be as bad as the
+    ones we remember from two years ago or 15 years ago. But we'll see.
+
+[00:11:40] SPEAKER_02
+    Well, when you sit down on March 22nd with your new projections for the economy, are
+    you marking up growth? Are you marking down growth? What do you think is going to
+    happen?
+
+[00:11:50] SPEAKER_01
+    I've got a month before I need to make those projections. And I'm teasing. But I'm
+    quite serious about it. We have a real serious process. We run multiple models on
+    this. We take in all the most recent data. We will get another jobs report, one
+    perhaps with less seasonality impact. We'll get another PCE and a CPI. And so I
+    wouldn't want to front run our team and our models on that forecast.
+
+[00:12:09] SPEAKER_00
+    Just in terms of risks around the view already projected from December, upside risks
+    for growth, for inflation, for the terminal rate. How are you thinking about things
+    currently?
+
+[00:12:18] SPEAKER_01
+    Well, the biggest surprise has been the jobs market. I mean, the jobs report we got
+    a couple of weeks ago was quite significant. And much stronger than what I had
+    anticipated. And so the question in my mind is going to be, are we going to get
+    another one like that in February? Or are we going to get something in February that
+    revises, corrects, moves it down? So I think that's really the key thing I'm looking
+    at in terms of growth.
+
+[00:12:38] SPEAKER_00
+    It's been surprising for all of us to see unemployment come lower. There was a take,
+    I think, last year. Mike, you and I talk about it all the time. This is the Fed's
+    job. They need to get unemployment up to get inflation down. And it sounded ugly. It
+    was brutal. It was difficult to communicate as a policymaker. Do you still see it
+    that way? Yeah. Do you need to get unemployment up to get inflation down? I say we
+    need to get inflation down to get inflation down.
+
+[00:13:00] SPEAKER_01
+    And what I mean by that is, you know, our tools work on demand. They work on lots of
+    various things. But the key to this whole thing is getting inflation down. I don't
+    start with unemployment. I start with inflation. And we'll see what happens on the
+    employment market. We're still at 3.4% unemployment. That's a historically low
+    number. You're talking 1969. And before that, you know, 1951. And so, you know,
+    there's been a lot of talk. There's been a lot of talk about the jobs market, so
+    far, quite strong. We'll see what happens.
+
+[00:13:28] SPEAKER_02
+    Are people in the companies in the Richmond district telling you that they are still
+    having trouble finding people, or has that eased?
+
+[00:13:36] SPEAKER_01
+    It's not as desperate as it was a year ago, or a year and a third ago. But it's
+    still very tight. On the professionals, though, I think that has kind of loosened.
+    Some of the layoff announcements recently have sort of hit home. People trying to
+    hire tech workers are having an easier time doing it. For the frontline service
+    workers, still very tight. But people are getting by, whether it's lower service
+    levels or not cleaning the hotel room every day. The place that's still screaming
+    tight is skilled trades, construction, nurses, truck drivers. We just don't have as
+    many as we need. Demand in a lot of those places remains elevated. And folks are
+    really struggling to find those folks. That's really where it's the tightest.
+
+[00:14:16] SPEAKER_02
+    Let me ask you about the balance sheet. It's been running in the background. It's
+    been paint drying. But there have been concerns. Concerns expressed in the short-
+    term money markets, and we're still seeing a lot of money put back into the repo
+    facility. Is it working the way you want it to? Are you getting the results that you
+    want? Or is this also a case where the markets are not reflecting necessarily what
+    you're trying to accomplish with QT?
+
+[00:14:41] SPEAKER_01
+    I think we did a bunch of actions we thought important at the time in terms of
+    stimulus and supporting the markets back in 2020. We're now trying to unwind that. I
+    think it's important. I think it's important. I think it's important. I think it's
+    important. I think it's important. I think it's important. I think it's important. I
+    think it's important. I think our primary tool is the rate tool. It's not the
+    balance sheet tool. The objective is to unwind the balance sheet expansion that we
+    did and do it in a way that doesn't change any focus on our primary tool, which is
+    the rate tool. You guys still seem to be focused on the rate tool, so I think so far
+    so good.
+
+[00:15:10] SPEAKER_00
+    We're focused on the balance sheet, too, so let's stay there. I'm sure you're
+    pleased that people see it as paint drying, but it's not. It wasn't just an
+    objective to get the balance sheet up. You were looking for a consequence from doing
+    that. You said the objective was to get the balance sheet up. You said the objective
+    was to get the balance sheet down. Are you not expecting there to be a consequence
+    there?
+
+[00:15:27] SPEAKER_01
+    First of all, the analysis of the impact of balance sheet movements is unbelievably
+    difficult, arcane, opaque, and tortured. I've really struggled, as I've come into
+    this, to come to ground to it. Where I've landed is it's got to be symmetric. If you
+    believe that adding to the balance sheet does something, then you've got to believe
+    that shrinking the balance sheet does something else. I've got no question about
+    that. I do believe that on both the expansion side. and the reduction side, it's a
+    lot smaller than some of the estimates you'll see. People talk about the impact of
+    buying more bonds. There's also a signaling effect when you're buying. I think the
+    signaling effect may actually outweigh the impact of buying the bonds, the signaling
+    effect in terms of when you would finally raise rates or whatever. When you're
+    shrinking the balance sheet, there's a shrinkage effect, and then there's a
+    signaling effect. The shrinking effect, of course, I would say is parallel to the
+    expansion. And then the question is, what is the signaling? The signaling tends to
+    be a reduction. It's not a reduction. It's not a reduction. It's a reduction around
+    liquidity. That's the conversation that gets raised. I just would come back and say,
+    compare today's balance sheet to 2018 or 2019's balance sheet. It's still so much
+    larger that I have trouble seeing that liquidity is actually being driven by what
+    we're doing right now.
+
+[00:16:38] SPEAKER_02
+    Back at home, what worries the people of the Richmond district? I mean, we have the
+    idea of a possibility of recession. We've got what's going on with energy prices
+    because we don't know what's happening in Ukraine. There's this whole idea of the
+    debt limit leading to a default. There's this whole idea of the debt limit leading
+    to a default. There's this whole idea of the debt limit leading to a default. How
+    much are people in your area focused on those things?
+
+[00:16:58] SPEAKER_01
+    What I hear over and over and over again is that people hate inflation. And that's
+    what they're focused on. I mean, people hate inflation because it seems unfair. I
+    mean, you get a raise, and then you spend the money you just got at the gas pump. It
+    feels arbitrarily taken away, creates uncertainty. And it's just exhausting. It's
+    exhausting to shop around for better prices. It's exhausting to defend your prices
+    to a... To a customer. And so people are really excited about the prospect that we
+    might get inflation under control. But you don't have to look much beyond the
+    sentiment indices to see what people think about inflation. And that still is the
+    overwhelming conversation we're having.
+
+[00:17:35] SPEAKER_02
+    I have to ask you this. It appears that at the Federal Reserve, you're going to be
+    in the market for a new vice chairman. Lael Brader, what does she bring to the Fed
+    and to the Open Market Committee? How would you characterize her tenure?
+
+[00:17:50] SPEAKER_01
+    Well, I don't know what will or won't happen. I mean, I don't know what will happen.
+    I mean, obviously, if she's going to be in the White House, she's going to be an
+    asset. I know she will be. I mean, I know she will. She's going to bring some new
+    business from the administration. But Lael's an asset. I mean, she's very smart.
+    She's very capable. And she's an asset to us. And if she does something else, I'm
+    sure she'll be an asset there.
+
+[00:18:03] SPEAKER_02
+    She's been seen as one of the doves on the board. Is there such a thing, and was
+    she?
+
+[00:18:09] SPEAKER_01
+    We have 19 really, really capable people on the committee, and I listened to every
+    one of them because every one of them brings a unique view, and as we've learned in
+    the last few years, people's views change as the data comes in. And so, I don't
+    know. And so, you know, I've got colleagues that you might think are doves who might
+    go the other. I mean, I think so. It's I think people take the job very seriously
+    and they're very genuinely interested in landing the plane on whatever is actually
+    the situation in the moment, as opposed to I'll call it a pre-existing leaning.
+    There's really any dissent.
+
+[00:18:41] SPEAKER_00
+    Why is that?
+
+[00:18:45] SPEAKER_01
+    You mean dissents or dissent singular, because I have the privilege of sitting in
+    the meeting and there's lots of points of view that are phrased. So I wouldn't be
+    confused about the idea that there aren't a lot of different points of view.
+
+[00:18:58] SPEAKER_00
+    Give us a bit more clarity on that, because from the outside looking in, sometimes
+    it feels like groupthink. There aren't people that come out that say, I disagree
+    with the decision and this is why it's incredibly rare, particularly from the board.
+    How much of that is actually taking place inside the building around these decisions
+    that we're just not aware? Why isn't this groupthink?
+
+[00:19:16] SPEAKER_01
+    Well, I spend my time every six weeks, seven weeks per meetings. I go into the
+    market. I don't spend a lot of time in my building. I'm trying to figure out as best
+    I can what's happening in the economy from people who are participating in it. I try
+    to come up with my own points of view in terms of, you know, what's happening to
+    economic conditions and where we ought to go with policy. And I show up with my
+    points of view. And then every time I go there, I learn something. And I learn from
+    people who are doing the exact same thing with their own independent views. I think
+    that's what I'm trying to do. I think that's what I'm trying to do. I think the
+    structure of the system is very well set up to gather independent views. And then,
+    of course, the meetings are very well led in an effort to put those on the table and
+    try to land on a place where, you know, you can get some version of a consensus.
+
+[00:19:58] SPEAKER_02
+    One of the things people have been critical of is that there are 19 members of the
+    Open Market Committee who are speaking all the time. And it can be confusing to
+    markets and to the public. Do you see that as a valid critique?
+
+[00:20:13] SPEAKER_01
+    Well. Well, I'm privileged to be here, so I guess if I say no, then I'm asking you
+    why I'm here. You're the only one that's allowed to come back regularly every day.
+
+[00:20:19] SPEAKER_00
+    If I have more interviews, I'll pass it on. Exactly.
+
+[00:20:24] SPEAKER_01
+    I see a huge part of my job as trying to translate what we do into the district that
+    I serve. And so, like I said, I really am on the ground all the time. I'm doing
+    chambers of commerce in small cities. And I think there's a real thirst for
+    understanding. And I think there's real value to the people. And I think there's a
+    real value to the people in our community hearing from and understanding people who
+    they think are actually rational, not, you know, people from Washington, if I can
+    put it that way. And so I think there's huge value in that. You guys choose to cover
+    it. I'll leave it to you whether that's the right thing to do or not. But I don't
+    see it as getting out of the mess. I see it as actually talking to
+
+[00:21:01] SPEAKER_00
+    the constituents in my district. Just one final question. And you've been incredibly
+    gracious with your time. So thank you for that, Tom. It's the third year of pandemic
+    economics. China's reopening. I feel like the consensus has been dead wrong every
+    single year on every. Major issue as we go into the third year. All of that of all
+    of this. How are you thinking about that challenge as a policymaker? Is there
+    something you're hesitant on drawing too many conclusions on too prematurely?
+
+[00:21:24] SPEAKER_01
+    Right. I think we're normalizing, but you can't ignore the impact of the pandemic
+    that the pandemic is still having in the economy. Some of the things we've talked
+    about businesses reluctant to shed workers because of the history shortages and
+    switch gears in cabinets, a trillion plus and excess savings still out there. The
+    infrastructure bill still being. Deployed. All of these things are if I could call
+    it, you know, not normal artificial things that are in the economy today that
+    weren't in the economy three years ago now for me or for us, you have to take it as
+    a given and so you try to make policy against the economy you've got not the economy
+    you wish you had, but I think for sure you still got that in the economy.

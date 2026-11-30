@@ -1,0 +1,141 @@
+# 20231120_170000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 21 turns
+# audio 00:06:42 | processed in 34s (11.7x real time)
+# generated 2026-08-13T23:45:07+08:00
+
+[00:00:01] SPEAKER_00
+    So, the market's seeing a little bump starting off this shortened trading week as
+    Wall Street banks on signs that the Fed is done hiking rates. So, enter President
+    and CEO of the Richmond Federal Reserve, Thomas Barkin. He's a voting member set to
+    set monetary policy next year. So, first, thanks for joining me. Secondly, the
+    market says the Fed's done hiking this year and believe we could see a 100 basis
+    point cut next year. Where do you stand?
+
+[00:00:29] SPEAKER_01
+    Well, I don't think this is a big time for forward guidance on rates. I'm reacting
+    to inflation. And if inflation ticks up, that makes the case to do more. If
+    inflation comes down naturally, that doesn't. And so, we'll see what happens to
+    inflation.
+
+[00:00:44] SPEAKER_00
+    So, do you believe that we're seeing more than inflation come down naturally? I
+    mean, CPE, PCE inflation, your favorite rate, is at 3.7% for core and 3.2% or 3.4%.
+
+[00:00:56] SPEAKER_00
+    Yeah. Is that slowing that you would like to see? Is that it?
+
+[00:01:02] SPEAKER_01
+    Yeah, the overall and the core numbers are both coming down nicely. Now, if you look
+    underneath them, what you'll see is a lot of it is goods coming down at a time when
+    rents and services are still up. And some of that's payback from the increases we
+    saw during the pandemic era. I'm out in the market all the time. Edward, you've been
+    out with me. And I like to do a little exercise where I ask a group of small
+    businesses at a chamber of commerce. What are you doing with prices going forward?
+    And we're still in a place where half of them are at least telling me that they're
+    taking prices up at higher than pre-COVID levels. We'll see if that actually
+    happens. But that's still what I'm hearing on the ground.
+
+[00:01:40] SPEAKER_00
+    So, the Fed chairman has said that rates will be higher for longer, regardless of
+    another rate hike or not. How long, in your mind, is higher for longer then?
+
+[00:01:51] SPEAKER_01
+    Oh, gosh. It depends on how the economy evolves and, in particular, demand and
+    inflation. Certainly, I don't have an objective that looks like have interest rates
+    be up or down. My objective is maximum employment and stable prices. And so, you
+    know, I'm focusing on getting prices back to the 2% target. And if you can get
+    convinced that that's where we're headed, then that takes the pressure off of rates.
+    But in my mind, it doesn't start with rates. It starts with inflation.
+
+[00:02:18] SPEAKER_00
+    So, what are those markers for you then? Is there a number on inflation it has to
+    be? Is there a number on the unemployment rate where it has to be? what are those
+    markers?
+
+[00:02:29] SPEAKER_01
+    Well, I think inflation convincingly coming back to target. That's my marker. And
+    you can get there a lot of different ways. But I'm still looking to be convinced
+    that price setters in this economy have gotten back to where they were three or four
+    years ago, which was an understanding that above normal price increases just weren't
+    a management lever.
+
+[00:02:47] SPEAKER_00
+    So why doesn't the market then believe the Fed when they say, you know, higher for
+    longer and and you're going to tackle inflation? The market seems to believe, you
+    know, not only are you done this year, but there will be cuts next year. So is there
+    a problem with what's what's the disconnect? Is it forward guidance problem? Why
+    isn't the market believing what they're hearing?
+
+[00:03:09] SPEAKER_01
+    Well, we've been having this conversation now for well over a year. Markets have
+    been pricing in rates cuts faster than a lot of the forecasts in the Fed. You know,
+    I prefer to think of it as different forecasts on the economy. And if you're more
+    optimistic on inflation, than I am, or you're more pessimistic, you know, on the
+    core economy, maybe that leads you to a different path. You know, I can just tell
+    you what I think, which is, I see inflation being stubborn. And that means that
+    makes the case for me for being higher for longer. But other participants in the
+    market have different forecasts.
+
+[00:03:40] SPEAKER_00
+    So is this isn't the market leading the Fed, you guys would still raise rates, or
+    you would vote still for a rate increase, should you see it in the data, regardless
+    of the volatility that it would cause?
+
+[00:03:53] SPEAKER_01
+    Well, you're assuming it's not. I think at that point, that markets wouldn't see the
+    same data that I'm seeing. So I think by the time you get to that point, a lot of
+    data will come in, even before the next meeting, we're going to get a whole nother
+    round of basically all the data we get. So the data comes in, we adjust, markets
+    adjust. That's what you've seen happen in 2023. And I presume that's what you'll see
+    happen in 2024 as well.
+
+[00:04:13] SPEAKER_00
+    Yeah, President Bargain, you recently said that the UAW agreement could cause
+    another round of labor cost pressure. First of all, what was the first round that
+    you saw? And are you worried that this is a wage price spike?
+
+[00:04:27] SPEAKER_01
+    Well, I wouldn't get carried away characterizing it. What I'd say is we saw all of
+    the wage pressures that came during the shortages of the pandemic. Where we are
+    today is professionals. It feels very much like the economy we had before COVID. You
+    know, you've had layoffs and a lot of support and overhead functions, big tech
+    companies and the like. The skilled trades, that's really still where you're seeing
+    a lot of wage pressure. And so in the aftermath of the W settlement, I'm hearing
+    people say, of course, they're having to face questions of, is this going to happen
+    in my shop too? And we'll see where that lays out. But, you know, obviously people
+    do look at other companies when they're looking at wages. They also look at prices
+    when they're looking at wages. And we'll see where it comes out. I'm not seeing big
+    following at scale yet. I'm just saying that's something to keep an eye on.
+
+[00:05:19] SPEAKER_00
+    I know you have somewhere to be, but I'm going to ask you this. Have we hit that
+    soft landing? Do you think they've nailed it? Or are we not quite there yet?
+
+[00:05:28] SPEAKER_01
+    Well, it's bad karma to try to get out too far in front of yourself. I do think the
+    data has come in a very nice way over the last several months. The economy is still
+    growing. Unemployment is still at 3.9 percent. And as you showed a little bit ago,
+    inflation does seem to be settling. So all that's good. But the job's not done. And
+    so you have to keep on until you get the job done. And we'll see where we land.
+
+[00:05:52] SPEAKER_00
+    In 30 seconds or less. So the stronger GDP, does that give you pause at all about
+    going forward?
+
+[00:06:00] SPEAKER_01
+    Well, the numbers are remarkable in the third quarter. But on the ground, I'm not
+    hearing that kind of frothiness. And I've said this publicly, of course. What I'm
+    hearing is a normalizing economy. And a good way to look at it is year over year
+    consumer spending growth, year over year retail sales. Those numbers look much more
+    like trend numbers than they do like the frothy numbers you would see in the third
+    quarter. And so I'm just assuming those third quarter numbers are payback for a weak
+    spring. And so I'm expecting a much more. Normal set of growth numbers going
+    forward. Certainly not what we saw in the third quarter.
+
+[00:06:33] SPEAKER_00
+    President Thomas Barkin, thank you very much for your time. I really appreciate it.
+    Your insights, obviously spot on. A very important voice in the markets. Thank you
+    for your time.
+
+[00:06:42] SPEAKER_01
+    Thanks, Edward.

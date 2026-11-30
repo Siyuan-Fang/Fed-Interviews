@@ -1,0 +1,188 @@
+# 20240205_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 23 turns
+# audio 00:12:27 | processed in 44s (17.1x real time)
+# generated 2026-11-30T10:06:48+08:00
+
+[00:00:00] SPEAKER_00
+    And good morning to all of our Bloomberg television and radio audience around the
+    world. I'm Michael McKee. Joining me now, Austin Goolsbee. He is the president of
+    the Chicago Federal Reserve Bank, and we can get his reaction to an awful lot of
+    news in the last 72 to 48 hours. First, let's dive right into it with last night's
+    appearance. Chair Powell suggested again that March would be too early to cut rates.
+    You wouldn't have enough data to justify that at the time. Do you agree with him?
+
+[00:00:31] SPEAKER_01
+    Well, Michael, you know my thing is I never like tying our hands ahead of meetings
+    when you got weeks of data coming through. It feels like the economy's been quite
+    strong on the growth front. You got big jobs numbers. You got big GDP numbers better
+    than expected. But at the same time, we've had inflation better than expected, too.
+    If you look over the last seven months, we've had seven months of really quite good
+    inflation reports right around the corner. Or even below the Fed's target. So if we
+    just keep getting more data like what we have gotten, we're well on the I believe
+    that we should well be on the path to normalization.
+
+[00:01:15] SPEAKER_00
+    Well, I understand you don't want to tie yourself down. But is there really much of
+    a chance of a March move? The markets think now 18% and some people think that's
+    even high.
+
+[00:01:26] SPEAKER_01
+    Well, look, Michael, as I say, all we need to do is keep getting information like
+    what we've been getting for the last seven months where inflation on a flow basis is
+    absolutely under control and is is in the range of of our Fed target. And if we keep
+    getting strong quantity numbers, that is to say jobs numbers, GDP numbers, growth
+    numbers, while inflation goes down in the conventional view, that's not really
+    supposed to happen. So that would we'd have to be entertaining the possibility that
+    we're entering a period like the mid to late 90s where you had productivity growth
+    faster than than expected, faster than trend. And that opens up some new
+    possibilities.
+
+[00:02:17] SPEAKER_00
+    Scott Pelley of CBS last night said that Powell suggested that rate cuts would
+    likely be a quarter, maybe a half of a percentage point at a time. That doesn't
+    appear in the transcript was a half percentage point at a time. Is that a half
+    percentage point cut discussed at the meeting?
+
+[00:02:35] SPEAKER_01
+    As you know, we don't report on what's discussed at the meeting until the transcript
+    comes out. The our standard way to think of it from the FOMC is somewhat like what's
+    in the summary of of economic projections, the SEP, which comes out every quarter.
+    And the last time that came out in December, you saw that the median member of the
+    FOMC thought there would be three rate cuts, i.e. seventy five basis points for the
+    year twenty twenty four.
+
+[00:03:08] SPEAKER_00
+    Is there a situation other than perhaps a recession or some sort of market failure
+    where you would consider a fifty basis point cut?
+
+[00:03:16] SPEAKER_01
+    Well, look, I just think we you get the data and and you respond to the data in its
+    totality. So it's I don't think it makes sense to speak. I don't think it makes
+    sense to speculate about hypotheticals of what would happen to make the rate cuts be
+    different than what they have been in the past.
+
+[00:03:39] SPEAKER_00
+    Three percent growth, three point seven percent unemployment, two point nine percent
+    PCE inflation. The Fed discussing rate cuts. Is this a soft landing?
+
+[00:03:50] SPEAKER_01
+    Can you declare victory? I mean, in twenty twenty three by the met by the measures
+    of the dual mandate, which is to say maximize employment and stabilize prices. That
+    was a big deal. I mean, that was a big deal. That was a big deal. That was a pretty
+    good year for twenty twenty three. One of the better dual mandate years that we've
+    seen in some time. You never want to declare victory. The central banker's job is to
+    remain paranoid about everything because there are external shocks. There are a
+    whole lot of things that can go wrong. But we definitely made progress on the side
+    of the mandate where we had been failing. You know, the inflation rate was way
+    higher than than where we wanted it to be. And as I say, for the last seven months,
+    we've been at or below the two percent annualized rate. So we just need more months
+    like that.
+
+[00:04:40] SPEAKER_00
+    That's in the PCE index. But CPI, especially core CPI, the Cleveland and Dallas
+    Fed's trimmed means the Atlanta Fed's sticky wage price index have all been running
+    faster and hotter than PCE. Is there an underlying inflation issue that maybe your
+    measures not picking up?
+
+[00:04:59] SPEAKER_01
+    No, I don't think so. They're if we get down into the weeds, the different measures
+    of inflation measure different things. And so categories like health insurance are
+    better tracked in the PCE measure of inflation than they are in the CPI. And the PCE
+    measure allows consumers to adjust to the prices and change their their mix of of
+    what they're buying. That's why the Fed has chosen the PCE as where it is. The PCE
+    is where they want to get to two percent. The only thing I would like to emphasize
+    is the Fed's goal is not two percent inflation on a Cleveland trimmed mean CPI or or
+    something like that. They make clear PCE is the measure that we're trying to hit two
+    percent. And in CPI equivalent, that's it's going to be a little bit higher as a run
+    rate on that measure.
+
+[00:05:58] SPEAKER_00
+    Now that you've had time to think about it, what do you make of the equation? Well,
+    I think it's going to be an acceleration in hiring over the past two months.
+    Optimists say it shows the economy is very strong and maybe the Fed doesn't have
+    pressure to cut rates. And pessimists say can't be right. Seasonal adjustment
+    factors have fudged the numbers.
+
+[00:06:16] SPEAKER_01
+    Well, it is a very important category. They did not fudge the numbers. That's crazy.
+    But the thing that I want to emphasize, when you see big prints like the ones that
+    we saw on Friday, the very positive jobs numbers, there is a tendency from pre-COVID
+    times to say, ooh, that must mean the economy is overheating. And I just want to
+    make clear, at periods of positive supply shocks or improving productivity that's
+    better than you expected, you cannot look at the quantities and determine whether
+    the economy is overheated, because the same thing that's inflating the quantities is
+    also bringing down the economy. It's bringing down the inflation. So it affords new
+    possibilities for monetary policy that are more positive than in a normal demand-
+    driven frame. And we saw that in the mid to late 90s. And so we've just got to be
+    mindful in seeing these big, strong jobs numbers and big GDP numbers that they do
+    not have to mean overheating in the traditional sense if the supply side is moving
+    around.
+
+[00:07:30] SPEAKER_00
+    The yield curve, and you can pick any of them, still inverted, started flattening
+    but then has now started inverting more again. Does that tell you anything about the
+    economy? Supposedly it signals a recession within 6 to 12 months, but it's been 14
+    months now and so far no recession.
+
+[00:07:51] SPEAKER_01
+    Yeah, look, the thing about the inverted yield curve is it's a great predictor of
+    recession when recessions are caused by inflation. It's caused by the normal demand,
+    flows of aggregate demand. But all bets are off when the supply side starts going
+    bonkers. And we've seen that going through COVID. And now as we unwind those
+    deteriorated supply chain, we're getting labor force participation back up to
+    healthy levels. You can get these inverted yield curves, I think, just from the
+    anticipation of what they look like. What folks think the Fed is going to do. If the
+    Fed is cutting rates not because of demand shocks, which is what happens in the
+    normal times, then the inverted yield curve doesn't need to be an indicator of
+    recession. I realize there were too many no's in that sentence. I don't think that
+    the inverted yield curve, as a rule of thumb, is really as applicable as a recession
+    predictor. You certainly saw that in 2023. Everyone was saying that it was very
+    likely to be a recession, and it was nothing even remotely like a recession.
+
+[00:09:10] SPEAKER_00
+    NYCB Bank, New York Community Bank, revived fears of regional banking issues last
+    week. What are bankers in your district telling you about their situation? Is NYCB a
+    one-off, or is it a canary?
+
+[00:09:26] SPEAKER_01
+    Well, I would pay close attention to that, of course. Because the Chicago Fed has
+    the largest number of banks and financial institutions that we supervise, I believe
+    of all the Fed districts. The thing is, in this case, the bank had bought the assets
+    of signature, and that moved them up into a higher category, where there's a little
+    more scrutiny and some higher capital requirements. So, thus far, that doesn't
+    really seem like it's commercial real estate blowing up or something like that. But,
+    of course, we're monitoring. As I say, this job of central banker is to monitor
+    everything that can go wrong and to prepare yourself for it.
+
+[00:10:17] SPEAKER_00
+    Well, one more question about preparing yourself. What are the bankers telling you
+    about lending at this point, with real rates going up, etc.? ? Are they tightening
+    credit? Are they tightening credit standards? Making fewer loans? Making more loans?
+    We get the senior loan officer survey this week. What are we going to see?
+
+[00:10:37] SPEAKER_01
+    Yeah, the Beige Book comes out every FOMC meeting where we talk to contacts, we talk
+    to each of our reserve banks, talk to our own board of directors, as well as people
+    out in the community. Over the last year, year and a half, you've seen a decidedly
+    tighter credit market, for sure. Mostly, I think, just because the rates are higher.
+    We had a fear in the spring last year, with the collapse of Silicon Valley Bank and
+    a few others, that it would lead to a credit crunch. We mostly haven't seen more
+    credit tightening than what you would expect just from the monetary policy and the
+    rates, I would characterize. And that still feels like more of the same. And now
+    you've had the long rates, which the Fed does not directly control. They've been on
+    a journey. They were up, then they're down, and we've fluctuated back and forth a
+    little. It feels like credit remains tight, and especially at the lower part of the
+    credit spectrum, on both consumers, small business, and higher rates, great credits,
+    they're getting a squeeze. And we hear that from our bankers, as well as from the
+    businesses themselves.
+
+[00:12:06] SPEAKER_00
+    Austin Goolsbee, thank you very much for joining us. We would have called, at our
+    age, of course, the journey of the 10-year, an e-ticket ride at Disney World, but
+    they don't charge that way anymore. Thanks for joining us today.
+
+[00:12:20] SPEAKER_01
+    It's been a long time. It's great to see you again, Michael.
+
+[00:12:23] SPEAKER_00
+    Austin Goolsbee, President of the Chicago Federal Reserve Bank.

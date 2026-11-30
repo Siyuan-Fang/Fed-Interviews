@@ -1,0 +1,185 @@
+# 20260414_141500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 20 turns
+# audio 00:12:10 | processed in 50s (14.7x real time)
+# generated 2026-11-30T11:03:18+08:00
+
+[00:00:00] SPEAKER_01
+    Good to see you here. I want to put the question that I put to JPMorgan CEO Jamie
+    Dimon this morning on his media call. I asked him, Jamie, why is the consumer
+    staying so resilient? He said, Brian, people just have jobs. Is that what it boils
+    down to? I think it mostly does.
+
+[00:00:14] SPEAKER_00
+    The income has been strong, and so spending has been strong. Now, people could freak
+    out. We could have geopolitical events. We could have reigniting of inflation that
+    doesn't go away. But the strongest thing that the economy's had over the last couple
+    of years is, for all the talk about AI data centers and those things, it's just been
+    the U.S. consumer chugging along. That's been the thing that powered growth. So. So
+    if that gets in danger, we'll be in trouble. If that doesn't get in danger, it's
+    going to be okay. What's the breaking point?
+
+[00:00:52] SPEAKER_01
+    If it's not $4 gas, what is it?
+
+[00:00:55] SPEAKER_00
+    Or the consumer's just not going to break? Hopefully, it's not a cliff of that form.
+    Some economic problems, as I say, are subtle, and some are not subtle at all. The
+    problem of high oil prices, not subtle. You drive down the street, you see a gas
+    station. You know, basically. Basically, what the struggle will be to U.S.
+    consumers, that they're going to have energy prices go up. The longer that lasts,
+    it'll start going directly into transportation kind of things. Airline prices,
+    you're likely to see. It's gone through the roof. They've already gone through the
+    roof. They're likely to keep going up. It will move, then, into shipping, logistics,
+    pharmaceuticals, anybody, especially farm incomes and agriculture. Yeah. Anybody
+    who's buying petroleum kind of base products. And the issue is, if you could say
+    that over the next six weeks, this is largely going to get resolved, and we're going
+    to go back to approaching what we were before, that would give a lot of comfort. And
+    if you ask me what would be the overall macro impact, I would probably be inclined
+    to say not that much. If you said the price of oil is going to be $100 a barrel for
+    the next year and a half. That would be a totally different calculation. And when
+    I'm out in the Midwest, in Chicago's 7th District. What are you seeing in that
+    Midwest? Mostly a lot of uncertainty. If you talk to the business people, I spoke to
+    a leading auto executive who said much of our component supply, they're sitting on
+    their hands, too, just like everyone else, wondering how long this will last. But
+    they said the thing about just-in-time manufacturing is... The parts and components
+    are not sitting in a warehouse. They're on a truck. And that truck has to pay for
+    gas, just like, you know, if you're driving your kid to school. So it could have a
+    spillover impact on manufacturing. Manufacturing is a smaller share of the economy
+    than it was in the 70s. I don't think this is like the 1970s, where if you're old
+    enough, you kind of have this residual nightmare in your mind. Uh-oh.
+
+[00:03:09] SPEAKER_01
+    Of gas lines.
+
+[00:03:10] SPEAKER_00
+    If gas goes up, there are going to be lines. The economy's going to have a
+    stagflationary recession. Doesn't have to be that. And we became a big energy
+    producer in the U.S., bigger than we were then. So there will be some part of the
+    economy that, if this were extended, you'd expect investment in fracking and energy
+    production to probably surge. But that said, we've been above the Fed's 2% inflation
+    target for five years in a row already. Does that target need to be scrapped? No.
+    No. What? We made a solemn vow. We will get inflation at 2%. No, I go to Joe. Mike,
+    Joe, right? I don't remember what hit 2% last time. We must get it back to 2%. Yeah.
+    We've been above for way too long. We were making progress. The year 2023 was one of
+    the biggest drops in the inflation rate ever and did not come along with the
+    recession happily for the first time that we've ever seen. Yeah. We've seen
+    inflation go down that much in one year without a recession. 24, we made some
+    progress. The beginning of 25 progress, but then we experienced a stall out in the
+    inflation progress that was supposed to be temporary, that the impact of tariffs
+    would be a one-time increase, and then the inflation would go away. For this to pile
+    on before that one went away, that's a little bit of area of concern. So what we
+    know... What we need is for this thing to improve so that the U.S. consumer can stay
+    resilient and just keep driving what's going on.
+
+[00:04:51] SPEAKER_01
+    What is the market right... And who knows? When you say the market, who the hell
+    this is, it even is. But when the market says the Fed will not hike rates because of
+    a supply chain shock like we've seen here with oil prices, is that... Do you
+    subscribe to that view?
+
+[00:05:09] SPEAKER_00
+    Loosely, that's where my head is. One normally doesn't tighten into the face of a
+    supply shock, but the conventional wisdom of the economic research is be careful if
+    you get a negative supply shock, what are the secondary effects? So if what you saw
+    was the inflation rate go up, but people's expectations rising along with the
+    inflation, that when they're coming... When they're coming down to negotiate wage
+    increases, they say, I think inflation is going to be 5%, so I need 6%. Is inflation
+    expectations, are they still anchored? So far, I think they are, but be careful.
+    There's a lot of research that shows consumer inflation expectations are very tied
+    to the price of gasoline because it's such a public price. The level of the price of
+    gasoline has an impact on what do they think the inflation rate is going to be. In a
+    world like that, if gas gets a $5 a gallon and stays there for many months, we could
+    see some unanchoring, and inflation expectations unanchoring is a bit like the
+    sunburn, as I say. But not unanchoring yet.
+
+[00:06:28] SPEAKER_01
+    Oops, too late. They're not unanchoring yet.
+
+[00:06:30] SPEAKER_00
+    I do not think, if you look at the longer run expectations, so far they haven't
+    moved much. In the short run, they are kind of moving, so it's definitely an area of
+    concern to be watching. Now, I know you can't... You're not going to speak to the
+    rest of the committee. Thank you.
+
+[00:06:45] SPEAKER_01
+    I get it.
+
+[00:06:46] SPEAKER_00
+    I get it. I've known you for a while. That's the rule. That's the rule. I'm not
+    holding out on you.
+
+[00:06:50] SPEAKER_01
+    I'm not allowed to say that. So every strategist that I talk to, they still have one
+    rate cut in the cards this year. What are you thinking?
+
+[00:07:00] SPEAKER_00
+    Look, you know, and we've talked, before there was war, before there was oil shock,
+    I was on the more optimistic side that we could have the tariff impact. We could
+    have the tariff impact on inflation be one and done. We'll get back on the path to
+    2%. We could have multiple rate cuts in 2026. I was hoping... That was only three
+    months ago. That was only three months ago. Now, with this, look, the longer this
+    goes, the more it pushes that off. Until next year? I mean, we have to show that
+    we're having progress getting back to 2% inflation, in my view. If we get
+    stagflation... Most sides of the mandate are getting worse at the same time.
+    Everybody knows that's the worst situation that the central bank can be in because
+    there's not an obvious playbook. Raising rates doesn't solve it. Cutting rates
+    doesn't solve it. And staying the same doesn't solve it. So in the framework, we did
+    a monetary framework. We thought about what would we do if we were to encounter
+    stagflation. Little did we know it'd be five months later that we'd be having... So
+    we're in stagflation. We're in stagflation. We're in stagflation. We're in
+    stagflation. We're in stagflation. We're in stagflation. We're in stagflation. We
+    are getting a stagflationary impulse, which is to say both sides of the mandate are
+    under stress at the same time. In that framework, we said what we would do if we
+    ever faced it was exactly what you think. Figure out which side is getting worse
+    more and how long do we think each side being out of alignment is going to last.
+    That's what we'll have to do if this keeps getting worse. I still feel like if you
+    tell me in six weeks the oil futures are right and we see a lot of improvement in
+    the price of oil, the overall macro impact might be modest.
+
+[00:08:59] SPEAKER_01
+    But when do we see that macro impact? We just had the stock market go above the
+    levels from when the day before the war broke out. I can't
+
+[00:09:09] SPEAKER_00
+    believe it. You're the market. Like, I know you're not going to see a predict stock
+    prices. But this is mind-blowing. The law tells me, the law in my world, I'm only
+    supposed to look at two things, stabilizing prices, maximizing employment. What the
+    stock market is doing only indirectly affects our thing. Well, they still think, I
+
+[00:09:29] SPEAKER_01
+    think, that the Fed may cut rates
+
+[00:09:31] SPEAKER_00
+    once a year. Okay, but are you truly asking me do I think the market is crazy? I
+    don't know what the market psychology is. I think to the extent that the Fed. The
+    futures market says people are forecasting that this conflict will be limited and
+    prices of oil will come down. And if they believe and have calculated that the
+    impact of tariffs on inflation, services inflation going up, which couldn't have
+    been from tariffs, all of those are going to go away. That's a state of the world
+    where we're back on what's called the golden path. We're headed back to 2%. Right?
+    The resilient consumer, and it will be okay. Maybe that's what they're counting on.
+    There are definitely risks. You can't look at this and say that we're all in the
+    clear already. We don't know how long this is going to last. We don't know how long
+    oil prices are going to be higher, and that's going to make a big difference.
+
+[00:10:34] SPEAKER_01
+    One more before I let you go. There's a lot of talk of AI. The world seems to be
+    terrified of this mythos model. Of course, it's named mythos. Is AI coming for all
+    of our jobs? And what is the job outlook for this country looking out over the next
+    18 months as AI permeates every part of our working life?
+
+[00:10:51] SPEAKER_00
+    I mean, that's a super deep question. I still think the impact on employment in the
+    short run is very much determined by how fast is the adoption. And I don't think the
+    AI adoption rate has been as fast as maybe its biggest proponents say. So the
+    immediate impact. So the immediate impact on the job market might not be as big as
+    what folks think. And I think if AI has the improvement to productivity that
+    everyone's describing, it's going to make us rich. There are going to be a whole
+    bunch of things that it creates, opportunities that it creates. So if you think that
+    if we come back in 10 years that the steady state unemployment rate is going to be
+    15% or something, I'll take the under on that because I think we'll figure it out.
+    So you don't agree with that Citron research or whatever that report was that came
+    out a couple of weeks ago? I think the nature of jobs are going to change. There
+    have been many changes to the nature of many jobs over a lot of decades. We have a
+    pretty good sense that there can be short run disruptions. And then in the long run,
+    most of these big technologies are job creators on that, not job destroyers.

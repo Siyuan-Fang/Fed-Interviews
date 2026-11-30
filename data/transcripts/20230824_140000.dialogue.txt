@@ -1,0 +1,95 @@
+# 20230824_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 14 turns
+# audio 00:04:03 | processed in 14s (17.4x real time)
+# generated 2026-08-13T23:34:52+08:00
+
+[00:00:00] SPEAKER_01
+    Carl, thanks very much. Yes, I am here in Jackson Hole with Philadelphia Fed
+    President Patrick Harker, something of a tradition we started a few years ago and
+    interrupted by the pandemic. And here we go again. I want to start off with one of
+    the big questions that's out there, Patrick, which is this idea that we have had
+    fairly strong growth, growth at potential or even above. The third quarter looks
+    very strong. And yet we've had declining inflation, which is sort of like not what
+    the theory tells us should happen. I guess my first question is, is that a problem
+    that you think has to be leaned against with policy?
+
+[00:00:29] SPEAKER_00
+    No, I don't think so at this point. And we clearly have to deal with inflation, and
+    we are. We have a restrictive stance in my view, and we should keep it there for a
+    while. We can talk about that. But in terms of GDP growth and low inflation, low
+    unemployment, where have we seen this before? Before the pandemic. So there are
+    models, but then there's what we've experienced in the past. We've experienced this
+    situation. So is it possible that we can get back to that situation? Yes, I think
+    so.
+
+[00:01:00] SPEAKER_01
+    The idea, though, is that you need to have and Chair Powell said this last year
+    right here. He goes, we have we likely are going to require a period of below
+    potential growth to bring down inflation. What do you think is happening in the
+    economy that is allowing growth to remain at or above trend, but also inflation to
+    come down?
+
+[00:01:20] SPEAKER_00
+    So I think a couple of things are causing this. One is we are probably seeing a
+    little uptick in labor productivity. We're hearing that from some of our you know,
+    we'll see how the data plays out. We're not completely clear on that. But otherwise,
+    again, the situation was there before. So what were we seeing in 19 in 2019? I mean,
+    roll that forward to today. Those same dynamics that were in play then can be in
+    play now.
+
+[00:01:46] SPEAKER_01
+    Let's talk about some of the I guess we could go headwinds or tailwinds first to the
+    economy. I guess we'll start off with the headwinds. How much concern do you have
+    about tightening of bank credit standards and the impact on the economy?
+
+[00:01:56] SPEAKER_00
+    Yeah, so I've been out and about my district a lot this summer talking to community
+    bankers, business leaders. There clearly is a tightening of credit. It starts with
+    banks saying, you know, new customer, I'm going to hold my liquidity for my existing
+    customer. We're hearing that a lot. So how deep that goes, we don't know yet, but
+    there's clearly been a tightening.
+
+[00:02:16] SPEAKER_01
+    What about when it comes to higher interest rates right now, the recent surge in the
+    10 year yield? Is that something that causes you concern for the economy?
+
+[00:02:26] SPEAKER_00
+    Or it helps? It helps cool the economy, son. It could go both ways. So at this
+    point, I'm not overly concerned about that because, you know, there are a lot of
+    factors that go into the yield curve beyond monetary policy and global markets and
+    so forth. So I'm not concerned about it right now, but it's something I'm clearly
+    watching.
+
+[00:02:43] SPEAKER_01
+    What about credit card delinquencies on the consumer? What are you hearing about
+    that?
+
+[00:02:46] SPEAKER_00
+    They are starting to tick up. Our Consumer Finance Institute tracks this very
+    carefully. They're ticking up, but they're still not beyond where we were pre
+    pandemic. Now, if it gets worse than that, then we start to worry. What about the
+    consumer? And you're hearing are they slowing down? Yeah, yeah. The low income
+    consumers clearly slowing down. I was talking to when I was out and about this
+    summer, one of the major suppliers to go back to school market, and he's seeing a
+    softening of demand. So we are starting to see something soften.
+
+[00:03:15] SPEAKER_01
+    So I guess we'll get to the policy thing in a second. It sounds to me like you
+    believe this recent spurt of growth we've had is going to be temporary.
+
+[00:03:21] SPEAKER_00
+    Yeah, we'll see. I mean, we have to look through one quarter. Sure.
+
+[00:03:24] SPEAKER_01
+    You know, expecting a slowdown in the economy?
+
+[00:03:26] SPEAKER_00
+    Eventually. Yeah, we're looking at us going back to trend growth and 2%. It's going
+    to take a couple of years, maybe, or even sooner. We're seeing inflation coming down
+    under 4% this year, then 3% and 2% in 2025. It's going to take time as well. So
+    let's turn to policy now. Have you done enough? We'll see. We'll let the next couple
+    of weeks play out in terms of data. But right now, I think that we've probably done
+    enough because we have two things going on, right? Both the fed funds rate
+    increases. They are at a restrictive level. So let's keep them there for a while.
+    And also, we are continuing to shrink our balance sheet. And that is also removing
+    accommodations.

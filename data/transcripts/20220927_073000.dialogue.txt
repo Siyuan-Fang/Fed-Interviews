@@ -1,0 +1,288 @@
+# 20220927_073000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 27 turns
+# audio 00:16:19 | processed in 77s (12.8x real time)
+# generated 2026-11-30T10:00:32+08:00
+
+[00:00:00] SPEAKER_02
+    Are we closer to the end here than to the beginning in terms of how many more hikes
+    need to come, in your opinion?
+
+[00:00:07] SPEAKER_03
+    Well, you're exactly right. We had a Federal Open Market Committee last week, and
+    the consensus is really very strong that inflation is high, getting inflation under
+    control in the U.S. is job one, and so increasing our policy rate is very important.
+    We have certainly increased our federal funds rate target range expeditiously
+    already. We're at 3-3.25%, and the consensus median view for the end of this year is
+    that the federal funds rate will be in the 4.25-4.5%, so there's still a ways to go
+    this year, and a little bit more next year according to the summary of economic
+    projections that my colleagues and I put together.
+
+[00:00:48] SPEAKER_02
+    The pound has been an extraordinary story over the last 24 hours, as has the gilt
+    market. As has the Swedish krona, as has the Korean won. Evidence, it seems, that
+    what the Fed is doing is having global repercussions on other countries, currencies,
+    and asset classes. Is the Fed going to break the market, do you think, by tightening
+    as aggressively as it has been at this point? This seems to be the fastest we've
+    seen any Fed move in recent history, and we know that in those other occasions we
+    had a... A 2008 crisis with Lehman Brothers, we had obviously a meltdown in 2000
+    with the technology sector, we had an Asian currency crisis in 1997. Is the Fed now
+    creating another global currency crisis, or a further crisis in financial markets?
+
+[00:01:42] SPEAKER_03
+    This has been a very rapid increase in our short-term policy rate in the U.S. If you
+    go back to 1994-95, the Fed increased interest rates by 300 basis points over the
+    course of a year. We've done that, we're not going to change it. If it does change,
+    what's going to happen? We're not going to change it. We're going to change it, but
+    it's still gonna change. We've done that on two different fronts. The Fed is doing
+    it quite fast, and the Fed has not changed its policy policy policies, China has not
+    changed. FED has not changed their policy policy policy policies. We've done that in
+    seven months already, and we still have a ways to go. Inflation is very high, and
+    globally inflation is very high. In the U.S., there's been a lot of commentary about
+    how the strong fiscal support for the economy in a number of different tranches has
+    led to very strong aggregate demand at a time when supply has been held back. So
+    demand has outstripped supply in a number of areas, especially goods production. So
+    it's been a very challenging time. Prices have gone up. Relative prices have gone
+    up. Cars, durable goods in the U.S., many segments. But now it's broader, and
+    that's, I think, the concern sort of globally. This is a global inflationary
+    environment with high energy prices and the concern that it spreads more broadly
+    throughout every economy is one that central bankers are going to have their eye on.
+    And so I think this type of rain environment is here for a while.
+
+[00:02:46] SPEAKER_01
+    Charles, a decade ago, Reinhart and Rogoff told us that 90% was the key benchmark.
+    It's been challenged a lot. But global debt has surged past it at a state level, at
+    a state enterprise level, at a corporate level, and, of course, at a household level
+    as well. Did we forget that debt actually matters, and now it's come back to bite
+    us?
+
+[00:03:05] SPEAKER_03
+    Well, it's certainly the case that fiscal responsiveness, responsibility is very
+    important. We've been in a very difficult period, obviously, going through the
+    pandemic and COVID. And I think the fiscal support that governments around the world
+    provided their citizens and households, I think, is very important. And I think the
+    fiscal support that governments around the world provided their citizens and
+    households, and so that leads to higher deficits, higher debt. It is a challenge,
+    obviously, when you use up your fiscal capacity, and it's hard to do more there. It
+    is the case that many financial investors really have a strong desire for safe
+    assets. And, you know, good quality fiscal debt is really quite safe. But, you know,
+    there can be limits, and nobody knows exactly where they are, and they depend on so
+    many different features of each economy. Strong economy. Strong economy. Strong
+    economy. Strong economy is very important, increasing growth rates, trend growth
+    rates, and supporting the structure of your economy. It's very important, you know,
+    helpful determinant for how you might weather that.
+
+[00:04:01] SPEAKER_01
+    And it's a delicate balance, and as you say, there are limits. A delicate balance
+    between fiscal responsibility and largesse. And, again, a lot of the latter have
+    been going on recently, and, indeed, monetary policy as well. Has the U.K.
+    government overstepped the mark, overstepped the limit, and broken that delicate
+    balance?
+
+[00:04:18] SPEAKER_03
+    Well, I'm here to talk about my views on the U.S. economy and U.S. monetary policy.
+    I think this is just a very challenging period. You know, we have an aging
+    population around the world. Growth rates are not nearly as strong as everybody
+    would like them to be. Increasing growth of labor input is important, and
+    technology, putting in place the infrastructure that helps support more
+    technological growth, capital investment by businesses, and all of that. It's got to
+    be done in a very responsible manner so that investors have confidence in that. But,
+    you know, it's very challenging.
+
+[00:04:50] SPEAKER_01
+    Yeah. Very conservative. Conservative answer, sir.
+
+[00:04:52] SPEAKER_02
+    But, I mean, basically you set the global interest rate, and because you are
+    tightening them for the American economy, everybody else is having to suffer the
+    consequences of that. Back in the 90s, Alan Greenspan acknowledged that the Fed had
+    some responsibility for the global economy. Are we not in that situation again?
+    Don't you have some responsibility for the global economy? And if you break the
+    pound, then you do some serious damage.
+
+[00:05:19] SPEAKER_03
+    You know, we obviously pay attention to global financials. Financial conditions,
+    they're an important determinant for our own economic stability and, you know, for
+    our growth possibilities. The globally advanced economies are suffering through a
+    very high inflation period right now. And every, you know, every central bank, every
+    government is keeping their eye on where inflation is. And we know that low and
+    stable inflation is a very important fundamental for strong growth going forward.
+    And so in the U.S., Chair Jay Powell has been very clear that, you know, getting
+    inflation under control is very important. Very important to support stronger future
+    growth. I think every advanced economy has her same eye on that, and I think that's
+    very important. Are there risks? Yes, of course there are risks because we're having
+    to increase rates much higher than they've been increased in quite some time.
+    Federal funds rate, my judgment, next spring is going to have a real rate of about
+    1.5%. We just had a long period of zero and negative real interest rates, so it is a
+    challenge. It's not outsized relative to past performance. And we're in a different
+    world where we have lower trend growth, so it's tough.
+
+[00:06:26] SPEAKER_02
+    Brent oil has fallen $20 since August. We are seeing energy prices come down very
+    rapidly. In what sense is that shifting your appreciation or belief in your own
+    inflation forecasts at the Fed? I mean, should you be adjusting down more rapidly?
+
+[00:06:42] SPEAKER_03
+    So oil prices have come down, that's for sure. They're still high. If you ask people
+    in the U.S., you know, you can hear gas prices are lower. They're still high. Higher
+    than people in the U.S. would like. That's something that we just have to appreciate
+    and set policy accordingly. The hard part, in my judgment, is that coming out of
+    COVID, we've seen a strong recovery. We've seen a huge emphasis on goods production,
+    not in-person services provision. And that's really distorted prices. We've had
+    strong relative price increases. And that by itself, I mean, it leads to measure
+    inflation that's higher. Need not lead to future inflation because that's really.
+    Monetary. But when households, businesses, labor become accustomed to inflation is
+    going up, wages need to go up just to catch up, not to get ahead, but just to catch
+    up. That's the type of transmission mechanism that has every central banker
+    concerned. So we want to make sure that we stay on top of the inflation situation.
+    Certainly, I'm speaking in the U.S., our situation. And I think that by the spring
+    of next year, we're going to get to a funds rate that we can sort of sit. Watch how
+    things are behaving. And if inflation starts to come down, things will be more
+    restrictive and we would want to adjust downward.
+
+[00:07:58] SPEAKER_01
+    The time is in the labor market. All kinds of barometers. You look at them all as
+    well. I pour over them all as well. And look at the jolts, for instance, as well.
+    And even if we take the jolts with a pinch of salt about about the intentions of
+    companies to hire as well, it still looks extraordinary. Somewhere in the region of
+    two jobs for every person looking for employment or perhaps slightly less than that
+    now as well. How much does it worry you about the heat in the. Employment market and
+    what that could do to wages and actually from what you were just saying, actually,
+    you want to see wages increased to actually offset the cost of living crisis. But
+    obviously there is a finite level of where it gets too hot.
+
+[00:08:34] SPEAKER_03
+    You know, certainly households would at a minimum want to keep up with inflation.
+    And so having their labor income keep up with eight, nine percent inflation was well
+    in that that's that's very stiff, obviously. Wages have gone up in some segments
+    more. You know, I'm hopeful that inflation is going to come down. While wage growth
+    can continue at a at a good level so that households can keep up. But, you know, we
+    need to keep our eye on the ball of higher productivity, better business outcomes so
+    that labor can enjoy the fruits of that. It's certainly the case that labor is
+    strong in the U.S. As you mentioned, vacancies are almost twice the pool of
+    unemployed. I think the aging demographics certainly in the U.S. are a real
+    challenge. And around the country at the moment, demand is outstripping supply in
+    many areas where, you know, the labor for years and years and years has worked. But,
+    you know, if you've got an unemployment rate in two percent, like some states in my
+    district, things are working just exactly right. And if there's something that goes
+    off kilter just a little bit, oh, that causes disruptions. And I think it's even
+    more than that right now. So I think that's a challenge, especially for goods
+    producing sectors.
+
+[00:09:38] SPEAKER_02
+    In terms of the next move, then, does the market still need to see the Fed's teeth?
+    Does it need to be a 75 or 100 basis point move?
+
+[00:09:47] SPEAKER_03
+    I think we've been very clear in our communications. And I'm a strong proponent of
+    our summary of economic projections and the fact that we indicate where we think the
+    path of the funds rate ought to go to justify our projections. The exact timing of
+    that path, to me, is less important than the fact that we continue to get to the
+    point where we think we ought to be. So whether or not, you know, it's a larger
+    increase at the next meeting or continued increases to get there before very long.
+    You know, if you just look at everybody's projections, we've pretty much all got the
+    same spot by March.
+
+[00:10:23] SPEAKER_02
+    I was just going to ask you about the financial markets and how they feed back into
+    decision making, because we know the Fed does keep an eye on what's going on. And
+    clearly volatility has picked up here. And if you had a 60 40 portfolio, which a lot
+    of retirees do in the United States, you'd be down 20 percent year to date because
+    of the declines we've seen in both equities and bonds at this stage. You could argue
+    yesterday was the first real evidence we've seen of disorderly selling in the gilt
+    mark. But if you look at the market, to what extent our financial market issue is
+    going to feed back into decision making or should they at this next meeting?
+
+[00:11:01] SPEAKER_03
+    Well, I mean, you know, I worry my colleagues worry a lot about financial
+    instability risks. I think at the moment, you know, we're in a moment where in many
+    different markets investors are trying to figure out exactly where things are going.
+    I think in the U.S., you know, we may have started off slow, but we've been
+    expeditious in increasing rates. I think we're, you know, on a path where we ought
+    to be. And so I think markets in the U.S. have a better idea. They may, you know,
+    think that, well, it certainly is the case of higher borrowing and lending costs are
+    going to impact their ability to take on certain investment opportunities. I think
+    that's just the way things are going to have to proceed until we have inflation
+    under control. The quicker we get inflation under control, the better we can get
+    borrowing costs back to where they support stronger, continued and confident growth.
+
+[00:11:49] SPEAKER_01
+    Yeah, not for the first time. I was going to ask you. Almost an identical question
+    as my colleague there. We've been working together too long, sir. But in terms of
+    the risks that Jamie Dimon and others were talking about when they were before the
+    politicians in the last week or so as well, where do you identify the greatest risks
+    for the financial markets? We know they like to overshoot to the upside and
+    overshoot to the downside in terms of irrational exuberance and pessimism as well.
+    But where do you see the greatest risk for the financial markets? Some in the
+    financial markets might argue it's what you, sir, do in the FOMC and the rest of
+    your colleagues as well. But I presume you'd beg to differ.
+
+[00:12:24] SPEAKER_03
+    Well, I think having a strong economy is, you know, an important fundamental for
+    financial markets to do, you know, allocate capital to its best uses. And so I think
+    that's very important. Getting on top of inflation is very important in the U.S. and
+    around the world. Having the supply channel improve, I believe that it's already
+    improving. There's a certain aspect to it took time because COVID hit, you know,
+    Malaysia and Indonesia. And plants with semiconductors and you haven't been able to
+    finish cars in the U.S. and around the world because of that. That's getting better.
+    But now we're finding part shortages owing to short labor in certain other areas.
+    And so getting the economy back on track, getting supply in line with demand and
+    getting inflation to come down, I think that financial markets will benefit just
+    like everybody, you know, in the country.
+
+[00:13:15] SPEAKER_01
+    And ultimately, there's a cleansing process. There was the dotcom bubble bursting.
+    There was the great financial crisis. And I'm wondering now how you feel about some
+    of these more extreme models we see of allocation of finance and capital in markets,
+    whether it be in the SPAC market, whether it be in some of these growth stocks,
+    whether it be in business models that you and I, deep down, we know haven't got a
+    chance of making profitability on a regular basis. Well, do you feel the cleansing
+    process in financial markets is working again this time around?
+
+[00:13:44] SPEAKER_03
+    I think we've definitely moved to a higher interest rate environment where there has
+    to be the most discipline of all investors, as opposed to perhaps earlier times
+    where things may have been frothy. Maybe real rates really weren't that low, but
+    they still were challenged in all of that. But, you know, I think we've moved to a
+    period where you get that type of behavior that you're talking about. Now, most
+    importantly, I'm still optimistic that the U.S. economy, you know, has a narrow
+    path, but can navigate its way to unemployment not rising above 5 percent. You know,
+    we're at about 3.7 percent now. And so obviously that would mean more people
+    unemployed. But still. Four and a half percent unemployment would be a very good
+    outcome. I think that would provide strong fundamentals for the U.S. economy. That
+    would provide strong fundamentals for financial markets and allocating capital to
+    its best uses, as opposed to its most productive uses. I'm always looking for
+    investments that are leading to more physical business investment, that improve
+    infrastructure for everybody and stronger competition. And so to the extent we get
+    more of that, that would be healthy.
+
+[00:14:46] SPEAKER_02
+    Yeah, that's interesting. So you continue to stick to the line that recession can be
+    avoided. I mean, you've got a lot of people here, even though I think there are a
+    lot of people that are worrying that monetary policy comes with a lag. And you're
+    not really waiting or pausing to see what the impact of the moves that have been
+    taken already. Well, I'm a little nervous about exactly that.
+
+[00:15:05] SPEAKER_03
+    There are there are lags in monetary policy and we've moved very expeditiously. And
+    so, you know, when we've done three 75 basis point increases in a row and there's
+    talk of more to get to that four and a quarter to four and a half by the end of the
+    year, you're not leaving much time to sort of look at each month. You're not leaving
+    much time to sort of look at a set of factors that are going to really really bring
+    down the economy or the economy itself. We're not leaving much time to sort of look
+    at some of the numbers that are going to really really really really release. I
+    again, I still believe that our consensus, the median forecaster to get to the peak.
+
+[00:15:38] SPEAKER_03
+    Funds rate, assuming, you know, by March, assuming there are no further adverse
+    shocks and if things get better, you know, then we could perhaps do less. But I but
+    I I think we're headed for, you know, that that peak funds rate. And that offers a
+    path for employment. something that still is not a recession. But there could be
+    shocks. There could be other difficulties. Goodness knows, every time I sort of
+    thought the supply chains were going to improve, that we're going to get auto
+    production up and used car prices down and housing and all of that, something has
+    happened. So cautiously optimistic.
+
+[00:16:07] SPEAKER_00
+    Hi, I'm Giovanna Bersacci, and thank you for watching. You can check out more of our
+    videos by clicking on the boxes on the screen. And don't forget to subscribe to our
+    channel for more from CNBC International. Thank you for watching.

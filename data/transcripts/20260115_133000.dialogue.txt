@@ -1,0 +1,210 @@
+# 20260115_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 17 turns
+# audio 00:13:59 | processed in 89s (9.4x real time)
+# generated 2026-11-30T10:40:15+08:00
+
+[00:00:00] SPEAKER_00
+    Chicago Fed President Austin Goolsbee has some thoughts about this. And rather than,
+    Austin, good morning. Good morning. Rather than starting where I was going to start,
+    which on the big controversy over a criminal subpoena to the Federal Reserve, I want
+    to ask you about these jobless claims, because you have had some thoughts on this
+    issue of the low-fire, low-hire world. Are you surprised that these claims remain?
+    What did Rick say, sub-200? Sub-200,000? He said, you've got to go back to the
+    Beatles to find numbers like this.
+
+[00:00:33] SPEAKER_02
+    Yeah, that was a good line. Look, I'm not surprised by these low numbers. I've been
+    saying, as you know, for months, our labor market indicators coming out of the
+    Chicago Fed suggest strongly that there's stability in the labor market, that it's
+    cooling at a slow rate. The low hiring, low firing is not what the business cycle,
+    looks like. That is a, that characterizes a high uncertainty environment, where
+    everybody just kind of pulls back. High layoffs with low hiring. That's what the
+    business cycle looks like. And you saw the unemployment rate tick down. You've,
+    you've seen the vacancy rate still remaining relatively modest, comparable to
+    previous booms. And layoffs are low. You see that. in unemployment claims, but you
+    see that in the layoff rate and the other indicators. So I think there's still
+    strength there. And growth has been pretty solid. The American consumer continues to
+    be the driving force. I don't think it's AI. I think it's consumer spending. And
+    that's rooted so far in income growth has still been pretty strong.
+
+[00:01:54] SPEAKER_00
+    Austin, part of what motivated the latest series of rate cuts was concern about
+    weakness in the jobs market. Is it time, in your opinion, to put that concern aside?
+
+[00:02:05] SPEAKER_02
+    I have put that concern aside. As you know, I dissented at the last one precisely
+    because, A, we had little data and a lot was shut down and I wanted to wait. And I
+    think the most important thing facing us is we've got to get inflation back. We've
+    got to get inflation back. We've got to get inflation back. We've got to get
+    inflation back. We've got to get inflation back. We've got to get inflation back.
+    We've got to get inflation back. We've got to get inflation back. We've got to get
+    inflation back. We've got to get inflation back. We've got to get inflation back.
+    We've got to get inflation back. We've got to get inflation back. We've got to get
+    inflation back. We've got to get inflation back. We've got to get inflation back.
+    We've got to get inflation back. We've got to get inflation back. We've got to get
+    inflation back. We've got to get inflation back. We've got to get inflation back.
+    We've got to get inflation back. We've got to get inflation back. We've got to get
+    inflation back. We've got to get inflation back. We've got to get inflation back.
+    We've got to get inflation back. We've got to get inflation back. We've got to get
+    inflation back. We've got to get inflation back. We've got to get you're hearing
+    about cost you're hearing about affordability you're hearing it on the business side
+    and on the personal side uh and so let's just make sure we're on path back to two
+    percent if we are i think decent growth in the economy solid unchanging steadiness
+    or or cooling mildly in the job market rates can go down a still a fair amount but
+    we have to have we have to have convincing evidence that we're on path back to two
+    percent inflation so so really what you're talking about austin sounds to me like a
+    debate about timing you think we ought to get there which is lower rates but the
+    speed with which you get there is the one that you seem to be arguing with do you
+    see rates lower at the end of this year than they are right now i do i do uh but
+    it's a little more than just timing we must get convincing evidence as i say that
+    prices and inflation is going back to two percent and even in these the latest cpi
+    and ppi numbers there's some that is encouraging but there's some that are still
+    warnings so the the best thing about the the recent inflation numbers we got are
+    that the impact of tariffs on inflation is going to be on the rise and so i think
+    that's a good thing to do and i think that's a good thing to do and i think that's a
+    good thing to do and i think that's a good thing to do inflation maybe it's easing
+    as we want it to that that would just prove to be transitory and goods inflation
+    would go back down to to where it was before this started the disturbing part was if
+    you look at non-housing services that inflation is not yet under control and we've
+    had some discouraging signs health care inflation and and others that i don't need
+    to tell everyone everybody's going to be in trouble and we're going to be in trouble
+    and we're going to be in trouble and we're going to be in trouble and we're going to
+    be in trouble and we're going to be in trouble and we're going to be in trouble and
+    we're going to be in trouble people can look and for themselves people can look and
+    for themselves people can look and for themselves and see that the price of these
+    services and see that the price of these services and see that the price of these
+    services when you got inflation in that running when you got inflation in that
+    running when you got inflation in that running over four percent at an annualized
+    rate over four percent at an annualized rate over four percent at an annualized rate
+    uh you you still got some work to do so uh you you still got some work to do so uh
+    you you still got some work to do so we've been five years fighting to get we've
+    been five years fighting to get we've been five years fighting to get inflation on a
+    path back to two percent And we've made some progress, but we need that. And if we
+    get that, I think rates can come down.
+
+[00:04:50] SPEAKER_03
+    Well, you led right into this question, Mr. President. Now, I'm going to call you
+    Austin. You've never told me to call you Mr. President. Oh, man. No, no, you should.
+    Yes. I always like to do that because I tell people, well, he insists on me calling
+    him Mr. President. You don't do that. You're not like that.
+
+[00:05:04] SPEAKER_02
+    But someone pretty – you mentioned the five – You still owe me dinner, but I don't
+    know what happened. Tacos. Yeah.
+
+[00:05:12] SPEAKER_03
+    Someone wrote in because they were kind of raised an eyebrow when you said Jay
+    Powell was a first ballot Hall of Famer. And this was their take on it, Austin,
+    which I mentioned earlier. Why a Fed chair who lost 40 years of inflation control
+    with the insane policy of buying bonds, $2 trillion of bonds, and kept rates at zero
+    for two years after the vaccine confirmation in a robust economy, why is he a first
+    ballot Hall of Fame? Chair, inflation has been above target for five years. And the
+    fiscal insanity he encouraged and enabled has left us in a precarious situation. And
+    I'm just wondering, why did we – who's to blame for the five years of being above
+    the target of inflation? And there's a lot of blame to go around, I guess.
+
+[00:06:08] SPEAKER_02
+    Well, as you say, there's a lot of blame to go around. And that's a big topic. I've
+    only been at the Fed for three years. So when the thing was raging out of control, I
+    wasn't there. Right. Just the last three years. I do think the Fed moved too slowly.
+    And they weren't the only ones counting on inflation to be transitory. Now, it's
+    Steve's line that it turned out Team Transitory was right in the end, and that we
+    did have the supply shocks and it came down. I think the Fed deserves blame for
+    moving too slowly. And it's the Fed's job to get inflation back to 2%. We can't
+    change the shocks that happen, but we can change how we react to them. On the
+    question of why is Jay Powell a first ballot Hall of Famer in my book, look at the
+    series of things. We had an epic crisis, catastrophe in the economy, and there was
+    nothing. There was no financial crisis. We had the Silicon Valley bank collapse that
+    did not turn into a financial crisis. Inflation fell the most close to that it has
+    ever fallen in a single year, if you look in that kind of 2023, 2024 period. And
+    there was no recession. That's never happened before. And you will remember that
+    economists were saying there was a 100% chance of recession. Larry, Summers was
+    saying the unemployment rate would have to go up significantly to 6% or something
+    for five consecutive years before you would see inflation come down.
+
+[00:07:52] SPEAKER_03
+    To call it just a horrible performance when President Trump calls it the greatest
+    economy, we're building the greatest economy we've ever had. Well, and at the same
+    time saying that Powell's doing a terrible job, it just doesn't really, whoever gets
+    to take credit for new highs in the market and much better GDP, maybe in the labor
+    market, as you point out that its demise was greatly exaggerated, just like the
+    greatly exaggerated and the argue growth is solid.
+
+[00:08:20] SPEAKER_02
+    I mean, do you just look at the American consumer? Good is powering matters growth,
+    but it was never slowed down. Things.
+
+[00:08:26] SPEAKER_00
+    It was 15 months after the approval of the virus that the Fed raised rates 1515
+    months difference from two years. Anyway, awesome. Let's get to this issue of what's
+    happening in Washington right now. Um, the president, or the administration has
+    issued apparently criminal subpoenas to the Federal Reserve. People who support that
+    action say, you know what? We want to get to the bottom of this. The Fed failed to
+    respond to our queries, and this is an appropriate action. What do you think about
+    that?
+
+[00:09:02] SPEAKER_02
+    I'm not a lawyer. I know that there have been countries that had criminal
+    investigations of their central banks, but those countries are Zimbabwe and Russia
+    and Turkey in a bunch of places that you would not characterize as advanced
+    economies, anything that's infringing or attacking the independence of the central
+    Bank is a mess. You. You're gonna get inflation come roaring back. If you try to
+    take away the independence of the central Bank. Uh and I told you we're on a path
+    back to 2% inflation. Inflation. We have been for five years. We've made progress at
+    some points. At some points, it's gone the wrong way. That's not been an easy road.
+    To try to blow up Fed independence is kind of a festering stink bomb in the middle
+    of that road back to 2%. I mean, we need to be really careful.
+
+[00:10:00] SPEAKER_00
+    That's not exactly responsive. You're not arguing that the Fed should not be subject
+    to inquiry when there's a question about the veracity of something the chair might
+    have said in front of Congress.
+
+[00:10:13] SPEAKER_02
+    Like I said, I'm not a lawyer. The only reason I'm not answering the legal question
+    of should this or that be investigated, I don't know anything about that. I know
+    that in Chair Powell's statement, I agree with his argument that if you're
+    investigating as a pretext to, because you disagree with the rate decisions, that's
+    a mess. We should not be in that place. We should be taking the job seriously of
+    setting interest rates, which we do at the FOMC. As I've said many times, you become
+    a sworn member of the Federal Reserve, you're out of the elections business. The
+    minutes come out and the transcript will come out. You can see word for word what's
+    on people's mind. And people take the job very seriously. It's all about the
+    economics. It's all about the economic outlook and the economic conditions. And
+    that's where it should be. The law gives the Fed the job to look at the stabilizing
+    of prices, the maximizing employment. And that's it. That's the job. It doesn't say
+    anything about make the stock market happy. It doesn't say anything about make the
+    president happy. It's maximize employment and stabilize prices. And we must commit
+    to that. If we don't, to me, that's a mess.
+
+[00:11:38] SPEAKER_01
+    Austin, look, I don't think anybody is happy about lawfare or the idea of coercion
+    or anything else. The question I would ask you, and it's a question we get a lot
+    from viewers, so I have great sympathy for the question, which is to the extent that
+    you believe that the American taxpayer should be able to hold an institution, even
+    like the Federal Reserve, accountable, not just for the decisions it makes, but for
+    its spending in the context of a renovation and the like. What does that mean?
+    Should the taxpayer be able to hold the Federal Reserve accountable? Should there be
+    audits of how the money is spent and the like? Or is this money genuinely considered
+    separate? You don't consider this taxpayer money? I know this is different than
+    about the policy of the Federal Reserve. And I recognize the clear view that there's
+    a coercive effort underway. And I hear all that. I'm just, to those who are asking
+    this other question about accountability over spending, I think it's a clear
+
+[00:12:38] SPEAKER_02
+    view that there's a coercive effort underway. Okay, those are two different
+    questions. It's not a criminal inquiry about budget overruns. I think there were 60,
+    more than 60 audits of the Federal Reserve system, including the 12 reserve banks.
+    We all have audits. There are system-wide audits. And there are audits of the... The
+    Board of Governors. There should be. But we should not, in my opinion, and the
+    Federal Reserve Act set up so that there would not be direct coercive control of the
+    budget of the Fed because of policy differences over interest rates. I think that
+    would be really dangerous, if that's what you're asking. We should have oversight of
+    costs. And my understanding is they've outlined... Here are why there were cost
+    overruns in this Washington, D.C. building. That's something totally different than
+    if you're mad about what the interest rate path is, should you be able to go over
+    and bully the FOMC. I think that's just a really disturbing concept.
+
+[00:13:55] SPEAKER_00
+    Ways to deal with this that are separate from the criminal subpoena. Austin, thank
+    you for joining us this morning.

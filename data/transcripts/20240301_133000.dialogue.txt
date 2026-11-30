@@ -1,0 +1,144 @@
+# 20240301_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 18 turns
+# audio 00:07:02 | processed in 30s (14.1x real time)
+# generated 2026-08-13T23:50:12+08:00
+
+[00:00:00] SPEAKER_03
+    Tom Barkin, the Richmond Fed President.
+
+[00:00:01] SPEAKER_01
+    Tom, thanks for joining us around the table. Thanks, Steve. It takes a bit of
+    courage for you to be here and face this rogues gallery here, but let me start off
+    in an unusual place. Rather than hammering you about what you think about interest
+    rates and that, which we'll get to, you started off many, many months ago with this
+    idea about inflation. And the profound insight you brought was that inflation is not
+    this abstract process. It's this idea somebody has to raise prices, somebody has to
+    pay them. And you were very tuned into the corporate culture, given your business
+    background, of companies having the ethos or the culture of raising prices compared
+    to what it used to be. Where are we at now, in your opinion, in your discussions
+    with business people? Is this culture of raising prices still in effect right now,
+    such that it causes you concern about future inflation? Good.
+
+[00:00:50] SPEAKER_02
+    So, thanks for your nice words. You know, what I've been saying is that for 30 years
+    before COVID, price setters had been beaten into submission. That you really didn't
+    have the power to increase prices. And consumers had grown with the expectation that
+    prices weren't going to go up. It's just very hard to do anything. So, you have two
+    years where all of a sudden people have the power to increase prices. And they have
+    logic for it. Wage costs, supply chain, you know, revenge spending, whatever. And
+    so, given the opportunity, they do it. Now, I definitely think we're on the back end
+    of that journey. I mean, when I talk to price setters, they know that inflation has
+    come down. And they know that a lot of these extraordinary price increase, pricing
+    power is no longer, you know, in their hands. But I think they're still pushing. And
+    it's a little bit of what we saw in the data yesterday. A fact that I think is
+    useful, if you go back to the 10 years before COVID, 26% of the PCE basket had price
+    increases greater than 3%. If you look at the last 12 months, where it's 2.4%, 55%
+    are over 3%.
+
+[00:01:55] SPEAKER_02
+    And so, you've still got a world where people... It's pretty widespread. It's pretty
+    widespread. People are increasing at more than normal or more than historic levels.
+    Luckily, it's been offset over the last 12 months by a bunch of places like used
+    cars that are coming down. But it's not the spread. It's not the dispersion that we
+    used to see. You still have more pricing power out there. And like I said, luckily,
+    it's being offset by some amount of prices coming down.
+
+[00:02:18] SPEAKER_01
+    In my mind, when I think about the story you tell, I think about a dam breaking. And
+    now you're trying to, you know, shovel mud back over the flow of the water. And put
+    that dam back into place. One of the things people believe is required is slower
+    consumer spending and slower growth. But you don't seem to be getting that. So, does
+    that make you pessimistic about the idea of bringing down inflation?
+
+[00:02:41] SPEAKER_02
+    Well, the places where it's coming down the most nicely is in goods. And you do find
+    that in a lot of these goods sectors, home improvement would be an example, you do
+    see slower growth. And so, I do think that slower growth has taken the edge off. I
+    do think whatever combination of excess inventories or... The big box retailers
+    negotiating a little bit harder, you know, has brought prices back down. And you may
+    need that in the rest of the services part of the economy. You know, vacancies, for
+    example, on the apartment side are rising slowly. You may need a little bit of
+    vacancies to bring the edge off of that as well.
+
+[00:03:14] SPEAKER_01
+    Let me go back now to where Joe started, which is, what was your view of that
+    inflation data yesterday? Do you see it as an anomaly or is it raised concern that
+    we're on the leading edge of a reacceleration? I mean, I try to discipline people. I
+    mean, I try to discipline people. I mean, I try to discipline people. I mean, I try
+    to discipline people. I mean, I try to discipline people. I try to discipline myself
+    not to take too much out of January.
+
+[00:03:29] SPEAKER_02
+    That's the first thing. January in general. January data, I mean, you've got weather
+    issues. You've got seasonality adjustments, which are extreme and even more extreme
+    because we had a couple of Omicron waves, you know, during COVID. So, I've tried to
+    discipline myself not to look at January too closely. And by the way, that was true
+    of last January, too, where you remember we saw a blowout at January. That said,
+    it's consistent with the story that I'm hearing, which is, on the good side,
+    inflation settling. On the services side, not so much. And, of course, you're
+    dealing with this balance issue. And let's see where we go over the next few months.
+
+[00:04:01] SPEAKER_03
+    Do we need to rethink everything we've learned about the relationship of a strong
+    economy and inflation? And is it possible that AI productivity could allow us to
+    stay at full employment and not have inflation? I mean, that would be amazing, would
+    it not?
+
+[00:04:21] SPEAKER_02
+    Nobody's rooting against that. So, that would be great. Productivity could well be
+    part of the story. But, as you know. We've had good productivity numbers the last
+    couple quarters. But if you take a four-year lens, and you have to do that, I think,
+    because of the dislocations of the pandemic, what you'll see is productivity went
+    up, productivity went down, productivity has gone up. The four-year number is about
+    where it was before COVID, a little bit higher. So, if you think that AI is going to
+    come and bring great productivity, that would be awesome. One of the issues that
+    I've been wrestling with in my mind is that to the extent that cost increases are
+    driving inflation in sectors like construction. How much is AI going to help you in
+    those sectors, right? It's going to help you in a lot of sectors, professionals, but
+    is it really going to help you across the economy?
+
+[00:05:05] SPEAKER_03
+    Has anyone ever at the Fed said, we're at X, 3.5% employment, we need to get to 5%
+    to cool off inflation? Has anyone ever said that's what we are going to aim to do? I
+    haven't heard anyone use that phrase. Is it implied?
+
+[00:05:20] SPEAKER_02
+    Do you think we need to do that? No, I think we need to bring inflation down. And,
+    by the way, with spending normalizing. With labor availability increasing. With a
+    lot of the supply side issues that we had during COVID coming down. Inflation is
+    coming down. And at 2.4%, you know, we should be cheering that, not, you know,
+    criticizing it. On the other hand, we'll just see how much more, you know, has to
+    happen to get the inflation.
+
+[00:05:43] SPEAKER_03
+    The perfect world, I just don't know if it exists, if we could do it, right? You'd
+    like that, wouldn't you? And we've started saying
+
+[00:05:50] SPEAKER_01
+    maybe it's possible. I would absolutely love it. It's an interesting, we're going to
+    talk about that later.
+
+[00:05:55] SPEAKER_00
+    If you don't look at it that way. If you look at January and think much of it, if
+    you see a similar sort of gain in inflationary numbers for the month of February, is
+    that something that starts to concern you?
+
+[00:06:07] SPEAKER_02
+    Yeah. Oh, sure. One data point is one data point. All of a sudden, two data points,
+    you can draw a line between them. And with three, you can draw all kinds of
+    geometric shapes. And so I think the more you see that, let's not forget that in the
+    seven months before January, we got very good inflation readings in total. And then
+    in January, we had a not very good reading. So we'll see where we are as the months
+    go on. I think it's an important time because the overall numbers are likely to come
+    down over the next few months because the comps from last year weren't very good.
+    And so we're rounding over, we're losing those high inflation comps. And so we've
+    got a shot here to bring inflation down, you know, very close to our target. On the
+    other hand, if the monthly numbers come in at a level inconsistent with where we're
+    going, that will tell us something different.
+
+[00:06:55] SPEAKER_00
+    But you don't sound like you're in a rush to cut rates.
+
+[00:06:58] SPEAKER_02
+    I'm never in a hurry to make any decision. We'll get to the meeting. We'll see what
+    we learn.

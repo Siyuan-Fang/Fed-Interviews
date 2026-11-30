@@ -1,0 +1,144 @@
+# 20240823_163000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 19 turns
+# audio 00:08:27 | processed in 39s (13.0x real time)
+# generated 2026-08-14T00:14:29+08:00
+
+[00:00:00] SPEAKER_00
+    Let's get right out to our Steve Leisman live in Jackson Hole with Chicago Fed
+    President Austin Gouldsby. Steve.
+
+[00:00:07] SPEAKER_01
+    Hey, Frank. Thanks very much. We are here with Austin Gouldsby, the Chicago Fed
+    President, with a nicer background than we normally have. Can't beat that. Reminds
+    me of Chicago. Exactly. How so? No, never mind.
+
+[00:00:21] SPEAKER_01
+    Fed Chair Jay Powell saying today the time has come to adjust policy. I just, your
+    general thoughts, do you agree with that?
+
+[00:00:31] SPEAKER_02
+    Well, it was very forward. It was very clear. I thought he gave an excellent speech.
+    I usually don't like saying, tying our hands, you know, before a meeting. But I've
+    been saying for some time, if you take the level of tightness that the Fed has set,
+    fed funds minus inflation, that's as high as it's been in decades, and you only want
+    to be that tight. On purpose, if you're trying to cool an overheating economy, and
+    this is not overheating. So I think the general notion that this, we want to be
+    careful, as Chair Powell said, about the employment side of the mandate, too. We're
+    not just fighting inflation now. Inflation's on a path to 2%. I totally agree with
+    it.
+
+[00:01:17] SPEAKER_01
+    Can you, you're one of the originators of this idea of what I guess people call
+    passive tightening. Can you explain that? Can you talk to people why that matters
+    and how that's happened, that you've gotten tighter?
+
+[00:01:31] SPEAKER_02
+    The basic idea is what matters for the economic decision-making of if you're going
+    to build a factory, if you're going to buy a durable good, what have you, is the
+    interest rate you pay minus the inflation rate. So if inflation is growing faster
+    than the interest rate, in real terms, your debt service cost is going down, if you
+    want to think of it that way. That real interest rate is a measure of what's the
+    actual tightness. And so if you set the rate at some level, and then inflation just
+    keeps going down and down, every time inflation comes in less than what you
+    expected, you're tightening. And that means right now we're the tightest we've been
+    over this whole rate tightening cycle. Even
+
+[00:02:20] SPEAKER_01
+    though you stopped hiking rates in July 2023,
+
+[00:02:22] SPEAKER_02
+    you've been putting more and more pressure on the economy. More and more. As
+    inflation has come down. And the thing is, we set the rate more than a year ago, and
+    the conditions were really completely different. And you saw Chair Powell talking
+    about that. He just kind of walked you through the history in a very clear way of
+    how different conditions were 14 months ago. And so I still think, not just for this
+    meeting, over the next calendar year, let's say, I think it's worth it. I think it's
+    worth looking at the statement of economic projections that the committee has been
+    putting out every three months. In those statements, there's widespread agreement
+    that there will be multiple rate cuts over calendar years 24 and 25. Inflation will
+    be coming down, and the unemployment rate would be creeping up a bit and settling
+    in. Right. It's worth noting that that's under conditions where the inflation rate
+    was coming down slower than it's been coming down in the last several months. And
+    the unemployment rate is already a bit higher than it was. So I kind of think this
+    moment, I thought the spirit of Chair Powell's speech, look, this is the moment.
+    Everything that we've been wanting to happen, this is the path to that happening.
+
+[00:03:53] SPEAKER_01
+    So what does that path look like? How much? Tightness. How much extra tightness is
+    there in the economy right now?
+
+[00:04:03] SPEAKER_02
+    It's hard to put a specific number on it. But to me, it doesn't look neutral. I
+    mean, you've got the unemployment rate drifting up above what people thought was a
+    steady state rate, not even just a few months ago. Now, hopefully that turns out to
+    be a bit of a blip. It wasn't. It was an unemployment rate increase that wasn't
+    driven by an increase. It was driven by an increase in layoffs. Right. So maybe it
+    would go back down. But that taking the job market in totality, I think that's a
+    critical thing for everybody to do. That's certainly what I'm trying to do. And by
+    almost all measures, the job market is cooling. And we're in this thing where it's
+    like it's cooling and it's supposed to settle down at normal. Either what it was
+    pre-COVID or something. Like that. And how much confidence do we have that it's
+    going to stop there or is it going to keep deteriorating?
+
+[00:05:05] SPEAKER_01
+    So let me ask the question more directly, Austin, which is the market has 100 basis
+    points priced in for this year in terms of cuts. Another 100 for a full 12-month
+    period. Are those aggressive? Are those right?
+
+[00:05:18] SPEAKER_02
+    I guess I would just say, you know, I don't like committing ourselves of what will
+    be the rate cuts at the next meeting. This sounds. It's like five meetings from now.
+    And there's a piece of paper I'd like you to sign here. Yeah. The statement of
+    economic projections and the dot plot, I just encourage everybody go look at it.
+    We've been saying we've been trying to transmit each individually reaction
+    functions. And they show multiple rate cuts over the next calendar year implicitly
+    in those projections.
+
+[00:05:51] SPEAKER_01
+    What happens if you get stuck at 2.4% inflation? Right. If it doesn't come down, if
+    2.5% is the best you're going to do and you're cutting rates and you're stuck? Look,
+    it's a hypothetical.
+
+[00:06:03] SPEAKER_02
+    And in that hypothetical, it depends what's happening on the other side of the
+    mandate. But let me just emphasize, I don't think that's going to happen. There were
+    a group of people saying we're going to be stuck at 3. And they were so convinced
+    we'd be stuck at 3, they said the Fed should go change the target and declare
+    victory because we would never get below 3. We never stopped at 3. We never stopped
+    at 3. We never stopped at 3. If you take the new months. Coming in, I think the
+    inflation expectations show you that the market does not believe that we're going to
+    be stuck at 3 or 2.5.
+
+[00:06:36] SPEAKER_01
+    I want to get back to your comment at the very beginning. The Fed chairman, the Fed
+    chair said great cuts. Has he locked you in or locked the committee in pre-
+    committed? You know I'm not allowed to speak for anybody else on the committee. Do
+    you feel as if? I don't know. Do you, Austin Goolsby, personally feel? You're asking
+    me
+
+[00:06:54] SPEAKER_02
+    what am I for? And you know. I try to resist committing myself of here's how I'm
+    going to say or what I'm going to vote.
+
+[00:07:03] SPEAKER_01
+    He has talked about the idea that rate cutting is a process. You wouldn't do one, he
+    said. You would do a series one. Do you agree with that idea that rate cutting is a
+    process?
+
+[00:07:11] SPEAKER_02
+    Historically, it has been a process for sure. And if you look at the dot plots, it's
+    clear that a large majority of the FOMC, if not every single member, believe
+    conditions are going to warrant multiple cuts over the next year. And if you look at
+    the Euma прир The following conditions could change. And that would be different.
+    Austin we have to go. But give us an idea if we have a chance to sit down here next
+    year. What's the economy look like? You just want me to commit to something. I want
+    to know what your best outlook is here. I want my best outlook. What I want is that
+    we hit the golden patch. that inflation comes back to 2% and we don't have a serious
+    recession. I do have concerns. There are concern warning lights from parts of the
+    job market and the consumer delinquencies, small business defaults. On the other
+    hand, we also have wide pockets of strength in the economy. So I'm hopeful that a
+    year from now, we're still chugging along.
+
+[00:08:23] SPEAKER_01
+    Predicting is hard, especially about the future, as Yogi Berra said. Also, thanks
+    for joining us today. Great to see you again.

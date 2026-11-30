@@ -1,0 +1,458 @@
+# 20260330_140000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 63 turns
+# audio 00:20:20 | processed in 97s (12.6x real time)
+# generated 2026-11-30T10:59:14+08:00
+
+[00:00:00] SPEAKER_01
+    Fed Governor Stephen Meyer joins us now for a CNBC exclusive. Welcome. Good to have
+    you.
+
+[00:00:04] SPEAKER_00
+    Good morning. Thanks for having me back.
+
+[00:00:06] SPEAKER_01
+    Has your view changed at all as a result of the rising oil prices and diesel prices
+    and fertilizer prices about the outlook for inflation?
+
+[00:00:16] SPEAKER_00
+    Yes. So traditionally, the Federal Reserve looks through an oil price shock. Now,
+    the reason why we do that is because oil price shocks tend to boost the price level
+    immediately. They flow through into prices very quickly. Gas prices move higher. But
+    monetary policy only hits the economy with lags. If you change monetary policy
+    today, it doesn't affect economic growth. It doesn't affect unemployment or
+    inflation for 12 to 18 months from now. So if the oil price boosts the price level
+    today through the gasoline price and other things, but not 12 to 18 months from now,
+    monetary policy simply cannot affect that. Now, the way that that wouldn't work,
+    that this traditional logic the Federal Reserve has always observed, the way that
+    this logic would not work is in one of two scenarios. One is you get a price-wage
+    spiral where wages start moving higher and then prices start moving higher, too.
+    There's not really any evidence of that thus far at all. And with the labor market
+    on a gradual cooling trend for the last three years, that seems extremely unlikely.
+    The other way that you would get the oil price shock boosting inflation 12 to 18
+    months out is if inflation expectations started to get affected. And when you look
+    at the inflation expectations, you don't really see that. So I like to look at CPI
+    swaps. CPI swaps for the next year moved higher because prices moved higher daily,
+    exactly as we said. But when you look at forward rates, when you look at inflation
+    expectations one year, one year forward, one year, two years forward, one year
+    inflation, three years forward, they haven't budged. And when you look at medium to
+    long-term inflation expectations, like five years, five years forward, they've
+    actually been coming down since this entire thing started. So in order to get an
+    inflation shock from oil that the Federal Reserve can affect, it needs to affect
+    inflation beyond a 1%. So that's the one-year horizon, and there's thus far no
+    evidence of that.
+
+[00:01:55] SPEAKER_01
+    All of that is true, but, you know, there was evidence, first of all, that the Fed's
+    inflation target was higher. I mean, that inflation was higher than the Fed's target
+    going into this, right? And that what this will do is, even if it's in the short
+    term, will have an impact on headline CPI, on PCE, you know, the longer this lasts.
+    And it's now, what, we're five weeks in, and there are concerns that it will have a
+    bigger impact on underlying inflation, even if you're not seeing it necessarily in
+    those expectations.
+
+[00:02:23] SPEAKER_00
+    Yeah, so if I saw one of those two things happen, if I saw a wage price spiral, or I
+    saw evidence that inflation expectations were starting to pick up, then I would get
+    worried about it. But as I said, there's no evidence of it thus far. And you can
+    move the monetary policy rate all you want, you know, today, tomorrow, but it's not
+    going to affect inflation the next couple of months, right? It can only affect
+    inflation a year to a year and a half out. And unless you start to get evidence that
+    inflation a year out is moving higher, So is that just something your colleagues
+    don't agree with you on?
+
+[00:02:51] SPEAKER_01
+    Because most of the other Fed members and officials, who have been speaking in the
+    last few weeks, have said, OK, we're good to hold and see what happens with
+    inflation here as a result of oil.
+
+[00:02:59] SPEAKER_00
+    My sense is that a lot of those people had that view before the Iran war broke out.
+    I don't have a real sense that anyone is sort of really moving their position as a
+    result of this. And maybe they'll tell you otherwise. I can only speak for myself.
+    But what I just outlined is traditional Federal Reserve logic and way of treating
+    the oil price.
+
+[00:03:17] SPEAKER_01
+    It's completely moved as a result of this war. It's taken out all the price cuts and
+    now started to— I mean, we're not fully there, but increased odds of a hike.
+
+[00:03:26] SPEAKER_00
+    Absolutely. Look, we're in the middle of a war, right? And if there's ever a time
+    when markets are going to be volatile, it's in the middle of a war. So in a time
+    like this, I'm disinclined to sort of—disinclined to read too much into that. But,
+    you know, markets will do what markets do.
+
+[00:03:42] SPEAKER_03
+    Would you argue it's made your ability to persuade would-be fellow dissenters—made
+    it tougher?
+
+[00:03:51] SPEAKER_00
+    You know, I don't think that the Iran war— has really—has really done that. But, you
+    know, look, I think that the labor market was on a gradual cooling trend for three
+    years running into this. I don't think that there's anything that I've seen to
+    convince me that that trend has changed. And I doubt that others will come away from
+    what's happening in the Iran war and have a different view than that. Right? If you
+    think about it, higher oil prices, higher gas prices, they suck money out of
+    expenditures that consumers would be making on other products. And so it leads to
+    lower overall aggregate demand. And in a time when the labor market was— was running
+    in the wrong direction from the Fed's mandate to begin with, that makes me a little
+    bit more concerned about— about downsides to the labor market. And it is the type of
+    thing that I think the Federal Reserve can accommodate.
+
+[00:04:31] SPEAKER_01
+    So you're more concerned about weaker growth and higher unemployment than inflation,
+    clearly. And it feels like that's a reverse of most of the other folks at the Fed.
+    Fair?
+
+[00:04:39] SPEAKER_00
+    Uh, well, I mean, I can't speak for the others. I can—I can only speak for myself.
+
+[00:04:43] SPEAKER_01
+    But what—what's happened— But that was Powell's message at the last meeting, really,
+    is inflationary risks are rising. Unemployment is kind of stable.
+
+[00:04:50] SPEAKER_00
+    What's happened has made me—has made me—has made me more concerned. about that. And
+    as I said before, I just gave you what would make me more concerned about inflation.
+    It's seeing inflation expectations pick up more than a year out. It's seeing wages
+    pick up in a way that was feeding a wage-price spiral and not driven by productivity
+    gains. Right? Wages—wage growth has been coming down even with high productivity
+    growth. Right? That tells you that the Fed is holding back labor demand in a way
+    that I'm not sure is— that—that I don't think is appropriate.
+
+[00:05:15] SPEAKER_01
+    So how much easier should the Fed be at this point?
+
+[00:05:18] SPEAKER_00
+    Well, uh, you know, I think that—at the moment, I think that we could be about a
+    point easier. Gradually. Gradually done over the course of a year.
+
+[00:05:25] SPEAKER_01
+    So you'd like to see now 25 basis point cuts?
+
+[00:05:29] SPEAKER_00
+    That's what I voted for the last two meetings, 25 basis point cuts.
+
+[00:05:32] SPEAKER_01
+    Yeah, I—it just—it doesn't feel like, uh, that—it doesn't feel like that's not even
+    consensus. But do you have anybody at the Fed that—agreeing with you on that?
+
+[00:05:41] SPEAKER_00
+    Well, look, you know, I'm—I'm clearly dissenting at—I'm clearly dissenting at each
+    meeting. That puts me out of consensus. But that doesn't stop me from saying what I
+    think. I think the labor market has been on a gradual cooling trend for the last few
+    years. I think the Federal Reserve— should be intervening to—to arrest that gradual
+    cooling trend. And I think inflation is heading back to target, uh, you know, a
+    year, two year and a half from now. So that—that—that's where my policy outlook
+    comes from. Others can speak for themselves.
+
+[00:06:04] SPEAKER_02
+    When I hear you talk about the labor market, I can't help but think about longer
+    term, what I would argue is the largest single issue for it, which is AI. And I'm
+    just curious as to how you're thinking about it. Obviously, we've got a lot of near-
+    term concerns that—that we're talking about here. But, uh, the big unanswered
+    question that nobody seems to know their true answer to is, is there going to be a
+    significant dislocation of jobs that will then ultimately— we will see replacement
+    jobs that we can't think of? Or is there going to be a seminal change in the way
+    work is done, with an enormous amount of efficiency and productivity added, but
+    hardly any jobs—in fact, many going away? Do you think about it? Do your colleagues
+    think about it? Because in the next three years, we're going to be dealing with
+    this.
+
+[00:06:43] SPEAKER_00
+    Yeah, we spent a lot of time thinking and talking about that. I'm not convinced that
+    anybody really has a very strong handle on those questions. And when somebody comes
+    to me with a very strong handle on those questions, I just—you know, I'm not really
+    persuaded. I think there's too much uncertainty. What I will tell you is that
+    throughout all of human history, you know, technology destroys jobs and it creates
+    new jobs, too. And I have not yet been convinced that AI is somehow different,
+    right? I think that AI will create lots of new job categories that we just haven't
+    imagined yet because they—you know, people haven't figured them out yet. But I do
+    think that will happen. Now, in the short term—so that's sort of a long-run view,
+    right? In the short term, that doesn't necessarily happen right away. So you can
+    have dislocation where jobs get destroyed before new jobs get created. That is
+    textbook, you know, sort of a textbook case of sectoral reallocation that a central
+    bank would accommodate. Central banks should not prevent those new job categories
+    from being created. That's very, you know, basic macroeconomic, you know, intro
+    macroeconomics, right? The reason for a central bank cutting rates, sectoral
+    reallocation is classic. So, you know, AI, I don't know exactly what the long-term
+    outlook looks like. I have a really hard time quantifying it.
+
+[00:07:48] SPEAKER_02
+    You're not alone. By the way, you can talk to any expert you want with the deepest
+    experience, and nobody knows. They really don't. How can they?
+
+[00:07:54] SPEAKER_00
+    Yeah, they don't. But one other thing we know is that, look, you know, higher oil
+    prices are a negative supply shock. AI is a positive supply shock. It pushes the
+    price of making stuff down. You can make more goods and services with a similar
+    number of inputs that you had in the past. So it is true that we have cross-cutting
+    supply shocks, cross-cutting productivity shocks, with cross-cutting effects on
+    inflation. The question is which is temporary and which is persistent. Has oil, does
+    oil boost prices just for the short term, or does it boost prices a year, two, three
+    years out? Does AI cut prices in the short term, or does it cut prices one, two,
+    three years out? Monetary policy needs to be made with an eye to the future. It
+    needs to be forward-looking, not based on the last 12 months of data, but based on
+    what your expectations are for the next 12 months of data.
+
+[00:08:38] SPEAKER_01
+    I mean, there is a growing debate at the Fed, right, on whether you guys should be
+    focusing and factoring in the productivity boom that is happening as a result of AI.
+    Where do you stand on that?
+
+[00:08:47] SPEAKER_00
+    Well, as I said, it's a big question. As I said a moment ago, I have a hard time
+    quantifying AI. There's another productivity boom that I have an easier time
+    quantifying because there is a large and well-established economic literature on it,
+    which is the regulatory side of things. Regulations similarly prevent people from
+    organizing economic activity as they want to. And when you cut those regulations,
+    they can produce more with less. I've quantified that as dragging on inflation by
+    about a half a percentage point per year over the next few years. There was a piece
+    of Federal Reserve staff research that came out a few weeks ago that if you apply
+    their model to the current regulatory shock that they measure, using an entirely
+    different literature, entirely different estimation methods, they get to a 0.3
+    percent drag per year for the next few years, so recurring, recurring persistent
+    drags every year. That's a positive supply shock that pushes out, that pushes down
+    price pressures by pushing out the supply curve, right? So it is true that there's
+    lots going on on the supply side. There's lots going on with productivity. And I've
+    tried to pay attention to a lot of it, and I think we can all do a better job of
+    that.
+
+[00:09:44] SPEAKER_03
+    Do you think if the midterms go a certain way that the deregulatory narrative flips?
+
+[00:09:49] SPEAKER_00
+    Well, you know, I think a lot of that stuff is implemented by the administrative
+    branch—sorry, by the executive branch. So I don't know that the midterms really play
+    into the regulatory agenda that much, but I don't know. That's a question probably
+    better directed to somebody who's working on the—you know, we work on regulations on
+    the banking side at the Fed, right? And that's not going to be effective by the way
+    the midterms go.
+
+[00:10:09] SPEAKER_01
+    You just gave a big speech on the Fed balance sheet a few days ago. And that is a
+    hot topic because a lot of people are eyeing Kevin Warsh, you know, if he does get
+    confirmed. He has talked about, you know, lowering interest rates and shrinking the
+    balance sheet. So what is your—what is your thesis here? I know you want to do that,
+    too.
+
+[00:10:26] SPEAKER_00
+    Yeah, look, I mean, I agree with Chairman-designate Warsh. I think he's completely
+    correct. I think the Fed's balance sheet is too big. I would like to shrink it. With
+    the current institutional framework, the current regulatory environment, with Don
+    Frank, with Basel, with the current regs as written implementation methods as
+    enforced, we can't shrink the balance sheet further from here. That's why I voted in
+    December with everyone else. And the committee to resume the reserve management
+    purchases, actually expanding the balance sheet because the system needs more
+    reserves. So the approach that I laid forth in that paper with three colleagues from
+    the Federal Reserve staff is ways to reduce the demand for reserves so that the
+    Federal Reserve can go back to shrinking its balance sheet. Because a big balance
+    sheet has lots of unfortunate consequences for the economy that we sort of went
+    through in that paper. It interferes with market intermediation. You know, the fed
+    funds market has all but disappeared. You know, it crosses. It blurs. It blurs the
+    line between monetary and fiscal policy because the Fed is getting involved in
+    decisions over the distribution of maturity of government debt. It interferes with
+    credit allocation because we own all these mortgages. We're preferentially injecting
+    credit into one specific sector of the economy.
+
+[00:11:32] SPEAKER_01
+    Some people think, though, that ship has sailed, like it's too late. And when you
+    talk about balance sheet shrinkage, you're talking about tightening policy, which is
+    something you very much do not want to do. You think the Fed is too tight already.
+
+[00:11:41] SPEAKER_00
+    Yes. So if you do reduce the balance sheet, it is a policy tightening. However, it
+    can be offset with lower. Short-term interest rates. So if balance sheet policy ends
+    up moving in a tighter direction, you can offset that by lowering the short interest
+    rate to offset that so that the combined effect on the economy is neutral. Now, the
+    time that you can't do that is if you're ever at the zero lower bound, then you
+    can't lower interest rates any further. But we're far from that situation.
+
+[00:12:05] SPEAKER_03
+    You do point out it's important to go slow, like paint drying?
+
+[00:12:08] SPEAKER_00
+    Well, you know, I wouldn't use that expression, but I do. Because, you know, even
+    even paint drying can end up being interesting.
+
+[00:12:16] SPEAKER_03
+    But, you know, it's not.
+
+[00:12:17] SPEAKER_00
+    It's not. You know, I do think it's important to go slowly. I do think if you're
+    going to reduce your balance sheet, you want to do so in a way that's not going to
+    overload the market with more securities than it can absorb at a single time. So you
+    do want to go slowly to let the market absorb absorb what you're doing.
+
+[00:12:30] SPEAKER_01
+    Speaking of the bond market, have you been following these? We've had a few bad
+    auctions in the last week. I mean, bad, you know, weaker, weaker than expected
+    demand, raising some concerns and higher yields pretty much across the board. Is
+    this cause for concern?
+
+[00:12:44] SPEAKER_00
+    As I said before, we're in the middle of a war. And several large buyers of
+    international buyers of bonds are involved in that war. And so it wouldn't really
+    surprise me if you saw excess volatility in the middle of this type of environment.
+    You know, people have to have to find funding for military activity. They're
+    suddenly involved in not just the U.S., but, you know, like many of our partners in
+    the Middle East. Right. And so that's the type of thing that in my mind would lead
+    to more volatility. So in the short run, I'm disinclined to read too much from that.
+
+[00:13:13] SPEAKER_01
+    What about the big spike we've seen in, for instance, a two year yield? Do you think
+    that's going to change? Yeah. Yeah. Yeah. Yeah. Yeah. Do you think the market has
+    the trajectory of the Fed path wrong?
+
+[00:13:20] SPEAKER_00
+    Well, I think one thing that we've seen is, in my view, an unwanted tightening of
+    financial conditions. Financial conditions have tightened across the board, whether
+    you're thinking about stocks, interest rates, credit. Dollar. Dollar. Oil, you know,
+    is construed by some as a financial condition. And what's happening in private
+    credit, too, is something that's bothered me for a while. And one thing that I've
+    been saying for months is that I think that the private credit not being introduced
+    in financial conditions indices, because we don't necessarily get... you know,
+    useful marks on a high frequency basis, has massed weakness in financial conditions
+    that therefore had real economy consequences. Private credit was responsible for a
+    lot of credit growth, economically significant credit growth in the last half
+    decade. And now with those two conditions tightening, that source of credit growth
+    has slowed down. And so financial conditions up until the Iran war, I think, were
+    giving a bit of a misleading portrayal of how easy things were. Do you think that
+    what's happening in private credit presents...
+
+[00:14:14] SPEAKER_01
+    Yeah. Yeah. Do you think that what's happening in private credit presents an
+    economic risk right now?
+
+[00:14:19] SPEAKER_00
+    Well, thus far, no. If it gets to be more significant than it has been thus far,
+    yes. And if it intersects with the other financial conditions tightening that we
+    just described, yeah. I mean, financial conditions tightening, you know, can have a
+    negative knock on effect on growth. And that's the type of thing that you would
+    expect to see drag on the economy in the future.
+
+[00:14:40] SPEAKER_03
+    When you say get worse, you're talking about default rates or something else?
+
+[00:14:44] SPEAKER_00
+    Either one. Either. Either. Or you're talking about the actual rate of income
+    picking up or just credit becoming less easily available so that people who want to
+    undertake economic activities, who want to start a business, invest in expanding
+    their existing business, they have a harder time accessing the credit to do so.
+
+[00:14:56] SPEAKER_01
+    Did you guys talk about this issue at the last Fed meeting, the private credit
+    issue?
+
+[00:15:01] SPEAKER_00
+    It's something that a number of people have talked about for a while. My sense is
+    that it's not right now at a level where that is something that would make me change
+    my views about how the overall system is working. It is a risk that I'm aware of and
+    that I think merits to, you know, use the parlance of our times monitoring.
+
+[00:15:23] SPEAKER_01
+    Yeah. I mean, I guess bottom line for you, it sounds like you're still advocating
+    very strongly for easier policy, lower interest rates. On unemployment, so does that
+    mean that you do think that there is weakness, you know, cyclical weakness here and
+    it's not just full employment and lower supply because of the immigration policies?
+    I mean, a lot of people chalk it up to that stuff. Yeah. I mean, the jobless claims
+    numbers are still very low, for instance, and there's still job openings.
+
+[00:15:51] SPEAKER_00
+    So I don't think it's a negative labor supply shock, which is the immigration story,
+    you know, labor supply pulled in because of lower population growth, because of the
+    change in border policy. I don't think it's that because the people who were the
+    closest substitutes with immigrants in this country, young folks and folks without
+    college degrees, aren't having the strongest labor markets in the economy, right? If
+    it were all just a lack of immigrants. You'd expect younger people and people
+    without college degrees to be experiencing very, very strong labor markets with
+    dramatic wage growth. In fact, wage growth overall is not consistent with being an
+    immigration story. If it's just labor supply that gets pulled in, wages should be
+    moving higher, right? It's basic supply and demand. If you push supply to the left
+    and demand stays where it is, prices go higher. We've been experiencing cooling wage
+    growth in a period of high productivity growth. With high productivity growth, wages
+    should be moving higher. The fact that that's not happening. Yeah. And with the
+    weaker labor segments that I just mentioned, tells you it's a negative labor demand
+    story, which tells you that it's the Fed still keeping the brakes on the economy in
+    a way that is moving further and further away from full employment. Now, the economy
+    has been on a cooling, sorry, the labor market has been on a cooling trend for three
+    years, right? This has been in motion for several years now. There has been nothing
+    to tell us that a trend this powerful, this set in, has suddenly changed direction.
+    And one thing that worries me is that the higher oil prices and the way that we were
+    doing it could accelerate that.
+
+[00:17:16] SPEAKER_01
+    So you think, essentially, the Fed is stuck fighting its last war, which was
+    inflation?
+
+[00:17:20] SPEAKER_00
+    I think so. I think there's an element of us fighting the last war. You know, I
+    think a lot of people are nervous about, you know, sort of what happened last time
+    in the discussion about persistent versus transitory. I think the macroeconomic
+    backdrop right now is night and day different. Last time what happened was you had
+    monetary policy at historically record accommodative. Interest rates were zero. We
+    were doing $120 billion of QE a month, you know, which was mortgages and treasuries.
+    Fiscal policy was record accommodative. We were injecting trillions of dollars of
+    fiscal credit and fiscal money into the economy. And so it was very easy. So those
+    were demand shocks that on their own would have been very inflationary, given the
+    economy was recovering from the pandemic because of the vaccine and antivirals. So
+    the economy was recovering on its own. And then on top of that, you had all time
+    record injections of government support into the economy. Then on top of that. You
+    threw in supply shocks of oil and supply chains, and those supply shocks were able
+    to reverberate through the economy because policy was all time loose. That's not the
+    case right now, right? Monetary policy is still restrictive, as evidenced by the
+    conversation we were just having about labor market cooling. And fiscal policy is
+    not at all time accommodative levels. If anything, the deficit, I think, has come in
+    a little bit, right? So you know, there's not the policy backdrop that would allow,
+    that would create the environment for this type of supply shock to just reverberate
+    through the economy and get stronger and stronger and stronger, as it did in 2021,
+    22.
+
+[00:18:49] SPEAKER_01
+    So what's next for you? Will you just stay until Warsh gets confirmed?
+
+[00:18:54] SPEAKER_00
+    Yeah, I'll stay until until Chairman Warsh is confirmed, which I still expect to
+    happen.
+
+[00:18:59] SPEAKER_01
+    And I'm excited for because some uncertainty about that, though, with with Senator
+    Tillis holding out until this investigation into Powell goes away.
+
+[00:19:07] SPEAKER_00
+    You know, there is. But, you know, it's I expect it's going to happen. And, you
+    know, I don't know. I don't know. I'm I'm really excited for it to happen because I
+    as I've been saying, I want a vacation. It's been a busy it's been a busy, you know,
+    14, 14, 15 months for me, and I'd really like a vacation.
+
+[00:19:21] SPEAKER_01
+    You know, but you'll but you'll get another meeting, it sounds like at least one.
+
+[00:19:25] SPEAKER_00
+    You know, I will see, you know, probably probably I'll get another meeting if you
+    know, I would love not to. I would I would love for for for for Chairman Warsh to be
+    confirmed and to start my vacation by the end of the month. But we'll see.
+
+[00:19:37] SPEAKER_01
+    We're about to hear from Fed Chair Powell. What if anything, do you want to hear
+    from him?
+
+[00:19:41] SPEAKER_00
+    I'd love to hear a reaffirmation of the of the Fed's traditional views on an oil as
+    I just described.
+
+[00:19:47] SPEAKER_01
+    But which is that they look through it traditionally.
+
+[00:19:49] SPEAKER_00
+    Yeah, I don't think anything has changed in the economy that would that would mean
+    that decades of Fed policy harder to do that the longer it lasts here with that with
+    uncertainty and as to when the war ends. Oh, but like we were saying before, if you
+    told me that inflation is going to be higher 12 to 18 months from now, I think
+    everybody, including myself, would take that would would take that on board and
+    change the way that we respond to it. But thus far, there's no evidence of that.
+    There's only an immediate price level change and the Fed can't can't affect that.
+
+[00:20:16] SPEAKER_01
+    Fed Governor Stephen Meyer. And thank you for coming on and sharing your views.
+    Thanks for having me.

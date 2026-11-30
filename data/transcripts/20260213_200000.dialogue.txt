@@ -1,0 +1,122 @@
+# 20260213_200000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 10 turns
+# audio 00:09:20 | processed in 38s (14.7x real time)
+# generated 2026-11-30T10:44:01+08:00
+
+[00:00:00] SPEAKER_01
+    January's Consumer Price Index showed slower-than-expected inflation in the lowest
+    since May. Yahoo Finance Fed correspondent Jennifer Schonberger sat down with
+    Chicago Fed President Austin Goolsbee to talk about how inflation, tariffs, and the
+    labor market all play into the Fed's rate path in 2026.
+
+[00:00:18] SPEAKER_02
+    There was an encouraging bit in the CPI number today, but there were also still some
+    concerns. I would say it's encouraging that on the food and the energy side, you saw
+    pretty significant improvement. The goods inflation, which is where mostly we've
+    seen the impact of tariffs, the new month that came in, the number, was okay. And
+    the monthly... The more concerning part is we're still seeing pretty high services
+    inflation, which is a thing which tends to be persistent. So we're going to still
+    get a producer price index inflation, and we're still going to get some more
+    information. Let's hope that we've seen peak impact of tariffs on inflation and that
+    that part proves to be transitory.
+
+[00:01:15] SPEAKER_00
+    I want to ask you about the job market, because this week we got a story. We had a
+    stronger-than-expected jobs report, that payroll number very strong, the
+    unemployment rate dropping to 4.3%, although a lot of the job growth still coming
+    from just one or two sectors, healthcare, social assistance, and so on and so forth.
+    I know that one month does not make a trend, but what was your sense about whether
+    this was a confirmation that the job market has stabilized here, given the three
+    rate cuts that you did last year? And is this a sign of perhaps better things to
+    come? From the labor market?
+
+[00:01:51] SPEAKER_02
+    Well, as you know, my view of the labor market has been that it has been steady. I
+    think it's been cooling very modestly. But if you look at the unemployment rate, if
+    you look at a lot of the rate-based measures, like the layoff rate is low, while
+    simultaneously the hiring rate is low. That's an unusual combination that doesn't
+    really scream out beginning of recession to me. Okay. I thought this month number,
+    like you suggested, one month is not a trend. The overall jobs created for last year
+    was low, but I think a lot of that is because immigration crackdowns and low labor
+    supply. This strong month hopefully is a sign of stability in the labor market that
+    things like the unemployment rate, which have been steady for almost a year. That
+    that characterizes how the labor market is. And I'm optimistic that if that's true,
+    and if we could get some more improvement on the inflation side, as I say, I think
+    rates can still keep going down a fair bit more. But we just need to see the
+    progress on inflation, and we need to see that the job market remains steady like it
+    has been for a couple of months here.
+
+[00:03:16] SPEAKER_00
+    I do want to get into your outlook for the rate path. But before that. What is your
+    outlook for the economy for this year? The Fed overall seems to have a more sanguine
+    outlook. As mentioned, you've done three rate cuts at the tail end of last year.
+    We're expecting some fiscal tailwinds this year, especially with the larger tax
+    refunds expected. What's your sense and how does that bode for the job market if we
+    do see better growth? Could we see higher employment across more sectors in this
+    economy?
+
+[00:03:49] SPEAKER_02
+    I think we've had pretty strong. We had pretty strong growth for 2025. So if we
+    matched that and maintained this at least as fast as trend growth and maybe even
+    faster than that, that would be great. I think the thing in some people's mind, AI
+    investment is dominating that growth. My read of the data is a little different. I
+    think the strongest thing in the economy is the U.S. consumer. And you saw consumer
+    spending really sustaining the economy throughout 2025. And my outlook so far, if
+    the job market remains stable and if we could get the inflation rate down, I don't
+    see any reason why the consumer could not continue to sort of power a sustainable
+    recovery and that we could have a strong economy. That's a separate question. That's
+    a separate question from the old vibes question. Why do people say that the – why is
+    consumer confidence down but they still continue spending at the rates they were
+    spending before consumer confidence fell? That's a tougher nut to crack. But I think
+    the Fed, by law, is required to look at the actual numbers, inflation and
+    employment. And I'm hopeful that for 2026, inflation and employment continue. And
+    I'm hopeful that for 2027, inflation and employment can stay down that middle of the
+    road.
+
+[00:05:20] SPEAKER_00
+    Well, it sounds like you still have some concerns on inflation, as we talked about
+    at the top of this interview. And last year you said you were wary about
+    frontloading, too many rate cuts for kind of making the conclusion that inflation
+    was going to be transitory. And in December you dissented against cutting rates
+    because you wanted to have more time to wait to see the data, the job market, the
+    economy. to see the data, the job market, the economy. Now that you do have more
+    data, do you think that three rate cuts last year was the right thing to do? Is the
+    Fed Funds rate restricting the economy at this point?
+
+[00:06:00] SPEAKER_02
+    Well, I don't know. On the last part, I don't know how restrictive we are.
+    Inflation's been above the target for more than four and a half years now. And we
+    need to see improvement in inflation, not just count on that it will improve on its
+    own before we start making the rate cuts, in my view. Now, I still expect that we
+    will see the progress. I still want and believe that the tariff part will impact the
+    price level, but that we can see progress and that inflation come down. I'm still
+    wary though, as I say, if you look at the rate cuts, if you look at even the
+    inflation numbers that we've just gotten, services inflation is not tamed in the
+    CPI. We'll have to see what the services look like when we get the PPI inflation
+    next week. But that is a category that's not supposed to be being driven by tariffs.
+    The tariffable content of services is very low. So if you see inflation well above
+    the target, in services, that's a danger sign. And I just want to get some more
+    information before we start front-loading the cuts. That third cut, I voted for the
+    first two of the cuts. The thing about the third one was, the government was shut
+    down and we weren't even getting any information. So I still think that it would
+    have been wiser to wait.
+
+[00:07:36] SPEAKER_00
+    How far from neutral are you at this point? You said you're not sure how much the
+    fed funds rate is restricting the economy. And is it safe to say that you voted in
+    favor for holding rates steady in January?
+
+[00:07:51] SPEAKER_02
+    Well, I wasn't a voter in January. The issue that we're facing, if you look at the
+    restrictiveness, is what matters is the real rate, the rate minus inflation. So if
+    inflation remains elevated at 3%. or even above that, if you looked at core
+    inflation, the new month that just came in, is an annualized rate of 3.6% for core
+    inflation. If inflation is 3% or above, then the level of real rate restrictiveness
+    is not high, is somewhere close to what people think is the long run real interest
+    rate that is neutral, the so-called r-star. So I think let's just be a little
+    circumspect, making pronouncements about where rates are going to settle until we're
+    clear that the inflation rate is settling back at 2%. If we're at an inflation rate
+    of 2%, then as I say, I think rates can go down more, even several cuts more from
+    where they are today. But that's conditional on getting inflation back on path to
+    2%, which right now we are not on a path back to 2%. We're kind of stuck at 3% and
+    that's not acceptable.

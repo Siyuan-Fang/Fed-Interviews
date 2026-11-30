@@ -1,0 +1,160 @@
+# 20250205_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 23 turns
+# audio 00:06:52 | processed in 38s (10.8x real time)
+# generated 2026-11-30T10:11:58+08:00
+
+[00:00:00] SPEAKER_01
+    So here's the latest this morning. Traders bracing for economic data after Fed
+    officials signal more clarity is needed on President Trump's economic plans. The
+    Federal Reserve Bank of Richmond president, Tom Barkin, joins us now for more,
+    alongside Bloomberg's Michael McKee. President Barkin, good to see you, sir. Great
+    to catch up once again. Happy to be back with you. The first question we ask Fed
+    officials these days is, did you include possible tariff changes in your outlook? So
+    let's start there. Did you? Well, so you're talking about forecasts we did in
+    December.
+
+[00:00:30] SPEAKER_03
+    Yeah. That seems like a long time ago now, doesn't it? A lifetime ago. Yeah, no. So
+    I think right now, if you look forward, you have to say tariffs are coming, are
+    here, are going to be here. It's just incredibly hard to know exactly what it's
+    going to be. So I think the concept of tariffs, sure, but the reality of what
+    specific tariffs on what specific countries at what specific percent on what
+    specific goods, we don't know.
+
+[00:00:52] SPEAKER_00
+    The market seems to believe that on the margins, this just means the Fed is going to
+    take its time. That you're going to take your time and assess all the data,
+    including all the tariff announcements, and that you're not going to be in any rush
+    and potentially may not cut it all this year. Do you agree that on the margins, the
+    tariffs and the potential ramifications, the uncertainty would delay you from
+    cutting rates?
+
+[00:01:14] SPEAKER_03
+    Well, what I'm hearing from everyone I talk to is just elevated policy uncertainty.
+    And you mentioned tariffs, but deregulation, where is it going to hit? Where's the
+    tax plan going to come out? What's going to happen to net migration? Energy policy,
+    geopolitics. I think there's just a lot of uncertainty in the air. And it's very
+    hard to know what's happening with growth and employment, what's happening with
+    inflation, until you get a little more clarity on all of these uncertainties.
+
+[00:01:41] SPEAKER_02
+    So what are companies telling you they're going to do now? Is everybody just sitting
+    on their hands? What does this imply, the uncertainty imply for the economy?
+
+[00:01:49] SPEAKER_03
+    So I think it's really interesting to look at these optimism indices. And if you go
+    back to November and December, the Richmond Fed and the Fed were all very
+    optimistic. They were very optimistic. They were very optimistic. They were very
+    optimistic. They were very optimistic. They were very optimistic. And the Atlanta
+    Fed and Duke do a survey of CFOs. What you saw was total optimism on the economy
+    went up significantly. New administration, climate for business, whatever. Optimism
+    about your own company pretty much flatlined. And I think that's because people are
+    dealing with this uncertainty. We think this will be good, but I don't know how it's
+    going to play out in my business. Small business uncertainty had the biggest jump
+    in, I mean, sorry, optimism had the biggest jump in its 40-year history. And then
+    went up again last month. And I think small businesses are saying climate for
+    business. Now. Now, they do more of the hiring. The big businesses do more of the
+    big investments. And so I think it's possible we may see another year like 2019
+    where consumers are spending and people are hiring. But investment sentiment is
+    still a question mark. And that's what I'm looking to see.
+
+[00:02:42] SPEAKER_02
+    Well, what's your kind of baseline for how you're going to judge the economy given
+    all of the uncertainty? You go into March 19th and you have to make a decision one
+    way or the other. The default, I guess, would be to do nothing. But where do you go?
+    Where do you think the economy is going to end up over the next six months while
+    this cloud is over us?
+
+[00:03:03] SPEAKER_03
+    Well, the case for wait and see is, in fact, that you want to wait and see. I mean,
+    I start with a baseline economy that the data has been pretty favorable. I mean, we
+    had a pretty good growth in the fourth quarter. Consumer spending is healthy.
+    Inflation, especially the last two months, has come down. And I expect the 12-month
+    numbers to come down nicely over the next couple of months as we lap last year's
+    elevation. And then what I would say is there's a lot of uncertainty in terms of
+    what we're going to do in the next quarter. There's a lot of uncertainty in terms of
+    how we're going to do in the next quarter and how we're going to do in the next two
+    months. And I start with a baseline that's pretty favorable for what we're trying to
+    do. And then you have uncertainty. And it could take us up. It could take us down.
+    We'll just have to see.
+
+[00:03:38] SPEAKER_00
+    Do you still see the Fed cutting at some point this year?
+
+[00:03:41] SPEAKER_03
+    I mean, that's certainly the lean, but we'll see what happens.
+
+[00:03:45] SPEAKER_00
+    Could the Fed potentially see anything that could cause you to contemplate hiking
+    rates?
+
+[00:03:52] SPEAKER_03
+    Well, I never take anything off the table. And so if you never take anything off the
+    table, it's going to be a big deal. It's going to be a big deal. table, you can't
+    take anything off the table. So I'm not going to do that. But you'd have to see an
+    economy overheating. And I don't see any signs of an economy overheating. I see
+    inflation coming down, not going up. I see the job stabilizing, but we got the JOLTS
+    data yesterday. It seemed to come down a little bit. It doesn't feel like we're
+    overheating. And I think you'd have to imagine you're seeing an economy overheating.
+
+[00:04:16] SPEAKER_02
+    Let me go back to the base case idea. At this point, do you think that interest
+    rates are suitable for this economy? For a while, the Fed was saying we need to cut
+    because we're still tight. But if you can't, is that okay? Are you looking for data
+    that will tell you to cut? Or are you looking for data that will tell you to hold?
+
+[00:04:38] SPEAKER_03
+    Well, so I supported the recalibration we did, obviously, in the fall. And that's
+    because with inflation in the twos and unemployment weakening at the time, the one
+    number that seemed out of range was having the JOLTS data. And I think that's a good
+    thing. The fed funds rate at 5.3. So we brought down 100 basis points. It's at 4.3.
+    I still think that's moderately restrictive. But we'll learn as we go. And if what
+    happens is the economy comes back strong, you have to ask yourself questions about
+    how restrictive you really are. If the economy weakens further, you can adjust
+    appropriately. If inflation continues to come down, you can say, yep, I'm having the
+    impact I want to have. If it doesn't, you ask yourself those questions. And so I
+    think we've recalibrated to a place that is more sensible given where the economy
+    sits right now. And I think it leaves us well positioned on whatever happens.
+
+[00:05:24] SPEAKER_02
+    But to go back to a very old Fed term, what would your bias be towards cutting?
+
+[00:05:29] SPEAKER_03
+    My bias is to see what happens and then react appropriately. As I said, I think if
+    you look at the last SEP, there's a lean in there toward cutting. But let's see what
+    happens.
+
+[00:05:39] SPEAKER_01
+    Does that suggest you might be equally as open to hiking?
+
+[00:05:42] SPEAKER_03
+    Is that the case? That's another good way to ask the exact same question. So I'm
+    going to go. I think the lean is to see what happens. So you would be open to doing
+    so? As I said earlier, I never prejudiced the thing. I understand you don't want to
+    make that headline this morning, but I just want to understand how open-minded you
+    are on these issues. I'm always open-minded on what happens with the data. If you
+    see an economy that overheats, you have to respond to it. I don't see an economy yet
+    close to overheating.
+
+[00:06:07] SPEAKER_01
+    There was some questions about whether we are accommodative right now or
+    restrictive. Can I just finish that? The Federal Reserve Chair, Jay Powell, I'm sure
+    you watched the news conference, said that you were restrictive, then said financial
+    conditions were accommodative. Can you square that circle? Well, so I do think we're
+    somewhat restrictive.
+
+[00:06:23] SPEAKER_03
+    I don't think we're hugely restrictive. We're a lot less restrictive, obviously,
+    than we were six months ago. But we'll see as we go. And like I said, if inflation
+    continues to come down, that would be a positive sign. If the economy continues to
+    perform at a decent but not overheated level, that's a sign. But if you start seeing
+    an economy heat up, then you'd have to ask yourself those questions.
+
+[00:06:46] SPEAKER_01
+    President Barkin, appreciate your time.
+
+[00:06:48] SPEAKER_03
+    As always, sir, thank you. Good to be here.
+
+[00:06:49] SPEAKER_01
+    The Federal Reserve Bank of Richmond President Tom Barkin there.

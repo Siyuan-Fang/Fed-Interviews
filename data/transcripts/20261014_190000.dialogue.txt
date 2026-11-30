@@ -1,0 +1,178 @@
+# 20261014_190000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 16 turns
+# audio 00:14:11 | processed in 81s (10.5x real time)
+# generated 2026-11-30T11:28:05+08:00
+
+[00:00:00] SPEAKER_00
+    I'm joined now by Austin Goolsbee, President of the Chicago Federal Reserve. Austin,
+    thank you so much for joining me. It is great to have you on the program today.
+
+[00:00:08] SPEAKER_01
+    Well, thank you for having me back, Jennifer.
+
+[00:00:11] SPEAKER_00
+    Today we had a hotter reading on inflation for the month of September. Core prices
+    heated up. Some said that signified that inflation is broadening out. Your take on
+    this morning's report and how was it informing your view of inflation?
+
+[00:00:29] SPEAKER_01
+    Well, I found it discouraging and to pile on last month was also discouraging. I'm a
+    little nervous, not nervous, but I'm concerns related to not just the overall
+    number, but if you break out the components, services inflation shows little sign of
+    improvement. This month's reading overall. Over 5% for services inflation and you
+    can't really attribute services inflation to tariffs, to oil prices or things like
+    that. I'd say continued observation that the AI data center build out and the
+    potential for overheating in the economy coming from the excitement about the bounty
+    to come in the future. All of those concerns remain front of mind when you get
+    reports like this, though you don't want to overstate the importance of any one data
+    report, especially on inflation, because they are noisy.
+
+[00:01:42] SPEAKER_00
+    How much of inflation do you think is being driven by demand versus some of those
+    supply factors that you sort of mentioned? What have you been hearing from your
+    contacts on the ground?
+
+[00:01:52] SPEAKER_01
+    Well, on the ground here in the Midwest, everywhere we're going. We're hearing about
+    cost and we're hearing about prices. There's very little that we're hearing that
+    sounds like downturn risks of recession and things like that. So that makes you more
+    nervous about demand side overheating than just straight supply shock. I would say
+    the fact that core inflation for the month here is coming in above 4%. Um, that's
+    that's not a great sign because again, that tends not to be the immediate result of
+    something like the oil price increase the part of the inflation that's coming from
+    from energy prices. We kind of understood that that that was going to happen and
+    hopefully that that will fade quickly, but that you've still got goods inflation
+    running at over 3% pace for the month. right.
+
+[00:03:11] SPEAKER_01
+    this, this is, that's the part that's supposed to have been going away if the
+    tariffs are not going to end up being a more persistent inflation shock. left's call
+    it.
+
+[00:03:20] SPEAKER_01
+    We continue to be grappling. That's clearly the worst part of the economy is prices
+    and costs. And we hear that everywhere we're going now and waiting to see that
+    moving forward in time as we go. Okay. енд one is inflation out of the ordinary?
+    Yes. out in the field.
+
+[00:03:28] SPEAKER_00
+    In September, you said that you had gotten the sense from your contacts at the time
+    that inflation was being driven in part by demand. You sort of alluded to that in
+    your last answer as well. And you said that if that was the case, that more
+    aggressive front-loaded rate hikes would be necessary. How are you viewing the
+    policy response that is needed, given what you have laid out on the inflation front?
+
+[00:03:57] SPEAKER_01
+    Well, Jennifer, you know I'm not a fan. Even before the chairman expressed that he
+    didn't like forward guidance, I've never been a fan of telegraphing before there are
+    meetings and before you have all the data what we're going to do at the next meeting
+    with rates or things like that. What I've been saying for some time and reiterated
+    last month is there is no ambiguity. If you have a solid and steady real economy and
+    you have inflation that is above the target and going the wrong way, if you have a
+    one-sided violation of the legal mandate of the Fed and you don't have an employment
+    problem and you do have an inflation problem, there's not ambiguity about how the
+    central bank has to deal with that. You must prevent the buildup of overheating
+    because if you get overheating buildup on the demand side, that tends to be very
+    persistent and hard to get rid of it and tends to roll into inflation expectations,
+    etc. Now, it doesn't automatically mean that we get one month or two months of
+    disappointing inflation numbers, does not have to mean that that's where we are. And
+    when the last, at the last FOMC meeting, when we put out the dot plots, we don't
+    coordinate on the dot plots. I learned that I'm one of the more optimistic folks
+    sitting around the table about next year, what progress we could make. But you will
+    note that I've been saying for a substantial period of time now, I was uncomfortable
+    with front loading rate cuts and just premising that on the assumption that the
+    inflation was going to be transitory and go away. And now we see again this month,
+    more evidence that it hasn't been transitory. It hasn't come down as fast as it was
+    forecast to come down. Part of that is because continued shocks coming from the war.
+    But part of that is the impact of tariffs on prices has proved more lasting than
+    some forecasters believe to start with. And we've got this services inflation
+    persistence. High and persistent component that we're going to need to keep a close
+    eye on because that's not really coming from supply shocks.
+
+[00:06:32] SPEAKER_00
+    So are interest rates high enough at current levels to bring inflation back down to
+    your 2% target in a timely manner? Or will additional rates?
+
+[00:06:42] SPEAKER_01
+    That's what has to happen. I don't think we yet know the answer to that. We're
+    trying to get the through line on inflation. And we're trying to get the through
+    line on rates. If we get more months like this, where you got core inflation on a
+    monthly basis coming in above 4%, that's totally unacceptable. We have a 2%
+    inflation target. And we have to get on a path back to 2%. And we will get back to
+    2%. Like I say, I am optimistic looking forward that we can start putting together
+    some the data case, for getting back on a path to normalization. But if you have
+    inflation well above the target and going the wrong way, as we've now been having
+    for a few months in a row, that's not what the central bank cannot do that.
+
+[00:07:41] SPEAKER_00
+    Right. And I know you can't give forward guidance, but do you see additional rate
+    hikes needed? Or do you want to wait to get more data before you feel like, okay, we
+    need more work to do?
+
+[00:07:55] SPEAKER_01
+    You said, back that up, the question was, you know that I won't give forward
+    guidance, but what's the forward guidance? Well, but do you see more, right? Do you
+    have more work to do? I don't want to tie our hands. We need to get more data. We
+    need to get the through line. If the through line on inflation is this 4% core
+    inflation, then that's not acceptable. That's not compatible with the Fed target and
+    our policy needs to address that. We must get back to where we have promised that
+    we're going to. And the market believes those promises. It is credible if you look
+    at market expectations of where inflation will go. But as you see the short run
+    measures of expectation getting a little wonkier, and you see the actual inflation
+    readings come in like this, we've got to be concerned. And the real economy, as I
+    see it in the job market remains remarkably stable. GDP growth remains strong.
+    Consumer spending broad-based and quite strong.And the business investment
+    associated with the data centers, if anything, contributing to an overheating of the
+    economy, not a underheating. not a risk of recession so the bigger the hype as i've
+    been saying the bigger the hype about ai's future promise the future bounty how it's
+    going to increase productivity growth and incomes in the future the bigger that is
+    the more temptation we have in the next six months to increase the investment in
+    data centers even more to increase the consumer spending out of stock market wealth
+    even more and all of those are danger signs for short-run overheating so we just
+    gotta this strike a balance here between promise and the grubby reality of that
+    central bank's gotta confront which is in the business cycle if you overheat the
+    economy and it contributes to inflation you got yourself in a in a big mess to your
+    point i'm curious without ai how strong do you think the economic picture would be
+    if ai were slowed down what impact would that have on economic growth those are two
+    different questions and each one is important you can't just look at the rest of the
+    economy and say that's how it would be doing if ai if the ai build out wasn't there
+    because part of what's absorbing the ai part of why i haven't thought until recently
+    that ai was overheating the aggregate economy is that it's kind of unconterably
+    shoving down other sectors and as we've gone around the midwest as you as we've
+    heard businesses complaining about their costs a lot of it is we're in competition
+    for the same resources the same electricians the same components the same land the
+    same construction that the data centers demand is doing so if we're If AI is going
+    up and something else is going down, the combined doesn't have to be overheating. If
+    we see a slowdown in AI, to the extent that, as I say, they're in direct
+    competition, that doesn't have to mean recession. But to the extent that AI is, even
+    in combination, the growth has been so rapid that now you're starting to see a re-
+    tightening of the labor market. Now it becomes more of a concern of just that old
+    fashioned, overheated demand kind of variety. So we want to keep an eye on the
+    financials. So stability implications, is it a bubble? Might there be some
+    disappointment on that? Have they gotten over their skis? Yes, we pay attention to
+    all of those. But again, in the short run, the biggest issue facing the central bank
+    is that we're looking at the business cycle and if it's going to overwhelm the
+    capacity in the short run, then the Fed has to respond to that. We must get
+    inflation back on a path headed to 2%.
+
+[00:12:38] SPEAKER_00
+    Austin, long term bond yields have spiked to quarter century highs. Do you think
+    this is just a blip that's going to pass once inflation comes back down, once oil
+    prices come back down? Or do you think they're going to be sustained at these higher
+    levels?
+
+[00:12:56] SPEAKER_01
+    It's an interesting question. The economists are always asking, well, what's the
+    real rate? That is the interest rate minus the inflation rate. And the inflation
+    rate makes a big difference. If you get a lot of unexpected inflation, you're
+    actually cutting long term rates, even though the nominal rate might be going up.
+    Here you've got a lot of things going on. You've got these arguments about
+    competition with other long term debt, like the hyperscalers floating a lot of long
+    term debt, maybe driving up rates. You've got these arguments about the fiscal
+    position taking place. You've got these arguments about what's going to happen in
+    countries all around the world and seeing yields going up. You've also got faster
+    growth and a lot of demand for capital by the AI data center build out, which is, if
+    you're going to have higher growth, it's a good reason to have rates go up. But it
+    means rates are going to go up. So you can't figure out the answer to what are
+    driving the long term rates in the immediate term. You've got to have a lot of funds
+    of data to get a decent picture on that.

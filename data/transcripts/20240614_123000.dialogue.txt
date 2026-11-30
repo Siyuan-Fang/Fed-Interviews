@@ -1,0 +1,183 @@
+# 20240614_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 18 turns
+# audio 00:10:33 | processed in 46s (13.9x real time)
+# generated 2026-08-14T00:05:25+08:00
+
+[00:00:00] SPEAKER_00
+    Special guest joining us now, Cleveland Fed President Loretta Mester. President
+    Mester, thank you so much for joining us. Thanks for having me. It's been probably
+    10 years we've been talking since you've been president, and you are about to end
+    your tenure as president at the Cleveland Fed. But let's start now with the short-
+    term, and then we'll get to the long-term stuff. We've had a couple inflation
+    reports this week. How did you process them?
+
+[00:00:26] SPEAKER_03
+    No, it was welcome news. It was great news on the last FOMC meeting I was attending,
+    wasn't it? Look, we've been working hard to get inflation down. We've been
+    restrictive on our monetary policy. We've seen really good progress over the last
+    couple of years on inflation. We're not there yet. But you have to look at the whole
+    group of data and be happy that we're starting to see inflation move back down again
+    after stalling a bit in the first part of the year.
+
+[00:00:53] SPEAKER_00
+    Do the last couple months have better inflation readings? Do they make you feel like
+    the first three months of worse inflation reads were maybe just an aberration, a
+    turn-of-the-year kind of price change?
+
+[00:01:05] SPEAKER_03
+    So the January number, we knew there were some issues with measurement in terms of
+    residual seasonality, but not really. I mean, you take the data as it comes. We had
+    a stronger economy, and there was some balancing between supply and demand. You're
+    going to get readings, and you have to take the data as it comes in, which is why we
+    say, we're data-dependent, meaning that we take the data, we think about what it
+    means in terms of the trajectory of inflation and also labor markets, and then we
+    set our policy to calibrate to that. So I didn't really change my view about
+    inflation, but it is welcome to see that inflation is moving back down again. We'll
+    just need to see that continue a bit longer.
+
+[00:01:46] SPEAKER_00
+    So I want to ask an English question and a math question, okay? Okay. So the first
+    question is, you said the Fed is restrictive. Are you sufficiently restrictive?
+
+[00:01:56] SPEAKER_03
+    It's a good question. I mean, that's obviously an issue that we're talking about and
+    markets are talking about, and this is about, you know, how restrictive are you?
+    Certainly, if you look at the effect of our policy so far, you can see it affecting
+    the economy, right? We've seen it affect housing markets. We've seen it affect
+    growth rates. We've seen it affect and bring supply and demand in the labor market
+    back together. So it's definitely having an effect. Whether it's sufficiently
+    restrictive, that's why we need to be data-dependent. And sort of assess where
+    inflation is going. We've always said that we really need to have that confidence
+    that inflation is moving down on a path to 2%. We're not going to – it would be
+    inappropriate to keep rates at current levels until inflation gets to 2%. We're
+    trying to always assess and looking forward.
+
+[00:02:44] SPEAKER_00
+    Well, that's the math question. I've had a nice correspondence with your former
+    colleague, Jeff Lacker, both online and on air we had him on. He thinks the Fed may
+    not be restrictive enough, which I think Jeff has always thought. Whatever. And when
+    you look at – what are you looking at in terms of your baseline for where the
+    neutral rate is to judge mathematically how restrictive the Fed is?
+
+[00:03:07] SPEAKER_03
+    So, you know, in the summary of economic projections, which each participant on FOMC
+    puts in, there's a long-run nominal fed funds rate included in there. Two SEPs ago,
+    I raised mine to 3%. Right. Okay. In recognition that there are a lot of trends in
+    the economy that may mean that the higher rates are probably the neutral rate going
+    forward. But at any point in time, right, it could be anywhere because estimates are
+    going to be all over the map. Were there – was sort of the neutral rate higher after
+    coming out of the pandemic? I think so, for sure. We had disruptions in a lot of
+    markets in terms of sort of the balance between supply and demand. We had labor
+    market participation way down. As the economy evolves, right, you really need to
+    assess, like, how restrictive are you? Are you seeing inflation move back to 2%? Are
+    you seeing labor markets get into better balance? And we are seeing that, right? So
+    now it's just a question of, you know, do we continue on the path that we're on,
+    right, gathering more data, seeing inflation move down? And then once we get to a
+    point where we're pretty confident that inflation is on that sustainable path, that
+    would be a time to think about, you know, lowering the degree. So I think we can't
+    say at any point in time how restrictive we are, but you can see it as the evolution
+    of the economy happens.
+
+[00:04:33] SPEAKER_02
+    We spend a lot of time thinking, okay, are they going to cut in September? Is this
+    going to be a November cut? It sounds like you think a lot less about timing and
+    more just about what the data starts to slowly bleed in. How many months – if three
+    months to the upside wasn't necessarily enough to say, okay, we can't figure out a
+    trend there, how many months does it take of inflation heading down?
+
+[00:04:55] SPEAKER_03
+    I mean – Now, again, this is the how comfortable are you in assessing where
+    inflation is going, but also the risks around that outlook. So to me, I would want
+    to see a few more months of good inflation data, inflation coming down, you know,
+    the short-run inflation expectations starting to move down. And then, you know, then
+    you need to start thinking about, okay, this may be the right panoply of data and,
+    you know, portfolio of data, what's going on in the labor market, what's going on in
+    inflation to actually move rates down. Because if you wait too long, right, if
+    inflation is moving down, you're actually – by maintaining the current level, you're
+    actually becoming more restrictive.
+
+[00:05:34] SPEAKER_00
+    But hasn't that happened? So, again, you have to kind of go – Hasn't that happened?
+    You've gone from just under 1% to now you're north of what, 2% when it comes to how
+    we – Yeah, but we needed to get –
+
+[00:05:43] SPEAKER_03
+    but remember, right, it's not that the economy is happening over here and our policy
+    is happening over here. The policy is having an effect to bring that down. So you
+    have to have these calibrated, right? You want to calibrate your policy to get.
+    Inflation on that sustainable downward path.
+
+[00:05:57] SPEAKER_02
+    While you're watching unemployment and the jobless claims actually picking up a
+    little bit, I guess that has to go into that.
+
+[00:06:03] SPEAKER_03
+    Yeah, so if you go back and think about when we started raising the funds rate, you
+    know, it was very clear inflation, part of the mandate, had to be key. Like, the
+    focus had to be on that. We had strong labor markets. Inflation was going up and
+    going up at a fast clip. We had to focus only on that, right? As inflation has come
+    down, we've gotten more. We've got to balance between our dual mandate goals. And
+    you're exactly right. The challenge going forward is to assess the risk to both
+    parts of our mandate, watch what's happening in the labor market, right, and take
+    that into account. Watch what's happening on the inflation side of the mandate and
+    make sure that we're doing the proper balance. And one thing that I've learned over
+    the last 10 years as president and before that is you always make sure you're in a
+    good position to be able to address risk to both parts of the mandate. Right? And
+    we're in a good position with policy right now. If things evolve differently than we
+    anticipate either on the employment side of things or on the inflation side of
+    things, we're in a very good position with monetary policy right now.
+
+[00:07:07] SPEAKER_01
+    One of the things we spoke to Janet Yellen yesterday about was the housing market
+    and given high mortgage rates, the lock-in effect that's happening. But as that also
+    relates to the labor market, which is to say, you know, if you're locked in your
+    home, you may not actually go take a job somewhere else in the country. Right? Yeah.
+    Yeah. Possibly somewhere else even in your own state. How much do you think about
+    that? And as it relates to housing, how much do you think about it's not something I
+    think a here and now issue, but, you know, three, four years from now, depending on
+    where you think interest rates are, do you think that there's going to be a problem
+    for folks who have to roll out of their mortgage?
+
+[00:07:43] SPEAKER_03
+    So all the things you're pointing out are certainly things that are part of
+    discussions right now in terms of how much is that affecting things. You know, we
+    have an inflation research center at. The Cleveland Fed and their work basically
+    looks at sort of how long does it take the down, you know, the moving down of rents
+    and new leases to feed through to housing inflation. And that's going to take longer
+    than perhaps old models would say suggest because of some of the issues that you're
+    pointing out. You know, right now, the labor market is still very strong. Right. So
+    in some sense, that's probably lower on the list of things that we're concerned
+    about or I'm concerned about. But it is something that as you think about how things
+    are going to evolve, that's certainly. And that's what's made this cycle so
+    interesting in the sense that, right, a lot of these underlying structural aspects
+    of the economy influenced where the economy was going. So if you think about the
+    pandemic, a lot of those effects of the pandemic are still with us. They're having
+    long lasting effects in terms of labor force participation. Just think about what
+    happened there. We're certainly not back up to where it was. If you look at the
+    total labor force. Right. That's long lasting. And that will influence how you think
+    about the balance between. Full maximum employment and inflation. And that's what
+    makes this a challenging time. But also as an economist, an interesting time to
+    think.
+
+[00:09:04] SPEAKER_00
+    But some people are afraid you're going to miss the turn here, that you've missed it
+    always in the past. And now you're going to miss it again. And that they look, for
+    example, at the inflation rate, which I get is part of a base effect kind of thing.
+    But you guys, you missed the inflation progress last year. And now you're even
+    forecasting as a group, the average official, an inflation rate that is higher. Than
+    what we're probably going to get the end of May. So are you missing it?
+
+[00:09:30] SPEAKER_03
+    I'm pretty confident that the committee is doing good work here. We're a learning
+    organization. Right. We learn through time. We took on board sort of where inflation
+    went, you know, and it went higher than we anticipated early on. Right. And then we
+    took action. And again, that's why I think it's really important that we maintain,
+    you know, a good place for policy because the economy could evolve differently than
+    that modal. Or that median output that's in the SEP. So, you know, we put in SEPs
+    every other meeting. We're going to be doing that. The committee will be doing that
+    going forward. I don't think that, you know, the discussion around the table feels
+    like, you know, we're totally out of whack with what's going on with the market. If
+    you look at sort of where the market is and where our assessments are, they've come
+    together over time. So, again, you know, we continue to assess incoming information.
+    Right. Right. Right. Our view of where the economy is going and where the economy is
+    going and the risk around our forecast influences our policy decision.

@@ -1,0 +1,413 @@
+# 20260320_120000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 55 turns
+# audio 00:20:49 | processed in 80s (15.7x real time)
+# generated 2026-11-30T10:55:31+08:00
+
+[00:00:04] SPEAKER_03
+    Welcome back. Good Friday morning, everyone. Thank you so much for joining us this
+    morning. I'm Maria Bartiromo, and it is Friday, March 20th. It is the first day of
+    spring. We survived that horrendous winter. It is 8.01 on the East Coast right now.
+    The White House is signaling that it is not backing down from the DOJ probe into
+    Federal Reserve Chairman Jay Powell, potentially complicating Kevin Warsh's path to
+    the top job in a short-term period. President Trump defending the investigation into
+    comments that Powell made surrounding the billion-dollar-plus Fed headquarters
+    expansion. North Carolina Senator Tom Tillis claims that he's vowing to hold up
+    Warsh's nomination process until the probe is dropped. Meanwhile, Jay Powell made
+    clear yesterday that he will remain at the Fed until his successor is confirmed by
+    the Senate and that the investigation into him is over, something I've been
+    reporting would happen all week long. Here's the chairman yesterday, Wednesday.
+    Watch.
+
+[00:00:57] SPEAKER_00
+    I have no intention of leaving the board until the investigation is well and truly
+    over, with transparency.
+
+[00:01:03] SPEAKER_03
+    Well, there you go. Joining me now is the Federal Reserve Vice Chairman for
+    Supervision, Mickey Bowman. She's at the center of all the battles at the Fed right
+    now. When to cut rates and, of course, how far to go on bank regulation. It's great
+    to have you, Mickey. Thank you so much for being here.
+
+[00:01:18] SPEAKER_02
+    Well, thank you for the invitation to join you. It's great to be here.
+
+[00:01:21] SPEAKER_03
+    And I know that our audience is very eager to hear your thoughts on regulating the
+    banks because it has such an impact in terms of freeing up capital, getting that
+    capital into the economy. But first, what we heard yesterday from Jay Powell saying
+    he's not planning on leaving until this probe is dropped.
+
+[00:01:39] SPEAKER_02
+    Well, I think Jay made himself clear during the press conference, and I probably
+    want to let his statement speak for itself.
+
+[00:01:45] SPEAKER_03
+    Yeah, but you know what? What I was surprised at, I mean, we heard from the Bank of
+    England yesterday or this week as well, and the Bank of England was very specific in
+    terms of what this Iran war will mean for the economy. Jay Powell didn't give us
+    anything about that. Can you give us any sense in terms of what this Iran war is
+    doing to the U.S. economy right now?
+
+[00:02:03] SPEAKER_02
+    It's too early to tell what the longer-term imprint will be on the U.S. economic
+    activity and how we should think about that in terms of our longer-term economic
+    forecast and how we should think about that in terms of our FOMC meetings and any
+    rate changes that we might make as a result of economic evolution going forward.
+
+[00:02:21] SPEAKER_03
+    All right. I mean, I'm totally expecting that the price of oil is going to show up
+    in the earnings releases in the next couple of quarters, but we'll get into that
+    later. Let's talk about what you're doing, because I know that so many of you have
+    unveiled proposals to ease capital rules for the major banks, a major win for a
+    number of companies and for the economy and growth, if you're talking about growth
+    priorities. Give us your ultimate goals. Is this about freeing up capital, getting
+    more funding into the U.S. economy? What is this about?
+
+[00:02:52] SPEAKER_02
+    Well, Maria, really, it's about modernizing the bank regulatory framework. When I
+    became the vice chair last June, this was one of the major things on my agenda,
+    which was to modernize our capital framework. We had the leftover resolution of the
+    2017 Basel agreement that we had not yet implemented, and we have four pillars of
+    capital. We've introduced two proposals already. The last two we just passed with
+    broad agreement with our board yesterday. So we're excited to be able to actually
+    calibrate the risk weightings for different activities that the banks engage in to
+    support the U.S. economy. So it's credit cards, it's small businesses, it's consumer
+    lending, and it's businesses and mortgages. So we want to make sure that banks are
+    able to actually engage in those activities without being disincentivized based on
+    regulatory constraints.
+
+[00:03:40] SPEAKER_03
+    Yeah, I'm glad you mentioned that, because when people think about this, oftentimes
+    we look at the headlines, oh, you know, easing banking rules. But you just went
+    through the list that affects so many corners of our economy, small business, credit
+    cards. And that is what the key is to actually unlocking the capital. Because if
+    you've got these huge capital rules that you've got to hold, what? I mean, your
+    predecessor was like anything from 15 to 40 percent of capital being held. If you're
+    holding all that capital, then that's less capital that you're going to lend to
+    people and to institutions, right? That's exactly right.
+
+[00:04:11] SPEAKER_02
+    So our approach was to look from the bottoms up, from each component of that Basel
+    agreement, and make sure that we were not disincentivizing banks from engaging in
+    activities that can support the economy. So this is basics. Like I mentioned, it's
+    the lending, it's relationship lending. What we've seen over the years since these
+    rules were put in place after Dodd-Frank, we've seen a lot of business that's
+    traditional banking activity exit into the non-bank space. And this is one way for
+    us to recalibrate that, to encourage banks to get back into those traditional
+    banking activities.
+
+[00:04:45] SPEAKER_03
+    Now, I mean, we had a real, if you want to talk about stress tests, we had a real
+    stress test during COVID. Was there a harder stress test that we could actually see
+    the strength and the safety of the banks than COVID? I mean, maybe the 2006 and 2006
+    financial crisis, which we also lived through, the two of us. But tell us about
+    that. What did COVID teach us about the banks? And where are the banks today in
+    terms of that capital safety?
+
+[00:05:14] SPEAKER_02
+    So banks actually performed very well during COVID. And we did several stress tests,
+    even off-cycle stress tests, to ensure that the banks were performing appropriately
+    and in a strong way to be able to support the economy. The reason that we revisited
+    the stress test now is because what we recognize is that there are capital charges
+    that we're going to have to result from the findings of the stress capital buffer,
+    but they aren't going through the regular process for a rule that would be required
+    if we're increasing requirements, capital requirements in particular. So we're using
+    the APA system to allow us to get notice and comment, to be more transparent about
+    the expectations, and then understanding what the outcomes will be based on the
+    performance of a bank throughout those stress tests.
+
+[00:05:59] SPEAKER_03
+    So we should point out, Mickey, that this is in your blood. It's in your blood. It's
+    in your blood. It's in your blood. It's in your blood. It's in your blood. You grew
+    up in the banking industry. Was it your father or your grandfather who started a
+    small bank?
+
+[00:06:09] SPEAKER_02
+    I'm actually the fifth generation of my family. The bank was founded in 1882 in our
+    little community of Council Grove, Kansas. Isn't that wonderful? Farmers and Drovers
+    Bank. Yeah, I came to banking late in life. I had a career before that, but returned
+    home when my father got sick and got to work with him for almost 10 years.
+
+[00:06:27] SPEAKER_03
+    Oh my God, how beautiful that must have been to work with your father. But I wanted
+    to mention that because you know community banks better than anybody. And so the
+    community banks end of this is really important as well, because you've got people
+    who, they rely on these community banks, and they don't have access to the J.P.
+    Morgans and the Bank of Americas of the world. Let's go through your three
+    proposals, new implementation of Basel, the GSIB surcharge reform, and that means
+    the globally, systemically important banks. We call it GSIB. And then the
+    standardized approach to risk-weighted assets. Walk us through this and tell us why
+    these are important proposals.
+
+[00:07:01] SPEAKER_02
+    So the Basel III, really just implements the agreement that was made in 2017
+    globally with the Basel Committee. We're the last jurisdiction to actually implement
+    our new framework to comply with that. What we wanted to make sure we did was to
+    ensure that we were taking approaches that were appropriate for U.S. banks and the
+    unique laws and characteristics of the U.S. banking system. So we want to make sure
+    there's a level playing field, but we don't want to give our banks a disadvantage in
+    the global marketplace. So that part of the process is really important. And I think
+    that's what we're going to have to do. So the Basel III proposal only applies to the
+    GSIB banks, which are the eight largest in the country. The next level is the GSIB
+    surcharge. It's just the surcharge on top of those GSIBs that was put in place in, I
+    believe it was in Dodd-Frank. And it hasn't been adjusted since it was put in place
+    in 2015. So those requirements have just grown over time. And we're trying to make
+    sure that they're indexed and appropriately sized for the increases that may happen
+    going forward. The other is a more, appropriate capital treatment for regular
+    lending activities for banks that are smaller than GSIBs. And that goes down all the
+    way to smaller banks if they don't opt into our community bank leverage ratio, which
+    allows banks to opt out of the risk-based capital framework to engage in different
+    lending activities in a more, a less complex way. So we believe that this is a
+    better approach. It'll get banks back into those activities that were pushed out of
+    the regulatory perimeter with the approach after the financial crisis in the
+    afternoon.
+
+[00:08:33] SPEAKER_03
+    You're making so many important points, and I've got to go back and talk about a few
+    of them. First of all, when you're talking about the largest banks and then the
+    smaller community banks, anyone could understand that, of course, it should not be
+    the same brushstroke. I mean, you've got to have different risk profiles and
+    different regulatory frameworks for a bank that has exotic transactions in all sorts
+    of things on their trading desk, and they're doing exotic things across the world
+    versus plain vanilla banking. And deposit accounts with the community banks. So this
+    is important that you're making this distinction. It is
+
+[00:09:08] SPEAKER_02
+    incredibly important. And this is just the first step of our ability to look into
+    how we've set our asset thresholds so that we're tailoring our regulations and our
+    supervision to ensure that we're capturing the risks that are unique to the
+    different size, business model, and risk of each institution and appropriately
+    ensuring that they're safe and sound and in compliance with the rules and
+    regulations.
+
+[00:09:30] SPEAKER_03
+    Now, in terms of this surcharge, the major banks, are pushing back and they're
+    saying, look, the way you calculate this surcharge has to do with overall indexing
+    the economic growth story back from 2015. So tell us about that and whether or not
+    you're expecting tweaks there in terms of this surcharge.
+
+[00:09:50] SPEAKER_02
+    Well, we look forward to comments. Obviously, we have a 90-day comment period for
+    all of the proposals that we passed. And I want to just emphasize again, we had a
+    6-1 vote yesterday, which is almost unheard of in today's environment. You know,
+    it's broadly reported among our board members and, of course, with the OCC and FDIC.
+    So we're very excited about the proposal that we have, but we're looking forward to
+    comments. And if we determine that we need to make tweaks to that, we certainly
+    will. But the reason we indexed back to 2019 or set the benchmark at 2019 was
+    because pre-COVID, we believe that there was just about the right amount of capital
+    in the system. And that's sort of where we started.
+
+[00:10:28] SPEAKER_03
+    Yeah, I have some comment letters from some of the banks, and they're talking about
+    the way it's calculated, which could be, you know, it's indexed to fixes to nominal
+    GDP. And you're saying it's because you wanted to go back to before COVID to see how
+    things were before we had that big dysfunction.
+
+[00:10:48] SPEAKER_02
+    Well, we had a lot of money that was added to the money supply and then a lot of
+    asset growth as a result of a lot of the fiscal policies that were put in place
+    during COVID. So we think moving back to that and then benchmarking from there with
+    index to nominal GDP will allow us to better capture the appropriate level of
+    capital for the system.
+
+[00:11:08] SPEAKER_03
+    You know, I'll never forget during your predecessor's time with all of those rules
+    and regulations that Michael Barr wanted to put in place, people felt like they were
+    getting strangled with regulations, particularly as it related to climate change and
+    putting new rules in place for ESG things. And so this is completely different.
+
+[00:11:29] SPEAKER_02
+    Well, I have a very pragmatic and practical approach. Banks are already required to
+    mitigate their climate risk. We just don't call it climate risk mitigation. It's
+    risks that already existed and banks were already addressing. We require them to
+    think about those types of risks. We just don't think that they need to be elevated
+    above other risks. We also need to recognize that we had miscalibrated after the
+    financial crisis to ensure that we are appropriately allowing those activities to
+    maintain or to be retained in the banking system. We can't oversee or regulate. From
+    a prudential regulatory perspective, those activities, once they're outside of the
+    banking system. So we want to bring them back in and make sure we understand the
+    full complement of activities that our banks are engaging in.
+
+[00:12:14] SPEAKER_03
+    I mean, there was widespread opposition to the Barr proposals, as you know, not just
+    from the banks, but from even the progressive community that were worried that we
+    were talking about a downstream impact to lending. But I want to push back and ask
+    you about what the critics may say in, you know, all of this, because there is also
+    right now chatter about, oh, we're worried about private credit. Oh, we're worried
+    about an AI bubble. Oh, we're worried about leveraging the bond market, leveraging
+    the bond market in the Japanese bond market, the U.K. bond market. Where, in your
+    view today, is the biggest risk in terms of potential dysfunction? Are you worried
+    about private credit?
+
+[00:12:55] SPEAKER_02
+    Well, these are things that we look at very closely, and we have a supervisory
+    program right now making sure that we understand the dynamics of private credit
+    within the banking system and the banks that we oversee. So we look at each one of
+    these risks, and we make sure that our supervisors are focused on the details and
+    understanding how our banks are engaged in those kinds of activities. So, yes, we're
+    broadly attuned to and aware of all of the risks, especially private credit and
+    leveraged lending and other areas as well. But there's cyber risks that go beyond
+    just those types of risks that, you know, could reveal themselves much sooner than
+    something. Private credit or leveraged lending. So we have to be sort of specialists
+    across the broad spectrum of all of the risks that can face or, you know, impact the
+    banking industry.
+
+[00:13:44] SPEAKER_03
+    Of course. We're counting on you to do that, by the way. Individuals as well as
+    businesses. Do you think it's justified that people are worried about private credit
+    right now?
+
+[00:13:53] SPEAKER_02
+    Well, I think that it's an important thing for us to continue to monitor and
+    understand how banks are supporting those kinds of activities. And at this point,
+    we're just monitoring and making sure we understand how things are evolving.
+
+[00:14:06] SPEAKER_03
+    Okay. So in terms of this AI spending that we've been seeing, I mean, the
+    hyperscalers, obviously, are one thing. They're spending money, and they've got the
+    money to spend. But then there are other companies that are borrowing money to build
+    data centers and borrowing money to build out their AI dreams. Are you worried about
+    that?
+
+[00:14:24] SPEAKER_02
+    I think what we've seen for the most part is that there isn't a lot of lending in
+    that space yet. I think as that grows, that could be something that we certainly
+    need to be aware of and to monitor and make sure we understand what the revenue
+    streams are in these new activities and how they may evolve over time. But
+    certainly, these are things that we're watching.
+
+[00:14:45] SPEAKER_03
+    What can you tell us about the leverage in the bond markets, particularly in Japan
+    and the UK?
+
+[00:14:49] SPEAKER_02
+    Well, I don't want to comment on the foreign bond markets, so I might just... What
+    about our bond market? Because it is all connected. Well, you know, these are things
+    that we think are important to understand how the dynamic, how the banks are
+    interacting, but we continue to watch them.
+
+[00:15:06] SPEAKER_03
+    Is there anything that the Federal Reserve needs to be doing in terms of too much
+    leverage in the U.S. bond market?
+
+[00:15:13] SPEAKER_02
+    You know, I think we continue to watch it, and I'm not sure at this point that we
+    understand what might be an appropriate approach, or we don't have an approach that
+    we're...
+
+[00:15:22] SPEAKER_03
+    And in terms of the borrowing, I mean, the worry there in the AI story is that some
+    of the smaller banks will be left holding the bag. Will they be? I mean, look what
+    happened in San Francisco when we saw, you know, it just happened that all of a
+    sudden we see those banks go down in San Francisco, and it sort of came at us, and
+    we weren't expecting that. Are you expecting, are you looking at all of these things
+    so that we don't miss something again, I guess, is the criticism.
+
+[00:15:48] SPEAKER_02
+    Well, and let me just address the San Francisco banks. You're referring to Silicon
+    Valley Bank. Exactly. There was evidence that there were issues with the financial
+    condition of Silicon Valley Bank as early as 2022, and it was reported in the
+    regulatory report, that we publish regularly. And so I think what happened there was
+    really a failure of supervision and a failure of bank management. So we're actually,
+    we've just hired an external review to be conducted on all of the events that led to
+    the failure of Silicon Valley Bank to ensure that we don't repeat the same mistakes
+    going forward.
+
+[00:16:24] SPEAKER_03
+    All right, Mickey, let me go back to the headlines here, and that is your proposals.
+    And I want to get your take on what this is going to mean for the housing
+    affordability story. President Trump has been all in on affordability, even in the
+    face of this war, he's trying to rein things in, and the economic growth impact. I
+    mean, I just spoke with Scott Besant yesterday, and I said to him, Mr. Treasury
+    Secretary, we were talking about almost 5% growth in the fourth quarter. Now what
+    are we talking about? So give us a sense of how your proposals in this 90-day
+    comment period are going to impact things like that, housing affordability and
+    economic growth.
+
+[00:16:56] SPEAKER_02
+    So what we're hoping will happen now that we're lowering and appropriately sizing
+    the price of traditional activities is that we're allowing more competition in the
+    mortgage market in particular. By only having non-banks participating in that market
+    and excluding the regular, the traditional banks from that market, we've really
+    limited the competition. We went from 60% of mortgage origination in the banking
+    system to 35% over the last 10, 15 years. And these are areas that I think that
+    there's lots of room for competition, and competition breeds better terms, better
+    affordability. Thank you. And hopefully a better access for reach for Americans to
+    be homeowners.
+
+[00:17:39] SPEAKER_03
+    Yeah, and that's, of course, what we want. On economic growth, when I was talking
+    with the Secretary yesterday, he kept saying that this Iran issue and the spike in
+    oil prices is a temporary thing. Take a look at what he said with regard to economic
+    growth. Watch this.
+
+[00:17:57] SPEAKER_01
+    The economy is strong. The consumer is strong. So the economy went into this
+    conflict. The economy went into this conflict in a very good place. We did it from a
+    position of strength, not a position of weakness.
+
+[00:18:10] SPEAKER_03
+    We were talking about 5% growth close to it in the fourth quarter. Are we still
+    talking about 3% growth for 2026?
+
+[00:18:17] SPEAKER_01
+    Maria, I think it can be above that. I think it can be non-inflationary growth. And
+    again, this is temporary. We will move beyond this, and we will come out on the
+    other side, and the growth will be better, and our security will be, real, not
+    illusory.
+
+[00:18:36] SPEAKER_03
+    What is your take on economic growth macro story right now and overall for the year?
+
+[00:18:41] SPEAKER_02
+    So I still expect that we're going to have strong economic growth this year. You
+    know, we had strong economic growth last year, and we'll have a rebound from the
+    impacts from the shutdown in the last quarter, I think in this quarter, and my
+    expectation is that we'll continue to see strong growth. And that will be supported
+    by the supply-side policies that this administration is putting in place.
+
+[00:19:01] SPEAKER_03
+    And perhaps the supply-side policies that Kevin Warsh will be bringing, too, to four
+    as well. Real quick before you go, we have to talk about jobs. I mean, AI is
+    changing the situation here. Are you worried that AI will replace jobs? What's your
+    sense of job creation in the coming year?
+
+[00:19:16] SPEAKER_02
+    So I'm not hearing from businesses that they're going to be replacing workers with
+    AI. Right now, it's a discussion of augmenting the productivity of workers that are
+    existing in the labor force. I think what I'm hoping to see is that we'll see more
+    hiring coming forward, because this February jobs report was really disappointing.
+    And I think the January report was an anomaly, frankly. So I'm still concerned about
+    the job market. I want to see a little bit of recovery there. But, of course, I've
+    written three cuts in before the end of 2026 to hopefully support the labor market
+    if that comes to pass.
+
+[00:19:53] SPEAKER_03
+    So do you still expect perhaps two to three cuts?
+
+[00:19:56] SPEAKER_02
+    You want three cuts. No, I've written in three cuts. And the same as last year. So
+    before the end of the year, a lot can happen. It's too soon to tell what the impacts
+    of a and the conflict may be. But I do expect that we'll start to see some of the
+    supply side policies working their way through the economy, as well as the 75 basis
+    points of cuts that we put in place last year.
+
+[00:20:15] SPEAKER_03
+    Are you expecting Kevin Walsh to be the next chairman after May 15th?
+
+[00:20:19] SPEAKER_02
+    Well, he's been nominated. So we'll cross our fingers that he makes his way through
+    the nomination process. And I look forward to working with him.
+
+[00:20:25] SPEAKER_03
+    His policies will have a big impact, do you think? Will they be very different than
+    Jay Powell?
+
+[00:20:29] SPEAKER_02
+    I think his leadership will certainly have a strong effect on the function of the
+    FOMC. And I look forward to working with him.
+
+[00:20:37] SPEAKER_03
+    Mickey, it's been great conversation. We so appreciate your time. Thank you, Maria.
+    Thank you so much. Mickey Bowman here from the Federal Reserve, and we'll be right
+    back.

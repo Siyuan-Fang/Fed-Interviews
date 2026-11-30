@@ -1,0 +1,281 @@
+# 20220214_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 25 turns
+# audio 00:18:56 | processed in 80s (14.2x real time)
+# generated 2026-11-30T09:59:15+08:00
+
+[00:00:00] SPEAKER_02
+    We are pleased to welcome St. Louis Fed President Jim Bullard to CNBC. Good morning,
+    President Bullard. Thank you for joining us. Good morning, Steve. Thanks for having
+    me. Let me get right to it here, President Bullard. Following your remarks last
+    week, which made quite a stir, as you know, futures markets priced pretty firmly in
+    a 50 basis point rate hike in March. Was that a correct interpretation of what you
+    were saying?
+
+[00:00:25] SPEAKER_00
+    Yeah, Steve, as you know, we got the hot CPI report last Thursday, I guess, and I
+    think, you know, my interpretation was not so much that report alone, but the last
+    four reports taken in tandem have indicated that inflation is broadening and
+    possibly accelerating in the U.S. economy. So I shaded up my position, and I'm just
+    one person on the committee. But I shaded up my position to say I'd like to see 100
+    basis points worth of movement on the policy rate by July 1. So I also said I would
+    defer to the chair exactly how to go about that, and he's very good at managing the
+    committee and everything else that goes with this. But I do think we need to front
+    load more of our planned removal of accommodation than we would have previously.
+    We've been surprised to the upside on inflation. This is a lot of inflation in the
+    U.S. economy, 7.5 percent on the headline CPI. These are numbers that Alan Greenspan
+    never saw. They haven't occurred in 40 years. So our credibility is on the line
+    here, and we do have to react to data. However, I think we can do it in a way that's
+    organized and not disruptive to markets. We're only removing accommodation. So it's
+    still an accommodative policy as we go through these initial rate hikes. They're
+    rather cheap, actually, given that unemployment's down at 4 percent and the
+    economy's expected to grow, let's say, 3.5 to 4 percent this year. So I think my
+    position is a good one, and I'll try to convince my colleagues that it's a good one.
+
+[00:02:15] SPEAKER_02
+    You know, some said the January inflation report was really not much worse than
+    expected, actually just a couple tenths higher.
+
+[00:02:21] SPEAKER_00
+    No, no, let me push back. I'm pushing back. I'm pushing back on that. Let's take the
+    four reports together since October, because it's really October, November,
+    December, January that has really called into question any idea that this inflation
+    was naturally going to moderate in any reasonable timeframe without the Fed taking
+    at least some action. So it's that, I think. Sure. Any particular report is-. You
+    know, a few tenths here, a few tenths there. But the big picture is that inflation
+    is much higher than we would have expected, let's say, six months ago or nine months
+    ago, and certainly 12 months ago. And so we've been surprised to the upside. And if
+    you look at the Atlanta Fed's inflation tracker, it's all turned red. So it doesn't
+    really matter how you measure inflation. All the different measures are way above
+    their norms. Right.
+
+[00:03:22] SPEAKER_02
+    Right. So like one of those contestants on Jeopardy who answers the question before
+    the full answer is read, because what I was going to say was that they didn't expect
+    much improvement in January and also that the market has already priced in a lot of
+    Fed tightening out there, 100 basis points on the two year. And that really going
+    faster or speeding up the rate hikes is not going to bring more tightening into the
+    market or solve the inflation. Right. Right. So we've talked about the inflation
+    problem before the expectation that it comes down later this year. Is there already
+    a lot of tightening in and does going faster really make that much of a difference
+    to how much you change the inflation trajectory.
+
+[00:04:05] SPEAKER_00
+    Yeah, Steve, I mean, I love that argument. I have made that argument, I thought I
+    was the one that made that argument. So the two year is up substantially since,
+    let's say, last October when this process kind of got started. And that's great.
+    That's helping us a lot. That means that there is some removal of accommodation
+    already in the market, so that's great. But still, the Fed has to follow through and
+    ratify those expectations that have been built into the two-year. And if we don't,
+    then it makes it appear that we're not defending our 2% inflation target and that
+    we're not trying to make sure that inflation is coming under control. I think the
+    inflation that we're seeing is very bad for low- and moderate-income households.
+    Real wages are declining. People are unhappy. Consumer confidence is declining. This
+    is not a good situation. We have to reassure people that we're going to defend our
+    inflation target and we're going to get inflation back to 2%.
+
+[00:05:11] SPEAKER_02
+    President Bush, a very large investor I spoke with last week said the Fed put the
+    extent to which the Federal Reserve might step in to rescue the stock. The stock
+    market is either non-existent right now or way out of the money. Is it accurate to
+    say that given that the Fed is trying to tighten financial conditions, that it's
+    less concerned right now with a decline in the stock market or that it would take a
+    more serious decline that prompted reversal in policy?
+
+[00:05:36] SPEAKER_00
+    Yeah, I mean, I've never been a believer in the Fed put, and you and I have talked
+    about it in the past. The stock market and the Fed are both looking at the same
+    thing, which is the future of the U.S. economy. And if the future doesn't work, then
+    it's not going to work. If the future doesn't look very good, both, you know, the
+    rates tend to go down, but the market tends to go down. And if the economy is
+    looking good, then both tend to be higher. So I think people have interpreted that
+    as a Fed put, but I wouldn't interpret it that way. And I also think that this year
+    I'm still expecting, you know, 3.5% to 4% real GDP growth. And I think Omicron is
+    fading here, so you're going to get a second sort of reopening of the U.S., I think
+    corporate earnings will be just fine. So I'm not really seeing any threat to the
+    market at this point. So that's why I say that these initial rate hikes and balance
+    sheet runoff are relatively cheap at this point. From my point of view as a
+    policymaker, we're not putting a restrictive policy in place. We're just removing
+    some of the accommodation, and we're doing so in the face of a still, very strong
+    economy, a very strong labor market. It's already, as you just pointed out, it's
+    already kind of priced into the two-year, so everything's already been done here, so
+    we just need to follow through and get going.
+
+[00:07:02] SPEAKER_01
+    President Bullard, it's Becky. We speak to a lot of investors, and many of them in
+    recent months have been pretty critical of the Fed, saying that they think the Fed
+    is really behind things, behind the eight ball, that they should have been doing
+    some of these things sooner. I just wonder, given your hawkish commentary, if you
+    think that's the case, too. Is the Fed behind where it should be?
+
+[00:07:21] SPEAKER_00
+    Well, I've been trying to push the committee. As you know, Becky, did we do this
+    last summer, I think. Since last summer, I've been trying to move to a little faster
+    pace of activity here at the Fed. I will say on behalf of the committee that we
+    don't come out of a pandemic every day, and we didn't come out of the pandemic quite
+    as cleanly as you might have thought, let's say, in the first two weeks of July of
+    2021, when deaths per day per million in the U.S. and Europe and the U.K., I
+    believe, were all below one, it looked like vaccines had done their job, and it
+    looked like the pandemic was over. Since then, we've had two more waves. So I think
+    that has complicated matters, and we've also had an extended discussion about how to
+    handle the balance sheet and how to get reduction in the – or, I'm sorry, how to
+    taper the asset purchases. In retrospect, we probably could have moved that up
+    faster and got that over with faster. But actually, the committee came to my
+    position on this, and now we're going to finish in March, and even that maybe is
+    looking like that wasn't fast enough now. But that just shows you how quickly the
+    data are moving, how much is happening, and that we're in an environment where we
+    can't just plot along sort of meeting by meeting and do a little bit here and a
+    little bit there. We're going to have to do a little bit here and a little bit
+    there. We're going to have to do a little bit here and a little bit there. We're
+    going to have to react to data and be more nimble in this environment than we would
+    have had to have been in the 10 years prior to the pandemic.
+
+[00:08:59] SPEAKER_03
+    Hey, Jim, it's Andrew here. I'm in L.A. and I was here for the Super Bowl weekend. I
+    talked to a whole bunch of CEOs who actually seem to think that the supply chain may
+    have actually – is silently, if you will, getting better than people understand. In
+    fact, some were worried even that inventories may be building up in certain places.
+    I was hearing this. I was hearing this from folks in the shipping and logistics
+    business as well as the container business. And I just wonder whether you think that
+    that is going to play out in a way that actually may make things more complicated in
+    the second half of the year.
+
+[00:09:34] SPEAKER_00
+    Well, we'll certainly keep an eye on it. We certainly got a big inventory
+    contribution in fourth quarter GDP. Most people have marked down first quarter GDP,
+    the current quarter, because of Omicron. But I think you're going to get this. I
+    think you're going to get this reopening effect again in the second quarter and
+    third quarter as Omicron fades. That would be my base case. I understand there's
+    risks and everything. I would say the companies we talk to and the input I'm getting
+    is a little more questioning whether a lot of these supply constraints will ease
+    really all that much in 2022. The typical comment that you hear. Is that this is
+    going to last all the way through 2022 and into 2023. So I'm not so sure. Maybe
+    you're talking to different companies and I certainly welcome the input on this.
+    Also, I think companies are very innovative and they're more than capable of
+    thinking of ways to work around, substitute, change their product mix, do all kinds
+    of different things to stay profitable.
+
+[00:10:47] SPEAKER_04
+    President Bullard. Just to maybe focus a little more on that really specifically,
+    how much of the inflation that we're currently seeing do you think is going to
+    moderate more or less on its own? And how much do you think is going to be left for
+    the Fed to target? It would seem something happened relatively recently to kind of
+    kick up a sense of urgency of how fast the Fed needs to go. I thought it was just a
+    couple of weeks ago. You thought that a half point rate hike in March didn't
+    necessarily help out the Fed very much.
+
+[00:11:16] SPEAKER_00
+    Yeah, I guess I've taken on board. These these inflation, the sequence of four
+    inflation reports here and become a little bit more worried that we're not moving
+    fast enough. And I only shaded my position a little bit from three hikes before July
+    1st to four hikes before July 1st. So I still want the balance sheet runoff to get
+    going in the in the second quarter. I see no reason why we can't finish the debate
+    on that and get that program implemented. The balance sheet. It's up almost five
+    trillion from where it was at the beginning of the pandemic. We don't need that
+    anymore. We're still buying assets even today. It is going to end very shortly here,
+    but we need to allow the runoff to start to occur very soon here. That will take
+    back some of the accommodation that we've provided. We've got a long ways to go if
+    we actually want to be restrictive. And that's the concern is that you'll get. To
+    the second half of 2022, quite a bit of inflation in the first half, which already
+    looks like it's baked in. And then if you don't get moderation, the second half will
+    really, really be in a pickle if we don't position ourselves well in the next couple
+    of months here.
+
+[00:12:36] SPEAKER_02
+    President Bullard, one of the arguments that's made for those who want to take a
+    steady or even slower approach is geopolitical uncertainties. When you look at the
+    situation, the possibility of war in Ukraine, does that give you pause? For how fast
+    the Federal Reserve should be increasing interest rates?
+
+[00:12:52] SPEAKER_00
+    Well, geopolitical events like that are always very important events for the U.S.,
+    but we actually have seen fighting in Ukraine previously. So you could look to that
+    example to see how much you think it's going to impact the U.S. economy. I'd say for
+    Europe, it's probably more of a concern and more near term concern. But. We have
+    seen fighting in this area of the world in the past. I do think it's quite an
+    important foreign policy issue, but I'm not seeing it necessarily as a leading
+    macroeconomic issue, at least at this point. I understand there's risks and there
+    could be escalation and so on.
+
+[00:13:38] SPEAKER_02
+    Sure. Jim, you've been a leader in talking about balance sheet reduction. I just
+    want to tell you, our Fed survey sees 500 billion this year with an assumption that
+    you begin. Some time in the summer and plus or minus a trillion next year. I want to
+    know, can you tell me, is that in line with your thinking about the pace? And just
+    to add on to that, you are in favor of using the balance sheet to steepen the curve.
+    Is that correct?
+
+[00:14:03] SPEAKER_00
+    I'd like to get that effect if we can out of the balance sheet runoff. As you know,
+    we're skewed somewhat to the short end and people have been talking about that. The
+    committee has not really come to any agreement on tactics here and the chair has
+    said that there'll be further discussions at upcoming meetings. So I think this is
+    all in the works. I guess what I'm thinking right now, at least as sitting here
+    today, is that I'd like to at least get passive runoff started in the second
+    quarter. And I'd like to also have some plans , but I don't think there's a plan B
+    in our pocket where we could use asset sales if necessary to speed up the pace of
+    runoff of the size of the balance sheet. Now, exactly how that would work is an open
+    question, but it's that part that could put more upward pressure on the longer end
+    of the yield curve than we would get from just passive runoff. But I'd be happy at
+    this point to start with passive runoff.
+
+[00:15:17] SPEAKER_01
+    Hey, Jim, you don't get to see the reaction in the markets while you're talking.
+    I've been watching pretty closely here, and there was a lot of action in the markets
+    earlier this morning just on concerns about what would happen with Russia and
+    Ukraine. You had the Dow futures down by about 300 points, managed to stabilize on
+    comments coming out from the Russian foreign minister Lavrov, suggesting that
+    diplomacy is still an option. We actually pushed into positive territory for the Dow
+    and the other futures. Since you've been talking, the Dow futures have dropped
+    again. We're now down by about 67 basis points, and I've been watching the 10 year
+    yield, too. We went from 1.91% earlier this morning to 1.982% right now, so that's a
+    pretty significant move, too. Last week, you caused a lot of reaction in the
+    markets, too. Is that something you're paying attention to? Is it just kind of an
+    incidental issue where you're talking about your feelings with this? Do you look at
+    the markets and think that there are some things out of whack or think, you know,
+    the equities market has been too high, the yields for treasuries have been too low?
+    How does that kind of play in hand in hand? Because we get a lot of questions. We
+    get a lot of people trying to kind of guess that as they're listening to these
+    things, too.
+
+[00:16:22] SPEAKER_00
+    Well, markets move a lot and they are concerned about Fed policy. I've always tried
+    to be a straight shooter on this and try to get the best policy we can for the
+    country and for the economy. I think the path I'm mapping out is a good one, given
+    the information that we have as of today. And and, you know, maybe it does involve
+    some reprogramming. I mean, you know, it's not just about pricing, but generally
+    speaking, the U.S. valuation of the U.S. corporate sector and U.S. equities have
+    been very strong through the pandemic. And I just made an argument a few minutes ago
+    that I don't see any reason why that can't continue during 2022 here, even if the
+    Fed decides to front load some of the removal of accommodation that we were
+    previously considering. Jim, is your thought that the Fed policy is going to change?
+
+[00:17:14] SPEAKER_02
+    I think it's going to change. I think it's going to change. I think it's going to
+    change. Do you think the Fed policy has to slow the economy down a trend or are you
+    still OK with above trend growth? And kind of one other add on question. We have 11
+    million job openings. Wouldn't it be accurate to say that any Fed tightening would
+    really just decrease job openings, not really decrease jobs in the economy?
+
+[00:17:37] SPEAKER_00
+    Yeah, the job openings greatly exceed by millions the number of unemployed. So from
+    that perspective, we have one of the strongest labor markets that we've ever seen.
+    Certainly since that data has been collected, we've got the unemployment rate at 4
+    percent and we've got projections for rapid GDP growth in 2022. So I'm projecting
+    that the unemployment rate may go below 3 percent this year. That would be one of
+    the best in the postwar era. So we've really got the strong labor market here. And I
+    think the focus has to be on the inflation side and not so much on the labor side.
+    And I'm sorry, I got a little off on labor markets there. So direct me back to your
+    question here.
+
+[00:18:27] SPEAKER_02
+    Well, we have to go, Jim. But real quick, is wage inflation a reason why you think
+    the Fed ought to move more quickly? Have you seen it already? Is it coming?
+
+[00:18:37] SPEAKER_00
+    Everybody I talk to is scrambling for workers. And I expect to see that reflected in
+    wages. And in the inflation report? Yeah. And in the inflation report as well? Oh,
+    yeah.
+
+[00:18:47] SPEAKER_02
+    It will show up there as well. Jim, thanks for joining us this morning. Jim Bullard,
+    president of the St. Louis Federal Reserve and a frequent guest on Squawk Box here.

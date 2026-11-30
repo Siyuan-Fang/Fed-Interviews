@@ -1,0 +1,351 @@
+# 20260508_110000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 34 turns
+# audio 00:18:22 | processed in 96s (11.5x real time)
+# generated 2026-11-30T11:06:44+08:00
+
+[00:00:02] SPEAKER_00
+    Well, good morning. I'm Sheryl Cassoni. I'm in for Maria Bartiromo. It is Friday. It
+    is May 8th. It is 7 a.m. on the East Coast. The Fed holding rates steady at its
+    April meeting, but signs of division emerging inside the central bank with that
+    decision seeing the most dissents since 1992. This also marks Jay Powell's final
+    meeting as Fed chair, his term ending next week as investors watch closely for any
+    potential shift in Fed policy. Joining me on set now, Federal Reserve Governor
+    Stephen Meyer. And Stephen, it's great to have you on the program, sir.
+
+[00:00:35] SPEAKER_02
+    Good morning. Thanks for having me.
+
+[00:00:36] SPEAKER_00
+    So a lot to talk about. First, let's talk about this dissent that we saw in the last
+    meeting, again, since 1992. And it was more about the language than about the policy
+    decisions. Walk us through your thoughts on that.
+
+[00:00:50] SPEAKER_02
+    On the dissent? Yes, on the dissent in particular. Yeah, so I dissented because I
+    think it's appropriate to reduce interest rates further from where we are now. My
+    view is that the labor market is being held back by the Federal Reserve policy being
+    modestly restrictive and that there's not really a good reason for that because I
+    think inflation, when I look forward a year to a year and a half, other than some
+    bumps that we've had recently, I don't see a reason for why 12 to 18 months from
+    now, inflation is going to be running higher than it is now. Of course, several of
+    my colleagues dissented in the other direction because they wanted to move the
+    statement in an incrementally more hawkish direction.
+
+[00:01:21] SPEAKER_00
+    Correct. But at the same time, with regards to the statement, there's been kind of
+    this commentary we've seen from many Fed watchers that maybe we need less forward
+    guidance from the Fed moving forward. Do you think that's something that Kevin Warsh
+    would be moving towards? You know, maybe a little more secrecy. Think about the Alan
+    Greenspan days and when there was a lot less that we knew. Now you've got the dot
+    plot. You've got so many things in front of us. Does the market maybe need a little
+    more secrecy?
+
+[00:01:48] SPEAKER_02
+    So I think that's a good idea. I mean, I would be supportive of less forward
+    guidance. And I think that there's a couple of reasons why. One is that we get it.
+    You know, it's difficult to it's difficult to make those types of predictions. And
+    the more type of forward guidance you get, the more difficult in the situation you
+    can get yourself. But another one is that I think it incentivizes a lack of updating
+    a lack of updating views. And I think it can incentivize people to sort of say, OK,
+    well, I said something and now I have to stand by it because changing my mind can be
+    difficult. And so I think you have more flexibility intellectually if you don't give
+    as much guidance about where you're going in the future.
+
+[00:02:23] SPEAKER_00
+    You know, we've we've had analysts come on the program and say that, look, because
+    of the conflict in Iran, we are going to see oil prices. We even in December, that
+    contract is saying we're going to have oil at 85. That's an inflation story.
+    Certainly that you would usually would think a short term shock. But if you're
+    talking about elevated inflation throughout the year, that's something that you and
+    your colleagues are going to have to address and deal with in the longer term. How
+    do you how do you message that more importantly?
+
+[00:02:48] SPEAKER_02
+    Yes. So traditional the traditional view for monetary policy when thinking about oil
+    shocks, which I think is correct, is that the oil price goes up pretty quickly. And
+    so the effects in the economy happen pretty quickly. They all get front loaded. But
+    monetary policy works with lacks. Right. If we change interest rates now, it doesn't
+    hit the economy for 12 to 18 months. So you have to believe that even though the
+    price is going up now, the price is going to continue going up 12 to 18 months from
+    now. And is there a reason for thinking that because of what's happening with Iran
+    today, that prices are going to be moving materially higher on a month to month
+    basis when we get to the summer of 2027? And for me, that's a stretch. And so
+    therefore, typically, the central bank would look through in a rise in oil prices
+    like we've had so far. If we change that, two things, a wage price spiral where the
+    jump in oil prices makes people demand higher wages, which then pushes prices
+    higher, which then makes people demand higher wages again. With the state of the
+    labor market where it is, there's not really evidence there's going to be any sort
+    of inflationary spiral like that. Very far fetched or inflation expectations moving
+    higher beyond the one year horizon. So if for some reason, either surveys of
+    expectations or market based expectations measures started to move higher beyond the
+    one year horizon, demonstrating that when you get to summer of 2027, things are
+    going to be moving higher from month to month to month, or people expect that, then
+    you would get concerned. But thus far, neither of those has really materialized.
+
+[00:04:09] SPEAKER_00
+    All right. Let's talk about the Kevin Warsh nomination, the expected confirmation
+    next week. So this is a new era for the Fed. And, you know, when he was on the Hill
+    and he was testifying, he was very clear. He said, I'm not going to be President
+    Trump's sockpot, but I'm going to make sure that I'm going to leave the bank the
+    best way I see fit. It seems to me from the commentary basically that they're going
+    to be a dream team. That's that's my words that Treasury Secretary Bassett and Kevin
+    Warsh are going to really focus on kind of unwinding the balance sheet. The Treasury
+    Secretary was on with Maria and she asked him, of course, about Jerome Powell and
+    about the Fed in general. Here's what he had to say.
+
+[00:04:51] SPEAKER_01
+    If we think about the Powell Fed, if we think about monetary policy, ethics and
+    supervision, they weren't great monetary policy. We had the worst inflation in 48
+    years. Ethics, we had five, five governors or regional bank presidents have to
+    resign for ethical problems. And then we had three of the four largest bank failures
+    in U.S. history. So I'm looking forward to getting on with the Warsh Fed. It's
+    President, it's Chair Powell's decision to stay as a governor if he wants. I think
+    it violates all norms. They would say that one other governor did stay. That was at
+    the request of the president. The president has not requested the chair. Powell
+    stay. I am optimistic that after a period he may move on. I think that it would be
+    inappropriate to overshadow. I wouldn't call this a shadow chair. I'd call it an
+    overshadow chair. And I am I hope the chair Powell will move on over the short term.
+
+[00:06:00] SPEAKER_00
+    What do you make of that?
+
+[00:06:02] SPEAKER_02
+    So look, you know, Chairman Powell has been pretty clear saying that he's going to
+    stay on as Governor Powell after his term as chairman ends. And I'll say from my own
+    experience as the incoming chairman of the Council of Economic Advisors, that
+    transitions are important. And when I was incoming as CEA chairman last year, I was
+    really grateful that my predecessor, Jared Bernstein, spent so much time on the
+    phone with me giving me advice for how to run an effective CEA, and that was super
+    helpful. And then I went out of my way to make sure that, you know, that his
+    portrait was speedily put up on the wall of former CEA chairman in the CEA offices,
+    you know, and I was really grateful to him for the time that he spent, you know,
+    giving me advice. So transitions are important, and I think there's a, you know, I
+    think it could be helpful for Chairman Powell to help with a transition, but I think
+    it's important to make sure that it's a transition period and that there's nothing
+    sort of more nefarious going on.
+
+[00:06:50] SPEAKER_00
+    What did you make of the Treasury Secretary saying to Maria, though, a shadow chair?
+    That doesn't seem to me like that's something that is a positive, you know, way to
+    portray Jerome Powell staying on, because the norm is that you leave once you leave,
+    once you're no longer the Fed chairman. And so this is breaking tradition.
+
+[00:07:09] SPEAKER_02
+    So that's not helpful, and that's why it's important to make sure it's a transition
+    period and not that there's a division of loyalty within the Fed, not that they're
+    among the staff, not that there's a division of authority that people aren't sure
+    who's in charge. That's why I think it's important, even though it could be helpful
+    for a transition, that we make sure it's a transition period.
+
+[00:07:27] SPEAKER_00
+    So, okay, so what's... If Edward Warsh comes in, let's go back to what I initially
+    was asking you about, and that, of course, is the balance sheet. You know, is the
+    focus going to be cutting rates? That is what President Trump wants. Or is the focus
+    going to be, in your opinion, or what do you want to see, reducing the balance
+    sheet? And how do you manage that?
+
+[00:07:45] SPEAKER_02
+    Well, I can't speak for Chairman-Designate Warsh, only he can speak for himself, but
+    I think both of those are important priorities, and, you know, to an extent, they're
+    complementary. I think there's very good reasons for shrinking the balance sheet
+    that relate to reducing the Fed's footprint in the markets, getting rid of, you
+    know, sort of distortions that have prevented intermediation of markets from banks
+    sort of stepping in and doing various types of lending themselves, but also, you
+    know, also reducing the ability of the Fed to impinge on fiscal policy decisions
+    through altering the maturity structure of the debt. That's outstanding. I think
+    there's good reasons for reducing the balance sheet. There's also good reasons, in
+    my opinion, for reducing interest rates, because I think that policy is still
+    modestly restrictive. I don't think that's really appropriate. And when I look at 12
+    to 18 months, I see inflation running pretty much close to target, right? So, I
+    don't really see an argument for restrictive monetary policy right now. I think both
+    of those things make sense, and they're complementary.
+
+[00:08:36] SPEAKER_00
+    All right. Well, certainly, and that's something, again, that the president has
+    talked about, and it would be good for the economy, especially with the housing
+    market stalled the way it is right now. At the same time, we did just pass the $39
+    trillion mark in our nation's debt, and that has got to be something that keeps you
+    and your colleagues up at night.
+
+[00:08:53] SPEAKER_02
+    Yeah. So, obviously, from a very long-term perspective, you know, we have some very
+    serious issues. On that front, I think from a near-term perspective, things are
+    moving, are going to be moving in the right direction incrementally over the near
+    term. I've made a big deal about, I think, tariff revenue are going to be a very
+    significant driver of lowering the primary deficit over the near term. I think also
+    better GDP growth from technological improvements, from things like artificial
+    intelligence, deregulation being a very strong GDP growth accelerant. I think those
+    and other items will bring growth higher over the course of the next few years than
+    they otherwise would be. And we all know that better growth reduces the deficit
+    because revenues grow faster than outlays.
+
+[00:09:33] SPEAKER_00
+    Where do you think GDP goes this year? What is your expectation?
+
+[00:09:36] SPEAKER_02
+    You know, forecasting is difficult. You know, predictions are difficult, especially
+    about the future. But, you know, I wouldn't be surprised with something in the mid-
+    twos.
+
+[00:09:45] SPEAKER_00
+    Okay. Well, Marie asked Kevin Hassett about it. Let's hear his opinion.
+
+[00:09:52] SPEAKER_03
+    We're going to be looking at 4% numbers for the rest of the year. And the way to
+    think about it is we just got a 2% number out of the latest GDP release, but it was
+    all capitalized. And so, we're going to be looking at 4% numbers for the rest of the
+    year. And the way to think about it is we just got a 2% number out of the latest GDP
+    release, but it was all capitalized. But it was all capital spending, and a lot of
+    that was capital spending imports. The imports were the highest quality imports
+    we've ever seen in the data. It used to be that we were bringing in, you know,
+    stuffed animals from China. Now, we're building in things that make chips. And so,
+    all of those machines that we imported in the quarter are going to be turning on in
+    factories and creating jobs for the rest of the year. I personally would make a bet
+    on it with my friends.
+
+[00:10:24] SPEAKER_00
+    Yeah. So, he's very positive about growth this year for the economy.
+
+[00:10:28] SPEAKER_02
+    So, I'm, excuse me, I'm generalizing. Generally speaking, you know, positive too. I
+    think we've got a lot of tailwinds in the economy. We've got strong tailwinds from
+    AI, strong tailwinds from deregulation, which I think is still very powerful and
+    enormously underappreciated by economists because it's difficult to study. Strong
+    tailwinds from the One Big Beautiful Bill Act from last year, from the tax
+    incentives on investment that I think are very, there's economic evidence that the
+    full expensing tax incentives are very, very powerful. I think those are all pretty
+    powerful tailwinds that'll be pushing us forward. However, we've all got a lot of
+    money in the bank. We've got a lot of money in the bank. We've also got some
+    headwinds, things like, you know, the oil shock that we were discussing before,
+    right? That's very clearly an obvious headwind because of Iran. So, these are things
+    that sort of push in the other direction too. So, you know, look, I'm generally
+    speaking optimistic about the supply side of the economy moving out and that
+    bringing the entire economy with it and sort of keeping us in an area of pretty
+    healthy economic growth. However, maybe a little bit less optimistic than that.
+
+[00:11:27] SPEAKER_00
+    Okay. So, 3% is not something that's in your mind right now.
+
+[00:11:30] SPEAKER_02
+    Well, if we resolve the war pretty quickly, you know, it's possible that we get up
+    to that, it's possible that we get up to that neighborhood. And something close to
+    that is what I would have put down as a prediction earlier in the year before the
+    war broke out.
+
+[00:11:42] SPEAKER_00
+    All right, great. Let me ask you about this. You just brought this up, but let's
+    focus back on what's happening with this conflict because markets have been very
+    resilient during this Iranian conflict, despite what we're seeing with the Middle
+    East and the oil shock that we talked about. Take a look at these numbers, the S&P
+    500, the NASDAQ. We've had record high after record high. We almost, we almost had
+    two of those last night, but we barely missed it. Some Fed officials are growing a
+    bit more concerned about the economic impact of this conflict because, you know,
+    these energy prices do complicate the inflation outlook. You know, do you think that
+    that delays even further rate cuts? We touched on it just a little bit earlier, but
+    I kind of want to refocus on this just because the markets don't seem to be as
+    concerned. If anything, the markets are powering past the conflict.
+
+[00:12:27] SPEAKER_02
+    Yeah. So there's probably other guests in the program that are better at explaining
+    why the markets are doing. But if I had to guess, I would say that it has something
+    to do with the sources of earnings growth in the United States stock markets. And I
+    think that we've sort of shifted to being a very tech-driven public financial
+    markets. And so those earnings are powering on a pace, regardless of what,
+    regardless of what AI, sorry, regardless of what Iran, what's been going on with
+    Iran. And so to the extent that there's been a decoupling between what's going on in
+    Iran and the drivers of earnings growth, that's really not surprising. But it's
+    important to understand that the economy and the stock market are related, but
+    they're not exactly the same thing. And so there still are economic risks that come
+    from that. And that's part of the reason why, even if I, so if I were writing down
+    projections, you know, dots, you know, the, the economic projections, if I were
+    writing down projections today, I might have one fewer cut for the year than I would
+    have before the oil shock moved. But because it brings additional risks, I still
+    think it's important to front load those, which is why I dissented for a cut at the
+    last meeting. I still think it's important to bring those cuts to the front instead
+    of pushing them out, you know, a year out in time.
+
+[00:13:29] SPEAKER_00
+    Absolutely. No, and that must have been the case. It's been quite the meeting to be
+    a fly on the wall, at least I would have liked to have been. A way to listen to it,
+    because Maria asked Treasury Secretary, Secretary Besson about the economy and kind
+    of his overall macro view of it. Listen to what he told her.
+
+[00:13:45] SPEAKER_01
+    Maria, 45% of filers during this tax season availed themselves of at least one of
+    those programs. So we had record refunds and the, because of the modernization at
+    the IRS, it, if you filed electronically, we were able to get your refund out in 21
+    days. So the consumer is very strong. Another aspect of the tax bill is the
+    permanence of full expensing. So companies are coming, whether it's equipment,
+    factory structures, they are able to write that off in a year. So we're seeing a
+    CapEx boom. The way a CapEx boom works is you have a construction boom that then
+    morphs into factory jobs. So that's very strong. So we're seeing a CapEx boom, and
+    again, the consumer is very strong. We're in constant touch with the banks and the
+    credit card companies. And they're saying that all quintiles of the distribution
+    group is very strong.
+
+[00:14:42] SPEAKER_00
+    And the consumer has been very resilient, Stephen.
+
+[00:14:45] SPEAKER_02
+    Overall, there's been, overall, there's been pretty positive data. And I think that
+    that's going to continue for a while, driven in part by the supply side drivers that
+    I was describing before, but there's still risks to the economy. And so that's why I
+    supported an interest rate cut.
+
+[00:14:57] SPEAKER_00
+    Yeah, absolutely. All right. So let's get into the trade. Jobs report. We've got
+    that report coming out an hour and 15 minutes from now. The expectation, 62,000
+    jobs. Unemployment rate holding steady at 4.3%. Manufacturing, 5,000. You know,
+    we'll see what happens. But give us kind of your sense of the labor market right
+    now. Again, on the market side, they've been somewhat shrugging off the data, which
+    has frankly been, again, fairly positive this year in the face of the threats of AI
+    and job cuts.
+
+[00:15:27] SPEAKER_02
+    So as you know, one of the major drivers of change is the labor market. And I think
+    that's going to continue for a while. So let's get into the trade. So let's get into
+    the trade. So let's get into the trade. So I think the biggest change for the labor
+    market in the last year, year and a half versus the previous year and a half has
+    been the change in population growth, by which I mean the change in immigration
+    policy, right? Rather than having lots and lots of people flood into this country,
+    boosting the labor force, boosting labor supply and creating new jobs with that,
+    we've had a total stop of that and lots of departures. So population growth has
+    experienced the biggest shocks in our lifetimes on the upside and the downside in
+    rapid succession. Now, one of the things that's done has lowered what we call the
+    break-even rate of job growth. So that's a big thing. And I think that's going to
+    continue. So let's get into the trade. THE UNEMPLOYMENT RATE HASN'T SURGED HIGHER,
+    EVEN WITH THE SOMEWHAT LOWER NUMBERS THAN WE WOULD HAVE HAD BEFORE. NOW, I THINK A
+    LOT OF PEOPLE HAVE TAKEN HAWKISH IMPLICATIONS OF THAT AND SAID, OKAY, WE DON'T HAVE
+    TO CUT RATES EVEN IF WE HAVE VERY LOW JOB GROWTH RATES BECAUSE POPULATION GROWTH IS
+    SO LOW BECAUSE THE CHANGES IN BORDER POLICY TO KEEP THE FLOOD OF PEOPLE ARRIVING
+    OUT, RIGHT? THERE'S ALSO VERY DOVISH IMPLICATIONS OF THAT, WHICH I'VE TRIED TO TALK
+    ABOUT IN MY EXPERIENCE, BECAUSE I THINK THEY'RE IMPORTANT, I THINK THEY'RE POWERFUL.
+    AND IF YOU GO BACK TO BEFORE THE PANDEMIC, THE DEBATE IN ECONOMICS, THE DEBATE IN
+    MONETARY POLICY WAS, IS EVERYBODY COMING TO JAPAN? ARE WE ALL TURNING INTO JAPAN
+    BECAUSE POPULATION GROWTH RATES ARE JUST GRADUALLY DECLINING, DECLINING, DECLINING
+    ALL AROUND THE WORLD? THAT'S VERY DISINFLATIONARY AND IT PUSHED DOWNWARD PRESSURE ON
+    LONG-TERM INTEREST RATES IN THE MEDIUM TERM AND LONG TERM. THE REASON THAT HAPPENS,
+    IN MY OPINION, IS BECAUSE YOU'VE GOT RELATIVELY FIXED CAPITAL STOCKS FOR CERTAIN
+    TYPES OF PRODUCTS. FOR EXAMPLE, HOUSING, RIGHT? IF YOU THROW 10 MILLION PEOPLE INTO
+    AN ECONOMY, YOU NEED 10 MILLION PLACES FOR THEM TO LIVE. IF YOU CUT DOWN ON THAT
+    FLOW, YOU DON'T NEED AS MUCH GROWTH IN THE SUPPLY OF CAPITAL GOODS LIKE HOMES. IT
+    DOESN'T PUSH RENTS UP. AND YOU SEE THAT STARTING TO HAPPEN IN THE HOUSING MARKET.
+    MARKET RENTS HAVE BEEN GROWING AT A VERY, VERY TEPID PACE. VERY TEPID PACE. THAT'S A
+    VERY GOOD POINT THAT YOU'RE MAKING. THAT'S PROFOUNDLY DISINFLATIONARY. AND, YOU
+    KNOW, YOU SEE IT IN OTHER TYPES OF LONG-LIVED CAPITAL GOODS AS WELL. SO, YOU KNOW,
+    EVERY FEW DAYS NOW I SEE AN ARTICLE ABOUT VARIOUS PARTS OF THE EDUCATION SYSTEM
+    UNDER PRESSURE BECAUSE THERE'S NOT ENOUGH ENROLLEES, YOU KNOW, SORT OF SMALL
+    COLLEGES IN RURAL PARTS OF THE COUNTRY, RIGHT? THOSE BUILDINGS, THOSE STRUCTURES
+    BECOME UNNECESSARY, RIGHT? AND SO, BECAUSE THERE'S JUST NOT ENOUGH DEMAND FOR THEM.
+    AND SO THAT'S JUST, YOU KNOW, ANOTHER EXAMPLE OF THE FACT THAT YOU NEED MORE CAPITAL
+    GOODS WHEN YOU HAVE MORE PEOPLE. AND IF CAPITAL GOODS ARE LONG-LIVED AND YOU HAVE
+    SMALLER POPULATION GROWTH, YOU DON'T NEED AS MUCH DEMAND FOR THOSE THINGS. SO YOU'RE
+    NOT BUILDING AS MANY ROADS, HOSPITALS, SCHOOLS, HOUSES, ALL THESE THINGS. AND THIS
+    IS A VERY, VERY POWERFUL MEDIUM-TERM DRIVER, LONG-TERM DRIVER OF LOWER INFLATION AND
+    OF LOWER INTEREST RATES. AND SO I THINK THERE'S BEEN A TENDENCY FOR PEOPLE TO DRAW
+    ON THE HAWKISH IMPLICATIONS OF LOWER POPULATION GROWTH AND SAY THE BREAK-EVEN RATE
+    IS LOWER, AND THAT JUSTIFIES NOT CUTTING DESPITE LOWER JOB GROWTH. HOWEVER, I THINK
+    THERE'S ALSO VERY POWERFUL DELVISH IMPLICATIONS THAT ARE VERY MUCH GOING TO DOMINATE
+    AS WE SORT OF EXPAND THIS HORIZON OVER THE COURSE OF YEARS. STEPHEN MEYER WENT TO
+    CALIFORNIA TO TALK ABOUT THE DEMOCRATIC DEMOCRATIC DEMOCRATIC DEMOCRATIC DEMOCRATIC
+    DEMOCRATIC

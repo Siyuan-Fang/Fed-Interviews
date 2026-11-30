@@ -1,0 +1,122 @@
+# 20240930_164000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 13 turns
+# audio 00:07:50 | processed in 34s (13.8x real time)
+# generated 2026-08-14T00:16:11+08:00
+
+[00:00:02] SPEAKER_00
+    All right, I want to show you live shots right now of Port Newark in New Jersey,
+    Port Liberty Bayonne, New Jersey, two of the some two dozen plus key ports and
+    entryways for commerce in the United States. A lot of goods, a lot of boxcars find
+    their way there to and from all points around the world. They could be eerily silent
+    effective midnight tonight as 45 dockworkers go on strike. The impact with all of
+    that with Austin Goolsbee, the Chicago Federal Reserve Bank president. Austin,
+    always good to see you. This is an event you and your colleagues at the Fed can't
+    plan on. I understand that. But are you worried if this drags on?
+
+[00:00:40] SPEAKER_01
+    Yeah, especially if it drags on. This seems like it fits into my old Chicago motto.
+    I always tell you, Neil, there is no bad weather. There is only bad clothing. And
+    things happen that we're going to have to take into account and deal with by how
+    they affect the conditions. We've gone through in the last year or two, a big strike
+    in the auto industry. We've gone through the port collision with the bridge that
+    affected shipping. We went through in the pandemic, as you know, major problems with
+    shipping and the supply chain. And anything that's a negative supply shock in our
+    language that's going to raise the cost of doing business or lead to shortages is
+    something we're just going to have to deal with. And the impacts are never good.
+
+[00:01:35] SPEAKER_00
+    Yeah, I guess if it comes to a strike, once when it was on, it could be weeks long.
+    And to your fears, Austin, it could raise prices. And that could get in the way of
+    this recovery that you said showed a golden path a little more than a few days ago
+    when you said that. Are you worried about that recovery now?
+
+[00:01:53] SPEAKER_01
+    Yeah, look, Central Bank's job is to be worried about everything. And there
+    shouldn't be anything that you can come up with that we haven't at least thought of
+    that it's a possible complication for our plan. That said, we set an interest rate
+    very high more than a year before and held it there. And now we've started reducing
+    that rate because conditions have gotten more back to normal. I mean, if you look at
+    the new inflation numbers, they're coming in relatively pretty close to target. And
+    if you look at the unemployment rate and the job market, we've gotten back to a
+    steady state kind of a sustainable level that's close to what we think of as full
+    employment. And if you think of in my mind, I think of it a little bit like the
+    bathtub. You know, you want that you want the water to be the right temperature. If
+    it's too hot, you got to add cold water. But once the bath is the temperature you
+    want it, you got to you got to reduce the amount of cold water you're adding. And so
+    that's why as I look out over this next year, interest rates coming down is going to
+    be the is going to be the order of the day because you want the rates to be normal,
+    just like the other conditions getting back to normal.
+
+[00:03:16] SPEAKER_00
+    Yeah, I just wonder that cold water. Do you need, you know, a quarter point of that?
+    Or do you need a half point of that to sort of deal with it at the next meeting?
+
+[00:03:26] SPEAKER_01
+    Yeah, depends what the conditions are, you know, and the more you're seeing these
+    disruptions, I'm still pretty hopeful that if you see a lot of the evidence on just
+    GDP growth and how fast the economy is growing, you're seeing some of the private
+    sector forecasts and the Atlanta feds GDPNow upping their their estimates of of what
+    this quarter's GDP growth is going to be. But there's some cautionary indicators on
+    the job market side. And just the way monetary policy works, as you know, you can't
+    wait for you can't wait for it to happen before you start trying to get yourself
+    into position to react because there's lags in both the data. No, I understand that.
+    Awesome.
+
+[00:04:11] SPEAKER_00
+    But that that sounds like a quarter point cut. If you add your druthers now, it
+    would be a quarter point.
+
+[00:04:20] SPEAKER_01
+    I would say the most important thing is not for one meeting. Is it one cut or two
+    cuts at that meeting? The most important thing is this is a process of over a year
+    or more that we're trying to get the rates down to normal to keep conditions at this
+    at these decent dual mandate situation that inflation and unemployment are around
+    the target. So it's got to come down a lot more than 25 basis points over the next
+    12 months. It's going to be a lot of cuts. And if you look at the statement of
+    economic projections, you see it's pretty widely viewed as going to be appropriate
+    by all months. It's going to be a lot of cuts. And if you look at the statement of
+    economic projections, you see it's pretty widely viewed as going to be appropriate
+    by all almost everybody.
+
+[00:05:03] SPEAKER_00
+    Yeah, I've heard like in the three to three and a quarter, three and a half percent
+    range a year from now in the fed funds rate. I don't even know if that's accurate.
+    But I did want to get your your your thought. Maybe you could tell us after the fact
+    whether when you guys all deliberated on that half point cut at the last meeting.
+    Well, some of you were concerned about its timing so close to an election. I know
+    that's never supposed to interfere. But some of you, maybe you yourself, Austin,
+    thought, well, we know what Donald Trump might say. We know what Republicans might
+    say. What do you say?
+
+[00:05:31] SPEAKER_01
+    Well, look, what I say is for a year and a half, we've been laying out the economic
+    conditions that would be necessary. Why do we need to raise the rates as high as
+    they were? Why do we need to hold them there high for more than a year? And what
+    would need to happen for us to want to start cutting the rates? And if the economic
+    conditions, which are the thing that drives the Fed's decision making, reflect
+    exactly what we've been saying to not act in the face of the conditions, would
+    itself be a political act. So when you become a sworn member of the Federal Reserve,
+    you're out of the elections business. In this thing, the inflation is coming in
+    close to target. The unemployment rate is up to four point two, which is around
+    where people a lot of people think is sustainable, full employment. And the rates
+    are well above where almost everyone thinks that they they need to end up. So we we
+    got to start moving when when the our Demand puddling ? about dealing with price
+    gouging going out at grocery stores and that's why prices have rocketed to the
+    degree extra degree they have. As As I I As I I As I as I as I if if if I if if if
+    if if policy as a given, and then we're going to have to react to it.
+
+[00:07:05] SPEAKER_00
+    I know that also, but you're also a very smart economist. You're also a smart
+    economist. Has that been a factor here, price gouging?
+
+[00:07:11] SPEAKER_01
+    Well, look, all of that depends on how are you defining what price gouging is. And
+    I'll emphasize from either side, if you're interpreting business markups as they
+    measure of price gouging, just be a little careful because that has a dynamic over
+    the business cycle that they go up, they go down because wages and prices move at
+    different speeds.
+
+[00:07:40] SPEAKER_00
+    I wish we could have talked more. I wanted to talk and send along my lamenting for
+    the Chicago White Sox, but for you, that's probably a good thing that we didn't get
+    into that. That was a low blow, Neil.

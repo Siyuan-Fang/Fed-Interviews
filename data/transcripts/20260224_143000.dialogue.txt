@@ -1,0 +1,219 @@
+# 20260224_143000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 27 turns
+# audio 00:14:19 | processed in 72s (11.9x real time)
+# generated 2026-11-30T10:46:38+08:00
+
+[00:00:02] SPEAKER_00
+    Bloomberg Audio Studios, Podcasts, Radio, News.
+
+[00:00:07] SPEAKER_02
+    Well, thank you very much, and we'd like to welcome all our viewers and listeners
+    around the world to Bloomberg Radio and Television, and we'd like to welcome Austin
+    Goolsbee. Yeah, thank you for having me. Bloomberg Radio and Television. I want to
+    start with the next meeting and the meetings beyond, because that's the general
+    focus of the folks on trading desks. Coming out of the last two years, the focus
+    seemed to be on the unemployment rate, on the labor market, and cutting rates to get
+    ahead of a problem with the labor market. But listening to you this morning, it
+    sounds like you're more concerned about inflation, that inflation may have become
+    the primary risk.
+
+[00:00:45] SPEAKER_01
+    Yeah, I would say in my head in 23 and 24, since I've been on the Fed, inflation has
+    never gone down. It's gone away as a central focus. When the labor market is
+    deteriorating, it comes back in a major way. But I'm a little more concerned about
+    inflation right now because I think the job market is pretty steady. I think growth
+    is pretty steady. I think there's some promising stuff in the inflation reports, but
+    there's also some warning signs. So, as I say, I'm not hawkish about rates. I'm
+    pretty optimistic that we can get rates down further, multiple cuts in 2026, as long
+    as we see the progress on inflation. That forecasters have been forecasting that
+    it's supposed to start coming down. And I just want us to see some progress on that
+    front and not get ahead of ourselves.
+
+[00:01:52] SPEAKER_02
+    Well, you talked about that a little bit, and it's a question I asked Jay Powell
+    once. It seems like every time you put out a summary of economic projections, the
+    economic outlook by the various members of the Open Market Committee, the 2% target
+    gets hit two years from now.
+
+[00:02:06] SPEAKER_01
+    The next one, it's two years from now. That's exactly what we don't want. So what
+    goes wrong? A lot of things can go wrong. In this case, what I want to make sure is
+    not going wrong is that we need inflation not to be persistent.
+
+[00:02:26] SPEAKER_01
+    The part of inflation that has come from tariffs is supposed to go away, is supposed
+    to be transitory. And when you see things like the forecasts say inflation is going
+    to peak out and then start falling by the end of 2025, and then that moves the
+    goalpost, well, maybe it'll be the first quarter of 26. And now they're saying,
+    well, maybe it will be the second quarter of 26. That's not a great sign. We need to
+    see, we should see, especially on the good side, if the tariff inflation is
+    transitory, it's supposed to start going away. And as soon as we start getting some
+    evidence that we're back on the path to 2%, as I say, I think rates can still keep
+    going down. And if you look at the SCP dot plot, a large group of the committee,
+    thinks that where rates will eventually settle is still well below where we are
+    today. It's just we must get inflation down from this 3% level that we've been
+    stalled out at for now a year or more.
+
+[00:03:44] SPEAKER_02
+    Well, now you've got this whole new tariff uncertainty from the Supreme Court. The
+    president's going to impose, well, he started today, a 10% tariff universally.
+    Brings down the tariff rate some, but they say they're going to use other means. To
+    get the tariff rates back up to about where they were. So now you'll have this dip
+    perhaps in inflation and then it could go back out again. So you said you want to
+    see inflation going down. Does that get pushed out? Does it become later in this
+    year when you can even think about it?
+
+[00:04:15] SPEAKER_01
+    I think when I'm out in the 7th district in the Midwest talking to folks, they talk
+    a lot about uncertainty, policy uncertainties, geopolitical uncertainties. The thing
+    to remember about the tariffs, even if the tariffs stay exactly as they were, just
+    in a different form, the inflation impact is supposed to go away. So if the rates
+    are lower than what they were before, that should make it even more true that we
+    should see the inflation going down. I think that the policy uncertainty. We're
+    seeing more uncertainty. More on the labor side. I think the low hiring, low firing
+    environment is what you would expect when there's a lot of uncertainty. That's not
+    really what the beginning of a recession looks like. Low hiring with high layoffs.
+    That's what the beginning of a recession looks like. For both of those to be low is
+    a bit of a weird duck. And I think is explained by a lot of. We want to wait and see
+    what's going to happen. And so if you have question marks coming from the Supreme
+    Court, coming from other policy responses, I think you're likely to see continuation
+    of that low hiring, low firing environment.
+
+[00:05:41] SPEAKER_02
+    Well, what are CEOs telling you they want to see before they would be willing to
+    hire again?
+
+[00:05:49] SPEAKER_01
+    What they tend to say is we want to know what the rules of the road are going to be.
+    And right now, we don't know what the rules of the road are going to be. Right now,
+    we don't know what the rules of the road are going to be. Right now, we don't know
+    what the rules of the road are going to be. And there could be very significant
+    changes. And look, I'm sympathetic with that. The rules are moving around. If you're
+    in a business like the auto industry, the Chicago Fed District has by far the most
+    auto production in the United States. It's a global supply chain for the auto
+    industries. They're very amped up about what will be the treatment of parts,
+    components, supplies that they use. They're very amped up about what will be the
+    treatment of parts, components, supplies that they use. They were pleasantly
+    surprised that anything USMCA-compliant was exempted. They were pleasantly surprised
+    that anything USMCA-compliant was exempted. If the rumors are to be true that they
+    might renegotiate the USMCA or would Canada be in the USMCA, If the rumors are to be
+    true that they might renegotiate the USMCA or would Canada be in the USMCA, Of
+    course, that's what they thought. Of course they thought that they should
+    renegotiate the USMCA. They're going to express uncertainty about things like that.
+    And it's going to affect their decisions in the short run. Over the long run, as I
+    say, I still think the American consumer has been pretty solid. We've got a steady
+    job market. If we make progress on inflation, I think rates are trending down.
+
+[00:07:18] SPEAKER_02
+    Well, we've seen productivity rise a little bit in the last couple of months. When
+    you look at what the companies are telling you, are they saying maybe we don't need
+    to hire as many people because we're getting this job done? We're keeping up with
+    orders?
+
+[00:07:36] SPEAKER_01
+    Some. I mean, the economy is extremely diverse. And the answer to the question of
+    what are the labor market prospects and do they need to hire depends very much on
+    the industry. If you talk to software companies, a lot of them are successful.
+    They're saying, hey, the AI technologies, there's some uncertainty. But the only
+    uncertainty is should we not hire or should we actually let people go? But if you
+    look in the health care sector, it's a booming sector. Employment continues to
+    expand in that sector. And you don't hear some of those. So the answer to that
+    depends a lot on who you're talking to.
+
+[00:08:19] SPEAKER_02
+    Well, productivity is going to be a big issue for the Fed coming up. The new
+    chairman coming in, Kevin Warsh, who's pretty much wed to the idea that AI is going
+    to create a lot of additional productivity, which will bring inflation down. Now,
+    having talked to you, I know that you're not as sure about that.
+
+[00:08:38] SPEAKER_01
+    Yeah, look, I hope that that is what happens. Let's remember, productivity growth is
+    the thing that makes us rich. So if we get high productivity growth, incomes are
+    going to go up. There are a balance of. Things that happen when productivity goes
+    up, though, that that we should remember, it can be deflationary at the same time.
+    It can. And you have seen it. It can stimulate a lot of investment. And in the short
+    run, people counting on future productivity growth can overheat the economy just in
+    the near term. And as you go around the country, you hear a lot of discussion about
+    data. It's not just about the data. It's about the money, the money, the money, the
+    money, the money. And so it's a lot of this center investment demand using up all
+    the HVAC people buying up all the electrical equipment, using up computer chips and
+    in a way, making prices higher for the rest of the economy. We just got to think
+    about some of those issues. What what are the implications of high productivity
+    growth? But overall, I if that is Kevin Warsh's position, I've known him a long
+    time. I respect him a great deal. I mostly agree with him.
+
+[00:09:56] SPEAKER_02
+    Now, in March, you have to come up with a new summary of economic projections, a set
+    of forecasts for where you think the economy will go. You're probably going to be
+    waiting a while until you have to actually put those on paper. But let me ask this.
+    How much confidence are you going to have, given everything that's going on right
+    now, in the numbers you put down?
+
+[00:10:17] SPEAKER_01
+    Do you want to view that as as much confidence as we ever have? Or it's not very
+    much confidence. Both of those can be true. There's a lot of uncertainty, and we
+    have to make decisions with the data we have. So I take my own views and that of my
+    staff with a heavy grain of salt when things are changing a lot. We've seen in the
+    last three years unexpected, unprecedented shocks hitting us. I'm sure we'll get
+    some more in 26. But as I say, I'm still optimistic that we're basically cruising
+    along with solid growth, a steady labor market. We've got some encouraging and some
+    discouraging signs coming on the inflation side. If we can just get some
+    improvement, I feel like we could still get back on the golden path that we were on
+    before.
+
+[00:11:19] SPEAKER_02
+    Another Kevin Warsh idea. Is that the Fed should go back to a scarce reserves way of
+    managing monetary policy. Would you support that?
+
+[00:11:31] SPEAKER_01
+    We should constantly be evaluating as a body what we're doing and the efficacy of
+    doing that. We switched out of that scarce reserves-based regime to what we do now
+    because, in crisis, there were some holes in a scarce reserves regime. It's
+    possible. We should study it. We should contemplate it. If we're going to seriously
+    think about doing that, we probably do want to revisit some of the logic of how we
+    got to where we are now and moved away from that.
+
+[00:12:15] SPEAKER_02
+    Coming up is Jay Powell's, in theory, he'll leave the chair. He'll stay on the
+    board. A lot of people looked at the last decision and noted that, in January, you
+    always choose the chairman for the rest of the year for the open market committee,
+    and that's what you did this time instead of, as has been done in the past, saying
+    chairman until successor is in place. If Kevin Warsh is not confirmed by then, would
+    you support Jay Powell remaining as chairman of the open market committee?
+
+[00:12:47] SPEAKER_01
+    I don't know. It sounds like you have a lot more expertise. I have a lot more
+    expertise on the language of these decisions. I've said unapologetically, I think
+    Jay Powell is a first ballot Hall of Fame Fed chair, and I'm a big supporter of his.
+    I don't know what the rules are. When people's terms expire as chair, are they
+    allowed to stay on? If they are, I'm a big Jay Powell supporter.
+
+[00:13:16] SPEAKER_02
+    Well, Jay Powell can stay on as a governor, certainly. Of course. Of course. Of
+    course. Of course. Of course. Of course. Of course. Of course. Of course. Of course.
+    Of course. Of course. Of course. Of course. Of course. Of course. Of course. Of
+    course. Of course. I don't know.
+
+[00:13:22] SPEAKER_01
+    I like him being around, for sure.
+
+[00:13:27] SPEAKER_02
+    So you're not going to... Have you talked to him about it at all?
+
+[00:13:30] SPEAKER_01
+    I haven't talked to him about that. It's not my place. You know the rules of the
+    thing are we speak only for ourselves. We're not supposed to talk about what anybody
+    else's thoughts are, opinions, or speak for the committee. So I don't really have
+    anything to add on it.
+
+[00:13:47] SPEAKER_02
+    Last question. All politics are local. For the Chicago district. This is a message
+    for you. Do you support the Bears going to Indiana?
+
+[00:13:56] SPEAKER_01
+    Look, the Chicago Bears, wherever they build a stadium, they better be called the
+    Chicago Bears. But where are the public financing that's out of the Fed's lane?
+
+[00:14:13] SPEAKER_02
+    Saved the toughest question for last. Yeah, exactly. Austin Goolsbee, thank you very
+    much. The president of the Chicago Fed.

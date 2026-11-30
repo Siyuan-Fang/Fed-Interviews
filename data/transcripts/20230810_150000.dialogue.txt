@@ -1,0 +1,210 @@
+# 20230810_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 20 turns
+# audio 00:12:16 | processed in 45s (16.3x real time)
+# generated 2026-08-13T23:34:38+08:00
+
+[00:00:00] SPEAKER_01
+    President Daley, it is great to see you. Thank you so much for joining me.
+
+[00:00:04] SPEAKER_00
+    Oh, my pleasure. Great to see you.
+
+[00:00:07] SPEAKER_01
+    So we got this morning's CPI number coming in cooler following the past string of
+    inflation data we've gotten over the past couple of reads. Your take on this
+    morning's number?
+
+[00:00:19] SPEAKER_00
+    So the CPI data came in largely as expected, and that is good news for families and
+    businesses who have been fighting against this high inflation. It's also consistent
+    with what we believe will be happening, which is that inflation will gradually make
+    its way down. But it is not a data point that says victory is ours. There's still
+    more work to do, and the Fed is fully committed to resolutely bringing inflation
+    back down to its 2% target.
+
+[00:00:50] SPEAKER_01
+    Looking ahead, I know you like to focus more on the core number, but we have seen
+    oil prices jump by some 14% over the past month. Do you worry that that could create
+    upward pressure on inflation, just as we're starting to see things ease, see that
+    creep into the core number, and as you're nearing the end of your rate tightening
+    cycle?
+
+[00:01:10] SPEAKER_00
+    Well, I think that's a terrific question, because what I always say is that
+    Americans pay for gas and food. And so while they are volatile and they move around
+    a lot, those are headline numbers that hit people directly in their pocketbooks.
+    Unfortunately, we don't have tools that really work. Those are globally traded, and
+    those are going to be volatile. And one of the reasons we're so committed to getting
+    core inflation down to its pre-pandemic levels is because that gives some families
+    buffers, businesses buffers, when energy prices and food prices fluctuate, as they
+    always have. But when you're facing high inflation, above-target inflation on
+    everything you purchase, and then you get a big increase in gas or food, well, then
+    that's really distressing to families and businesses as they make their way through
+    this economy. So we don't control gas or energy prices or food prices, but
+    definitely by bringing demand of the economy back in line with supply, we're going
+    to get broader inflation relief. And that's going to be the thing that, you know, I
+    hear it mostly. I have nine states in the western United States. I can talk to any
+    single person. I ask them, what's your number one concern about the economy? They
+    still say inflation. More work to do.
+
+[00:02:24] SPEAKER_01
+    Do you take any solace from the past two cooler job reports? That perhaps supply and
+    demand is coming back into better balance in the labor market and could put downward
+    pressure on inflation?
+
+[00:02:36] SPEAKER_00
+    I see those rebalancing of the labor market as a very necessary part of what we're
+    trying to do. It's also expected as we raise the interest rate, the economy cools.
+    And as the economy cools, then employers need fewer workers and the labor market
+    comes back into balance. There's really this important thing that I think all
+    listeners, you know, as they navigate, what's the Fed do? What's the Fed doing can
+    be helped to understand is that we are definitely focusing on how things are the
+    green shoots, really the cooling of the economy. But we're also quite mindful that
+    we need about 100,000 jobs per month to keep things steady. We're adding, you know,
+    200,000 jobs a month. So we're still at levels that are higher than we will expect
+    in the longer run. Same with inflation. Inflation is coming down, but it's still too
+    high. And we really have to think about how does that affect our projections of what
+    inflation in the labor market will look like. Say, in six months, and then what
+    should we do with policy to make sure that we achieve both our goals, price
+    stability and full employment?
+
+[00:03:36] SPEAKER_01
+    So then given the latest data, how does that inform your outlook for inflation? And
+    you say there's more work to do. How much more work is there left to do?
+
+[00:03:45] SPEAKER_00
+    Well, that's a question that, you know, I don't have a direct answer to. So what I
+    do know is this, that there's a lot more information coming in between now and our
+    next meeting and certainly between now and the year. And, you know, I use the word
+    inflation. I use the word information instead of data because it is, I think, a
+    misnomer. And in fact, I heard the earlier part of your programming that says maybe
+    the Fed looks only at the headline numbers, whether that's on inflation or the labor
+    market or housing prices. We are actually looking deeply within the data and asking
+    questions like what are new rents doing? What are people feeling when they go out
+    and lease their first property? Or what do my contacts say about are they going to
+    hire workers next year? Are they cooling off? How much price pressure do people
+    feel? When they are out in the marketplace? Those are all the information sets we
+    have. And being data dependent as a Fed means you're taking all of that information
+    in and you're using it to project what you think will what we think will happen. And
+    so as I look at that, I see slowing in the economy, but not there yet. And that's
+    what my contacts across the district tell me, whether I'm in Alaska, Hawaii,
+    California, Idaho, Utah, Arizona. I could keep listing them. I hear the same thing.
+    Yes, the economy is slowing down. It feels less frenzied. But boy, it's still hard
+    to find workers. If you're a worker, it's still hard to afford things, even though
+    you're making good wages. It isn't really quite in balance. And that's the important
+    work that we need to continue to do as a Fed. How we do that, whether we raise
+    another time, hold rate study for a longer period, those things are yet to be
+    determined. And it would be premature to project what I think would happen. Because
+    there's a lot of information. There's a lot of information coming in between now and
+    our next meeting.
+
+[00:05:29] SPEAKER_01
+    I know you just said there's a lot of information coming in. It's premature to
+    project. But going into the last FOMC meeting, you were of the mindset that a couple
+    more rate hikes did make sense. Surely you hiked by a quarter percentage point two
+    weeks ago, leaving perhaps one more rate hike on the table. Do you still feel that
+    one more rate hike is on the table at this point?
+
+[00:05:55] SPEAKER_00
+    Well, you know, I think there's a really important thing to highlight. Back in June,
+    the FOMC, as it does four times a year, put out the summary of economic projections.
+    And then the summary of economic projections in June, we'll have another one in
+    September. But in June, the median of that summary of projections was that two more
+    rate hikes would be required to really bring policy rate up to its peak rate before
+    we would hold it. And then what we've been doing since, and I would be one of those,
+    as you referenced, been watching the data. Has anything we're seeing changed the
+    outlook? So I have another projection I'll need to write down in September, and I'm
+    watching the very data you talked about. But again, you know, the inflation data
+    right now, this is just a good data point. It says that that data point is in the
+    right direction. But as you yourself mentioned, you know, oil prices are volatile.
+    They can rise. We could get, you know, if core services ex-housing stalls out and
+    doesn't continue to come down, that would be information. I'm listening to my
+    contacts. They're telling me inflation's too high, and they're worried about re-
+    acceleration in some areas of housing. These are all things that make my decision
+    for me. So that's why I'm going to hold myself to this data dependence. I was very
+    supportive of the rate height we took, and I'm very supportive of not prematurely
+    projecting what we'll be doing. There's a lot of time between now and September when
+    I have to write down another projection, a lot more information coming in.
+
+[00:07:21] SPEAKER_01
+    So then what would you need to see that would make you feel comfortable? Moving to
+    an extended hold?
+
+[00:07:28] SPEAKER_00
+    What I would need to see is a continued, like, really gaining confidence that the
+    path of inflation is completely downward, right? And that is not just, that is
+    really not food or energy prices, because those are, as we talked about, volatile.
+    It really is in goods price inflation, which seems to be on that path. It just keeps
+    coming down. Housing price inflation or shelter price inflation. Which is absolutely
+    something we project will be coming down more, you know, as we get through the year.
+    Because first it happens to home prices, and then it filters through to rents. And
+    if you look at new rents, new leases, you can use a lot of these disaggregated data
+    by geography, and you see that those are pulling this down further. So that is
+    something I expect to happen. The real piece where we're going to be doing a lot
+    more thinking and watching is in this core services without housing inflation.
+    Without housing included. Ex-housing. Super core, some people call it. That is a big
+    component of spending for people, and it's something that has really not made much
+    progress so far. Now, that's not surprising, really, because it's less interest rate
+    sensitive. But we do need to see that come back to pre-pandemic levels if we're
+    going to be confident that we can get to 2% on a sustainable basis. And I'm going to
+    need to see some traction in getting there before I feel comfortable that we've done
+    enough. So if we were to get a culture
+
+[00:08:52] SPEAKER_01
+    change. Yeah. If we were to get a couple more inflation reports similar to the past
+    couple we have gotten, would that be enough for you to feel comfortable to stop? Or
+    would you need to see more reports than that?
+
+[00:09:06] SPEAKER_00
+    You know, it's not about the number of reports. I can't emphasize enough that the
+    reports are useful, but they're only one piece of information about the inflation
+    picture. You know, I look at a variety of other indicators. I'll give you some
+    elements of my dashboard. So I definitely look at CPI and PCE. And the
+    disaggregated. But I also look at the surveys about our firms thinking about raising
+    prices and how much do they think and what sectors are they raising in. You know,
+    the Bureau of Labor Statistics puts out information, you know, not every month or
+    anything, but definitely frequently enough you can get some value from it on the
+    frequency and magnitude of price increases among firms. Those are really telling.
+    And then, of course, we do surveys across the United States. We do ones that, you
+    know, are done outside of the Fed, but ones that the Fed does as well. And all of
+    that information, along with conversations with my contacts, tells me this. So if I
+    can accomplish nothing else in our time together today, it's that, yes, we look at
+    the headline releases of CPI and PCE. Of course we do. But it's not a sufficient
+    picture. It's a necessary part of the picture, but it's not a sufficient to
+    determine policy. That takes these other activities that we engage in. And we can't
+    fully complete the picture. If we didn't do that, we could be almost head faked by
+    data that's largely backwards looking. And we're a data-dependent Fed. We don't look
+    backwards only. We look backwards to see what's happened, but we look forward to see
+    what will happen.
+
+[00:10:37] SPEAKER_01
+    Speaking of looking forward, as you eventually look to hold rates at certain levels
+    for some time, as inflation starts to come down, how will you judge whether the
+    policy rate has become too restrictive? And eventually needs to be trimmed?
+
+[00:10:53] SPEAKER_00
+    Well, there are really some primary ways you can determine this is by looking at the
+    economy and looking at the labor market, looking at demand for goods and services,
+    and seeing if it's back in balance with supply. If it starts to slip under supply,
+    we end up with too much supply. Well, then that would be an indication that we can
+    let go of the reins bridling the economy. So it's an assessment, just like we've
+    been making an assessment in the last, you know, several months. Several quarters
+    about how high should the policy rate go? And we will, and that's the assessment
+    we're in right now. We would make the same assessment using the same tools and
+    discussions and techniques and studies to make the assessment. Are rates right where
+    they need to be? Or do they need to be adjusted as inflation comes down? Are we
+    putting too much restraint on the economy? We are a long way from that kind of
+    conversation. We're right now trying to decide if the rate, the policy rate is high
+    enough to be sufficiently restrictive. If we held it for some time. But definitely
+    you're bringing up a conversation that I expect we'll be having next year. I just
+    can't tell you the answer to that conversation because a lot of that's going to
+    depend on the vast majority of that will depend on the economy and the path of
+    inflation.
+
+[00:12:06] SPEAKER_01
+    All right. Well, President Daley, we'll have to leave the conversation there. But
+    thank you so much for your insight. So appreciate it. Look forward to talking to you
+    again soon.
+
+[00:12:15] SPEAKER_00
+    Me too. Thank you so much.

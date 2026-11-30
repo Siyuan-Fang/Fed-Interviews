@@ -1,0 +1,262 @@
+# 20261001_113000 -- speaker-attributed dialogue
+# model large-v3 | language en | 6 speakers | 31 turns
+# audio 00:13:07 | processed in 56s (14.1x real time)
+# generated 2026-11-30T11:24:03+08:00
+
+[00:00:03] SPEAKER_03
+    Bloomberg Audio Studios.
+
+[00:00:05] SPEAKER_00
+    Podcasts. Radio. News.
+
+[00:00:32] SPEAKER_03
+    Fed President Kashgari joins us around the table for more. Neil, good morning. Good
+    to see you. Good morning. Good to see you. This economy is looking strong. It is.
+    Would you say it's strengthening? That's a different kind of assessment.
+
+[00:00:40] SPEAKER_05
+    Yeah. I think the broad economy is strong. There are obviously pockets of weakness.
+    Housing is weak, as you all have discussed many times. And anything related to AI is
+    growing. Overall, the economy is growing. And it keeps surprising me how resilient
+    it has been in the face of tariffs and the conflict in Iran.
+
+[00:00:58] SPEAKER_03
+    And in the face of high yields as well, which raises the question whether your
+    policy effort is going to work, is going to be effective. Do you think it will be
+    and why? What's the channel for that effectiveness?
+
+[00:01:07] SPEAKER_05
+    It will be effective. I mean, we will do what we need to do to get inflation back
+    down to our target. Now, the question is ultimately how high, of course, what you're
+    asking is how high do rates have to go? I don't know the answer to that. You think
+    about, you were both just talking about massive demand for investment capital. I
+    think about that in the context of what does it do to the neutral rate? The neutral
+    rate is set by the balance of savings and investment in the economy. And if there's
+    massive demand for investment capital, that has to come from savings. Ultimately,
+    that is a higher clearing price for that capital. And that means rates go higher.
+
+[00:01:39] SPEAKER_04
+    One of the questions that arises out of that, though, is what time frame are you
+    looking at for neutral? Because we're having this enormous spend on AI, which is
+    boosting the neutral rate. Everyone kind of agrees. But how long does that last? And
+    can you get yourself offside by moving too much?
+
+[00:01:57] SPEAKER_05
+    Yeah, it's a great question. So the SEP has this long run dot, which is a
+    theoretical dot, theoretical interest rate that balances all of this out when all
+    the shocks have passed the economy. It's like this nirvana state that we'll never
+    actually experience sometime in the future. I also have a concept of a near-term
+    neutral, which is what you're getting at, Mike. Then the question is, how long does
+    this AI boom continue? And are the returns to this investment, do they materialize
+    the way that the investors expect? If AI proves to be as productive, as people hope
+    it will be, then this investment cycle could go on for a long time. If it ends up
+    being not as productive as the investors are hoping, then maybe it won't go on for
+    as long. So I just don't know the answer to that right now.
+
+[00:02:43] SPEAKER_04
+    Now, for a long time, the Fed was driving what the yield curve looked like because
+    they were buying bonds. You're not doing that anymore. Are you getting the kind of
+    cleaner signal that Kevin Warsh says he wants in terms of what the market thinks
+    prices should be?
+
+[00:03:00] SPEAKER_05
+    A place where I'm focusing right now, the long end is obviously getting a lot of
+    attention. There's a big gap between the two-year and the short rates. So for
+    example, my staff and I computed an implied two-year yield from the SEP dots. If you
+    take the SEP median, you can calculate an implied two-year yield. This is the
+    biggest gap between the actual two-year yield and the implied two-year yield from
+    the SEP. The actual two-year is around 488 or 490. My implied two-year yield from
+    the SEP is around 490. My implied two-year yield from the SEP is around 490. My
+    implied two-year yield from the SEP is around 490. My implied two-year yield from
+    the SEP is around 490. My implied two-year yield from the SEP is around 490. My
+    implied two-year yield from the SEP is a little above four. That's a very, very
+    large gap. There have been other times when there have been gaps before. So I
+    actually think markets are pretty good. When they want to send a signal, they will
+    send a signal regardless of what the Fed is telling them. If you go back in time,
+    post the financial crisis, the Fed, through the dot plot, kept forecasting that they
+    were going to raise rates. And the market said, no, you're wrong. It turned out the
+    markets were more right than the Fed was. So there's a little bit of looking in the
+    mirror. The markets are looking but I also have a lot of confidence when markets
+    have a view, they're not shy about expressing those views.
+
+[00:04:05] SPEAKER_04
+    What is your view of what the market is telling you now? And I ask because I was
+    speaking with one of your colleagues yesterday who told me that they don't think
+    that it's inflation in the sense that people don't trust the Fed anymore, that your
+    move last month basically gave people confidence that the Fed is going to fight
+    inflation. So it's a combination of a lot of other things.
+
+[00:04:27] SPEAKER_05
+    I think that's right. But there is, you know, this magical thing we call the term
+    premium, which is the residual of all the stuff we don't really, can't really
+    explain with any kind of confidence. One of those elements might be this thing
+    called an inflation risk premium. So markets say, yes, we believe the Fed, you're
+    going to keep inflation at 2% over the next 10 years, but we want a little extra
+    compensation just in case we're wrong. All right. That's like, if it's an inflation
+    risk premium, that's like the cousin of inflation expectations. That doesn't give me
+    much comfort if that's why. Because there's a, there's a term premium embedded in
+    the nominal curve, but there's a term premium embedded in the real curve. And to the
+    extent that it's investors wanting compensation for potential inflation mistakes in
+    the future, that's something that we need to pay attention to.
+
+[00:05:15] SPEAKER_02
+    There's been a lot of concerns about the efficacy of Fed policy, given how much debt
+    is outstanding and given that a lot of the areas that are driving inflation are kind
+    of less sensitive to rates. I'm talking about AI spending. Do you not like, but feel
+    some comfort when, something like Aura is taken off the market in terms of an IPO
+    and the capital markets activity starts to slow down because of concerns that maybe
+    we're mispricing rates?
+
+[00:05:39] SPEAKER_05
+    I think, I mean, I do look at capital markets activity as one imperfect signal of
+    the stance of monetary policy. If, if deals are getting done, you know, record,
+    they're oversubscribed and oversubscribed and markets are wide open. That makes me
+    question, is policy as tight as I previously thought it was? And so I'm not
+    celebrating anybody's IPO being shelved, but I think to the extent that it's not,
+    I'm not celebrating anybody's IPO being shelved. To the extent that there are some
+    tentativeness creeping into broad financial markets, that indicates, okay, this rate
+    environment may be having some effect.
+
+[00:06:08] SPEAKER_02
+    And ultimately we're seeing it have effect. I mean, we're seeing that in terms of
+    market performance of the more consumer, the more rate sensitive sides of the
+    markets. Is the sort of one channel left that the Fed has, the wealth channel, the
+    idea that markets kind of can't be at this level and engendering that kind of
+    spending among the wealthiest of individuals to bring inflation down, that that's
+    sort of the tool. Ultimately, the Fed really has.
+
+[00:06:30] SPEAKER_05
+    That is a tool. But I think on the margin, when, when yields go up, so, you know,
+    yields have gone up for a lot of reasons. You all have been discussing it. Part of
+    it is Fed policy. Part of it is credibility of the Fed. Part of it's the growth
+    environment. You know, that all does price into even data centers. How are they able
+    to fund themselves at what rates? How many more data centers are going to get built?
+    How much are they going to invest? All of this stuff on the margin does have an
+    effect on these investment decisions that are taking place.
+
+[00:06:57] SPEAKER_03
+    Many people have come on this program and talked about, the rate insensitivity of
+    that data center build out. And they've suggested that if you want to go after that,
+    you'll have to hike rates even more. And in the meantime, you'll just keep beating
+    up the parts of the economy that are already beaten up. I imagine you don't see it
+    the same way. Could you articulate how you see it?
+
+[00:07:13] SPEAKER_05
+    No, I mean, I do think that housing markets under a lot of pressure and anything
+    adjacent to housing is under a lot of pressure. There's no question about that. But
+    let me step back and say, let's first ask, why are mortgage rates where they are? In
+    a market economy, capital gets reallocated to its highest return. So if a trillion
+    dollars is going to go into data center related investment, that capital comes from
+    somewhere. The market is taking it from housing and reallocating it to data centers.
+    The mechanism is higher mortgage rates. So that, first of all, I just want to say
+    that's not all only Fed policy of why mortgage rates are where they are. But you're
+    right. If we continue raising rates, and it's not a forecast, but if we continue
+    raising rates, it will put different pressure on different sectors of the economy.
+    And the lower return sectors of investment will feel it most acutely.
+
+[00:08:00] SPEAKER_03
+    But that's the tool that we have. What's the source of inflation right now? And I
+    think that's part of this conversation. And if the tool that you have goes after the
+    part of the economy that's not generating inflation right now and fails to go after
+    the part of the economy that arguably is, the tool that you have might not be
+    effective.
+
+[00:08:16] SPEAKER_05
+    Well, I wouldn't say that it's one is creating inflation and one is not. I think
+    that there are different sectors of the economy that are all contributing. Consumer
+    spending is up. I mean, consumer spending is strong across the economy. I've heard
+    banks, CEOs, say that it's not just their wealthy customers who are spending, it's
+    their lower income customers who are doing well and who are spending. The
+    unemployment rate is 4.1 percent, which is good. Layoffs are low. Unemployment
+    claims are low. The labor market broadly is healthy. So overall, it's not just an AI
+    economy. Overall, it is a robust economy that's proven to be quite resilient. And I
+    think monetary policy can have an imprint on that.
+
+[00:08:52] SPEAKER_02
+    You talked about bond yields and why they are as high as they are. And you mentioned
+    a whole host of reasons, one of them being Fed credibility. What do you think the
+    Fed needs to do to regain Fed credibility? Or do you think that ultimately this is
+    coming from the outside with calls for Jerome Powell to step down and other
+    potential attacks coming from the White House?
+
+[00:09:12] SPEAKER_05
+    I think the best thing we can do is what we've been doing, which is focusing on the
+    data, focusing on the analysis, make our best call that we can, and explain the data
+    that we're looking at and what's leading us to those conclusions. That's the best
+    thing that we can do.
+
+[00:09:26] SPEAKER_04
+    I was in the Midwest this week, and basically hearing from business people that
+    diesel, diesel, diesel is their concern, because that's spreading in terms of
+    inflation. And also, they're worried about the level of interest rates, because
+    right now they're starting to invest again. What are you hearing in your district
+    about those things? What's credit allocation like in the northern part of the
+    country?
+
+[00:09:51] SPEAKER_05
+    I hear a lot from, we have a lot of farmers and a lot of manufacturing, and diesel
+    is certainly top of mind. Also, availability of truck drivers. To drive those loads.
+    So that's top of mind for folks. I don't hear as much pushback on interest rate. I
+    hear from people who want to buy homes, and people in housing-related sectors who
+    are frustrated by 7, 7.5% mortgages. But in the business community, I'm not hearing
+    as much about interest rates. I am still hearing about inflation broadly. I'm
+    hearing people say, my gosh, I can't keep up. A small businessman told me over the
+    weekend how he just lost his business because he couldn't keep up with inflation. He
+    basically came to me and said, when are you guys going to get inflation back down?
+    And he was quite distressed by the fact that he spent seven years building a
+    business, and in his view, inflation just made it untenable for him. And so I hear
+    more about inflation broadly than I do about interest rates specifically, other than
+    in the housing sector.
+
+[00:10:44] SPEAKER_01
+    But if you hike interest rates, you can't get more diesel flowing, and you can't get
+    more gasoline flowing. So what's the impact?
+
+[00:10:52] SPEAKER_05
+    No, I hear you. But this goes back to the fundamental question of, if it's a one-
+    time supply shock, should monetary policy respond to it? And my view on that has
+    evolved. If it's truly a one-time supply shock, fine. If it's five years of a
+    sequence of one-time supply shocks, at the end of the day, it's the Fed's job to get
+    inflation back down. I did this exercise a few months ago where I had different AI
+    tools go back and read all the transcripts from the 1970s. And I said, go back and
+    read it, summarize all of the arguments for raising rates for not. The diagnosis in
+    the 1970s was not that different. They said, oh my gosh, it's an oil supply shock.
+    Monetary policy can't do anything we shouldn't respond. I mean, there were many
+    echoes of the same arguments that we're having today. Now, there were some
+    differences. They did see evidence of a wage price spiral, which there's clearly not
+    happening today. But five years into this, at some point, you have to say, hey, it's
+    the Fed's job to get inflation back down, regardless of what the causes are.
+
+[00:11:46] SPEAKER_03
+    Let's finish on pain. Your friend and colleague, Chicago Fed President Austin Gorsby
+    talked about this not being painless. It raised questions about the potential for
+    unemployment climbing. Do you think that is necessary to get inflation back to
+    target?
+
+[00:11:58] SPEAKER_05
+    I don't think it's necessary because the unemployment, the labor market is not the
+    primary source of inflation today. So I don't think it's necessary. But I also don't
+    want to rule it out. We have a dual mandate. One side of our mandate looks quite
+    good right now.
+
+[00:12:11] SPEAKER_03
+    One side of our mandate's been missing for five plus years. Can we finish on what
+    it's like on the Fed board at the moment, just in terms of the FOMC? Sure. Can you
+    take us inside? What's the vibe like? You know, the way people describe it, it's
+    almost like Governor Powell and Governor Barr might be in a corner sort of
+    sniggering as Chair Walsh comes on board and tries to make changes. Can you describe
+    what it has been like under new leadership?
+
+[00:12:28] SPEAKER_05
+    Yeah, it's been remarkably consistent. I mean, Kevin Walsh is a very experienced
+    person. He spent five or six years at the board before. He leads the same kind of
+    meeting. We have the same go-arounds where people talk about the economy, talk about
+    policy. Austin Gorsby sits next to me. We're usually making jokes at each other's
+    expense a little bit, which will come out years later in the transcripts. But
+    everybody's very professional. Everybody takes it very seriously. Yeah, it's what
+    you would hope. I hope and expect it to be.
+
+[00:12:59] SPEAKER_03
+    You're a professional, and we appreciate your time this morning, sir. Thank you.
+    Neil Kashkari there. The Minneapolis Fed President, Neil Kashkari, weighing in on
+    the situation with the Federal Reserve.

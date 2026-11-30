@@ -1,0 +1,173 @@
+# 20241203_171500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 26 turns
+# audio 00:07:34 | processed in 40s (11.4x real time)
+# generated 2026-08-14T00:25:54+08:00
+
+[00:00:00] SPEAKER_00
+    All right, up until we got some economic data out a little while ago, about two
+    hours ago, showing the strength of jobs in the economy, it was looking like the odds
+    are pretty good we were going to see a rate cut later this month, and we still
+    might. A majority still hold to that view, though not as big a majority after a jolt
+    jobs report that showed job openings are on the rise and rising more than expected.
+    Enter my buddy Edward Lawrence, had a chance to sit down with the San Francisco Fed
+    President Mary Daly on all these cross currents. Maybe not such a sure thing
+    anymore, right?
+
+[00:00:30] SPEAKER_02
+    Yeah, well, we're going to get a hint on this. I am actually live here with the San
+    Francisco Federal Reserve President Mary Daly, who is a voting member this year.
+    First, thanks for being here.
+
+[00:00:38] SPEAKER_01
+    Oh, my pleasure. Tell me about the shape of the economy right now as you see it. The
+    economy is in a really good place. We have a solid labor market, good growth, and
+    inflation is coming down, which is a huge relief to American families.
+
+[00:00:51] SPEAKER_02
+    So if it's in a good place right here at this interest level, then a rate cut is off
+    the table in December for you?
+
+[00:00:56] SPEAKER_01
+    Absolutely not, because in order to keep the economy in a good place, we have to
+    continue to recalibrate policy. Now, whether it'll be in December or sometime later,
+    that's a question we'll have a chance to debate and discuss in our next meeting. But
+    the point is, we have to keep policy moving down to accommodate the economy because
+    we want a durable expansion with low inflation.
+
+[00:01:19] SPEAKER_02
+    The markets seem to be shifting more towards a rate cut in December. What are you
+    thinking? I mean, you just said maybe December, maybe January.
+
+[00:01:26] SPEAKER_01
+    Well, I think we need to have an open mind here. You know, there's still incoming
+    information. We have a lot of information to gather. We have a labor market report
+    on Friday. We have all this opportunity to talk to our contacts. I'm here in L.A.
+    today to assess the economy here and think more about it. So we do a lot of on-the-
+    ground work, talking to businesses, to workers, to communities. There's more data to
+    collect before we can really shape the forecast for next year, and that's what a
+    data-dependent Fed looks like.
+
+[00:01:54] SPEAKER_02
+    So when you look at inflation, PCE inflation ticked up in your last look at this,
+    when you look at core inflation, it's basically moving sideways in PCE, around 3
+    percent. So wouldn't—would a rate cut in December then be too aggressive, do you
+    think?
+
+[00:02:08] SPEAKER_01
+    You know, again, it depends on not just the data points that are coming in, but what
+    we think the fundamentals are that are going to affect the forecast going forward.
+    And on inflation, the labor market is completely imbalanced now, and it's really no
+    longer a source of inflationary pressures. Supply and demand are roughly in balance
+    across the broader economy. There's not a lot of upward pressure on inflation. So
+    there's going to be a bumpy ride down and we're seeing that, but I don't think we
+    should give up on the fact that it's coming down. It is moving down gradually, and
+    that's important for families and businesses that need some relief. But there's more
+    work to do. And policy — and this is the important point — even if we do another
+    rate cut, policy will remain restrictive. So inflation progress hasn't stalled then?
+    I don't see a stall. I think it's useful for us to watch this. We have to be very,
+    very focused on the progress on inflation. inflation, because, you know, there's—I'm
+    resolute. We are not going to stop when inflation is above our target. We are going
+    to get it to 2 percent.
+
+[00:03:08] SPEAKER_02
+    AMY GOODMAN- The Port of L.A. is in your district. We're looking at possibly tariff
+    policies that are coming into effect next year. What would a 10 percent tariff on
+    goods coming through the Port of L.A. from Chinese goods across the board—what would
+    that do to the economy?
+
+[00:03:21] SPEAKER_01
+    DR. It really depends. I mean, you know, this is why we don't—the Fed does not think
+    in hypotheticals. Because the economy is a complex and large thing—beast, really,
+    sometimes—but it's a very complex and large entity. And it depends on what's
+    tariffed, how it is, have firms in the U.S. adjust it, what are the other players in
+    the global economy who might substitute their goods for goods that come in from
+    another country. So we've had trade issues and tariffs before, and the economy
+    adjusts, and it doesn't usually derail growth.
+
+[00:03:55] SPEAKER_02
+    AMY GOODMAN- How do you look at tariffs in your forecast models?
+
+[00:03:58] SPEAKER_01
+    DR. So right now, we don't have a tariff plan, so we don't deal in hypotheticals. We
+    know historically how tariffs impact the economy. There's a lot of work there. So
+    we're very prepared to assess things. But the president-elect hasn't even come into
+    office yet, and I think it's only the right thing to give him and his team a chance
+    to put the policies forward before we react. AMY GOODMAN- One of the
+
+[00:04:19] SPEAKER_02
+    things companies don't like is uncertainty. And now that the election is over, what
+    are your contacts saying in terms of the mood for 2025? What are your contacts
+    saying in terms of the environment, as well as hiring? DR.
+
+[00:04:30] SPEAKER_01
+    So in—on hiring, let me start with hiring, if you don't mind. On hiring, you know,
+    what we've seen is that employers are just in a much—they're more comfortable now in
+    terms of their ability to hire workers and find workers who are able to do the jobs
+    and do them quickly. What they're doing is they're being cautiously optimistic. So
+    they are filling positions, if they have attrition, they're refilling positions for
+    their core work to grow their business, but they're not getting over their skis and
+    their perspectives. They're not trying to grow outside—not taking a lot of risk. So
+    I think that cautious optimism is there. The outlook for the economy, you know,
+    there's still a lot of uncertainty there. And they're looking to see, does inflation
+    continue to come down? How will the Fed react? And importantly, what will growth
+    look like if—when you have changes in administration?
+
+[00:05:16] SPEAKER_02
+    AMY GOODMAN- But on jobs, you had 12,000 jobs created last month. DR.
+
+[00:05:20] SPEAKER_01
+    I think we should put that report—let's look to Friday's report. I mean, we had a
+    lot of weather disruptions and other things. So I don't—I don't know. It doesn't
+    take a lot of signal from that jobs report. I'm really looking at the broader
+    trajectory, and what you've seen is a rebalancing.
+
+[00:05:32] SPEAKER_02
+    AMY GOODMAN- So, I want to get—the Fed goes into review this year, in 2025. The
+    system has not had a major overhaul in about 100 years. Is monetary policy more East
+    Coast-centric than you would like? It looks like the only Feds on the West Coast—you
+    have San Francisco and Dallas, that's the only Federal Reserve districts that are
+    headquartered not on the Mississippi or east of the Mississippi. DR.
+
+[00:05:55] SPEAKER_01
+    We're powerful, though. So, seriously, and I don't think about that ever. It's never
+    something that's come up. You know, what is important—and this is the critical
+    part—do we have perspectives from these areas, these geographies? And the answer is
+    absolutely. I spend a lot of time, as you know, on the road, traveling across my
+    district. So does President Logan in Dallas. And we are gathering information from
+    all of our constituents and bringing that information back to the FOMC table. And I
+    think that's really the best way to do it. AMY GOODMAN- Thank you. And I think
+    that's the benefit of how the system has been set up, even though it was over 100
+    years old.
+
+[00:06:31] SPEAKER_02
+    DR. I want to end where we started rates. Where is your neutral rate? I've heard
+    anywhere from 3.5 to 4 percent. That would be one full percentage point down from
+    where we are now.
+
+[00:06:39] SPEAKER_01
+    AMY GOODMAN- You know, I put it more closer to 3 percent. To my mind, it has gone up
+    a little bit. That is so uncertain, though. It has gone up a little bit, but I'm not
+    yet willing to say it's gone up that much.
+
+[00:06:52] SPEAKER_02
+    How fast do you think we need to get there?
+
+[00:06:54] SPEAKER_01
+    AMY GOODMAN- I think we can take our time. I think we can take our time. I think we
+    can take our time and adjust as the economy gives us more information. The most
+    important thing, though—and I want to end on this—that inflation is going to get to
+    2, and we are going to continue to have restrictive policy until it gets there.
+
+[00:07:10] SPEAKER_02
+    And in your mind, though, rate hikes are off the table, right? We're looking at a
+    rate cut cycle.
+
+[00:07:13] SPEAKER_01
+    AMY GOODMAN- I don't see a reason for a rate hike right now. I see the trajectory of
+    change is down. Mary Daly, San Francisco Federal Reserve president, thank you very
+    much for your time.
+
+[00:07:22] SPEAKER_02
+    AMY GOODMAN- Thank you. I appreciate it. So, Neal, there you have it. Maybe—you've
+    had it. We're edging on December rate cut, January rate cut, one of those two
+    meetings. We could possibly have one. There you have it. You can chew on that.

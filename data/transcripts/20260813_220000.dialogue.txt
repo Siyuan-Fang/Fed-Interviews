@@ -1,0 +1,78 @@
+# 20260813_220000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 10 turns
+# audio 00:04:46 | processed in 31s (9.2x real time)
+# generated 2026-11-30T11:17:42+08:00
+
+[00:00:00] SPEAKER_03
+    Positive inflation news sent stock markets into positive territory today. The Dow
+    gained 70. The S&P 500 was up 50 to a new record close. The Nasdaq jumped 215.
+
+[00:00:16] SPEAKER_00
+    You've got inflation that has been missing our target for more than five years. If
+    interest rates were a little bit higher, would that help get us back to target
+    faster? That's my opinion, but I want to see every piece of data that comes in.
+
+[00:00:29] SPEAKER_01
+    I think that there are a lot of short-term indicators here, much of it energy-
+    related that will work its way through the system. What gives me the confidence is
+    that the underlying numbers, they are very tamed.
+
+[00:00:48] SPEAKER_03
+    Well, plenty of concerns about inflation and interest rates as the midterm elections
+    approach. Joining us tonight, Austin Goolsbee, President and CEO of the Federal
+    Reserve Bank of Chicago, former chairman of the Council of Economists. We could go
+    into the inflation under Joe Biden and all of that and put up those charts, but I'll
+    stick with these numbers today. The PPI out today has it at 4.7%, the producer price
+    index. That beat expectations a little bit. Consumer price index earlier out, CPI,
+    kind of hit the mark at 3.4. When you look at those numbers in this current
+    environment with the Iran situation, is that a good thing, an okay thing, or is it a
+    bad thing? I don't know. I don't know. I don't know. I don't know. I don't know. I
+    don't know. I don't know. I don't know. I don't know. I don't know. You think it's a
+    signal of bad things?
+
+[00:01:32] SPEAKER_02
+    Some of both. Some of both of those, I'd say. The thing to remember when you quote
+    inflation numbers, we tend to quote them 12 months looking backward. So the overall
+    level being in the 3%, that's too high. That's not great. The good news is the new
+    information that's been coming in has been a little better. And I agreed with the
+    segment, SNIPPET THAT YOU HAD THERE THAT SECRETARY BESSON SAID, A LOT OF THE DRIVERS
+    OF THE INFLATION WERE COMING FROM FIRST TARIFFS, THEN OIL, THINGS THAT WE HOPE TO BE
+    ONE-TIME INCREASES IN COSTS THAT ARE NOT PERSISTENT INFLATION MATTERS. IF WE CAN GET
+    SOME OF THIS STUFF INTO THE REARVIEW MIRROR, THEN I THINK WE GET BACK ON WHAT I WAS
+    CALLING THE GOLDEN PATH, WHICH IS INFLATION HEADING BACK TO 2%.
+
+[00:02:31] SPEAKER_03
+    SO THE FED MEETINGS REMAINING THIS YEAR, YOU HAVE SEPTEMBER 16TH, OCTOBER 28TH,
+    DECEMBER 9TH, YOU'LL MAKE INTEREST RATE DECISIONS OBVIOUSLY IN THOSE MEETINGS. FOR
+    PEOPLE WHO DON'T KNOW THE MAGIC INSIDE BASEBALL OF THE FED, THE NEW CHAIRMAN IS KIND
+    OF MEASURING THINGS A LITTLE DIFFERENTLY, KEVIN WASH. HOW DO YOU SEE IT? AND HOW
+    DOES THAT WORK BEHIND THE SCENES?
+
+[00:02:57] SPEAKER_02
+    WELL, IT'S BEEN FUN. I WORKED WITH CHAIRMAN WASH BACK WHEN HE WAS A GOVERNOR, BACK
+    IN 2009, 2010, 2011. AND I SAW HIM. THAT WAS A FINANCIAL CRISIS WHEN WE WORKED
+    TOGETHER. AND HE WAS VERY LEVEL HEADED IN A VERY STRESSFUL ENVIRONMENT THEN. HE
+    COMES IN. AND I LOOK, I THINK IT'S IMPORTANT IN ALL ORGANIZATIONS TO BRING IN SOME
+    FRESH BLOOD AND RETHINK WHETHER THE WAY YOU DO. YOU KNOW, WE'RE ALWAYS GOING TO BE
+    DOING THINGS EVERY ONCE IN A WHILE. AND HE'S MOSTLY BEEN DOING THAT. HE'S BEEN THERE
+    FOR ONLY A COUPLE OF MONTHS SO FAR. I THINK EVERY TIME WE MAKE A DECISION AS A BODY,
+    WE ISSUE A STATEMENT EXPLAINING THAT DECISION. HE'S BEEN PRETTY VOCAL ABOUT NOT
+    SAYING MORE THAN WE NEED TO SAY. NOT MAKING PREDICTIONS, NOT SPECULATING. NOT GIVING
+    WHAT IN OUR LANGUAGE IS FORWARD GUIDANCE. find myself in some agreement with that. I
+    still want for me to explain if I vote on something or if I take a position, I want
+    to explain here's what I see in the economy. But I think behind the scenes, Kevin
+    Warsh is a thoughtful guy and he's coming in with he's formed some task forces to
+    think through key issues. And these task forces, I'm optimistic we're going to get
+    some good information come out of them.
+
+[00:04:25] SPEAKER_03
+    Well, we'd like to have you on because you don't speak in Fed speak. You speak in
+    regular talk. But I'm going to leave you with this. One word. Give me one word that
+    describes the U.S. economy.
+
+[00:04:36] SPEAKER_02
+    Chugging along. Can I jam them all together and make it one word?
+
+[00:04:40] SPEAKER_03
+    I think it's steady. Steady. Steady. Yeah, steady. Austin Goolsbee. I appreciate it.
+    Thank you. Brett, great to see you.

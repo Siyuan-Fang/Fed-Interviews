@@ -1,0 +1,358 @@
+# 20260306_163000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 57 turns
+# audio 00:15:04 | processed in 65s (13.9x real time)
+# generated 2026-11-30T10:53:27+08:00
+
+[00:00:00] SPEAKER_00
+    Welcome back to Money Movers. Nonfarm payrolls unexpectedly shrinking in February,
+    according to new data out this morning from the government. This, of course, as the
+    Iran war clouds the rate outlook for the Fed, which is set to vote on the next rate
+    decision later this month, week after next. Joining us here at Post 9 is Fed
+    Governor Stephen Myron. Governor Myron, welcome back. It's good to have you.
+
+[00:00:19] SPEAKER_02
+    Hi, thanks for having me back.
+
+[00:00:21] SPEAKER_00
+    Does today's jobs report change anything?
+
+[00:00:24] SPEAKER_02
+    Look, I'm always hesitant to read too much into any single jobs report. I'm hesitant
+    to read too much into this one, just like I was hesitant to read too much into the
+    last one. But I look at the six-month moving average of job creation, you know, and
+    I think, what are we even doing here? I mean, we're chasing phantom inflation of
+    portfolio management fees, which are contributing 0.4% to core inflation, with job
+    prints doing what they've been doing. I think policy is pretty miscalibrated right
+    here.
+
+[00:00:47] SPEAKER_00
+    You think that policy should be addressing the weakness in the labor market?
+
+[00:00:51] SPEAKER_02
+    I think the labor market could use some more support from monetary policy. A lot of
+    people think it's just lack of immigration.
+
+[00:00:57] SPEAKER_00
+    And it's a supply problem, which is why we're not seeing job growth.
+
+[00:01:00] SPEAKER_02
+    So if that were the case, if it were negative supply shocks, like immigration
+    driving the jobs numbers, I would expect to see the Americans who are the closest
+    substitutes for immigrants having very, very hot, the hottest job markets. Instead,
+    you see where you see pockets of slack in the labor market are in younger folks and
+    folks without college degrees. And that, to me, tells me that it's labor demand, not
+    labor supply, meaning monetary policy is too tight.
+
+[00:01:24] SPEAKER_00
+    Meaning what businesses are? Businesses are in worse shape than we think.
+
+[00:01:30] SPEAKER_02
+    Meaning that they're not hiring enough. Not necessarily that they're in worse shape,
+    but that labor demand is not strong enough because monetary policy is too tight. I
+    think we're chasing this fake inflation of portfolio management fees that I've been
+    talking about for months.
+
+[00:01:43] SPEAKER_00
+    It's not just portfolio management fees. I mean, first of all, today, with Brent
+    crude at $91 a barrel, there's an oil price shock.
+
+[00:01:50] SPEAKER_02
+    No, it's not just portfolio management fees. But on a backward-looking basis, that's
+    about 0.4% of core inflation on an annual basis. And yes, oil prices have moved
+    higher. We have to see what happens. But typically, you know, the Federal Reserve
+    doesn't respond to higher oil prices like that. It boots headline inflation, but it
+    tends to be a one-off shock. And when you think about core inflation, it tends to be
+    more predictive of where inflation is going over the medium term than headline
+    inflation. And if anything, it slightly weighs on core inflation because it pulls
+    demand out of the economy as people have to spend more on energy products. And so,
+    if anything, you know, I'm hesitant to react to what's going on in oil. Until we
+    know more. But if anything, it biases me toward even more dovish policy. I think
+    that's the standard Federal Reserve reaction function.
+
+[00:02:33] SPEAKER_01
+    We had a discussion this morning about whether this job's print is giving us
+    incremental clues about displacement through technology, right? Did you see any of
+    that? And if you did, can policy help?
+
+[00:02:44] SPEAKER_02
+    So, you know, again, I'm hesitant to draw too much inference from any single print.
+    I do think you see some of that in the data over recent months. And it relates to
+    entry-level positions like I was discussing a few moments ago. It's the folks who
+    are entering the job market for the first time that are bearing the brunt of that.
+    And to me, that's, in a very standard, classic textbook way, exactly the type of
+    unemployment that the central bank is equipped to help accommodate with looser
+    monetary policy. Technology destroys jobs, but it always creates new jobs, too. And
+    that sectoral reallocation from the old jobs to the new jobs is something that
+    monetary policy can accommodate. And that's a very classic.
+
+[00:03:24] SPEAKER_01
+    I guess the debate now is about what is the new job? If AI is trying to replicate
+    cognitive work in all kinds of areas, right?
+
+[00:03:31] SPEAKER_02
+    Yes. So I think that people are really bad at imagining what those are ex ante. And
+    that's always been the case throughout the, you know, hundreds of thousands of years
+    of technological progress, you know, for humans, even before humans, too, as, you
+    know, as earlier types of homo, you know, homos, you know, just started using tools,
+    right? You know, we have a hard time imagining what the new jobs can be because they
+    don't exist yet. And as an economist, I'm not really good at as a futurist. I'm not
+    really good at imagining exactly what the new types of jobs will be. But we have
+    thousands of years of technological progress that indicates that we always create
+    new jobs.
+
+[00:04:09] SPEAKER_00
+    It does feel like more people at the Fed are more worried about inflation than you
+    are. Right. That's not that's a fair statement. Right. And there are signs. I mean,
+    you mentioned the PPI. What with recent hot reports. Sure. You know, we haven't.
+    We're not as bad as we were in the in the last few years, but we're not making
+    progress anymore on the inflation front. And it isn't just the portfolio management.
+    It's some of the services components. It's auto insurance. It's electricity costs. I
+    mean, these have these have all been weighing on inflation or driving it higher.
+
+[00:04:43] SPEAKER_02
+    So so it's not just the portfolio management fees. I've tried to bring a lot of
+    attention to housing as well. Market rents have been growing at a one percent rate
+    for a couple of years now, despite the inflation data being indicative of what
+    happened. Three or four. Four years ago because of the very weird way in which these
+    data are constructed. But the bottom line is there's no rental pressure, no price
+    pressures in rents right now. And so there's no no inflation pressure in housing
+    markets as things are right now. Services, you know, sort of core services, core
+    market services are running below where they were slightly below, you know, a hair
+    below where they were in previous periods when inflation was at the Fed's two
+    percent target. So it's the non-market services like portfolio management that are
+    the problem in inflation. And so it's the non-market services like portfolio
+    management that are the problem in inflation. And so it's the non-market services
+    like portfolio management that are the problem in inflation.
+
+[00:05:27] SPEAKER_00
+    What about tariffs? Have we seen the bulk of the effect on inflation yet?
+
+[00:05:32] SPEAKER_02
+    So I've never had the view. I know you don't think it's happening. If tariffs were
+    driving inflation, imported core goods would be inflating more aggressively than
+    overall core goods. And we just do not see that in the data. And so I've never been
+    of the view that tariffs were a material driver of inflation. Now, tariffs can drive
+    relative price changes. They can drive this or that category to go up. But on an
+    overall aggregate basis, I've never seen it. On some of the categories that have
+    driven it up, I think one example may be apparel. And I was talking to one of the
+    nation's largest apparel retailers a few days ago. And what they told me was they
+    pushed through all of their specific price increases in Q3 and Q4 of last year. And
+    now not only are they done with pushing that through, so their price increases are
+    going to flat, but they expect that in the second half of this year, they'll be able
+    to push some of those price increases back onto their international suppliers, which
+    means they'll be able to start bringing prices down. Right. This is a case in which
+    the price increase, not only is the price increase transitory, meaning, sorry, not
+    only is the price increase a one-off boost, meaning that inflation is transitory,
+    but the price increase itself is transitory, followed by a price decrease if they
+    manage to push that cost back onto their suppliers. That would be not only inflation
+    being temporarily high, but inflation followed by subsequent deflation. This is a
+    possibility I drew attention to in an inflation speech I gave in December at
+    Columbia.
+
+[00:06:51] SPEAKER_01
+    Just because of the, what, demand destruction over time or what?
+
+[00:06:54] SPEAKER_02
+    No, because they, over time, you can reconfigure supply chains or threaten to
+    reconfigure supply chains and force that cost back onto the supplier. Now, you can't
+    do that overnight in all cases, right? These supply chains took years to build up,
+    and it can take some time to actually push the cost back onto your supplier. But in
+    the fullness of time, you should be able to do that. Right.
+
+[00:07:13] SPEAKER_01
+    Does the conflict in the Middle East complicate that view? Any kind of reparation of
+    supply chain?
+
+[00:07:19] SPEAKER_02
+    You know, that's sort of energy specific, so... Well, a lot goes through the strait,
+    yeah?
+
+[00:07:24] SPEAKER_01
+    I mean, I'm just wondering whether you are worried about the conflict creating
+    scarcity in all kinds of areas.
+
+[00:07:31] SPEAKER_02
+    So, if you have a long and sustained increase in energy prices that leads to more
+    costly goods production, you may run into those types of risks. But I think we have
+    yet to sort of draw a conclusion that that type of thing is happening. And the other
+    thing that I think really separates what's going on now from what happened before
+    COVID is the, sorry, after COVID, is the overall policy settings. After COVID...
+    Fiscal policy and monetary policy were about as accommodative as they have been in
+    the history of the country. And so it was quite easy for an inflationary shock like
+    energy to ripple through and have second, third-round effects and be persistent.
+    That's not the case right now.
+
+[00:08:09] SPEAKER_01
+    Yeah, plus we had a lot of fresh stimulus at the time.
+
+[00:08:11] SPEAKER_02
+    No, that's exactly what I'm talking about. Right now, the deficit is going down, the
+    supply side is being pushed out through deregulation, and monetary policy is
+    modestly restrictive, not as accommodative as it's been in the history of the
+    country. So, the overall macroeconomic backdrop... Is very different. And so the
+    transmission of an energy shock right now is also going to be very different.
+
+[00:08:28] SPEAKER_00
+    I want to pick up on the modestly restrictive point because I think this is going to
+    be a big debate at the next Fed meeting. One of your colleagues who's a voter this
+    year, the Cleveland Fed president this week, told The Times that she thinks, Beth
+    Hammack, that we're at neutral. So that the Fed is at a policy rate that is not
+    hurting the economy or helping the economy. I know you disagree with this.
+
+[00:08:49] SPEAKER_02
+    Yeah, I disagree. And I don't see how you could look at the labor market data the
+    last few months. And think that policy is about neutral. I also think that
+    underlying inflation is running much closer to our target and trending down. And so,
+    as a result, I find it challenging to believe that policy is neutral. Where is
+    neutral for you? I think it's probably about two and a half, two and three quarters.
+    You know, I think a real neutral...
+
+[00:09:12] SPEAKER_00
+    So you think you guys can cut another four times?
+
+[00:09:15] SPEAKER_02
+    Yeah, and so that's what I think is appropriate, is to start by getting to neutral
+    and then reevaluate. And I think neutral, real neutral, is probably about half
+    percent. And then you throw on two percent on top of that for inflation to get to a
+    nominal neutral rate of two and a half. But then, of course, you know, we work in
+    ranges because we have a corridor system, right? So two and a half to two and three
+    quarters nominal.
+
+[00:09:36] SPEAKER_00
+    So you're going to be dissenting again, week after next, it sounds like.
+
+[00:09:39] SPEAKER_02
+    I hope not, but that would be up to my colleagues. I hope that we vote to cut. But,
+    you know, if we don't, I expect to.
+
+[00:09:44] SPEAKER_00
+    I feel like the case to cut has gotten harder, given some of the inflation numbers,
+    given the price of oil. I know you push back against all of that, but I think people
+    at the Fed, maybe not. I mean, today we're using the stagflationary word. Jan Hatze
+    has told us that's the risk we're seeing right now. Incremental inflation, right,
+    yeah. Yeah.
+
+[00:10:02] SPEAKER_02
+    Yeah, so look, there's no question that oil will pass through into headline
+    inflation. But what it does to the labor market and what it does to core inflation
+    are, in my mind, pretty dovish. And so I don't revise my expectations, my
+    projections in a hawkish direction based on higher oil prices. I think it's
+    appropriate to keep cutting.
+
+[00:10:21] SPEAKER_01
+    Similarly, I know you probably don't want to comment on other central banks. But
+    there is an environment of hikes in Australia and maybe in Europe this year. Does
+    that weaken your argument at the table?
+
+[00:10:33] SPEAKER_02
+    You know, one hypothesis I have is that before the pandemic, global inflation trends
+    were driven by a bunch of highly correlated things across countries. And so things
+    like demographics, technology, globalization were pushing inflation down globally,
+    not just in America. And that led to highly correlated and synchronized inflation
+    cycles and policy cycles. After the pandemic, that's no longer the case because
+    countries have chosen different types of fiscal stimulus. Countries have chosen
+    different types of immigration policy. Technology, AI, is hitting America
+    differently than it's hitting other countries, too. And also globalization is
+    trending differently in different countries, too, with revisions to trade policy. So
+    one hypothesis of mine is that pre-COVID, we had highly synchronized inflation and
+    policy cycles. Post-COVID, I think that synchronization is in the process of
+    breaking down. Yeah. All of the drivers of inflation are pushing in different
+    directions across countries. So I think it's very difficult to take a big inference
+    for America from what's happening in those other countries.
+
+[00:11:34] SPEAKER_01
+    So rate trajectories could splinter around the world.
+
+[00:11:37] SPEAKER_02
+    Yeah. I mean, if you think that something like globalization or technology or
+    demographics, immigration policy, can drive inflation, and one country chooses a
+    very restrictive immigration policy and another country chooses a very lax
+    immigration policy, it's only natural to think that inflation and policy are the
+    same. Yeah. And I think it's very difficult to think that inflation and policy could
+    trend in different directions, too. Whereas pre-COVID, you know, demographics and
+    technology and globalization were much more correlated across countries.
+
+[00:12:01] SPEAKER_00
+    So what is your next move? Since we last spoke to you, you stepped down from CEA,
+    Council of Economic Advisors, because you were keeping good on what you told the
+    Senate. Yeah. Right? You're still at the Fed. You're going to be at this meeting.
+    Are you going to be at the—do you have any visibility into what that looks like from
+    there?
+
+[00:12:19] SPEAKER_02
+    I don't. Planning is a bit tough for me right now. But, you know, I will be at the
+    meeting. I'll be at the meeting in, you know, in a couple weeks. And after that,
+    I'll take it a day at a time.
+
+[00:12:28] SPEAKER_00
+    I guess you stay as long until they need your seat for Kevin Warsh, unless they get
+    another open seat somehow.
+
+[00:12:34] SPEAKER_02
+    Yeah, until Chairman-designate Warsh or someone else is confirmed into my seat, I'll
+    continue to what we call hold over, which is typical for Federal Reserve governors
+    when serving past the expiration of their term.
+
+[00:12:45] SPEAKER_00
+    Do you think that Powell will stay on as governor after he leaves his chair?
+
+[00:12:48] SPEAKER_02
+    I don't know. You'd have to ask him.
+
+[00:12:51] SPEAKER_00
+    Well, I would if he would tell me. It is interesting, the changing makeup of the Fed
+    and what that's going to ultimately mean. Do you feel like—I mean, do you feel like
+    you're still the most dovish and that's going to be the case?
+
+[00:13:06] SPEAKER_02
+    I don't know if I'm the most dovish. I think we'll have to wait and see what the
+    projections look like in March. But I think it's probably, you know, undoubtable
+    that I'm among them. You know, look, I mean, I think that we don't have an inflation
+    problem, that the inflation excess is not entirely but largely a function. I think
+    that the labor market can use more accommodation from monetary policy. And I don't
+    see having a modestly restrictive stance of monetary policy as opposed to a neutral
+    stance as being appropriate. I think being close to neutral is appropriate.
+
+[00:13:37] SPEAKER_01
+    And is the notion of an extended pause in itself dangerous, do you think? Is time of
+    the essence that much?
+
+[00:13:44] SPEAKER_02
+    You know, I think that the longer we run policy to be too restrictive, the greater
+    risk we run that we see jobs prints like we did today.
+
+[00:13:53] SPEAKER_00
+    I know you don't think we have an inflation problem, but WTI right now is up 10.5
+    percent, around $90 a barrel. Is there a level where you would think, uh-oh, like
+    this is going to have a bigger problem, this is going to be a bigger inflationary
+    problem for the economy?
+
+[00:14:06] SPEAKER_02
+    So it's a question of, one, the amount of time it spends elevated. If it spikes up
+    and then comes down, that doesn't really leave a lasting mark on the economy. If it
+    stays elevated for a long period of time and we haven't got there yet, then it's the
+    type of thing you have to think about. But also inflation expectations are critical
+    for judging whether or not that. That spike is going to pass through into broader
+    core inflation.
+
+[00:14:27] SPEAKER_00
+    They've been moving up a little bit, haven't they?
+
+[00:14:28] SPEAKER_02
+    A little bit, but they're still consistent with inflation running pretty much at our
+    target. Other than the sort of short-term one-year inflation expectations, the two,
+    three, five, ten-year inflation expectations are all in ranges they've been in in
+    the last several months. So there's nothing in inflation expectations thus far that
+    tells me that we're in concern of that oil inflation bleeding into the broader
+    indices.
+
+[00:14:54] SPEAKER_00
+    Well, we always appreciate the time with you, Governor Myron, especially making your
+    case right before you have to go on blackout period ahead of the Fed meeting. Thank
+    you. It's good to see you.
+
+[00:15:02] SPEAKER_02
+    Thanks for having me.
+
+[00:15:03] SPEAKER_00
+    Stephen Myron, Fed Governor.

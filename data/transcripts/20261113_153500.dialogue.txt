@@ -1,0 +1,242 @@
+# 20261113_153500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 30 turns
+# audio 00:15:21 | processed in 53s (17.3x real time)
+# generated 2026-11-30T11:34:13+08:00
+
+[00:00:02] SPEAKER_00
+    Bloomberg Audio Studios,
+
+[00:00:04] SPEAKER_02
+    podcasts, radio, news.
+
+[00:00:32] SPEAKER_01
+    So where does that leave you in terms of what the Fed needs to do?
+
+[00:00:35] SPEAKER_00
+    Yeah, so first of all, welcome back to the Boston Fed. Great to have you here. And,
+    you know, laser focused on the data. I don't put too much stock in any one release.
+    But what I'm seeing is consistent with what I've been seeing, which is that
+    inflation is too high. And we're actually seeing some broadening, evidence of
+    broadening of price pressures. We saw that in the CPI data that we received earlier
+    this week. And that's something I have been watching. Haven't had a chance to do a
+    deep dive on the PPI numbers yet. But I think it's clear the direction and the
+    numbers are less promising than, you know, I might have hoped.
+
+[00:01:15] SPEAKER_01
+    Well, if it's clear the direction of inflation, does that make the direction of the
+    fed funds rate clear? Are you in favor of raising it in December?
+
+[00:01:25] SPEAKER_00
+    Well, so it does seem to me that the appropriate direction for monetary policy is
+    clear. You know, as I look... I look at economic conditions and how things are
+    evolving, I'm happy to say more about it. But what I see is a labor market that is
+    probably on a bit more solid footing, economic growth quite resilient there, and
+    perhaps a little stronger given the uncertainty and some of the shocks we've seen.
+    But inflation is too high and has been for too long. And as I mentioned, seeing some
+    evidence of broadening price pressures. So I think it's clear the direction that
+    monetary policy needs to go. And I would think that soon some additional firming,
+    tightening of policy is appropriate.
+
+[00:02:08] SPEAKER_01
+    Well, there are two questions about magnitude and timing. One, Governor Waller
+    raised the possibility, I'm not saying he's advocating it, of a 50 basis point move
+    in December. And President Logan yesterday suggested maybe what we do is we move up
+    a second move to January from what the market is anticipating in March. Are you on
+    board with either of those ideas? Or do you think either?
+
+[00:02:33] SPEAKER_00
+    So, you know, while I said the direction is clear, I don't want to get ahead in
+    terms of how high we should go or how fast. You know, I will say that as I look at
+    the data that I've been assessing and I try to look holistically at how the numbers
+    come in, I think it may be that a bit of a tighter policy path than I had penciled
+    in a couple of months ago might be appropriate. But I think how high and how quickly
+    is something. I think we're going to have to decide meeting by meeting. And, you
+    know, I am certainly open-minded as I think that through.
+
+[00:03:09] SPEAKER_01
+    Well, Governor Waller's concern was that we let inflation fall too far behind and
+    the Fed's credibility suffers. Do you think we're in that kind of situation where
+    you might have to discuss at least a 50 basis point move?
+
+[00:03:24] SPEAKER_00
+    So I think that it has been, you know, I watch carefully some of the measures of
+    inflation expectations, for example, which I do see the medium to longer term ones
+    as one way to gauge the credibility of our commitment to 2 percent inflation, which
+    is strong, is firm and is really important. And if I saw evidence that that was
+    unmooring, I would be very concerned. That's not something that I'm seeing at this
+    stage. I think we need to watch it carefully. And so my kind of best case scenario
+    is that a careful adjustment. Of policy is appropriate at this time. But again,
+    there are scenarios where I might think about that somewhat differently.
+
+[00:04:09] SPEAKER_01
+    Well, you're willing to tell us what you think is is best for the Fed and its next
+    moves in its next meetings, as are almost all of your colleagues. And we've heard
+    from, I think, 14 of them this week. But that's not what the chairman seems to think
+    is a good idea. I mean, is forward guidance. What is forward? Guidance to you. And
+    is what people are saying. Is there something wrong with that?
+
+[00:04:36] SPEAKER_00
+    You know, I there's a lot of attention to Fed communication. As you know, there's a
+    task force that's going to be looking at that. And I think it's important for us to,
+    you know, really think through approaches. There are different approaches that make
+    sense. I have continued to be clear about my own views and what I'm seeing. I
+    connect economic conditions to implications for the outlook. And how I think that
+    what implications that has for appropriate policy. And I think it is important for
+    me as a policymaker to continue doing that. And as you said, a number of my
+    colleagues do as well. And, you know, we are likely to be penciling in our our SEP
+    in a couple of weeks. And, you know, and I think that is something that will be
+    receiving some attention at that time as well.
+
+[00:05:27] SPEAKER_01
+    Do you think you have to revise up the inflation? Forecasts?
+
+[00:05:33] SPEAKER_00
+    I think, well, we'll see how how things evolve. You know, again, I haven't had the
+    time to do the deep dive on the newest data. But I do, again, see some evidence of
+    potential price pressures broadening. That's something that I'm watching carefully.
+    And I'm concerned about persistence and how quickly inflation will come back down or
+    the extent it will stay elevated. So, you know, don't want to get out ahead of what
+    I might pencil in. In a couple of weeks. But, you know, I think that the focus needs
+    to continue to be on inflation while recognizing that there also are both up and
+    downside risks on the real side of the economy to be mindful of as well.
+
+[00:06:15] SPEAKER_01
+    Well, in terms of inflation dynamics, you talk about inflation broadening. There
+    have been critics of the Fed who say, well, this is just an energy shock. Do you see
+    it as much more than that?
+
+[00:06:26] SPEAKER_00
+    Energy is clearly one of the drivers. And I think we're seeing that. And I think
+    we're seeing that in a range of ways. You know, when I hear about that, when I'm out
+    and about, in terms of transportation costs, it's one of the things that's impacting
+    food prices, for example. But I do see it as broader than that. I see demand as
+    having been, you know, quite solid, quite healthy. Some of that's business
+    investment, AI-related and broader. But some of it is also consumption. So although
+    some households are having trouble making ends meet, the aggregate consumption has
+    continued. And so I need to be, you know, watch about the strength of demand
+    relative to supply to ensure that those price pressures don't broaden further.
+
+[00:07:11] SPEAKER_01
+    Well, the data that we're getting is always backward looking. But I know you travel
+    a lot around your district talking to CEOs. What are they telling you about their
+    plans for pricing, their ability to have pricing power, and what they think about
+    employment going forward?
+
+[00:07:24] SPEAKER_00
+    Yeah, so I was just up in Vermont earlier this week. And I heard a lot about
+    concerns related to cost pressures, margins. And many of the CEOs that I talked to
+    do expect that they will have to pass some of that through to consumers, even though
+    there's some concern, especially if you move beyond luxury goods, in terms of the
+    impact for consumers. So, you know, everything from energy-related things to health
+    insurance costs to... Yeah, I mean, you know, we're talking about a variety of
+    different kinds of inputs. You know, I heard some of the smaller firms are
+    struggling more than some of the larger ones. So there's a range. The aggregate
+    numbers, of course, mask a big variation in the experiences.
+
+[00:08:13] SPEAKER_01
+    Well, in terms of employment, we had a number of months in a row of relatively low
+    job creation, which a lot of people ascribe to the fact that the labor force has
+    shrunk. And others, including your colleagues, have told me a lot of it is companies
+    just waiting because they want to see how the environment develops. And how AI
+    develops. What are you seeing here in your district, in the first district, in terms
+    of whether companies are starting to move on expansion, either direction or in terms
+    of employment?
+
+[00:08:43] SPEAKER_00
+    So, you know, what I'm seeing across New England is actually similar to what I think
+    the aggregate data say. And the aggregate data, of course, masks a lot of variation.
+    You know, I certainly hear some firms that see strong demand. And they are expecting
+    to be hiring more. People in key sectors. And they're actually worried about the
+    ability to find people with certain kinds of skills. And then I hear some other
+    firms that are concerned about, especially smaller ones, and really do have some of
+    their plans, including for hiring, much more on hold. And, you know, so there's some
+    areas where unemployment rates are extremely low. They're more in the 2.5% range in
+    parts of Vermont. And some of that has to do with supply, certainly. But some of it
+    is also related to the strength of demand in some pockets. And I have to say,
+    housing comes up frequently in talking about labor markets and the challenge of
+    being able to hire and to attract workers across the income spectrum.
+
+[00:09:46] SPEAKER_01
+    Well, that leads us into your conference here. It does. This year, your topic is
+    housing. Everybody talks about the fact that there's not enough housing being built
+    at this point. But there's also. The problem with people not wanting to sell their
+    houses, the existing stock, and people not being able to afford mortgages, which is
+    kind of where you guys come in.
+
+[00:10:08] SPEAKER_00
+    Yeah, it's a complicated challenge. And that is exactly why we decided to focus our
+    70th economic conference on housing challenges. They're both, you know, and it is an
+    issue that relates to a vibrant economy. It's fundamental for that. And it impacts
+    both on the supply side and on the demand side. And so some of our sessions. We're
+    going to be trying to understand what what are the challenges related to supply and
+    how do we measure them? For example, construction productivity, which has actually
+    declined, even though overall productivity has been increasing in this country. So
+    there are things to unpack and understand better there. But as you point out, there
+    are challenges on the demand side as well. And, yes, higher interest rates do both
+    slow supply creation. And can impact the ability to buy. But bringing prices down
+    and a low stable inflation rate is really what's going to create the environment
+    over the longer term that's good for housing as well as the economy more broadly.
+
+[00:11:13] SPEAKER_01
+    So is that your message to the young person in Vermont or in Maine or someplace in
+    your district who says, why are you raising interest rates? It just makes mortgage
+    rates go higher and I'm priced out.
+
+[00:11:26] SPEAKER_00
+    Yeah, and we had exactly that conversation. On Monday and I've had it frequently.
+    And one of the things I hear is please find a way to bring inflation down more
+    broadly and keep it down. And so I think that, you know, that understanding that
+    there are no silver bullets and that there are many things that are impacting some
+    of the housing challenges that we're dealing with. And we need to be thinking about
+    how we work on those collectively. It's not just the interest rate challenge. It's a
+    variety of other things. The productivity issues related to zoning, things the Fed
+    really doesn't have a lot of control over. And the high prices that people are
+    struggling with are top of mind, including for housing, but more broadly than that.
+
+[00:12:13] SPEAKER_01
+    AI pushing up some of the costs for the country in terms of inflation. There's a lot
+    of AI news out there. Stories about the AI models running amok. There are stories
+    about whether or not we will have shortages. There are stories of the equipment they
+    need to do it. People are against data centers and things like that. How do you look
+    at AI from an economic impact on the economy in both the short and long term? I know
+    Kevin Warsh says in the long term we get good productivity. But short term, are we
+    going to have pain?
+
+[00:12:47] SPEAKER_00
+    There are a lot of dimensions on the AI side and many things to look at. Focusing on
+    labor demand, there is a lot of anxiety out there in terms of what the impact is.
+    What the impact is likely to be. Lots to say there. Maybe what I'll highlight is
+    some of the things that I hear from firms when I talk to them. And I am much more
+    frequently hearing that firms are seeing AI providing opportunities for them to meet
+    more demand and likely to expand what kinds of worker base they are likely to need
+    going forward. So I actually hear about that more frequently than... AI substituting
+    for labor. More frequently that is actually a compliment and may enable firms to
+    grow. So I think a variety of things are likely to occur and there's much to dig
+    into. And I will continue focusing on that as well.
+
+[00:13:44] SPEAKER_01
+    For kind of a last question, one of the things that AI is doing is putting a lot of
+    debt into the markets. We're seeing interest rates rise again. We're back above 5%
+    for the 10-year. Obviously, that type... Tightens conditions. Do you think that we
+    have any kind of a tipping point problem with the markets that we're facing or a
+    problem of a potential accident out there with all of this debt?
+
+[00:14:14] SPEAKER_00
+    So again, one of the things that I and my team are watching very closely, as you
+    point out, that is the AI and borrowing to financing approaches are one of the
+    things that are influencing... We're looking at the resilience.
+
+[00:14:38] SPEAKER_00
+    We're looking to try to understand what the connections are across different
+    institutions and very focused on what that means. At the moment, we're seeing
+    evidence that financial markets are stable and functioning very well. But of course,
+    there are different scenarios out there to watch for. And of course, we're looking
+    at the resilience. And I think that's a very important thing. And I think that's a
+    very important thing. And I think that's a very important thing. And I think that
+    we'll continue to do that. But what I'm seeing, again, is healthy growth and
+    resilience and a labor market on a more solid footing, but inflation that is too
+    high. And I'm very focused on that one right now.
+
+[00:15:14] SPEAKER_01
+    That's the big but right there. Yeah, it really is. All right. Thank you very much,
+    Susan Collins, the president of the Boston Fed.

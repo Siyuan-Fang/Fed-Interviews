@@ -1,0 +1,235 @@
+# 20231107_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 29 turns
+# audio 00:11:36 | processed in 41s (16.9x real time)
+# generated 2026-08-13T23:43:02+08:00
+
+[00:00:00] SPEAKER_03
+    You're kind of known as the guy who is the most hawkish. I don't want to
+    characterize you exactly now, given how things have changed over the last couple of
+    months, but you have left open the possibility of doing more. How much more would
+    you think the economy might need? Are we talking about just that one leftover move
+    from the dot plot in September? Or if you have to start raising again, do you have
+    to go farther probably?
+
+[00:00:28] SPEAKER_02
+    Well, first of all, it's great to see you. Thanks for having me. People are looking
+    for certainty, and I wish I could give that certainty provided. There's been so much
+    unusual about the reopening of the economy and the dynamics that led to the high
+    inflation and how long it has taken and the dynamics as the disinflation process has
+    taken hold. I wish I knew. We have to let the inflation data guide us, the labor
+    market data guide us. Just to point out the obvious, our forecasts have not been
+    great over the past couple of years, and so we just need to, we're all committed.
+    Everybody on the FOMC is committed that 2% is our inflation target. We have to get
+    inflation back down to 2% over a reasonable period of time. Ultimately, the economy
+    will tell us how much is needed to get there, and I just don't know.
+
+[00:01:12] SPEAKER_03
+    Well, at what point do you think you would believe you have tightened enough or not
+    tightened enough? What is it that you're looking for?
+
+[00:01:20] SPEAKER_02
+    Well, I'll give you some good news is that core PC on a three month basis is running
+    about 2.5%, and it's lower than the six month data. It's lower than the one year
+    data. So that suggests that the disinflation is real. If we continue to see
+    inflation numbers of that range, 2.5% or lower on a go forward basis, that would
+    tell me, okay, we are now on a path back to 2% inflation. But three months data is
+    still only three months data. And if we see that start to tick back up again, that
+    would tell me our job is not yet done.
+
+[00:01:52] SPEAKER_03
+    Tick back up means what? In other words, we get another couple of CPI reports and a
+    PCE report before your next meeting. A couple of tenths higher, you know, the
+    chairman and others say it's going to be lumpy. Or does it have to be a significant
+    move? In other words, what are you thinking about for December?
+
+[00:02:08] SPEAKER_02
+    Well, I think we'd look at, as the chairman always says, we look at all of the data.
+    So what surprises over the past few months? We've been surprised by how strong
+    American consumers have been. Consumer spending has held up remarkably well. We've
+    been surprised by GDP growth. When activity continues to run this hot, that makes me
+    question, is policy as tight as we assume that it currently is? So if you saw
+    inflation tick back up and you saw continued very strong economic activity on the
+    real side of the economy, that would tell me, okay, we might need to do more. So
+    it's hard for me to say this one data point needs to be here. I would be looking at
+    the suite of data.
+
+[00:02:44] SPEAKER_01
+    Did we outsource doing more to financial markets in the last week? Have we
+    outsourced doing more to financial markets?
+
+[00:02:51] SPEAKER_02
+    You know, this is a very complicated question on what has been driving the long end
+    of the yield curve. Some people point to term premium. And I always joke that the
+    term premium is the economist version of dark matter. It's the residual of all the
+    stuff we can't explain. It's not that our models are wrong. It's the dark matter is
+    out there. So that's the term premium. And some people say, well, that's driven by
+    fiscal. If it was fiscal driving the term premium, I would have expected to see a
+    weak dollar. Usually when investors are worried about a country's fiscal position,
+    their currency weakens. Our currency has been quite strong. It makes me wonder, is
+    it really fiscal driving the term premium? Another possibility is the path of policy
+    over the next few years. That could explain both the stronger dollar and that weaker
+    stock market going into the last meeting. Another one is that maybe the neutral rate
+    is higher or maybe it's a combination of all three of these. And so these are things
+    that we're spending a lot of time trying to understand what the markets are doing.
+    But just speaking for myself, I don't I'm not comfortable saying which of those
+    three it is, because which of those three it is determines what it means for policy.
+    If it is the term premium, then it is doing some work for the Fed. But if it's the
+    neutral rate or if it's the four or five years, then it's a combination of all three
+    of these. So these are things that we're spending a lot of time trying to understand
+    what the markets are doing. But if it's the neutral rate or if it's the forward
+    guidance of the path of policy, then we would actually have to follow through to
+    preserve those rates.
+
+[00:04:04] SPEAKER_01
+    So how did this line end up in the statement? And I'll share it with our audience.
+    The tighter financial and credit conditions for households and businesses are likely
+    to weigh on economic activity, hiring and inflation. Where's that coming from?
+
+[00:04:15] SPEAKER_02
+    Well, that's been there for a long time. I mean, that's been in there since the
+    Silicon Valley Bank episode and the banking stresses leading to some some tightening
+    of credit conditions across the economy. So I think that that's right. I, for one,
+    don't say that that means
+
+[00:04:27] SPEAKER_01
+    the recent moves in the yield curve. How fluid is that? How fluid is that
+    assessment? Can that change from month to month, meeting to meeting? Because some of
+    those comments around that has inspired quite a move in this market over the last
+    week.
+
+[00:04:39] SPEAKER_02
+    Well, you know, one of the things about the statement, it's we always have to be
+    careful about putting things into the statement because they tend to be long lived
+    and it's hard to pull them out of the statement because as soon as you take
+    something out, then all of a sudden people say, oh, my gosh, they're declaring that
+    all the banking stresses are over as an example. And so, you know, I would look at
+    all of the range of commentary that you get. You know, I would look at all of the
+    range of commentary that you get. You know, I would look at all of the range of
+    commentary that you get.
+
+[00:05:30] SPEAKER_02
+    I think he's done a great job saying that is not on the table. We're not going to do
+    that. We're going to get inflation back to 2 percent and we're going to let the data
+    guide us. We've moved very aggressively. We've made a lot of progress on inflation.
+    We're not done yet, meaning inflation is not back to our target. And if we need to
+    do more, we will.
+
+[00:05:46] SPEAKER_00
+    There seemed to be a feeling in markets that the bar to cut rates has been lowered
+    over the past week or two weeks that suddenly not only are we reaching a pause and
+    have we seen a peak in the fed funds rate, but that also that the fed funds rate has
+    been lowered. The Fed will cut next year, maybe surgically. Neil Dutta is talking
+    about that. He's coming up next. Do you want to push back against that? Do you think
+    that that the bar to cut is still just as high as it was?
+
+[00:06:11] SPEAKER_02
+    I have no idea where market participants are getting that. There's no discussion
+    amongst me and any of my colleagues about when we're going to start preparing to cut
+    rates. The only thing that's been talked about at all is that at some point when
+    inflation is well on its way back down, if we didn't back off a little bit, the real
+    rates would be getting tighter and tighter and tighter. And that's that's really
+    real. But that's math.
+
+[00:06:30] SPEAKER_00
+    But is there enough weakness currently in the market, in the economy, I should say,
+    to give you that sense at this point?
+
+[00:06:37] SPEAKER_02
+    Look at the last GDP print. I mean, does anybody look at that and think, oh, my
+    gosh, the economy, we for the last 12 months, GDP has been very strong. The labor
+    market continues to be quite robust. Yes, the unemployment rate has ticked up to 3.9
+    percent. But we've also seen a huge surge of labor supply, which is really positive.
+    Come online. So I'm looking at this. I'm seeing consumers that are strong. My air,
+    by the way, my air plane that I came here on was 100 percent full yesterday. It's
+    going to be 100 percent full today. I'm not seeing a lot of evidence that the
+    economy is weakening.
+
+[00:07:08] SPEAKER_03
+    Well, whether you go higher or not, you are on board for longer. And so you must
+    have modeled out some idea of how long you would need to leave rates unchanged
+    before you could get down to a level low enough that you could take your foot off
+    the brake a little bit. How long do you think you'll be at 5.5 into 2024?
+
+[00:07:32] SPEAKER_02
+    Well, I think it's going to depend if we continue to see inflation prints similar to
+    the ones we've seen the last few months, you know, and we end up with a year over
+    year at 2.5 percent core inflation and it continues to trend down. That that
+    constellation would give me evidence to say, hey, we ought to look at should we
+    start backing off just so the real policy isn't getting tighter and tighter and
+    tighter because we're clearly on our way back down to 2 percent. But again, I don't
+    want to just point to one data series. We will be looking at the suite of data to
+    try to get a read of where the economy is headed.
+
+[00:08:03] SPEAKER_03
+    Well, not just data. You talk to businesses in your district all the time. What are
+    they telling you now about their view of growth and hiring and pricing going
+    forward?
+
+[00:08:14] SPEAKER_02
+    It's moderating. So the labor market is still tight in my district. People,
+    especially in the Dakotas, really have a hard time finding workers. But in
+    Minnesota, it's still a tight labor market, but it's not as tight as it was six
+    months ago. It's not as tight as it was a year ago. So that kind of maps to the
+    national data that we're seeing of a gently cooling labor market, but one that's
+    still very, very warm. Same thing with economic activity. Depending on the sector,
+    they're saying, hey, we feel pretty good about things. We're a little cautious about
+    the future. Obviously, they watch the news. They read the news. There's a lot of
+    economic anxiety that is reported on that people factor that into their own thinking
+    and their own business planning. So I think the outlooks are still optimistic, but
+    it's cautious optimism. Well, they still have some pricing power, more than they had
+    before the pandemic, but not as much pricing power as they had six months or a year
+    ago.
+
+[00:09:11] SPEAKER_01
+    Can we finish on housing? Sure. In the space of three years, we've had record low
+    interest rates and the highest rates in several decades. Is this housing market
+    broken?
+
+[00:09:20] SPEAKER_02
+    Well, I think since the pandemic, we have structurally underbuilt the number of
+    units that we need to meet our growing population. And that's the factor. And that's
+    really about regulation. At the local level that are creating barriers to more
+    supply coming in. The rate environment will settle out over time. But structurally,
+    we have to actually bring a lot more supply online to meet American needs.
+
+[00:09:40] SPEAKER_01
+    You say over time, but it could be like 20, 30 years. I think this is the issue
+    here. The legacy of this FOMC could well be a generation of people locked out of the
+    housing market. Why do you say that? There could be a generation of people with two,
+    three percent mortgages that never sell their home.
+
+[00:09:54] SPEAKER_02
+    Yeah, I don't know. People end up needing to move. It's funny when people don't sell
+    their home because they're a lot locked into a low mortgage. That's less supply. But
+    that's also one less buyer. Most people who buy homes are leaving another home. And
+    so that affects both the supply side and the demand side of the housing market.
+    Which is why I said a generation locked down.
+
+[00:10:14] SPEAKER_01
+    Because I'm renting and can't buy. So I'm not selling anything. And that's the
+    generation I'm talking about. That generation specifically. Are you concerned that
+    could be the legacy of this FOMC?
+
+[00:10:25] SPEAKER_02
+    No, I think the legacy of this FOMC is that we've dealt with the pandemic very
+    aggressively. Then we were surprised by very high inflation. But then we moved very
+    aggressively to bring the inflation back down.
+
+[00:10:35] SPEAKER_03
+    I want to ask you about a story on the Bloomberg Terminal today about all the
+    financial CEOs from the U.S. over in Hong Kong sounding very doer and down about the
+    prospects for the economy. They suggest that things are pretty fragile right now,
+    both in the economy and the markets, given everything that's going on around the
+    world and in the shadow banking system as well as theirs.
+
+[00:10:59] SPEAKER_02
+    How worried are you Well, I mean, we're always worried about things that can happen
+    all around the world. We've got teams of people looking at different scenarios
+    around the world. Ultimately, we have to focus on what we can control. You know,
+    geopolitics. When Hamas attacked Israel, the first thing we thought of is what's it
+    going to do to the oil market? What's it going to do to commodity prices?
+    Remarkably, the response so far has been muted. But that's something we're obviously
+    paying close attention to. But the broader geopolitical issues are just so far
+    outside of our bounds of forecasting. We have a hard enough time forecasting
+    inflation, trying to forecast where geopolitics is going. We just have to focus on
+    what we can control.

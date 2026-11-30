@@ -1,0 +1,107 @@
+# 20220803_113000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 6 turns
+# audio 00:07:44 | processed in 35s (13.4x real time)
+# generated 2026-08-13T23:23:30+08:00
+
+[00:00:00] SPEAKER_02
+    We're not in a recession, in your view, and we may be able to avoid a recession.
+
+[00:00:06] SPEAKER_01
+    Yeah, as the Chair said, you know, we're not in recession right now. We do have
+    these two quarters of negative GDP growth. To some extent, a recession is in the eye
+    of the beholder. There is an official dating committee, which isn't really official,
+    the NBR dating committee, and that's really Bob Hall, a professor at Stanford, so he
+    makes the call. But with all the job growth in the first half of the year, it's hard
+    to say that there was a recession. With a flat unemployment rate at 3.6%, it's hard
+    to say there's a recession. So the second quarter slowdown was, I think, more
+    concerning. I think the first quarter slowdown was, you know, negative GDP was
+    probably a fluke, but the second quarter, I think, was more concerning. And so I'll
+    watch that carefully. But now what I think is going to happen in the second half of
+    the year is that we'll get positive GDP growth in the second half. I think we'll
+    have a reasonably good third quarter here. And so I think jobs will also hold up
+    over the second half of the year. Job growth is slowing, but it's slowing to a trend
+    pace. So that's how I'm assessing it right now, but I'm watching it closely.
+
+[00:01:22] SPEAKER_02
+    Yeah, it's one of the things, Steve. Maybe don't use that first quarter. If we get a
+    third or a second, if you don't use the first, then maybe it would be. You remember
+    Potter Stewart asking, you know, how do you define obscenity? He says, I know it
+    when I see it. The reverse works for this. It just doesn't look like that's what
+    we're looking at, I don't think, to anyone at this point, I guess because of the
+    jobs picture.
+
+[00:01:49] SPEAKER_01
+    Yeah, it's because the jobs market is so strong Well, I think there's other
+    indicators. Of course, we're raising rates rapidly and tightening up on monetary
+    policy. You're seeing some interest rate effects, uh, on interest sensitive sectors.
+    That's natural, I think, for, you know, something you'd expect to see. But that
+    doesn't all by itself mean that you're in recession just because you see some
+    negative signs in some parts of the economy.
+
+[00:02:15] SPEAKER_02
+    75, not usually done. Usually it's a quarter and you'd probably like to get back to
+    a quarter at this point.
+
+[00:02:23] SPEAKER_01
+    not only you but but mester and others have said it seems like inflation might be a
+    little more persistent a little worse than we thought and we may need to do another
+    biggie and then before you get back to maybe quarter points why should we not think
+    that you guys missed transitory basically you said transitory and now you're
+    overshooting the other way commodities are rolling over there's all kinds of things
+    are you saying you don't trust our forecasting model i'm saying that if you were you
+    know too lazy fair initially too complacent initially with trans and now you get
+    religion and how do you know you you you aren't going to overdo it yeah we're going
+    to we're going to follow uh the data very carefully here and i think we will get it
+    right uh inflation is high and we've had to move aggressively just to get back in
+    position i think one thing for everybody to remember is we're starting from an
+    extremely low near zero interest rate and we've been doing this for a long time and
+    now we've raised up a fair amount but we've still got some ways to go here to get to
+    restrictive monetary policy i've argued that now with the hotter inflation numbers
+    in the spring we should get to 3.75 to 4 percent uh this year and uh you know
+    exactly whether you want to do that a particular meeting or some other meeting i
+    think is is a great question um i've liked front loading um i think it enhances our
+    our inflation fighting credentials keeps inflation expectations under control we did
+    do the 275 basis points in a row that's uh you know greenspan did one uh once in
+    1994 so i think uh in our situation here with the high inflation it was appropriate
+    to go twice in a row if we don't have job we don't lose jobs was it a recession yeah
+    usually uh recessions is sort of in the eye of the beholder no one there's no real
+    official definition there's this nbr dating committee right uh but uh they're kind
+    of um uh not official uh government or anything like that so uh it is in the eye of
+    the beholder but traditionally uh we've not said that there's a recession in a in an
+    environment with flat and low unemployment and with uh substantial job growth as
+    you're as you're pointing out so uh so that's where we are so i have two questions
+    that come from that the first one is take a look at the rate structure that we've
+    had in terms of where the market is pricing what the fed is going to do next year we
+    see the fed going up to 330 350 in futures markets but then you look at what next
+    year is and they have cuts built in and a lot of people say those cuts are the
+    market predicting a recession yeah i mean uh i'm not quite sure uh exactly what they
+    have in mind one thing about the market is they expect inflation to come down uh
+    quite rapidly uh next year and they've been wrong on this so far uh so i think the
+    the better bet is that it will take a while for inflation to come back to two
+    percent it won't be as rapid as what the market expects um you know whether there
+    would be a recession or not uh right now i think the second half will be stronger in
+    terms of gdp will be stronger than the first half was so it will the a lot of the
+    indicators will now go back in the other direction of positive growth and uh i think
+    labor markets will hold up pretty well here uh just talking to firms it sounds like
+    they're still scrambling for work joe was pointing out earlier how you were being
+    quite politic about these things are you saying the market's wrong here that it
+    should plan on the idea that you're going to get to a level and you're going to stay
+    at that level rather than cutting rates i think we'll probably have to be higher for
+    longer in order to get the evidence that uh we need to see that inflation's actually
+    turning around on all dimensions and in a convincing way coming lower not just a
+    tick lower here or there so what's happening now in the market and guys if you could
+    put up like the 10-year yield which is now down from it was up 350 uh there's some
+    hedge fund guy we've been talking about joe who said that this makes things harder
+    who is that guy we had uh bill ackman bill ackman sorry just uh he says that if if
+    yields go down financial conditions loosen which is the opposite of what the fed
+    wants and so you're gonna have to lean harder against that yeah i mean it's always
+    hard to read it's because there's all this feedback going on but uh you know you
+    could read uh what they're saying as a sign of success we've moved we front loaded
+    uh interest rate uh changes uh two big moves right in a row of 75 basis points uh
+    credibility was restored at the central bank now inflation expectations are lower
+    for next year maybe a little too low as i was just saying but lower for next year
+    and uh that's good news uh that's market confidence that the fed's policy is right
+    and that we're we're going to get back to target now a lot has to happen before uh
+    we can really be sure that any of that's uh uh the correct way to look at it and
+    right now the inflation numbers are dell's fed trim mean is still going up so uh in
+    typical market fashion you're bringing these stories forward uh pretty rapidly

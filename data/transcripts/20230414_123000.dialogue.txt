@@ -1,0 +1,77 @@
+# 20230414_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 8 turns
+# audio 00:04:31 | processed in 25s (11.1x real time)
+# generated 2026-08-13T23:31:00+08:00
+
+[00:00:00] SPEAKER_00
+    Joining us now, Austin Goolsbee, the new Chicago Fed President. Austin, thanks for
+    joining us. Steve, good to see you again. As an official, I think the most important
+    question to ask you right now is, how are your jokes going over at the FOMC? Are
+    they laughing at you? What's going on there? They're laughing with you. They're
+    laughing at you? Yes, that's correct. They're laughing with him. What's that? Yeah,
+    they're laughing at me. That's definitely true. Which is not what we've been doing
+    here. So welcome back to the table here as an official. You recently wrote or gave a
+    speech the other day, Austin, that talks about the Fed not raising too aggressively.
+    And I'm trying to understand more about what you meant about that. Does that mean
+    not doing additional rate hikes from here, or does that mean not doing a lot more
+    from here? Could you maybe put some detail around that comment?
+
+[00:00:49] SPEAKER_02
+    Yeah, Steve, look, the detail around the comment is at a moment where you've got
+    financial stress and you're getting financial tightening, from banks trying to
+    conserve capital or trying to strengthen their own side of the ledger. That does the
+    work that normally you're doing in monetary policy. So Fed's got a job to maximize
+    employment and stabilize prices, and Fed's going to do that job. If the credit
+    conditions are doing that job for it, you want to be mindful of it and not be too
+    aggressive. We still got several weeks before the FOMC. So I don't want to specify
+    to the basis point exactly what is that going to mean for what I would be for at the
+    FOMC meeting, because I still want to see the data. But let's just be mindful that
+    we've raised a lot. It takes time for that to work its way through the system. And
+    with this retail sales number, you may be seeing a little bit of that lag. And. If
+    you add financial stress on top of that, let's not be too aggressive.
+
+[00:02:02] SPEAKER_00
+    Give me your impression, Austin, of the I guess it should be President Goolsbee now,
+    right?
+
+[00:02:08] SPEAKER_02
+    No, it's Mr. President. Mr. President. Mr. President. And for Joe, that's air Dr.
+    President Plenty Potentiary.
+
+[00:02:16] SPEAKER_01
+    He's made it very clear that I need a lot of respect now. A lot of respect now. We
+    are going to treat Austin with respect. And I'm willing to give it. We're going to
+    treat President Goolsbee with respect.
+
+[00:02:24] SPEAKER_02
+    We're going to get to it a second. The money you still owe me.
+
+[00:02:27] SPEAKER_00
+    Yeah. OK. All right. Hold on. I don't think you can accept it now. I don't think you
+    can accept that anymore. You can't accept that. I was trying to keep this interview
+    from going off the rails quite so quickly. But let's just keep it focused for a
+    second, President Goolsbee. Mr. President. Mr. President. Give me your impression of
+    the two inflation reports this week and your outlook for inflation over the next
+    several months, please.
+
+[00:02:54] SPEAKER_02
+    I think inflation is coming down. We've got we've still got this. Is it a cloud is
+    probably not a cloud anymore. But this this issue of how much is coming from demand
+    and how much from supply you've seen the supply chain constraints easing across a
+    lot of sectors. So that's been helping bring inflation down. But you've still got
+    clear stickiness on some parts of the prices. I think when you see the producer
+    prices coming in as big negative numbers and you see these negatives on retail
+    sales. I think when you see the producer prices coming in as big negative numbers
+    and you see these negatives on retail sales. You don't want to overreact to short
+    run news, but it feels like that's moving in the right direction. The one thing I
+    will highlight what I'm looking at quite clearly for coming into the next FOMC
+    meeting is what's happening on credit. I'm talking a lot of bankers, businesses,
+    community development organizations. How tight is credit and how much of a credit
+    crunch is there? The one thing that I think we're spending too much time on is the
+    middle. The middle. The middle. The middle. The middle. The middle. looking at is
+    wage growth as an indicator of prices. There's research out by Chicago Fed
+    researchers reflecting a longer tradition of research that shows wages do not serve
+    as a leading indicator for price inflation. They're a lagging indicator. So when
+    people are looking at what's happening to wages now, that's more reflective of what
+    happened to prices six months ago. I think we want to keep our eye on the price
+    series, not on the wage series.

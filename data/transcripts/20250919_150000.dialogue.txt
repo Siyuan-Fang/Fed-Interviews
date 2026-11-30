@@ -1,0 +1,453 @@
+# 20250919_150000 -- speaker-attributed dialogue
+# model large-v3 | language en | 5 speakers | 63 turns
+# audio 00:20:22 | processed in 86s (14.2x real time)
+# generated 2026-11-30T10:25:04+08:00
+
+[00:00:00] SPEAKER_01
+    And he joins us now first on CNBC, newly confirmed Fed Governor Stephen Myron. Our
+    Steve Leisman, of course, also with us. It's great to see you, Mr. Governor. First
+    of all, congratulations on the confirmation and getting inside the Fed.
+
+[00:00:11] SPEAKER_04
+    Thank you, and thanks for having me back. It's great to see you.
+
+[00:00:13] SPEAKER_01
+    Well, I'm glad that you're here because I think a lot of people want to know why you
+    dissented, first of all, for a 50 basis point cut when the rest of the committee
+    voted on quarter point.
+
+[00:00:24] SPEAKER_04
+    Yeah, of course. Look, you know, let me first state that I speak only for my own
+    views and not for anybody else's whatsoever, but I think I've got a differentiated
+    view on a number of counts. First of all, I don't see any material inflation from
+    tariffs. I see no evidence that it's occurred. In my opinion, if you look at import-
+    intensive core goods, they've inflated at no faster rates than overall core goods,
+    which is not what you'd expect to see if you thought tariffs were driving inflation
+    higher. You'd think imports would be differentially inflating at a higher pace. The
+    second thing I'd say is that there's no discernible trend difference between core
+    goods inflation in the United States versus that in other countries. And again, if I
+    thought that tariffs were driving any material inflation in the United States, I'd
+    look for evidence the United States somehow stuck out.
+
+[00:01:06] SPEAKER_01
+    But it's not just tariffs, right? We still have inflation that is above the Fed's
+    target. So you can understand why most of them wouldn't be that excited about
+    cutting further with that kind of scenario.
+
+[00:01:15] SPEAKER_04
+    No, of course. And again, I have a differentiated view. In my opinion, the changes
+    in border policy in recent years have been significant inflation. And think about it
+    this way. The supply of shelter, the supply of homes is relatively fixed in the
+    short run. You can't just pick houses off trees. They take a while to be built. And
+    when you have big population shocks, it moves around the price of shelter. If you
+    add millions of new immigrants into a country in a short period of time, it's going
+    to drive shelter prices up. And then if you close that border and then you have
+    negative net migration. And there's been reports thus far that a million and a half
+    migrants have left the United States just in the first half of the year this year.
+    And so that's going to have a very disinflationary effect. And so I'm expecting that
+    to exert quite a lot of disinflation.
+
+[00:01:53] SPEAKER_01
+    So you weren't the only you weren't just an outlier on the voting, but also on the
+    dot plot, which we got. And we made a graphic of just how the dots look. Most most
+    of them expected either one more cut this year or two more cuts this year. And then
+    there's an outlier that that bottom dot that wanted to see five cuts this year. Was
+    that you?
+
+[00:02:13] SPEAKER_04
+    That was me. And let me let me let me say something very clearly. This coming
+    Monday, I'm going to be making a speech where I'm going to give a full account. For
+    my economic views and walk through in meticulous detail the economics and the
+    arithmetic behind getting to those numbers. And it's too big for, you know, people
+    usually write these dissents and the sense are, you know, like a page long. Right.
+    I'm going to walk through a lot of economics and a lot of arithmetic and a lot of
+    math. And that's going to take a full speech to do so that we're going to get a full
+    accounting of that on Monday.
+
+[00:02:39] SPEAKER_01
+    OK, well, I'm glad that we get a preview. You know, I'm curious whether you made an
+    impression or were able to convince anybody on the committee of your views, because
+    Fetcher Powell was asked during the news conference. About the prospect of 50 basis
+    points. And I really thought that he sort of dismissed the possibility. Listen to
+    what he said.
+
+[00:02:58] SPEAKER_00
+    There wasn't widespread support at all for a for a 50 basis point cut today. You
+    know, I think we've done we've done very large rate hikes and very large rate cuts
+    in the last five years. And you tend to do those at a time when when you feel that
+    policy is out of place and needs to move quickly to a new place. That's not at all
+    what what I feel. Certainly now I feel like our policy has been doing the right
+    thing. So far this year, I think we were right to wait and see how tariffs and
+    inflation and the labor market evolved.
+
+[00:03:30] SPEAKER_01
+    Doesn't sound like he was very persuaded by your argument.
+
+[00:03:33] SPEAKER_04
+    Well, he's correct. I was the only support for a 50 basis point cut. However, I was
+    sworn in, you know, just about an hour before the meeting started. Right. And the
+    way the FOMC works is, as the chairman said, by persuasion. And so I'll be making my
+    arguments in coming weeks and months. And I hope that I'll be able to persuade some
+    of my colleagues as we go along. And that's starting now. And that's going to go a
+    lot further. I hope on Monday.
+
+[00:03:53] SPEAKER_01
+    But you know what they're saying. I mean, the Democrats, other economists, they're
+    saying he's still in the Council of Economic Advisors. He's just doing the
+    president's dirty work. He's not. He's making the Fed less independent because he's
+    just doing what the president wants him to do.
+
+[00:04:06] SPEAKER_04
+    Yeah, I think that's a bit silly. It's a four and a half, four month, four and a
+    half month job. I've already gone through, you know, Senate confirmation twice in
+    the last nine months. I wouldn't wish going through it three times in a year on my
+    worst enemies.
+
+[00:04:18] SPEAKER_01
+    So which is why you did not fully resign. Yeah.
+
+[00:04:21] SPEAKER_04
+    Yes. And if the president. Told me that I was going to stay in the seat past
+    January, I would just resign immediately. You know, there'd be no there'd be no
+    question about it then. I wouldn't wish going through confirmation three times on
+    anyone. And, you know, by the way, the fact that people are saying this is, you
+    know, that's a motivator in terms of wanting to get my full views out there on
+    Monday and walk through in meticulous detail. Because I do feel that I owe the world
+    an accounting for why my views are so different from everyone else's.
+
+[00:04:45] SPEAKER_03
+    I'll speak for Sarah and Carl and saying we all like meticulous detail right here on
+    this show. So let me ask you a little meticulous detail here. That hundred and fifty
+    basis points of cuts that you have dialed in in your dot there, depending upon what
+    inflation rate I use, right, brings you down either to zero if I use a three percent
+    inflation rate, a zero real rate or a point eight seven five, which is pretty much
+    the best or one of the one of the main views of what neutral is. So are you saying
+    that right now this economy should have a neutral interest rate right now?
+
+[00:05:19] SPEAKER_04
+    Yeah, I mean, I think I think not too far from it, because as I said before, I don't
+    see I don't see very significant tariff inflation. I see very little evidence of any
+    of it to date. I see disinflation coming from the border policies and I see some
+    downward pressures coming from other coming up from other other forces to like
+    deregulation, other other some other items that I'll be walking through next week.
+    So I don't see a reason for being so far from neutral at the moment. And the fact
+    that we are quite far from neutral, given that means the longer you stay very
+    restrictive, the greater the risks build up of significant misses to the labor to
+    the employment mandate.
+
+[00:05:51] SPEAKER_03
+    One of the concerns that's. Been expressed about a dot like that is and even the Fed
+    generally cutting amid the current inflation rate is the idea of abandoning the two
+    percent target. Where do you stand on that?
+
+[00:06:02] SPEAKER_04
+    You know, I think that any conversations about that need to take place over a long
+    period of time and have lots of views. And like I said, I was just confirmed a few
+    days ago. So give me give me some time to get up to speed before actually actually
+    coming to a very strongly arrived view on that.
+
+[00:06:16] SPEAKER_03
+    And just one more question on the economy in the CIA. You had the GDP. This year at
+    four percent. I can't find the GDP forecast greater than two. Have you changed your
+    view on growth this year? What do you what's your view?
+
+[00:06:30] SPEAKER_04
+    I don't think we ever had GDP at four percent. I don't know where that number comes
+    from. We had we had a four percent boost to GDP at CIA from the one big beautiful
+    bill over over four years. And then if you add in deregulation and energy and energy
+    policies as well, then you come up to to the high twos area. But I don't think we
+    ever really had a four percentage point growth number. And where do you stand on
+    that annual? So I think that growth is going to be better in the second half of the
+    year because I think that growth in the first half of the year, which was weaker
+    than we than we'd hoped it would be. And as recent revisions to data indicated, was
+    even even weaker than we thought. You know, but I think that that was caused in part
+    by headwinds to the economy from uncertainty around trade policy and tax policy. You
+    know, there was the risk of the biggest tax hike in history. And that's been taken
+    off the off the table and has been replaced with some powerful investment
+    incentives. And there was a risk. There's been uncertainty from trade policy, which
+    has been replaced with trade deals and investment commitments. So I see better
+    growth in the second half of the year. However, I want to caution that the
+    implications for monetary policy are not very big because I see actual and potential
+    output increasing, but comparable amounts as a result of that. If you push out the
+    supply side of the economy, you're increasing potential growth. And if actual growth
+    is doing better also, it's not clear monetary policy should react to it. In fact,
+    standard models would tell you the opposite.
+
+[00:07:47] SPEAKER_02
+    On Monday, will you go into this so-called notion of a third mandate regarding
+    moderate? Longer term rates?
+
+[00:07:53] SPEAKER_04
+    Oh, this is so silly. You know, I just have a personality that I like thoroughness
+    and I like completeness. And so, of course, I'm going to look at the statutes and
+    I'm going to look at what Congress told the Fed. And so I literally read. So I think
+    you're referring to an article that that said that because I read the I literally
+    quoted the Federal Reserve Act in the statutes that that assigned the Fed its
+    mandate, that somehow I was reinterpreting the mandate of the Fed. No, it's just
+    that I like it's just that I like thoroughness. You know, I don't think there's
+    anything.
+
+[00:08:22] SPEAKER_01
+    Have you spoken to the president since you've been confirmed as Fed governor?
+
+[00:08:26] SPEAKER_04
+    He called me Tuesday morning to congratulate me. And that was it.
+
+[00:08:29] SPEAKER_01
+    So did you talk to him about how you would vote?
+
+[00:08:32] SPEAKER_04
+    No, I did not. I did not talk to him about how I would vote. I did not talk to him
+    about about my my dots in the statement of economic projections.
+
+[00:08:41] SPEAKER_01
+    And you haven't talked to him since? No. I mean, it's just these are important
+    questions we're asking now because folks are wondering about the independence of the
+    Fed. Should folks be concerned about that?
+
+[00:08:50] SPEAKER_04
+    No, I mean, look, you know, I will. I will do independent analysis based on my
+    interpretation of the data, based on my interpretation, my interpretation of the
+    economy. And that's what I will do. And that's all that I will do. You know, the
+    like I said, the president called me to say congratulations. He didn't ask me to do
+    any particular actions. I didn't commit to doing any particular actions. I put down
+    my dots based on my economic analysis. And and that's what I will continue to do.
+
+[00:09:14] SPEAKER_01
+    Governor Cook, how is the dynamic with with her at the meeting?
+
+[00:09:17] SPEAKER_04
+    Well, everybody was extremely welcoming and extremely kind and extremely cordial.
+    And it was. It was a very collegial environment. And I really appreciated that. And
+    that includes Governor Cook. And so, you know, everyone everyone has been very nice
+    to me. And I'm you know, and I'm very appreciative of that.
+
+[00:09:32] SPEAKER_03
+    Stephen, I don't want to steal Sarah's thunder who's so into the U.S. dollar, but
+    I'm going to steal a little bit of it. You have written about the positive or
+    benefits of a weaker dollar. Is that something you think should be affected through
+    Federal Reserve monetary policy?
+
+[00:09:46] SPEAKER_04
+    Yeah. So whether a weak or a strong dollar is good policy is not an equity of the
+    Federal Reserve. And as I quoted the Federal Reserve Act in my testimony that we
+    were talking about a moment ago, it didn't include, you know, it didn't include, you
+    know, a statement about the value of the dollar. Right. So that is something to be
+    decided by the president and the Treasury secretary, not by the Federal Reserve.
+    However, of course, as you know, the Fed does look at the changes in the value of
+    the dollar as an economic input into its forecasts.
+
+[00:10:16] SPEAKER_03
+    One more follow up. On that, which is that the president has said among the reasons
+    the Federal Reserve should cut is the tab of the federal government paying interest
+    rates. And he's talked about the idea of the Fed would cut that the tab would go
+    down the interest rate expense. Is that something the Federal Reserve should
+    consider in setting interest rates?
+
+[00:10:34] SPEAKER_04
+    You know, I think it is true that if the interest rate would go down, then the
+    interest expense goes down mechanically. I don't think that's controversial.
+    However, as I said, as I said before, the Congress assigned the Fed some very
+    particular. Statutory mandates, price stability, full employment. And it is true,
+    moderate long term interest rates. But that's usually considered to be implied by
+    achieving the first two. It's just for the sake of thoroughness. Right. Nowhere in
+    there does it say what what what you're what you're talking about. And so I think
+    that, you know, I will in my capacity as a governor of the member of the Board of
+    Governors of the Federal Reserve seek to achieve those mandates.
+
+[00:11:11] SPEAKER_01
+    Well, it's an impact. And I am curious, speaking of that, what you make of the
+    backup in Treasury yields we've seen. The Fed meeting, the Fed cuts and like last
+    year, Treasuries sell off.
+
+[00:11:21] SPEAKER_04
+    Yeah. So, you know, I think part of that may have been folks expecting more
+    dovishness. I think maybe there were some expectations out there in the market that
+    there would be more signs of of of dovishness, dovishness in the future. And as you
+    played the clip of Chair Powell, you know, I was the lone dissenter. And so maybe
+    people were surprised that there was more support for that. I don't know. But I
+    think it's also worth noting that the backup hasn't been just in the long yields.
+    It's been somewhat in the front end also. And the yield curve has steepened a little
+    bit, but it hasn't steepened, you know, by economically significant.
+
+[00:11:53] SPEAKER_02
+    Do you think you could have been more persuasive in drawing other dissents?
+
+[00:11:58] SPEAKER_04
+    I hope that. Well, I mean, I hope that I don't draw dissents. I hope that I draw
+    people's the majority. I hope that I draw the consensus. That's that's my goal. But
+    no, look, you know, I literally just got here a few days ago and I was sworn in
+    shortly before the meeting began. And, you know, I wouldn't expect to be able to
+    convince. Anybody in, you know, in a, you know, in such a short period of time.
+    However, I will start making my arguments. We've talked a little bit about them
+    today. There's going to be a lot more context and rigor around these things.
+
+[00:12:30] SPEAKER_01
+    Well, one thing we haven't really gotten into is, is any of your wish for lower
+    interest rates surrounding concern about the labor market? I mean, we have seen some
+    weaker prints on job openings, on jobless claims, on job growth. Certainly the
+    revision. I mean, you know, we're talking about, you know, we're talking about
+    500,000 less fewer jobs in the last year or how, how, how worried are you about the
+    strength in the labor market?
+
+[00:12:53] SPEAKER_04
+    Yeah, absolutely. So, look, you know, as I said before, we found out that the labor
+    market was not as strong as we thought it was last year and into the beginning of
+    this year. That's what happened in the revisions lately. And then on top of that, I
+    said a moment ago that I'm more optimistic about the second half of the year. But
+    that doesn't imply anything for monetary policy because I view it as pushing
+    potential and actual output at the same time. Now, when I put all these ingredients
+    together, in my opinion, being so far above neutral means that monetary policy is
+    going to be a little bit better. I mean, I don't think it's going to be a little bit
+    better. And the longer monetary policy stays that level of restriction, that
+    provides that level of restriction with the labor market, having done what it did
+    last year and through the first half of this year, the greater the risks that we
+    start to miss in the employment mandate.
+
+[00:13:30] SPEAKER_01
+    Did you see Kevin Hassett from the White House this week on CNBC saying that he
+    pretty much endorsed what the Fed did as 25 basis points? Were you surprised that he
+    didn't push for more cuts?
+
+[00:13:42] SPEAKER_04
+    I did see what he said. And, you know, look, the director. The National Economic
+    Council, who is the, you know, the principal economic advisor to the president, you
+    know, he is entitled to his own views on monetary policy and any other subject. And
+    I welcome hearing all views from all sources. However, I will make up my own mind
+    independently based on my own analysis. And I appreciate hearing that Director
+    Hassett thought that I should have only supported a 25 basis point cut. But I will
+    be independent.
+
+[00:14:09] SPEAKER_01
+    Would he be a good Fed chair?
+
+[00:14:11] SPEAKER_04
+    I think that Kevin's a brilliant guy, and I think that we'd all be very lucky to
+    have him.
+
+[00:14:16] SPEAKER_03
+    Stephen, where do you stand on the balance sheet? It's relatively large. There's
+    this notion of ample reserves, which is the Fed. But there are people who have been
+    traditionalists that say, hey, let's get the balance sheet back to where it was.
+    That's one question. But I think another question is there's a lot of talk about
+    housing and mortgages and whether the Fed could use its balance sheet to drive down
+    mortgage rates. If you could address those two questions, please.
+
+[00:14:37] SPEAKER_04
+    Yeah, sure. So the first the first with respect to the first question, I think a lot
+    of the focus in the balance. She is sort of focusing on the symptom rather than the
+    cause, which is upstream. In my view, the size of the balance sheet will ultimately
+    be a function of the regulatory regime we've chosen. And the the regulatory regime
+    you've chosen implies a certain level of reserves that you need to have in the
+    system to prevent liquidity crunches and to make sure that banks are capitalized and
+    so forth. So my opinion is let's first think about the regulatory system and then
+    the right balance sheet. That the right size of the balance sheet that's appropriate
+    will drop out of that. And so so my view is is to is to take it a little bit
+    upstream and think about that question rather than rather than focusing on the size
+    of the balance sheet as a as a target in itself.
+
+[00:15:30] SPEAKER_03
+    What about using the balance sheet to drive down mortgage rates?
+
+[00:15:33] SPEAKER_04
+    Yeah, I don't think it's appropriate for the Federal Reserve to be engaging in
+    credit allocation across sectors of the economy. You know, that that's the Fed
+    should stick to its knitting of of maximum employment and stable prices. And. Not
+    get involved in credit allocation unless there's some sort of financial stability
+    crisis in a particular sector of the economy, like mortgages.
+
+[00:15:52] SPEAKER_01
+    But what I mean, you heard Fed Chair Powell. What if the Fed were to go your what
+    you want to do your route? Wouldn't it cause some concern for market participants
+    that the Fed was really worried about something and doing these bigger cuts at a
+    time where the economy is growing pretty nicely and the stock market's at a record
+    high?
+
+[00:16:08] SPEAKER_04
+    Yeah, no, I mean, I don't think so. And that's part of why I recommended getting
+    there in in 50 clips instead of one, you know, 200 basis point. I mean, you know, if
+    you were really concerned, you would say just, you know, get to neutral now or get
+    below neutral now, you know. But I think that sort of getting there, you know, at a
+    measured pace of of of half a point at a time is a reasonable pace of doing so. You
+    know, and if you look at the dot plot, like I'm really only sticking out this year.
+    My dot's not so far from everyone else's, you know.
+
+[00:16:37] SPEAKER_01
+    That's because nobody knows what's going to happen next year. And no one really
+    knows how the tariff inflation will play out. Right. Did you get a consensus in that
+    room on that?
+
+[00:16:46] SPEAKER_04
+    No, there was there was no there there was. Well, let me put it this way. I think,
+    you know, I'm clearly in the minority in not being concerned about inflation from
+    tariffs. But that was also true in 2018, 2019. And, you know, I think I probably
+    could take a little victory lap about that. And and true,
+
+[00:17:03] SPEAKER_01
+    much broader tariffs. It is affecting many more countries and many more goods. Why
+    are you so convinced who is paying all of the tariffs?
+
+[00:17:11] SPEAKER_04
+    So my read of incidence theory and economics is that what? Economists would say is
+    the more inelastic party bears the burden of any policy, whether it's a tariff, a
+    tax, a subsidy, a regulation, anything. And then when you look at the literature on
+    the elasticities, it uniformly looks for almost every good category. And, of course,
+    there are exceptions. But for almost every good category, the U.S. is the more
+    elastic party. We're the more flexible party. And that means that the exporters end
+    up bearing the incidence of the of the tariff. And just to sort of put this in more
+    digestible terms. We're flexible and can change our behavior to avoid the burden of
+    the tariff. And that means readjusting our demand across borders, whereas a factory
+    that's installed in a given country is stuck. I'm sorry to interrupt, Steve, but
+    we're
+
+[00:17:55] SPEAKER_03
+    not seeing that in import prices. They've been up or flat. They have not reflected
+    that discount that you would think would be there if the importers were absorbing
+    the tariffs.
+
+[00:18:08] SPEAKER_04
+    Yeah, well, when it gets reflected in any in any specific data series is a question
+    of is a question. Of timing. So let me first start and say that, as I said before, I
+    don't see any evidence of this in consumer prices. Right. You also don't see any
+    evidence of import prices. You're saying, however, there are some cross currents and
+    import prices. For example, we also had a material move lower in the dollar this
+    year, which should theoretically push import prices the other way. And so the fact
+    that import prices look flat may just be those two effects canceling each other out.
+    So so that doesn't necessarily mean that the tariffs themselves are not being
+    reflected in import prices. It could be that it's just affected by countervailing
+    force. Finally, you know, I. Expect that in some cases, the importer of record is
+    actually a subsidiary of a foreign exporter. So, for example, you have a, you know,
+    a German or Japanese company selling into America and the importer of record is the
+    is a subsidiary of them. And so there so that importer is bearing the incidence on
+    the importer of subsidiaries, reduced profit margins. That still doesn't mean that
+    U.S. companies and that U.S. consumers are bearing the incidence or bearing the
+    inflation of the tariff. It's just being recorded by a subsidiary. Here, instead of
+    a subsidiary in the home country.
+
+[00:19:16] SPEAKER_02
+    So you're clearly not swayed by the argument that the overall inventories that fully
+    reflect tariffs is still low. Right. The share of inventories that are tariff heavy,
+    so to speak, or the or the chairman's suggestion on Wednesday that these companies
+    have every intention of ultimately passing it on to the consumer.
+
+[00:19:33] SPEAKER_04
+    Yeah. I mean, I think that if I were a company, I'd say that, too. And I think
+    that's what a lot of companies said in 2018, 2019. But again, there was no material
+    evidence of macroeconomically significant inflation then either. So.
+
+[00:19:43] SPEAKER_01
+    But we are seeing prices. Prices move up for things like food at the grocery. Yeah.
+    I mean, you can't deny that the rising price of tomatoes or coffee or bananas, the
+    things that we don't grow here, are going up for consumers.
+
+[00:19:54] SPEAKER_04
+    Oh, there will always be relative price changes. There will always be relative price
+    changes. But whether or not it's inflation that's macroeconomically significant of
+    the type that monetary policy should respond to is a different question. Monetary
+    policy has never, never really, you know, sort of targeted relative price changes.
+    It's the aggregate price level that matters.
+
+[00:20:14] SPEAKER_01
+    Well. We certainly appreciate you coming on and answering all of our questions. We
+    had a lot of them for you today. A lot of interest in what you had to say. Stephen
+    Myron, appreciate it. Thank you.

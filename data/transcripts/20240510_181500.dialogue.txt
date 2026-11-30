@@ -1,0 +1,134 @@
+# 20240510_181500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 21 turns
+# audio 00:05:44 | processed in 26s (13.3x real time)
+# generated 2026-11-30T10:08:05+08:00
+
+[00:00:00] SPEAKER_00
+    We have an
+
+[00:00:00] SPEAKER_02
+    extraordinary two guests here. We have Bill Kuskar from the Airbus Fed and Austin
+    Gouldley from the Chicago Fed. And what you may not know is that they sit together
+    at the FOMC meeting, although apparently it's reversed.
+
+[00:00:12] SPEAKER_00
+    Yes, we're like the two guys on the Muppet Show, you know, up in the balcony.
+
+[00:00:16] SPEAKER_02
+    Gentlemen, I did a little research before we started. The Vikings over the Bears
+    65-57-2, however, and the Vikings have a real big home advantage, 38-24 over the
+    Bears. However, the Bulls have an advantage over the Timberwolves, 39-28. So we'll
+    see how we score this at the end, okay? Okay. Neil, we're going to start off with
+    you. You wrote a piece on Tuesday talking about this idea, using the 10-year tips as
+    the measure of how restrictive the Fed is. So give us a very quick explanation of
+    why that's a good measure, but more importantly, how restrictive is the Fed right
+    now?
+
+[00:00:50] SPEAKER_01
+    Well, in a sense, we have six policy tools. The federal funds rate, the expected
+    path of the federal funds rate, the balance sheet, expected path of the balance
+    sheet. Actually, four, excuse me. And how do you put all that together and say how
+    restrictive is policy? The thing I like about the 10-year tips, it incorporates all
+    of those factors and the outlook for inflation over the next 10 years. And we know
+    investors base their investment decisions on longer-term interest rates, not on
+    overnight interest rates. So for me, if I had to pick one measure on how restrictive
+    policy is, it's the 10-year tips relative to where we were before the crisis or some
+    version of the neutral.
+
+[00:01:23] SPEAKER_02
+    And that's come down a little bit to 0.1. Is that good enough for you?
+
+[00:01:27] SPEAKER_01
+    Well, we've raised it. We've raised the 10-year tips by about 200 basis points since
+    before the pandemic, which is about equivalent to as much tightening as we did in
+    the 1994 tightening cycle. That suggests policy should be pretty tight. But when I
+    look at real activity, such as in the housing market, we're not seeing as much of a
+    pullback as I would have expected. And that's what makes me cautious that maybe
+    we're not having as much downward pressure as 200 basis points of long tightening
+    would have implied.
+
+[00:01:53] SPEAKER_02
+    Foster, are you as cautious based on the economic data? This is maybe we're not as
+    tight. The Fed is not as tight as they thought they'd be, given how much rates have
+    come up.
+
+[00:02:02] SPEAKER_00
+    I would say Neil and I are both in a it sounds like a spot where we've had cross
+    currents coming through in the data. We had inflation, which I've been highlighting
+    the price inflation data, and especially the housing part of it has been forefront
+    on my mind. We had great progress in 2023, and we've hit these bumps at the
+    beginning of 24. And it feels like we're both saying we need to gather more
+    information and wait and see. Now, on the question of are we restrictive, the Fed
+    doesn't really control long rates. There's a lot that goes into longer rates. So I
+    tend to look at the fed funds rate minus inflation, the real fed funds rate. And to
+    me, the level of that is as high as it's been in some time. So I feel like we're in
+    a restriction.
+
+[00:02:55] SPEAKER_01
+    But let me respond. To my good buddy, Austin, we do this in FOMC meetings. I was at
+    the Milken conference earlier this week, and the number one comment that I heard
+    from major investors was, why does the Fed keep saying that financial conditions are
+    tight? They're not tight. We think that monetary policy, in part, works through
+    financial conditions. And if the business community does not feel like financial
+    conditions are tight, that makes me question maybe we're not as restrictive as we
+    would have guessed.
+
+[00:03:22] SPEAKER_02
+    But it begs the question, do you want to go higher then to make it really tight?
+
+[00:03:25] SPEAKER_01
+    Well, for me. Don't tempt me. No, no, you made me do that. Austin and I are actually
+    landing in a similar place from different perspectives. I'm in a wait-and-see mode.
+    Let's get a lot more data to see if disinflation is going to continue or if we're
+    stalling out.
+
+[00:03:38] SPEAKER_02
+    But you're not ruling it out, Neal.
+
+[00:03:40] SPEAKER_01
+    Well, you can't. Nobody can rule it out. But we are all committed to getting
+    inflation back. What about you? I don't know.
+
+[00:03:45] SPEAKER_00
+    I don't rule. Everything, nothing is never not on the table. And the job of central
+    bankers is to be paranoid about everything.
+
+[00:03:53] SPEAKER_02
+    One of your colleagues this morning, Austin, said that she did not believe that. I
+    believe that rates should be cut this year. Was that a
+
+[00:04:00] SPEAKER_00
+    question? It is a question. Okay. Look, as you know, I don't like tying our hands
+    even partially when we're going to get a lot of data and important information
+    before the next meeting, much less for the rest of the year. I think, I don't want
+    to speculate about the conditions. What we need, the data dogs need to do some
+    sniffing and figure out, are we going to be on the path like what we saw last year,
+    where inflation fell almost as much as it has ever fallen in a year without a
+    recession? Or did we kind of use up all of our good luck and this bump of the
+    beginning of the year is actually a sign of overheating? That's the thing that we're
+    trying to wrap our heads around.
+
+[00:04:48] SPEAKER_02
+    Neal, before you answer that question, I'm going to throw this one question to you.
+    But he called this inflation the last couple of months bumps. How do you think about
+    it?
+
+[00:04:54] SPEAKER_01
+    I don't know. We saw massive. I know Austin and I agree. We saw tremendous gains in
+    the supply side of the economy last year that drove a lot of the disinflation that
+    we experienced. The question I have is, are we going to get more supply side gains?
+    I'm a little suspect of that. And if now it's up to monetary policy to bring
+    inflation from 3% to 2%, that's why my question of how tight are conditions right
+    now, to me, that's paramount. Because if it's all up to us and not the supply side,
+    then we need to pay very close attention to whether or not conditions are tight
+    enough. And I just don't know right now.
+
+[00:05:25] SPEAKER_02
+    How do you respond to what your colleagues say? They said this morning about the
+    idea that maybe we don't need to cut this year, that we can't cut this year.
+
+[00:05:31] SPEAKER_01
+    Then Austin and I are in exactly the same place. We need to get more data in. A lot
+    more inflation data. Watch. We have a dual mandate. Have to watch both sides of the
+    dual mandate. That will guide us. So I don't know. I'd rather speak in scenarios
+    than in saying this is necessarily what I think is going to happen.

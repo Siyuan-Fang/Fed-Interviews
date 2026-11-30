@@ -1,0 +1,190 @@
+# 20250207_134000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 22 turns
+# audio 00:09:49 | processed in 44s (13.3x real time)
+# generated 2026-08-14T00:32:29+08:00
+
+[00:00:00] SPEAKER_01
+    We are pleased to be welcomed this morning by Neal Kashkari, Minneapolis Federal
+    Reserve President, a longtime friend of Squawk Box. Neal, thanks for being here.
+    Thanks, Steve, for having me. Great. Listen, normally I'd ask you right away about
+    the jobs report, but we were just having a conversation about the gap between what
+    the Fed has been doing in terms of lowering interest rates and the behavior of the
+    10-year. And I'm wondering, as a Federal Reserve policymaker, a guy who used to work
+    at Goldman, used to save the country working at Treasury or help save the country
+    during the great financial crisis, what you make of the behavior of the 10-year. How
+    worrisome is it to you as a policymaker? Of course, now it's eased back a bit from
+    where it's been.
+
+[00:00:43] SPEAKER_02
+    You know, it's not worrisome, but it's important to try to understand what's driving
+    it. So I spend and my colleagues spend a lot of time trying to dig into the details
+    to understand the moves. As you know, since we started cutting rates. In September,
+    the 10-year didn't go down. It went up. Right now it's up about 80 or 83 basis
+    points relative to where it was when we started our cutting cycle, which is
+    counterintuitive. When I dig into the data, around 40 percent of that move is in
+    inflation compensation, which ultimately we control. You might interpret that to say
+    markets are more dovish than expected Fed and then boosted inflation compensation a
+    little bit. I'm not worried about that. We will get inflation down to 2 percent.
+    We're committed to that. The balance, the other 60 percent of it. Is really about
+    real rates and what's driving long, real rates. There are a couple explanations that
+    I'm focused on. One is I think there's great uncertainty about where the neutral
+    rate is. And the longer the economy continues to exceed expectations on growth and
+    resilience, I think people and markets are taking signal that the neutral rate may
+    be higher. And then you've got the residual or what we call the term premium. A lot
+    of things go into that. One possibility is fiscal deficits, larger deficits, all
+    else equal. We tend to tick up. We tend to get inflation back down, but then
+    ultimately what the executive branch and Congress do on the fiscal side and
+    ultimately what our growth trajectory is, are we in a period of higher productivity
+    and higher investment, that would tend to push up long rates. And so how that nets
+    out, we're just going to have to wait and see. But we're going to get inflation
+    down.
+
+[00:02:16] SPEAKER_01
+    Neil, I want to come back to the 35 questions I have over what you just said in a
+    second. But people right now at this moment are trying to make sense. Of some
+    enormous numbers that were just laid on them. 300,000 plus in December revision up
+    149 at touch below, but right around consensus for the January numbers. Huge
+    revisions on the household side. Big down revisions on the on the establishment
+    side. How do you make sense of all this? Tell us where you think the job market is
+    right now, since you have a mandate for low unemployment.
+
+[00:02:52] SPEAKER_02
+    Yeah, I think of all the data. That we just looked at that you just mentioned, and I
+    have to go through the details. I think the most important one is 4.0% unemployment
+    rate. This is still a good labor market. It's not as hot as it was a year or two
+    ago. And I validate this data by talking to businesses all around the region and
+    around the country. And overall, the feedback that I'm getting is the economy is
+    strong. Businesses are optimistic. It's a cooler labor market than a year ago, but
+    they're still having to work to find the workers that they need. And so I think the
+    economy is in a good place. We want to keep it there while getting inflation all the
+    way back down to our target.
+
+[00:03:28] SPEAKER_01
+    Neil, it's interesting you say what you said, because a wise person told me once
+    that you can look at all the data you want on employment. And maybe the one thing
+    you really need is the unemployment rate. And that tells you exactly what's going
+    on. So that really dovetails nicely with that. And Neil, before Betsy, Betsy, Becky,
+    I'm doing it again. I'm sorry.
+
+[00:03:48] SPEAKER_03
+    We had a Betsy. Wow. I'm sorry. I heard about this. I heard about it. I heard about
+    that. Never mind. Never mind. Before.
+
+[00:03:55] SPEAKER_01
+    Oh, I want to hear.
+
+[00:03:55] SPEAKER_00
+    But he also has a producer named Betsy.
+
+[00:03:57] SPEAKER_01
+    And I was emailing her at the time. Now I gave myself a jinx. OK, Becky, Joe and
+    Andrew, real quick. We had a weekend full of drama, Neil, when it came to tariffs.
+    How did you spend what were you thinking over the weekend about the impact of
+    potential tariffs? They're delayed now for 30 days. How does that affect your
+    thinking about where policy can and should be?
+
+[00:04:23] SPEAKER_02
+    It reinforces my view that we're in a good place. My colleagues and I basically have
+    said we need to wait and see. We don't know enough information about what's going to
+    be announced. We have a little more information now on that. We really don't have
+    information about what will actually implemented and how other countries are going
+    to respond. And in that environment, we shouldn't guess. We should just wait and
+    see. And then the good news is, as we just talked about, the economy is in a good
+    place. So we're in a very good place to just sit here until we get a lot more
+    information on the tariff front, on the immigration front. On the tax front, et
+    cetera, all of those are going to be important.
+
+[00:04:58] SPEAKER_00
+    So what's the next data point you're watching for or is it watching the headlines
+    and kind of seeing how it all plays out?
+
+[00:05:06] SPEAKER_02
+    Well, setting aside the policy uncertainty that I just mentioned, the other big
+    question is, you know, we've seen potentially residual seasonality in the inflation
+    data in the first quarter of the last couple of years. Is that going to be repeated
+    or are you know, if you look at the last nine months of inflation data, it's very
+    encouraging. But first quarter of 2024 was very hot. Is that hot period going to be
+    repeated or is that going to roll off? If that rolls off and the recent inflation
+    data continues, then we should see rapid disinflation in the numbers in the first
+    half of this year. And so that for me is setting aside the policy questions that for
+    me is what's of paramount importance right now. The first few inflation prints that
+    we get.
+
+[00:05:46] SPEAKER_01
+    So can you cut, Neil, if you get that inflation down where it needs to be? Even
+    with. The uncertainty over policy.
+
+[00:05:56] SPEAKER_02
+    You know, it's a good question. I think we'll have to see where you know how what
+    that uncertainty looks like. What are the where what's the range of the negotiation
+    that's taking place? And obviously tariffs are hard because it's not simply what we
+    do in America. It's how other countries respond and the back and forth. And so I
+    think the tariff one is particularly difficult. I think the other pieces tax policy
+    maybe will have more clarity on what the outlook looks like on taxes and revenues
+    and spending. And that may give us more comfort. Ultimately, our job is maximum
+    employment and stable prices. And if we are if we see very good data on the
+    inflation front while the labor market stays strong, then I think that would, for
+    me, move me towards supporting easing further. I don't know why we'd have to keep
+    rates where they were if we really saw inflation coming down quickly.
+
+[00:06:41] SPEAKER_01
+    Neil, there are people who would complain and say, hey, were you this sensitive to
+    fiscal policy under the Biden administration? Is there perhaps a double standard
+    here? Why are you holding? You're you're you're you're powder now with Trump about
+    do a bunch of fiscal policies, but didn't really seem to react to when Biden passed
+    these massive spending bills.
+
+[00:07:04] SPEAKER_02
+    Well, it's a question of what's the underlying inflationary dynamics going into the
+    obviously the huge inflation surge. We had about one and a half percent inflation
+    for five, six, almost a decade, years, almost a decade. And the concern was, could
+    we get inflation up to two percent? Then we were surprised we had this big inflation
+    surge. Well, the inflation is still above our target. It's running at around a two
+    and a half percent rate right now. And we need to get it all the way back down. So I
+    think given the recent history and given everybody's and my belief in the paramount
+    importance of keeping inflation expectations anchored, we have to finish the job.
+    And so I do think our look at the fiscal policy is informed by our recent experience
+    and where inflation has been running in the economy.
+
+[00:07:45] SPEAKER_03
+    Yeah, that's like, yeah, we had no idea inflation was coming in. God, it's crazy.
+    All that spending. Since we had no idea inflation was coming. We didn't know all
+    that spending was going to cause it. And now you're saying, well, now, you know,
+    fool me once, my fault. Now, you know, it can happen. I mean, things do have an
+    effect right now. I mean, we can get, I mean, what are we still up? We're still up
+    30% in prices, are we not?
+
+[00:08:10] SPEAKER_02
+    Yeah, I mean, overall, the price level is up a lot. And that's why Americans are
+    frustrated. And I share their frustration with that. But our job is to get inflation
+    down, as you understand. You know, supply chains.
+
+[00:08:19] SPEAKER_03
+    It's just, there are real effects to what we do. And we forgot it for 40 years. It's
+    like we thought we could do anything.
+
+[00:08:28] SPEAKER_02
+    Well, I think we were surprised by, we had not seen the supply-driven inflation in a
+    long time. And given all of the geopolitical uncertainties in the world, you know,
+    could there be supply shocks that hit us again? It's certainly possible. We're
+    certainly much more aware of that risk than I was five or six years ago. And so we
+    shouldn't forget that.
+
+[00:08:46] SPEAKER_01
+    Neil, give us your best guess of how policy shakes out this year. Do you think you
+    end up the year lower than where you started? And will inflation be coming down and
+    hitting target this year or is it next year?
+
+[00:09:00] SPEAKER_02
+    You know, I think inflation, the underlying dynamics are coming down. We have a lot
+    of confidence. Housing is still a big piece of the inflation. We have a lot of
+    confidence looking at the new leases and how many, it takes a couple of years for
+    that to roll through the actual inflation data. So that should be helping us bring
+    inflation back down. Barring something really surprising. On the tariff front,
+    immigration front, or fiscal policy front. So taking off some extreme outcomes
+    there, I think inflation will continue to come down over this year. So all things
+    equal, I would expect the federal funds rate to be modestly lower this year, at the
+    end of this year, relative to where we are right now. But of course, the data is
+    going to drive that. And we may not get officially mathematically back to 2% this
+    year, but hopefully we'll have a lot more confidence that we're almost there going
+    into next year.

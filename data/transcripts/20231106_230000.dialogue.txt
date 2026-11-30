@@ -1,0 +1,87 @@
+# 20231106_230000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 13 turns
+# audio 00:03:51 | processed in 608s (0.4x real time)
+# generated 2026-11-30T09:52:30+08:00
+
+[00:00:00] SPEAKER_01
+    As we take a look at inflation since President Biden got in office, you can see the
+    spike there in June of 22 and then the last data in September of 23 and where things
+    stand. Let's take a closer look at the U.S. economy and inflation. Neil Kashkari is
+    President and CEO of the Minneapolis Federal Reserve Bank. Sir, thanks for coming
+    back on Special Report.
+
+[00:00:21] SPEAKER_00
+    Thanks for having me, Brett.
+
+[00:00:22] SPEAKER_01
+    Where do you see it right now, layman's terms? You know, we try to read the tea
+    leaves every time the chairman talks, but where do you see it for somebody sitting
+    on the couch?
+
+[00:00:32] SPEAKER_00
+    The economy has proven to be really resilient, even though we've raised interest
+    rates a lot over the past couple years. That's good news. The economy continues to
+    grow, and inflation has come down. But just as the chairman said, it's not come back
+    down all the way to where we need it, back down to 2 percent, where the American
+    people are used to having inflation. So we're making progress. The job market
+    remains strong. The unemployment rate is still quite low at around 3.9 percent. So
+    overall, the fundamentals are healthy, but we haven't completely solved the
+    inflation problem. We still have more work ahead of us to get it done.
+
+[00:01:06] SPEAKER_01
+    You know what we see in polls is that despite some good data in different sectors,
+    as you mentioned, people just are feeling a pinch at home when they're sitting
+    around the kitchen table and they're writing on the back of an envelope how they're
+    going to make ends meet. And one of those things is car loans, for example. If you
+    look at the percentage from. Two years ago to now, 3.88 to 7.69 mortgage rates, you
+    go two years ago or 3.09 to 7.76 now. And the average comparison of a payment, you
+    know, from two years ago at 1600, 1700 bucks to now 2700, it is, you know,
+    significant.
+
+[00:01:46] SPEAKER_01
+    People feel it. And that's what you're looking at.
+
+[00:01:48] SPEAKER_00
+    No, you're absolutely right. People actually do feel it. And at the same time, one
+    of the surprises has been on average. American consumers continue to spend. They
+    continue to go out and they're going to restaurants. They're going on airplanes.
+    They continue to spend money. And that's powering the economy. So you're absolutely
+    right that people's payments have gone up quite a bit. That's really tough sticker
+    shock for a lot of folks. But this is part of the way monetary policy works. You
+    know, this is how we raise interest rates to try to gently tap the brakes in the
+    economy. We're making progress. Once we get inflation back down, then we'd be in a
+    position for interest rates to go back down. But we need to finish the job.
+
+[00:02:25] SPEAKER_01
+    But what about is there a serious debate? I know there is every month. But inside
+    about the harm that raising rates would do again. Bloomberg had this quote, whether
+    the Fed was looking to do it again. Hiking the cycle looks done after U.S. jobs
+    report shows cooling. Cooling U.S. job market gives the Federal Reserve room to keep
+    interest rates on hold in December and reinforces market values that the U.S.
+    central bank is done with the most aggressive hiking campaign. In four decades, I
+    saw a Reuters report that quoted you kind of urging a little bit more caution there
+    pumping the brakes. Is that fair?
+
+[00:03:02] SPEAKER_00
+    Well, I'm I'm a little nervous about declaring victory too soon. It's just like the
+    chairman said in the quote that you showed. We've had three really good months of
+    inflation data showing a lot of progress, which is great news. Three months is not
+    enough. We need to let the data keep coming to us to see if we really have got the
+    inflation genie back in the bottle, so to speak. And so before we declare that,
+    we're absolutely. Done, we've solved the problem. Let's get more data and see how
+    the economy evolves.
+
+[00:03:28] SPEAKER_01
+    And around the world, the U.S. is still the place to put money, right?
+
+[00:03:32] SPEAKER_00
+    Oh, there's no question. We are so far ahead of all other major economies in the
+    world in terms of our competitiveness. We're making more progress on inflation. We
+    have stronger growth, much more innovation. I would not trade places with any other
+    economy in the world by a mile.
+
+[00:03:47] SPEAKER_01
+    You know, Kashkar, we appreciate your time.
+
+[00:03:50] SPEAKER_00
+    Thank you.

@@ -1,0 +1,109 @@
+# 20250815_230000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 11 turns
+# audio 00:06:07 | processed in 25s (14.5x real time)
+# generated 2026-11-30T10:22:01+08:00
+
+[00:00:01] SPEAKER_01
+    Joining me now is San Francisco Federal Reserve Bank President Mary Daly. Mary, it's
+    great to have you. Thanks very much for being here. And I know you told the Wall
+    Street Journal that you did not see a need for a cut of 50 basis points or more next
+    month. Why not?
+
+[00:00:17] SPEAKER_00
+    Well, we really have to balance both of our goals. We have inflation printing above
+    target. 2.7 is not 2%. And Americans have waited a long, long time to get inflation
+    back to our 2% target. So I don't want to give up on that goal. I want to finish the
+    job. But we also have a softening labor market. I want to make sure we're supporting
+    that. Ultimately, when I'm out in my communities talking to CEOs or households, they
+    say that they want jobs and low inflation, and we're trying to deliver both. And so
+    making a more gradual move and a series of moves as the economy warrants it, I think
+    that's the appropriate place to be.
+
+[00:00:52] SPEAKER_01
+    So based on what you see for the future and looking longer term, would you expect a
+    series of rate cuts?
+
+[00:00:58] SPEAKER_00
+    Well, you know, we have room to recalibrate, is how I would put it, the policy rate.
+    So we are now at, you know, over 4, and we think the neutral rate is around 3%. So
+    that gives you room to do that. And then we'll make those adjustments as we go. But,
+    you know, it's important to remember that policy acts with a lag. And so we're
+    looking 6, 12, 18 months ahead and asking, where is the economy going to be once
+    tariff shocks have worn off in the goods price sector, the goods inflation? And
+    we're back to 1%. So we're looking at where do we want to be in an economy with a
+    sustainable pace of growth and lower inflation? Where do we want to be? And I think
+    that would warrant a couple of cuts sometime this year. Of course, we will wait to
+    see the data, and maybe it'll be fewer, maybe it'll be more. But ultimately, I think
+    2 remains a good projection, which is the one that was in the FOMC summary of
+    economic projections back in June.
+
+[00:01:53] SPEAKER_01
+    Mary, let me get your take on how important debt and the cost of holding that debt
+    is to you and your colleagues at the Fed. Because, President, you're right.
+    President Trump obviously has been pressuring the Fed to lower interest rates,
+    partly because of the cost of holding on to all of this debt. $37 trillion in debt,
+    and we are spending more on the interest payments on that debt than we do on defense
+    spending. What is your thought about the Federal Reserve taking that into
+    consideration, as well as your mandate of unemployment and, of course, inflation? Do
+    you think looking at the debt? Do you think looking at the debt and deficits and the
+    cost of holding on to that debt should belong under one of those umbrellas of your
+    mandate?
+
+[00:02:38] SPEAKER_00
+    You know, we really have the congressionally given mandate of price stability and
+    full employment. And I'm not going to question Congress on expanding that mandate.
+    That's their job, not ours. But ultimately, what we do know from history and
+    experience is that if we restore price stability, get inflation to 2 percent, do it
+    with a full employment labor market, we're going to be able to do it with a full
+    employment labor market, and we're going to be able to do it with a full employment
+    labor market. And then we rely on our elected officials to make decisions about how
+    to manage our spending and taxes, et cetera. But ultimately, delivering on the two
+    mandates that Congress gave us, price stability, full employment, not only helps
+    every American, but helps our economy have the foundation of strength. So I'm really
+    focused on those two things, and that's where we and how we make our decisions.
+
+[00:03:26] SPEAKER_01
+    And, Mary, how would you assess the macro story right now? I mean, we saw a pretty
+    good GDP in the last quarter, 3 percent. But, of course, we also have an eye on
+    inflation. How do you assess the economic backdrop?
+
+[00:03:40] SPEAKER_00
+    Well, it's clear the economy is slower, but it's also clear it's not slow. People
+    are getting jobs. They might be doing it at a slower pace. Firms are hiring very
+    slowly, but they're not laying off workers. Consumers are out there spending. If
+    you've been traveling this summer to an airport or a restaurant, you know that it's
+    not as bad. It's not as busy as it was maybe last year. But people are still out
+    there, and the retail sales numbers and consumer spending numbers we've been
+    getting, the growth, suggests that the economy is in a reasonable place. But we also
+    want to make sure that policy is in that place that matches it. And so what we don't
+    want to do, what I don't want to do, is be so worried that inflation might come up
+    again or be persistent that we wait for that clarity and don't support the labor
+    market in a way that continues to deliver this. Wouldn't this be great if we
+    continued to deliver? You know, solid growth, lower inflation, and a healthy labor
+    market. That's what we're aiming for. And because we have this policy that acts with
+    the lag, we have to be ahead in order not to be behind.
+
+[00:04:41] SPEAKER_01
+    And in terms of the inflationary story, Mary, it feels like the owner's equivalent
+    rent and shelter keeps being one of the issues here that we're seeing prices stay
+    elevated as a result of that. What's behind that, or is it really mixed? Because you
+    do see some food. Also showing some gains, even if, you know, oil prices and gas
+    prices and egg prices have come way down.
+
+[00:05:09] SPEAKER_00
+    Well, you know, one of the things that is a good news story is that housing
+    inflation is coming down, and it's been coming down consistently each and every
+    month the CPI is there. Now, that doesn't mean that prices are coming down. The
+    prices of houses are still higher than many people can afford, and I think that
+    really reflects. This fundamental imbalance between the supply of homes and the
+    demand for homes. We need more homes, and builders are interested in getting out
+    there, and I think, you know, ultimately when they got off the sidelines back when
+    we started lowering the policy rate last year, and with the continued expected
+    adjustments, I expect them to be off the sidelines, creating more opportunities for
+    people to get into homes. And if we can keep the economy strong or solid or healthy,
+    sustainable, and have lower inflation, people are going to be able to get out there.
+    They're going to be able to get in there, buy the homes that they really want and
+    ultimately probably deserve.
+
+[00:06:04] SPEAKER_01
+    Mary, it's great to have you this weekend. Thanks so much.

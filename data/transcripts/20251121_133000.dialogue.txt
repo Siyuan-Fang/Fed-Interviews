@@ -1,0 +1,277 @@
+# 20251121_133000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 34 turns
+# audio 00:12:37 | processed in 62s (12.3x real time)
+# generated 2026-11-30T10:33:02+08:00
+
+[00:00:00] SPEAKER_01
+    Bloomberg Audio Studios. Podcasts. Radio. News.
+
+[00:00:05] SPEAKER_02
+    So here's the latest this morning. The New York Fed President John Williams pushing
+    back against hawkish commentary from the FOMC and Wall Street, now pricing in better
+    than 50% odds the Fed will cut rates in December. Fed Governor Stephen Myron was the
+    lone dissent for a 50 basis point rate cut at last month's FOMC meeting, and
+    Governor Myron joins us now for more. Governor Myron, good morning. Good to see you
+    once again. Thanks for being here. Thanks for having me back. We've got to start
+    with the labor market. Your reflections on what we saw yesterday, does it lean one
+    way or the other?
+
+[00:00:32] SPEAKER_03
+    Yeah, I mean, I think the implications of yesterday were obviously dovish, and if
+    anyone was on the fence, I would hope that this would move them in the direction of
+    cutting. I mean, you saw the unemployment rate edged up a bit. You know, you saw
+    some other indicators like an increase in permanent layoffs. You know, those are
+    indications that the labor market has been affected by restrictive Fed policy. And
+    given the outlook for inflation, there's not really much of a need to be as
+    restrictive as we are.
+
+[00:00:55] SPEAKER_02
+    And yet on the committee, we have pushback. Almost immediately after that, Fed
+    Governor Michael Barr had this to say, I'm concerned that we're seeing inflation
+    still around 3%. Inflation's closer to 3 than it is to 2. What do you make of that
+    argument? How persuasive
+
+[00:01:08] SPEAKER_03
+    is it? It's not persuasive to me, and I'll tell you why. All of the inflation
+    excess, sorry, almost all of the inflation excess is a mirage. It's not indicative
+    of supply, demand, and balances. And so, for example, if you look at the housing
+    market, right, market rents have been running at about 1% for a couple of years.
+    Measured inflation in the index is actually much higher than that because it takes a
+    really long time for the index to converge down to where market rents are. That's a
+    statistical artifact, right? That's an artifact of the statistical measurement
+    process. It's indicative of a supply, demand, and balance that was there in 2022,
+    2023. Monetary policy works with lags. It has to be set now for 2027. So when you
+    look at the housing data, right, you see market rents running about 1% for a couple
+    of years. There's no supply, demand, and balance there. We should not be setting
+    policy for 2027. Based on a supply, demand, and balance that existed in 2022 or
+    2023, that doesn't make any sense. There's other things, too, like portfolio
+    management services, which confuse quantities for prices. This stuff is all well
+    known. If you look at market-based measures of inflation, they're much closer to 2
+    than they are to 3. So I think that the excess, the overage is a mirage. And it's a
+    mistake to ask people to lose their jobs because of quirks of the statistical
+    measurement process.
+
+[00:02:15] SPEAKER_02
+    And you've got to put out new forecasts on December 10th as well, which is going to
+    be complicated by the fact we've had limited data more recently. How relevant do you
+    think that Canada actually is? Because I'll offer you the perspective on Wall Street
+    at the moment. It goes something like this. The meeting's on the 10th. You don't get
+    the data until the 16th. The Fed's kind of constrained by that. They can't do
+    anything. What's your perspective on that?
+
+[00:02:34] SPEAKER_03
+    Yeah, so as I said a moment ago, monetary policy works with lags. It would be much
+    easier if it hit the economy immediately. But it doesn't. It works with lags. So you
+    have to set policy based on the forecast. So the data matter insofar as they affect
+    your forecast. It doesn't make sense to be setting policy for where the economy was
+    three or six months ago. We should be setting policy based for where the economy is
+    going to be, 12 to 18. And so if we have data, it gives us the ability to update our
+    forecast. But the lack of data doesn't mean that we don't have a forecast. We did
+    have a forecast. All it gives us is opportunities to falsify our forecast. And there
+    hasn't been anything in the data, in the news, in media stories, in private sector
+    data, alternative data that's available to us, that would make us think that the
+    forecast is somehow nullified and there's been a big shock to it. So if anything,
+    all the information that we've gotten in the interim since September FOMC has
+    inclined to the dovish side. You know, we got... We got weaker inflation than people
+    expected, and we got a higher unemployment rate than folks were expecting. So all of
+    that information should push one in the dovish direction.
+
+[00:03:32] SPEAKER_00
+    But there are still Fed officials that are looking for more data. And they have said
+    they're data dependent. They want that insurance that they're cutting right now and
+    it's the right time. Potentially, the unemployment rate might be moving up to 4.5%
+    on December 16th. Would you be in favor of just moving the meeting if it meant
+    others felt more reassured to cut interest rates in December?
+
+[00:03:51] SPEAKER_03
+    So, you know, I haven't really... I haven't really thought about that, and it's not
+    a conversation that I've been part of. I mean, I agree the meeting dates seem kind
+    of arbitrary, but at the same time, there's a lot of stuff that gets done as a
+    result of those meeting dates. And, you know, people have investments and contracts
+    and other decisions that are tied to the timing of the meeting date. And I don't
+    know to what extent moving those dates would be disruptive for all that. So it's
+    something that I'm not sure about. But this ultimately comes down to the fact that,
+    you know, we're not going to be able to do anything about it. We're not going to be
+    able to do anything about it. So I think the question of data dependence is what you
+    do when you don't have a forecast or when you don't have any confidence in your
+    forecast, right? We should be forecast dependent, not data dependent. Being
+    excessively data dependent is to be too backward looking. And if you're too backward
+    looking, you necessarily are going to have the wrong policies.
+
+[00:04:38] SPEAKER_00
+    Neil Dutter writes in. He says the only question that matters for you is will you
+    descend for 50 if you believe it means not being able to push through a 25 basis
+    point cut?
+
+[00:04:47] SPEAKER_03
+    Yeah, so absolutely not. I would absolutely vote for a 25 basis point cut if my vote
+    were the marginal vote. There's no there's no question about that. I you know, to do
+    otherwise would be to cause real harm to to the economy for for purposes of vanity.
+    And that's not who I am.
+
+[00:05:04] SPEAKER_01
+    Going into next year, talking about the forecast of what's going to happen, a lot of
+    economists who come on the show expect a reacceleration on the backs of the tax
+    refunds and some of the other stimulative measures that could come early next year.
+    How do you factor that into your forecast for ongoing weakness in the labor market?
+    And the consumer?
+
+[00:05:24] SPEAKER_03
+    Yeah, so I think that, you know, I have not been a what I what I would think of as
+    excessively pessimistic on the economy. I do think policy is restrictive and I do
+    think that it's too restrictive and we don't need to be. And the longer we remain
+    restrictive, the greater the chances that we are the source of an economic downturn,
+    which we should not seek to be. I think that many of the many of the factors that
+    will be. Kicking in over the next 12 months that might be supportive of GDP growth
+    are things that necessarily don't have hawkish implications for monetary policy
+    because they affect the supply side. And when you think about things like relaxing
+    regulations, and I think that that has been going on at actually an impressive,
+    impressive pace. These are things that push out the supply side of the economy and
+    therefore don't necessarily create a demand excess of supply. Right. Monetary policy
+    should be tight if demand is an excess is too much in excess of supply. And if you
+    push out the supply. Right. And if you push out the supply. Side of the economy,
+    then that's not something you worry about.
+
+[00:06:25] SPEAKER_01
+    There's a duration mismatch here, though, the idea that if you reduce regulations
+    and you allow people to build supply, that it takes longer time than, say, if you
+    give people two thousand dollar checks right up front that they can spend
+    immediately or if they get a rebate that's a lot bigger from their tax from the tax
+    filings. How do you factor in that timing mismatch? Would you look through any bump
+    up in inflation next year from both stimulative measures as well as the price
+    increases that we're we're hearing from a lot of retailers that they're going to
+    pass along?
+
+[00:06:55] SPEAKER_03
+    So, you know, I wouldn't look through I wouldn't look through bumps from from from
+    checks like that. Right. You know, I don't think that I don't think that you'd be
+    able to. However, a policy like that has been hasn't been formalized. It hasn't been
+    introduced. We don't know the parameters of it. It's too early to sort of think
+    about basing a forecast on on on something like that. What we do know is that the is
+    that the labor market data have been coming in not as strong as we'd like them to be
+    in that policy is too restrictive.
+
+[00:07:22] SPEAKER_02
+    Governor. We can stay on inflation. Do you know when we're going to get some
+    inflation data? When are we going to get that? Because we've heard about the payroll
+    schedule. I haven't really heard anything about the CPI schedule. You've got any
+    indication whatsoever of when it's coming?
+
+[00:07:33] SPEAKER_03
+    Yeah, the BLS put it out on its website this week. I think that we're not going to
+    get the November CPI data until after the next FOMC. So we've got to wait for that,
+    too. We've got it. We've got to wait for that. Do you see that, Lisa?
+
+[00:07:45] SPEAKER_01
+    Yes, I did. I saw that we have to wait and it's not clear exactly when we're going
+    to get it. But there's a real question going forward about when we might. We don't
+    have the dates yet. But we don't have the dates yet. No, no, no.
+
+[00:07:53] SPEAKER_03
+    The dates are on the website.
+
+[00:07:54] SPEAKER_02
+    The dates are there.
+
+[00:07:56] SPEAKER_03
+    The BLS has a list of the release dates on their website.
+
+[00:07:58] SPEAKER_02
+    I saw the payrolls one, but I've missed the CPI one. Yeah. Which doesn't that just
+    make it an even stronger case just to wait and have this meeting when we've got all
+    this data? Why is it that we have to wait so much longer for it, Governor?
+
+[00:08:09] SPEAKER_03
+    Wait for the data? Yes. Well, because the government shutdown introduced a whole
+    number of snags into the data collection process. And so those snags mean extra time
+    to collect the data, extra time to process the data. People have a logjam of work to
+    do. Yeah. A lot of work to get back to. I mean, we just, you know, sort of spent
+    several years talking about bull whips from supply chains, right? And, you know, the
+    demand gets pulled in at once. And when you have a government shutdown, all the
+    government employees aren't working. And they come back to work, and they've got a
+    ton of work to do all at once. And so, you know, we have those bull whips in
+    government data right now. And, you know, if that were a market, you'd see some
+    inflation in the price of data. But it's not a market.
+
+[00:08:46] SPEAKER_02
+    Forgive me for coming out with the hawkish hits, but we got another one in the last
+    24 hours, too, and it came from Beth Hammack. It's just right to support the labor
+    market risk prolonging this period of elevated inflation. And it could also
+    encourage risk-taking in financial markets. Can we finish on that last point, risk-
+    taking in financial markets? How excessive is it, and should it be on the radar of
+    the FOMC?
+
+[00:09:06] SPEAKER_03
+    Sure. So, first of all, as I said before, the excess of inflation is a quirk of the
+    statistical process. And it is a mistake to ask people to lose their jobs as a
+    result of a quirk of the statistical process. On financial markets, you know, look,
+    I think that lots of things affect financial markets. Tax policy does. Regulation
+    does. Technology, like artificial intelligence, does. It's a mistake to conflate the
+    status of financial markets with the status of monetary policy, right? Even when you
+    look at something as a financial market as deeply connected to monetary policy like
+    interest rates, we've lived through periods of conundrums, right? Where passing
+    through of the fed funds rate into longer-term interest rates was confusing to
+    people. So it's just a mistake to do a one-for-one mapping of these things. And I
+    think that when you look at financial conditions, the financial condition that
+    matters most for the real economy is and has been and remains housing, right? And
+    this is an area where financial conditions are not tight, sorry, are not loose. This
+    is an area where financial conditions are still quite tight. Going out, getting a
+    mortgage, you know, this is not something that's not a financial condition that I
+    would consider to be excessively easy. And so I think it's a mistake. And I think
+    it's also a mistake, as I said before, to ask people to experience job losses
+    because you think the stock market is too high. I don't know what the right level
+    for the stock market is. And I think that it's a very challenging question to be
+    able to answer credibly. And to say that we need to create job losses in order to
+    sort of restore the stock market to some level that we think is more reflective of
+    fair value is just not a policy view that I hold.
+
+[00:10:38] SPEAKER_01
+    A lot of people have come on this show and said that right now the Fed is stuck
+    between a conundrum of the K-shaped economy, where you have people at the upper end
+    who are doing just fine and are supporting consumption. And people on the lower end
+    who are experiencing a lack of wage gains and they're experiencing those job losses
+    more significantly. How concerned are you about sort of your dual roles of trying to
+    help prop up and prevent some of those job losses from really escalating, while at
+    the same time potentially cutting rates would exacerbate that K-shaped and only
+    exacerbate what you're seeing with respect to the wealth divide?
+
+[00:11:13] SPEAKER_03
+    So Congress didn't task us with addressing the K-shaped economy. They tasked us with
+    addressing all social problems in the world and equality, one of them. They tasked
+    us with tackling aggregate maximum employment and stable prices. And so, therefore,
+    the right policy to take is to stabilize employment and prices. And that's the
+    policy that I support. I do think, though, while discussing the subject of
+    inequality, it would be much worse for the people at the lower end of the income
+    distribution if the unemployment rate continued to go up as a result of our
+    policies. That's not something that they would welcome. And it's not something that
+    they would support. It's not something that I would welcome either.
+
+[00:11:48] SPEAKER_00
+    Governor, I was with the president this week in the Oval Office, and I asked him
+    about the Fed interviews. He says lots of names. We may go the standard way, quote,
+    it's nice every once in a while to go politically correct. Out of the names that we
+    know that are being interviewed, who is politically correct?
+
+[00:12:02] SPEAKER_03
+    You know, I don't really know the answer to that question.
+
+[00:12:04] SPEAKER_00
+    Well, you worked for the president, so you understand how his mind works. Do you
+    think it means someone that is currently on the board, like a Governor Waller, or
+    someone that's very close to him and your former colleague, Kevin Hassett?
+
+[00:12:15] SPEAKER_03
+    Yeah. I mean, it should be pretty clear that I just always say what's on my mind,
+    and therefore I don't even know what politically correct is. So I don't even know
+    how to begin addressing that. You know, but look, I don't make personal decisions.
+
+[00:12:24] SPEAKER_00
+    You're being too politically correct right now, actually.
+
+[00:12:26] SPEAKER_03
+    Am I? I've never been accused of that before. So, hey, you know, I'm happy to have a
+    first.
+
+[00:12:30] SPEAKER_02
+    Governor, very diplomatic. It's good to see you. Thanks for dropping by. Thanks for
+    having me. Thank you, sir. Thank you very much. The Fed Governor, Stephen Meyer.

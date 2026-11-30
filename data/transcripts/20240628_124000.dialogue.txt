@@ -1,0 +1,70 @@
+# 20240628_124000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 12 turns
+# audio 00:04:00 | processed in 12s (19.7x real time)
+# generated 2026-11-30T10:08:17+08:00
+
+[00:00:02] SPEAKER_01
+    Welcome back to Squawk Box this morning. PCE inflation data just crossing moments
+    ago, coming in just as expected, and here with me right now at the Aspen Ideas
+    Festival, Mary Daly, President and CEO of the San Francisco Fed, and we couldn't be
+    more pleased to have you.
+
+[00:00:15] SPEAKER_00
+    I'm glad to be here.
+
+[00:00:17] SPEAKER_01
+    So let's do what we just do with the experts, and you are the expert. What did you
+    make of this PCE number?
+
+[00:00:23] SPEAKER_00
+    Well, it came in as expected, as you said, and it is just additional news that
+    monetary policy is working, inflation is gradually cooling. That's a relief for
+    businesses and households who have been struggling with persistently high inflation.
+    It's good news for how policy is working, but there's more work to do. Not done yet.
+
+[00:00:40] SPEAKER_01
+    Well, so not done yet, and that's been the fundamental question. I was speaking with
+    Larry Summers yesterday, and we were talking about this very issue of just how
+    quickly inflation really comes down and whether monetary policy is going to be tight
+    enough.
+
+[00:00:52] SPEAKER_00
+    Well, we're getting evidence that it's tight enough. It's really challenging to look
+    anywhere and not see monetary policy working. We have growth slowing, spending
+    slowing, the labor market slowing, inflation coming down. That's how policy works.
+    Now, it's taking longer than we'd all like, of course, but that doesn't mean it's
+    not working.
+
+[00:01:11] SPEAKER_01
+    Okay, but just give us a little bit of the timeline, because I think we're all
+    trying to figure out what you're thinking about when September comes, what you're
+    thinking about when November comes, what you're thinking about in this calendar
+    year.
+
+[00:01:22] SPEAKER_00
+    In this calendar year, as you know, we are data dependent. We've said that before.
+    Right now, I'm looking at scenarios. If inflation stays stickier than we would like
+    or comes down more slowly than expected, then, of course, we'd have to hold higher
+    for longer. That is our commitment. If, on the other hand, we get inflation coming
+    down like it did at the end of last year and the labor market is staying intact or
+    falters, we can actually adjust policy to respond to that. It's really too early to
+    tell. Right. And I find projections of exactly what we're going to do to be not
+    optimal. The American people want to know we're on the job and we're going to pay
+    attention to both sides of our mandate.
+
+[00:02:01] SPEAKER_01
+    Okay, now, I'm going to make an argument to you, which you may disagree about, which
+    is that last night's debate performance has actually just thrown a huge amount of
+    uncertainty into the economy, which is to say that if you believe that President
+    Biden, even the possibility that President Biden gets replaced as the nominee, that
+    there will be a lot more uncertainty about what this election is going to look like.
+    Well, let me...
+
+[00:02:51] SPEAKER_00
+    Well, let me say this.
+
+[00:03:21] SPEAKER_01
+    Well, let me say this. Well, let me say this.
+
+[00:03:51] SPEAKER_00
+    Well, let me say this. Well, let me say this. Well, let me say this.

@@ -1,0 +1,286 @@
+# 20241220_123000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 30 turns
+# audio 00:15:36 | processed in 76s (12.4x real time)
+# generated 2026-08-14T00:27:27+08:00
+
+[00:00:00] SPEAKER_01
+    Let's start with the forecast. Some controversy around the forecast. I'll go through
+    the controversy. We don't speculate, we don't assume, we don't guess, and then a
+    month later it felt like there was some speculation and some guessing about policy
+    next year. I just want to talk about your approach to the forecast. Was it about the
+    data for you, or was it about the incoming administration?
+
+[00:00:17] SPEAKER_00
+    It's about the data. It's always about the data for me. We don't know what the
+    incoming administration is going to do. You know, new administrations, no matter
+    when they come, always put a slate of programs together. And really, as a
+    policymaker, I look at, I want to see the net-net effects once I see clarity about
+    what those policies will be. So I was focused on the incoming information and what
+    it means for the outlook. And today, I feel like we've got policy in a good place,
+    the economy's in a good place, and we're prepared for whatever comes next.
+
+[00:00:48] SPEAKER_03
+    What happened in the past three months that caused the Fed, and perhaps yourself, to
+    be much more concerned about the stickiness in inflation?
+
+[00:00:57] SPEAKER_00
+    Well, the data happened. And you look at the data, and what's happened is that, you
+    know, there's two things that have occurred. First of all, the economy remains in a
+    good place, and the risks to the outlook are equally balanced between a risk to
+    inflation or a risk to employment. That's where we wanted our goals to be. And we
+    adjusted policy when we had confidence that inflation was heading down. And we
+    adjusted policy when we had confidence that inflation was heading down. And we
+    adjusted policy some more to ensure that we have a balanced labor market that
+    continues. So that's where we are. But then the data on inflation have been coming
+    in a little slower. I wouldn't even say sticky or stalled. I would say the progress
+    has just slowed relative to what we had wanted. But that's a typical pattern. It's
+    bumpy. As you get to the, you know, from 2.5 or 2.8 to 2, it's just a bumpy path.
+
+[00:01:40] SPEAKER_03
+    At this, oh, go ahead. Go ahead, please. At the same time, some people were
+    wondering if there was the stickiness. And I'm looking right now at, say, the
+    Cleveland CPI now. And it actually has ticked up for the month of December from
+    November. There was this question, why did the Fed cut it all?
+
+[00:01:56] SPEAKER_00
+    Sure. And again, I'm going to reassert that it's bumpy. You know, remember earlier
+    in the year, we had two months of data. And people said, oh, my gosh, it's re-
+    accelerating. And then we had it come down. So inflation data, you can't focus on
+    one month or two months. The most important thing for me was that we needed to
+    recalibrate policy. I saw this as a close call. You know? Was 75 enough to be the
+    recalibration we were looking for, right size policy to meet the economy we expect?
+    Or do we need more? Ultimately, I determined that the 100 basis points was really
+    the right level. Now I feel we've got that recalibration phase behind us. And we're
+    in the next phase. And the next phase is really looking at the incoming information.
+    We can return to a more typical pattern of gradualism for the Fed. You know, we've
+    practiced that, where you, with a lot of uncertainty, you adjust the policy. Then
+    you wait, watchfully, and you see what transpires. And then you make further
+    adjustments. That's the phase I think we're now entering.
+
+[00:02:53] SPEAKER_02
+    From September, the expectation in the markets was going into every meeting that
+    you'd be cutting. Has that changed now? Should the expectation be that you won't be
+    doing anything at any particular meeting? And from that question flows a second
+    question. What are the criteria that you need to see to decide to go back to cutting
+    rates?
+
+[00:03:15] SPEAKER_00
+    Well, as you saw from the SEP, the median projection is two rate cuts next year. So
+    that's already not every meeting or every other meeting. That's two rate cuts. I was
+    very comfortable with that median. That makes sense to me. But we have to remain
+    agile. I mean, the thing that's got us here is being resolute to achieve our dual
+    mandate goals. Price stability was our focus when inflation was very high. The
+    employment has come into the frame, so that we're focused on both. But then we also
+    have to be agile. You know, the world is uncertain. So we pencil in two. And as that
+    estimate or that projection gets further from when we made it, the accuracy of it
+    probably falls. And so we're just going to continually take in more information,
+    consider it. And every meeting, your listeners should think about this, every
+    meeting is live from the standpoint that you're debating, you're discussing, you're
+    thinking, what's the right level of policy? But my projection is that it will take
+    many fewer rate cuts next year than we thought. But I'll watch the economy and see
+    if that works out.
+
+[00:04:19] SPEAKER_02
+    When we went into the cutting cycle, you were out front and saying you were
+    concerned about the labor market and that we needed to make sure that we didn't lose
+    the gains that we had. Now, at least coming out of Chairman Powell's press
+    conference, it sounds like the focus has shifted to inflation again. Are you
+    comfortable with that as this new phase that he's talking about?
+
+[00:04:41] SPEAKER_00
+    Well, I think of it as a new phase as well. And I would characterize it slightly
+    differently. I would say that for a long time, a persistent amount of time,
+    protracted, we were focused almost entirely on inflation. That's because the labor
+    market was quite robust and inflation was 7, 6, 5. That was the right way to focus.
+    Then the labor market came into the frame. That didn't mean we turned our focus
+    totally to it. It just meant that after a long period of focusing only on inflation,
+    we were now focused on both. I think that is still the case. But I see policy as
+    already in that position where it's supporting both. The policy is restrictive. It's
+    going to continue to bring inflation down. And it's going to do so in a way that
+    doesn't strangle the labor market, break it, and then give people lower price, lower
+    inflation, but take their jobs. And that's not what we're trying to do. We're really
+    working towards that soft landing.
+
+[00:05:32] SPEAKER_01
+    Mary, you've used the word we a lot when you talk about what's happening at the
+    Federal Reserve. We've had some people who were quite critical of the Federal
+    Reserve and Chairman Powell's performance specifically in this news conference. One
+    excuse that was given. Was that maybe he was struggling to reflect the lack of a
+    consensus on the committee. How much diversity of thought, disagreement is there on
+    the committee? You called it a close call for yourself. But was there some
+    disagreement on the committee at this meeting?
+
+[00:05:56] SPEAKER_00
+    Well, I'm not going to speak about the entire committee. When I say we, I say
+    focused on the things we all agree on, which is price stability and full employment
+    and our efforts to get there. What I would offer is that we have, in my mind, the
+    healthy level of discussion and disagreement. You don't want an FOMC that thinks
+    exactly alike. And I believe that what people are looking at is the fact that now
+    the world is more uncertain and people are debating and bringing in their views. And
+    that's appropriate. When it was a pandemic and there was only one direction to move
+    interest rates, we had to do it quickly, it was obvious everyone agreed. When
+    inflation's high, there was no disagreement, right? We're all merging up. Now you
+    should expect more disagreement, more differences of opinion. But they're always
+    framed to the same thing. How do we get inflation to two? Right? We have to do and
+    restore or keep full employment.
+
+[00:06:45] SPEAKER_01
+    When I hear the world is more uncertain, a lot of people hear, well, that's not
+    about the data, that's about the incoming administration. I would disagree. Why
+    would you disagree?
+
+[00:06:54] SPEAKER_00
+    Because we have a variety of risks that are the ones we always deal with, right? The
+    housing inflation. Right now, there's a substantial housing imbalance in the United
+    States. The models and our data and our past experience all say housing inflation
+    will come down. But we are uncertain about that, right? It hasn't come down as
+    quickly as the models would have predicted. And so that's an issue. The labor market
+    and consumer spending and growth are much faster and stronger than people would have
+    predicted at this point, given the tightening we've done. There's a lot of
+    uncertainty about the natural rate of interest. Where's the stopping point? And
+    then, of course, there's geopolitical risks, the risks of global growth. That's
+    going to be the backdrop. And then you have a change in administration. So I would
+    say this level of uncertainty is normal. In the sense that we've had all those
+    things going on. And it's not as excessive uncertainty as after the pandemic, the
+    financial crisis. Those were really big periods of uncertainty. So I think if you're
+    a central banker, you just get used to uncertainty and you manage it.
+
+[00:07:58] SPEAKER_03
+    Before we get into what some of the uncertainty about next year could look like, I
+    am curious about how you're weighing how to preserve the job gains with the risk of
+    running the economy hot for too long. And that's, I think, something people are
+    struggling with. Is there an emphasis on the labor market, even at the behest of
+    inflation, just because it's been deemed better for inflation to be a little hotter
+    as long as people keep their jobs?
+
+[00:08:25] SPEAKER_00
+    Yeah, I would characterize it a little differently. But that is a terrific question.
+    And it's when we spend, as you know, Reserve Bank presidents spend a lot of time in
+    the field, work in our district. I have the whole Western United States. And so I
+    ask people the question, where are you on this? And again and again. And I hear that
+    the economy is sort of in a good place, right? Inflation is coming down. It's
+    gradual. And the labor market is solid. But there's one job for every unemployed
+    worker. That's in perfect balance. And our firms are saying we can find workers. And
+    our workers are saying we can find jobs. And no one really wants that to break. So
+    what people do not want is a recession. And I think one of the reasons sentiment's
+    been rising since the middle of this year is because the recession risk is, is now
+    behind us in people's minds. And they feel good about that. So what I hear more than
+    you would think is don't get 1 10th off inflation just to, and then break the
+    economy. That's like we can be patient, but you just have to head for two. And we
+    don't want the economy to break.
+
+[00:09:28] SPEAKER_03
+    That's why I thought it was interesting that the inflation forecast for next year
+    was shifted upward, even at a time where the unemployment rate was shifted downward.
+    There was a sense that that was OK to have 2 and 1 half percent inflation at the end
+    of next year, even though it was above 2%. Is that the sort of feeling right now on
+    the Fed, to be more patient with inflation, because it's thought of as less punitive
+    at a level below 3% than, say, a rise in unemployment?
+
+[00:09:56] SPEAKER_00
+    Well, let me just say how I think about it, because here I will speak for myself.
+    I'm not comfortable with the rate of inflation being 2.5, but we're continuing to
+    work on it. And so we might end up cutting rates, I mean, cutting rates less if
+    inflation is as sticky as that. But what I'm also balancing is I don't want to see
+    an unnecessary rise in the unemployment rate just to get a quarter ahead on the 2%
+    goal. So that is a balancing act. And I think, ultimately, we were just looking at
+    the information coming in and saying, there's a lot of risks out there. Inflation
+    could rise. But you'll see the inflation rising was partly why you saw the rate cuts
+    pulling back, is if absent the four, you'd see inflation go up more. And so this is
+    a balancing act. But I think it also points you to the dispersion that you saw in
+    the SEP, which I see as a feature, not a bug. You should have some dispersion when
+    the world's uncertain. Otherwise, you would wonder if we're all in an echo chamber.
+    But we're not. You can see that clearly. And you see the dispersion. And I think
+    that dispersion really represents what we're facing. We might end up with fewer cuts
+    than two. We might have to respond and end up with more if inflation falls faster,
+    or you see a significant weakening in the labor market. And I'm comfortable sitting
+    in that center court position and waiting for the data to come out. Thank you. I'm
+    happy to come in, and we'll actually respond as they do.
+
+[00:11:13] SPEAKER_02
+    Well, do you think there's any chance that you might have to raise rates next year?
+
+[00:11:18] SPEAKER_00
+    I don't see that on the horizon right now. But we will always remain prepared to do
+    what is needed to achieve our goals. But I don't see that in the span of the most
+    salient risks right now that I face. But absolutely, that's something that we never
+    take off the table.
+
+[00:11:34] SPEAKER_01
+    Who owns the dot with no cuts next year? Come on. Reveal. Whose is that in 2025?
+    Reveal. Not going to tell us.
+
+[00:11:41] SPEAKER_00
+    No, I'm not going to tell you. I'm no rookie. I'm a rookie. Just seeing how far I
+    can push it. It's not a holiday gift I'm willing to give you. Are you kidding? I'm
+    just checking. Reveal. That was subtle.
+
+[00:11:52] SPEAKER_01
+    President Daley's going to stick with us, I'm pleased to say. You were all about the
+    data, not about the administration change. We do want to talk to you about how you
+    would approach changes in policies from the incoming administration, though, across
+    many dimensions, immigration, taxes. But the big one, I think, for many, tariffs.
+    What's your approach going to be next year?
+
+[00:12:09] SPEAKER_00
+    So we have all the tools and evidence from past historical periods. We can think
+    about how these things will affect the economy. One of our biggest tools of figuring
+    out how things will affect the economy is talking to CEOs of small, medium, and
+    large companies. And we've already been engaged in doing that. So when we're out
+    there in the field talking to people from across the country, and I'm spending my
+    time in the 12th district, we're hearing that their sentiment is up. They're really
+    optimistic that they've been cautiously optimistic. They see the Fed's interest rate
+    path falling, and they feel good about that. They see the economy as the recession
+    risk is behind us. And they feel positive in general about some of the things that
+    they think may change going forward. Now, whether that materializes or not, we will
+    wait and see. But I feel that sentiment alone is causing us to have some enthusiasm,
+    some cautious enthusiasm, if you will. One thing that we hear is that for firms that
+    are worried about the immediate impacts of tariffs, they're not going to have
+    tariffs on their business. They're just building up some inventory so that they can
+    have some insurance. And so that's something you'll start to see in the data
+    already. But I haven't seen that in such an outsized way that I think it's going to
+    change the course of the economy.
+
+[00:13:25] SPEAKER_03
+    One thing that you say, President Daley, is that we have experience from the past of
+    tariffs, of some of the immigration bans or limits. But is this time more difficult
+    just because of where we're coming from? It is a more inflationary time. I think
+    we're going to have to work harder to get inflation down to 2% after a pretty big
+    stimulus package injected into the economy.
+
+[00:13:45] SPEAKER_00
+    You're feeling like an economist, like when you think of state dependence, right?
+    The impacts of policies are affected by the state of the economy. So one thing that
+    is on my mind is that we already have inflation above 2%. And so we have to work
+    hard to get inflation down to 2%. And that is an economy that's just a little more
+    vulnerable than it would be if we had inflation at 2% or trade discussions last
+    time, it was below 2%. So I feel on the other side, the real side of the economy is
+    very strong or solid. And so we're in a good position, but it is on my mind that
+    inflation is already elevated.
+
+[00:14:20] SPEAKER_03
+    Well, does that make it that tariffs are more likely to be inflationary than they
+    have been in the past?
+
+[00:14:23] SPEAKER_00
+    It's really hard to say. I mean, one of the things you learn from doing this kind of
+    a job a while is that it really depends on the scope, magnitude, timing of tariffs,
+    and whether our companies in the United States are positioned to use subsidies. And
+    you see this happening. You know, we already went through another feature that might
+    make it less challenging is that in the pandemic, firms re-shored, near-shored,
+    friend-shored, and you saw a lot of that behavior already taking place. So we'll
+    see. We just have about a minute.
+
+[00:14:53] SPEAKER_03
+    But in being agile, how concerned are you that people are going to label decisions
+    as political? I don't feel concerned about that.
+
+[00:15:02] SPEAKER_00
+    I think what we've done well is talk to the American people. We've done it. We've
+    done it. The chair does that in his meetings. We do that. And we're telling them, we
+    are only focused on inflation and full employment. Those are the goals Congress gave
+    us. We're going to do our best to navigate the incoming information, whatever causes
+    it, and make the good decisions, make the best decisions, and then be humble about
+    having made the wrong one or the right one and redo it and think about it again. So
+    that's how we're going to approach it. And I think, ultimately, people will judge us
+    by whether we're successful.

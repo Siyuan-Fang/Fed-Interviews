@@ -1,0 +1,388 @@
+# 20250304_192000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 28 turns
+# audio 00:23:54 | processed in 107s (13.4x real time)
+# generated 2026-11-30T10:14:16+08:00
+
+[00:00:00] SPEAKER_00
+    Well, we'd like to thank John Williams for joining us today. He is, as you know, the
+    president of the New York Federal Reserve, and your best bet for moving the markets
+    today, if we can get him to say something that would do that, which I know you're
+    going to work against me on that one, right? John, we got to start with the, I guess
+    you'd call it the orange elephant in the room, the tariffs that the president put on
+    today. For a long time, you've been saying to me, it's too early to know the effect
+    of the tariffs. Well, now we've got some details on the tariffs. Your reaction?
+
+[00:00:34] SPEAKER_01
+    Right. And I think the reason I was saying to you it's too early is because it
+    really matters. It matters, you know, which goods or where tariffs are applying,
+    what countries, how long they apply for. So there's, you know, when you look at the
+    research that looks at the effects of tariffs on the U.S. economy, you know, one of
+    the things that's been done is, you know, it depends on whether it's consumer goods.
+    It depends on whether it's goods that lots of countries produce and a lot of things
+    like that. So, you know, it really made sense to let's wait and see, find out more
+    about what policies may be put in place, and then kind of, you know, come to, I
+    would say, you know, conditional judgments about what does it mean for the U.S.
+    economy. And as you said, we are seeing more actual actions on tariffs in different
+    dimensions. I would still highlight there's a lot of uncertainty. We don't know how
+    long the tariffs will last. We don't know what other countries may do in response to
+    this. We also don't know what else may happen in this, you know, in the kind of
+    realm of trade policy. You know, my own view is that based on experience from
+    previous episodes, based on analysis, is that, you know, tariffs on consumer goods
+    especially, they do feed into import prices pretty strongly. That does filter into
+    prices that consumers pay. That happens relatively soon. Tariffs that feed into kind
+    of intermediate inputs, so things that companies use to make other things and to
+    make other things, those tend to pass through more gradually and have maybe last a
+    little bit longer in terms of effects. You know, my view is that, you know, based on
+    what we know today, given all the uncertainties around that, you know, I do factor
+    in some effects of tariffs now on inflation, on prices, because I think we will see
+    some of those effects. Later this year, not yet, but maybe later this year. I also
+    think you have to factor in how does that affect, you know, economic activity,
+    decisions by businesses to invest, consumers to spend. And that's where I think
+    another big uncertainty is. We've seen some kind of movements in the data in the
+    last couple of months. I think some of that's in anticipation of tariffs, so it's
+    hard to really read the tea leaves there. But that's something else we'll be
+    watching carefully is to what extent is that affecting consumer confidence, business
+    confidence, you know, the uncertainty around this and the effects of the tariffs. On
+    economic growth and employment and things like that. So still a lot of uncertainty,
+    I think, directionally, somewhat higher prices in the outlook, at least in my kind
+    of thinking about what's happening, but also a lot of uncertainty about how the
+    economy responds to this.
+
+[00:03:07] SPEAKER_00
+    The 2018 playbook for the tariffs in Trump 1.0, basically outlined by the staff in
+    the Tealbook that year, suggested that you basically had two options. You could
+    raise interest rates to fight inflation. Risk recession, or you could look through,
+    ignore the tariffs, assuming that they would be a one-time rise in the price level,
+    but not an ongoing cause of inflation. What do you think this year? Which of those
+    two playbooks should you follow?
+
+[00:03:37] SPEAKER_01
+    Well, you're going to get a little frustrated because I'm going to answer the same
+    way I answered the last question, Mike. And that is it depends on how these, you
+    know, what goods, you know, the tariffs apply to which countries, how long they're
+    in place for, you know, how big they are. So we have to, it'll depend on a lot of
+    factors about how big the effects are and maybe how long these effects will last. I
+    do go back to the broader context of monetary policy. It's not just about tariffs or
+    trade policy. There's a lot of, you know, factors that influence the U.S. economic
+    outlook and the global economic outlook. You have to take all of those into
+    consideration. Look at the totality of the data. Look at the risks and uncertainty
+    and what that means for achieving our maximum employment and price stability goals.
+    So. So from my perspective, if you go back to the 2018 kind of briefing we got, you
+    know, clearly you want to think about how long lasting these are, how big the
+    effects are. But I would just reinforce this point. There's a lot of uncertainty
+    about that. And we need to be guided not only by our economic analysis, by our, you
+    know, absolutely fantastic staff who does all this work, but also what are we seeing
+    in the data? What are we hearing from business leaders? What are we seeing in, you
+    know, out there in the economy? And then from that information, kind of get a feel
+    for which direction the economy is going. And both in terms of inflation and
+    employment. I mean, the good news here is we're starting the U.S. economy starting
+    in a very good place. Unemployment is 4 percent. The labor market is stabilized
+    after cooling for from red hot conditions a couple of years ago. Inflation is two
+    and a half percent. And it's, you know, been gradually coming down towards our 2
+    percent goal. So we we're starting with the economy in a good place. And I would
+    argue we had started with a monetary policy in a good place, ready in a good
+    position to adjust as needed, depending on how the economy is doing. And, you know,
+    how the data in the outlook and the risks of the outlook evolve.
+
+[00:05:25] SPEAKER_00
+    Well, given the uncertainty you talk about in the time span before we might see
+    things show up, is it fair to say that it's too early to consider changing interest
+    rates at the March meeting?
+
+[00:05:37] SPEAKER_01
+    Well, in my view, I think we need you know, I think monetary policy is is in a very
+    good place. It is, you know, modestly restrictive. It is helping keep the economy, I
+    think, in good balance. I expect the economy to continue to grow this year. Roughly
+    in line with. You know, the economy's potential, I expect inflation to would, you
+    know, over time move down back to our 2 percent goal. So I think monetary policy has
+    got the right, you know, kind of balance right now. It would be it makes sense to
+    collect, you know, some more information not only about what's happening with trade
+    policy, but obviously there's also what we're seeing in terms of other policies and
+    fiscal policy and regulatory policy. So getting that whole picture and then what
+    watch what's happening here in our in our country, but around the world. And. Put
+    all of those together to see where monetary policy, you know, what the appropriate
+    stance of policy will be. But to answer your question, I think the current place
+    where policy is, is good. I don't see any need to change it right away.
+
+[00:06:33] SPEAKER_00
+    All right. There you go. There's one market moving. You mentioned what information
+    you're trying to collect from the companies that you speak to are the CEOs has lost
+    as the Fed and the rest of us in terms of what the impact of all this is going to
+    be.
+
+[00:06:49] SPEAKER_01
+    Well, I think when you talk to. Business leaders, the first thing that they tell you
+    is they have to prepare for whatever happens. They're not sitting there having to
+    guess, you know, well, this is what will happen or that will happen, but really
+    think through strategically about how to manage, you know, different scenarios and
+    how to behave. And I think one thing you're getting more of a sense of from some
+    business leaders is, you know, kind of a view of, you know, let's be cautious about
+    making big business decisions right now. Let's get that additional information
+    around what's happening in terms of. This broad set of policies before making
+    decisions. I mean, measures of uncertainty are pretty high right now, and I think
+    people are taking that into account as they think about, you know, maybe collect
+    that additional information before they they make those decisions.
+
+[00:07:35] SPEAKER_00
+    Well, as they try to put these things together, what's their underlying view of the
+    economy and what they would do and then how is this laid on top of it?
+
+[00:07:46] SPEAKER_01
+    Well, you know, my again, my view coming into this, you know, setting aside. Say
+    some of the trade policy issues that we're talking about is the economy is very
+    strong, very solid growth. We've had very good productivity growth. We have a solid
+    labor market and the economy is in good balance and inflation is coming down. So I
+    think that's your starting place. And then the question is, you know, what happens
+    with various policies and how does that, you know, what adjustments do you have to
+    make in your your thinking relative to that? But I firmly believe that we're
+    starting the year not only in where we are today. But where the momentum we have is
+    good growth this year, slower growth than, say, last year. But if any inflationary
+    pressures coming down now, of course, you have to add to that any policy changes
+    that affect that.
+
+[00:08:35] SPEAKER_00
+    Well, that's the big question. What are companies telling you about their plans for
+    dealing with tariffs? Are they going to pass them through?
+
+[00:08:43] SPEAKER_01
+    Well, I think, you know, again, it depends on which industry you're talking about.
+    It depends on, you know, somebody. How tariffs are applying to may apply to some
+    industries or goods and not to others. I mean, right now, I don't hear people
+    literally saying, here's how it works. I do go back to the experience of 2018 that
+    you talked about 2019 and also some of the experience of the pandemic. I mean, when
+    producers or, you know, retailers are confronted with much higher costs, you know,
+    they have to figure out what to do. And they're going to try to pass that on to
+    their to their customers as much as they can. They're going to try to find, you
+    know, probably some ways to adjust other margins of cost or prices. And, you know,
+    other competitors and things may may take actions as well. So I think there's not a
+    there's no there's no kind of plan that every business has for that. But based on
+    history, what we've seen is, you know, we see a pretty high pass through of tariffs
+    into at least into import prices.
+
+[00:09:42] SPEAKER_00
+    Well, in 2018, you were looking up at the two percent inflation target and companies
+    had no pricing power. And we were all very excited to go online and shop and get
+    very big discounts. That all changed after the COVID pandemic. So does that set us
+    up in a different way to deal with rising prices or companies going to say, hey, we
+    did it now, we can do it again?
+
+[00:10:05] SPEAKER_01
+    Well, I do think that you're absolutely right. You know, the conditions back then
+    where inflation had underrun our target, you know, moderately for about a decade, we
+    were looking for inflation to get a little bit higher and on a sustained basis. At
+    two percent. And the economy was strong. The unemployment rate was low in 2018,
+    2019. So we're in a very good economy. And the the the actual policy actions that
+    happened both on fiscal policy and trade policy. I mean, they clearly affected the
+    economy. We saw, I think, some boost to inflation, short term boost to inflation.
+    But it was in the context of economy that was, you know, hadn't seen inflation for a
+    long time. You know, the experience of the past few years has shown that businesses
+    have become much more attuned to how to figure out how to price. Right. They don't
+    pass on cost increases. They feel they have more pricing power. They've flexed that
+    pricing power quite a bit during times of shortage. And and I think, you know,
+    because, you know, households also very sensitive to prices, a high, high cost of
+    many goods. So I think it is a different situation today. And you see this in
+    surveys and other, you know, form. You know, we talk to people. It is different than
+    it was in 2018. We're really there is a almost, you know, decade of no inflation. So
+    I think you have to it's a different context.
+
+[00:11:23] SPEAKER_00
+    Well, speaking of surveys, recent surveys that have come out show people think
+    inflation is going up even at the longer term. The Michigan numbers for five to 10
+    years are up. Are you worried that Americans are going to be much quicker to sort of
+    de-anchor their inflation expectations?
+
+[00:11:43] SPEAKER_01
+    Well, it's obviously something I watch very closely. Inflation expectations, whether
+    in surveys, over market measures or from economists or something that's really
+    important for us to study, to understand where the people are thinking about
+    inflation, how they view future inflation and that feeds back into the economy. So
+    it's a it's a really important topic. I can't help but point out that the New York
+    Fed, we carry out our own survey of of households, a survey of consumer expectations
+    and study every month the results from that survey. So it's something I take
+    seriously. So what what am I? Seeing in terms of the surveys, I think on the
+    Michigan survey, clearly it's, you know, the most recent readings have moved up
+    quite a bit. That's something to watch closely. I'm not going to say it's not
+    important. I do think that there are some aspects of the Michigan survey that might
+    make it a bit sensitive to some spikes and things. We've seen that in the past,
+    particularly kind of how they ask the question, how they collect the data. There's
+    nothing wrong with it. It's just we've seen that sometimes you'll get a big movement
+    that gets reversed. In our survey. expectations that we've done, at least for the
+    data we have, which is not the most recent data. You know, we haven't seen much of a
+    movement in short or longer run inflation expectations. But it's something I'll be
+    watching closely. One thing that definitely happens, and I think we're hearing from
+    businesses, and I think we are getting this from, you know, some of the survey data,
+    like in the Michigan survey, is that the talk of tariffs, the sense that there's,
+    you know, higher prices, you know, out there is clearly influencing how people are
+    thinking about inflation this year. I'm not seeing as much of an indication in most
+    of these surveys that that's about long run inflation or inflation in the future,
+    but more about inflation in the near term. And clearly, you know, people are
+    experiencing some higher prices and are maybe more focused on that right now.
+
+[00:13:40] SPEAKER_00
+    You have to come up with your own survey answers at the March 19th meeting. In
+    December, when you put out the last summary of economic projections, it was widely
+    assumed that was sort of a dead letter when you put it out because nobody knew what
+    Trump was going to do, and by March, you'd have a much better idea. Do you have any
+    better idea, or is this also going to be something we'll look at and go, we'll see
+    you in June?
+
+[00:14:02] SPEAKER_01
+    Well, you know, if you look at my website, I have this thing about research
+    interests, and it says monetary policy under uncertainty. And I think, like, that's
+    a good description of my job, because you always have uncertainty. You have
+    uncertainty about policies. We went through the pandemic. We've gone through, you
+    know, various, you know, events over the past several decades. So you're always
+    dealing with that uncertainty and needing to make the best decisions. You know, I do
+    think relative to December, clearly some of the actions have happened. Even the
+    discussions in Congress around fiscal policy have provided, you know, a better idea
+    of the types of policies that we will or likely see. I still think that I don't have
+    a lot of confidence in, say, the base case, that this is my forecast for the
+    economy, this is where it's going. I'm much more in the kind of the mode of thinking
+    there's a bunch of scenarios that could happen. We could see this happen, the
+    tariffs be very short-lived, and then we move forward. There's others where, you
+    know, it's much, you know, more permanent or different. And so it's really thinking
+    through these scenarios, thinking through what the risks those imply for achieving
+    our maximum employment price stability goals, and then how do we position policy for
+    that. So it's not about getting the right guess about where we're everything's going
+    to happen, but it's really just getting policy position right. So that's how I'm
+    thinking about it. So do I have more information that helps inform that? Yes. But
+    it's still, you know, I think that the base case I would, you know, or the one that
+    we're asked about is kind of the most likely scenario, is not the only one that's
+    important. You really have to think through all the different paths that we could be
+    on.
+
+[00:15:36] SPEAKER_00
+    Well, along with the summary of economic projections comes everybody's favorite
+    diagram from the Fed, the dot plot. In December, you said two this year. The
+    consensus median was two rate cuts this year. As of today, we've priced in three in
+    the futures markets. Do you think two is still a baseline, or do you really have no
+    idea at this point?
+
+[00:15:59] SPEAKER_01
+    So, Mike, my whole attempt to say I'm not putting a lot of weight on my base case
+    didn't work at all, right? So I try it again now. I'm kidding. I think it's really
+    hard to know. I mean, right now the markets, as you say, they're pricing in three to
+    four rate cuts this year based on futures. If you look at the modal expectation in
+    the market based on options, it looks maybe more like one or a little bit more than
+    one cut this year. And, again, these are market expectations. I'm not making a
+    prediction. I think that's actually really kind of informative. You know, market
+    participants are trying to figure out, well, the modal case is something like one
+    cut or maybe a little bit more, but there's just a wide dispersion of views out
+    there, and it gets back to these scenarios. If you're in the market, you have to,
+    you know, think about what are the different scenarios and position for that.
+    Clearly market participants are kind of thinking about some scenarios where they're
+    protecting against scenarios where the, you know, the Fed needs to cut some more
+    than the base case. And, you know, I think what that's just reminding us is just,
+    you know, there's a lot of uncertainty about the economy, about the policies. I'm
+    always just focused on one thing, which is, you know, how can we set policy and
+    hopefully set a path of policy that, you know, best achieves our goals? We're
+    starting in a good place. Let's just try to keep the economy on track. We're on the
+    right track to get the inflation down to 2% over the next couple of years and keep
+    the, you know, maintain, sustain the strength in the economy and the labor market.
+
+[00:17:21] SPEAKER_00
+    I want to switch over to the balance sheet because there's still a lot of interest
+    in it. There are projections basically you're going to stop QT roughly the middle of
+    this year, but there's also a paragraph in the last minutes that suggests that you
+    might stop it early if the debt ceiling is not resolved because that could affect
+    liquidity. Is that a real possibility?
+
+[00:17:42] SPEAKER_01
+    Well, let me explain, you know, that notion. I mean, right now our strategy is,
+    hasn't changed. The strategy is we want to continue to reduce our holdings of
+    treasury and mortgage-based securities until we get the level of reserves to what we
+    say is somewhat above ample. And that's, you know, something we study very
+    carefully. We have a lot of, you know, information from market participants. We have
+    various statistical and other analysis we do to try to measure is there, are we
+    providing enough reserves into the bank? Are we providing enough reserves into the
+    banking system to achieve our interest rate control goals? So that is a strategy we
+    put in place a couple years ago. We're still executing on that. One of the things
+    about that strategy is we need to be monitoring what's happening in money markets,
+    what's happening in the repo markets, the fed funds markets, what's happening, you
+    know, in all these different indicators we're looking at. And with the debt ceiling
+    dynamics that we're talking about here is that during a period of the debt ceiling,
+    what happens is basically the treasury and mortgage-based funds, the treasury spends
+    out a lot of their money that they hold in account of the fed. That actually
+    increases reserves. As the debt ceiling is ended, that switches. And so you get big
+    movements in the amount of reserves out there that is really not driven by the
+    demand by banks or the financial system, but kind of artificially moved around by,
+    you know, kind of the dynamics resulting from a debt ceiling issue. And so the point
+    that we're really making is we want to have a good view of what's happening in the
+    money markets. And what's happening in kind of in general there. And this is in a
+    way making it harder to see what's happening because these other movements driven by
+    the debt ceiling dynamics are kind of clouding that picture. So the idea of either
+    pausing or slowing the shrinking of the balance sheet temporarily was really just to
+    make sure that we're, you know, while during a period where we don't see things as
+    well, but, you know, we don't inadvertently get to a place where reserves are lower
+    than we intend. So it isn't a change in the balance sheet. It isn't a change in the
+    strategy. It isn't a change in kind of what we're trying to do. But it's really
+    about how do we best execute on that strategy in a way that achieves the shrinkage
+    of the balance sheet without any market disruption.
+
+[00:19:51] SPEAKER_00
+    All right. We're getting a little low on time, so I'm going to shorten my questions.
+    We'll do something of a lightning round here. We know the Fed defends its
+    independence as important for good monetary policy. Are you worried about Fed
+    independence over the next four years?
+
+[00:20:06] SPEAKER_01
+    I'm not worried about Fed independence. I am obviously, you know, feel that Fed
+    independence or independence of central banks in general is extremely important. We
+    carry out our decisions, our analysis, everything we do is to achieve the goals
+    that, you know, that we've been given by Congress of maximum employment and price
+    stability. We're just, you know, everybody who works in the Fed is just committed to
+    achieving those goals as best we can. It's not in any way influenced by partisan or
+    political influences. I think the evidence internationally is having an independent
+    central bank gives you better outcomes. It gives you better outcomes for the
+    economy, for the people of the country. So it's not because it's not like I like
+    independence because it feels good or it's comfortable. It's because it's been shown
+    to yield better results in terms of inflation and economic results. And that's why I
+    think it's really important.
+
+[00:20:54] SPEAKER_00
+    You've started your review of the monetary policy framework. What is it you're
+    expecting to find or do? There's been criticism of the Fed letting the economy run
+    hot for too long. Do you need to get back to perhaps anticipatory? Rate moves to
+    keep inflation in check?
+
+[00:21:10] SPEAKER_01
+    Well, you know, obviously we are in the process of reviewing our framework and that
+    will be a very thorough discussion of a lot of lessons learned. So I won't comment
+    on that. I do think, you know, one important thing was the previous framework, which
+    was instituted in 2020, was heavily influenced by the basically decade of very low
+    inflation, interest rates near zero for seven years and, you know, very unusual
+    environment. And designed to address some of those issues. But at the same time, it
+    was designed to be able to set us up for success if the opposite happened, if we had
+    high inflation or two. So although a lot of the attention on the 2020 framework was
+    about the changes we made then, from 2012 through today, you know, our framework has
+    always emphasized the importance of achieving 2 percent inflation price stability,
+    always emphasized the importance of well anchored inflation expectations. And I
+    think just it has always been founded on this notion that price stability is
+    essential for economic prosperity. So that's always been there. That's not going to
+    change. And I think, and again, I'll just say there was never any confusion about
+    that or in any way did our framework interfere with us making the decisions we need
+    to make to make sure that we ultimately restore price stability.
+
+[00:22:29] SPEAKER_00
+    Well, let me tie it all together in one last question because we're basically out of
+    time. But given what's happening on the fiscal side and in Washington and in your
+    review and given where we are in the economy, are we looking at a regime shift in
+    the U.S. economy, one that would lead to changes in the way you think about or
+    perform monetary policy? Well, I think, you know, the economy is, the U.S.
+
+[00:22:51] SPEAKER_01
+    economy is amazingly dynamic. I know that's a theme here. You know, it's a, you
+    know, we are the leaders in innovation. We are the leaders of, you know, dynamism in
+    the global economy. So you're always operating in a changing environment. Fiscal
+    policy is part of that. Other policies are part of that change. But in my 30 years
+    in the Fed, I've been through, you know, many different cycles of, you know,
+    fundamental changes in our economy. When I, you know, when I started out, we didn't
+    have the Internet. We didn't have a lot of things we take for granted. But I think,
+    you know, from my point of view, we always need to be open to the fact that parts of
+    the economy, parts of the global economy are changing. And, again, how do we take
+    that into account, do our best to understand what that means? How do we make the
+    right decisions for achieving our goals and make the right decisions? So is, you
+    know, are we seeing changes in, you know, fiscal policy or trade policy? Yes. But
+    we, but in the broader context, you know, my whole, you know, I would say my whole
+    career has been a time of various changes. And we just have to be good at adapting
+    to a changing environment and carrying out our mission.

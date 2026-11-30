@@ -1,0 +1,73 @@
+# 20241220_213500 -- speaker-attributed dialogue
+# model large-v3 | language en | 3 speakers | 9 turns
+# audio 00:05:20 | processed in 26s (12.6x real time)
+# generated 2026-08-14T00:29:08+08:00
+
+[00:00:00] SPEAKER_00
+    Wall Street today, rather, but it was a very volatile week for your money. Of
+    course, the volatility began after the Federal Reserve, the FOMC. They cut rates,
+    which Wall Street wanted, but then they changed their mind about a whole lot of
+    things, and Wall Street went haywire. I want to bring in one of the key members of
+    the Federal Reserve, Austin Goolsbee, Chicago Federal Reserve Bank president. I read
+    a headline earlier today, Austin, that it says policy uncertainty had you shift your
+    thoughts on rate cuts. Is that fiscal policy they're talking about?
+
+[00:00:34] SPEAKER_02
+    Well, A, it's great to see you again, Charles. It was policy uncertainty and
+    uncertainty over inflation and a lot of geopolitical events. All of those things
+    were why I said I shifted how steep the curve would be, how fast we would reduce the
+    rates. But I've been wanting to emphasize, I don't think the destination has really
+    changed over the next 12 to 18 months. Rates can stand to come down a fair amount.
+
+[00:01:07] SPEAKER_00
+    You actually used the term judicious amount, although the Fed went from four rate
+    cuts and their prior projections to just two rate cuts. Is two rate cuts judicial,
+    or are you out of step with your colleagues here?
+
+[00:01:21] SPEAKER_02
+    No, look, judicious, it means it's going to be determined by conditions. There's a
+    lot of question marks. You know that. We see around, we're reminded by these
+    geopolitical events like what's happened in Germany. There's a lot of uncertainty
+    when the new president comes in. What is he going to propose? What is he going to
+    pass? All of those things we'll sort out. But if the rate cuts were in the second
+    half of 2025 or the first half of 2026, to me, that's not the big story. The big
+    story is over the last year and a half, inflation is way down and we didn't have a
+    recession that a lot of the prognosticators said was coming. And I think that if we
+    can capitalize on the, we've now had an uptick in business confidence since the
+    election, and if we can maintain a growth rate with inflation still coming down,
+    then that's how you get on the path for rates to go faster. So let me pick up on
+    that.
+
+[00:02:21] SPEAKER_00
+    We haven't had an official recession, but here's my concern about where the Federal
+    Reserve is in policy. When you can't get a recession, you can't get a recession. You
+    can't get a recession. You can't get a recession. You can't get a recession. You
+    can't get a recession. You can't get a recession. You can't get a recession. You
+    can't get a recession. You can't get a recession. You can't get a recession. You
+    can't get a recession. You can't get a recession. You can't get a recession. You
+    can't get a recession.
+
+[00:03:32] SPEAKER_02
+    You can't get a recession. You can't get a recession. You can't get a IF WE'RE TOO
+    RESTRICTIVE, TOO LONG, IT IS GOING TO HURT PEOPLE. AND SO IF WE'RE TOO RESTRICTIVE
+    AND TOO LONG, THAT'S GOING TO HURT A LOT OF PEOPLE. AND I DO THINK THAT'S RIGHT. IF
+    WE'RE TOO RESTRICTIVE, TOO LONG, IT IS GOING TO HURT PEOPLE. AND SO I THINK THE KEY
+    OF GETTING US BACK DOWN TO 2%
+
+[00:04:21] SPEAKER_00
+    INFLATION, AS WAS THE GOAL, IS THE THING THAT'S GOING TO ALLOW US TO CUT RATES. I
+    DON'T HAVE A LOT OF TIME, JUST ABOUT LESS THAN A MINUTE, TO TALK ABOUT THE LABOR
+    MARKET AND THE LABOR MARKET, FROM HOW HARD IT IS TO FIND A JOB, THAT'S PLUNGING,
+    FROM JOB POSTINGS ON INDEED, FROM THE RATE OF THE REPORTS, THOSE KIND OF THINGS. ARE
+    YOU AS CONFIDENT AS JAY POWELL IS ABOUT THE LABOR MARKET?
+
+[00:04:47] SPEAKER_02
+    I DON'T KNOW. THE RULES FORBID ME FROM TALKING ABOUT WHAT ANYBODY ELSE THINKS ON
+    THERE. I CAN JUST TALK ABOUT ME. I HAVE CONCERNS ABOUT THE LABOR MARKET, BUT I DO
+    FEEL LIKE THE LAST THREE OR FOUR MONTHS, WE HAD A LOT OF EMPLOYMENT, SO I DO FIND
+    THAT ENCOURAGING. LAYOFFS, THERE'S STILL NOT A LOT OF EVIDENCE OF AN INCREASE IN
+    LAYOFFS.
+
+[00:05:08] SPEAKER_00
+    YEAH, THE PROBLEM IS GOING TO BE ON REHIRING, NOT LAYOFFS. AUSTIN, ALWAYS A
+    PLEASURE. THANK YOU SO MUCH, MY FRIEND.

@@ -1,0 +1,300 @@
+# 20210519_153500 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 15 turns
+# audio 00:20:56 | processed in 114s (11.0x real time)
+# generated 2026-11-30T09:57:54+08:00
+
+[00:00:00] SPEAKER_00
+    Welcome back to Bloomberg Business Week, and welcome to all of our viewers on
+    Bloomberg Television and listeners on Bloomberg Radio Worldwide. Joining me now is
+    the president of the Atlanta Federal Reserve Bank, Raphael Bostic. Thank you very
+    much for joining us today, Dr. Bostic. I'm hoping this is the last time we have to
+    do this virtually, that we may be getting beyond this pandemic, because I know this
+    is the time when you would be having your Atlanta Fed conference in person down at
+    Amelia Island.
+
+[00:00:28] SPEAKER_01
+    That's exactly right. Mike, it's really good to see you anyway, and I'm really
+    looking forward to when I can actually be sitting right next to you and having this
+    conversation.
+
+[00:00:39] SPEAKER_00
+    Well, the European Central Bank said today in its financial stability review that it
+    sees remarkable exuberance in markets these days, which obviously takes us old guys
+    back to Alan Greenspan's irrational exuberance, and we remember what happened a few
+    years after that. Do you see any parallels to today's markets, to today's assets?
+
+[00:01:01] SPEAKER_01
+    Well, you know, I don't spend a lot of time worrying about asset prices, but I will
+    say that there is a lot of drive that is driven by profits and profitability, and we
+    saw this, we've seen this through the pandemic period. I think that, you know, the
+    markets are speaking for themselves. There's a lot of reason to be optimistic about
+    how the economy is going to progress, and we'll just have to see whether the bets
+    that investors are making get borne out as we go through the next several months. I
+    think that, you know, the markets are speaking for themselves. There's a lot of
+    reason to be optimistic about how the economy is going to progress, and we'll just
+    have to see whether the bets that investors are making get borne out as we go
+    through the next several months.
+
+[00:01:30] SPEAKER_00
+    Well, the ECB went on to say that if U.S. inflation accelerates and pushes up bond
+    yields, spillovers from U.S. equity market repricing could be substantial. Do you
+    take into account the effects that U.S. markets could have on other economies around
+    the world when you're considering policy?
+
+[00:01:48] SPEAKER_01
+    Well, we're the U.S. Central Bank, so we primarily focus on the impact of our policy
+    on the United States, but it is certainly the case that in a global economy, the
+    impact of our policy on the United States could be substantial. The effects of our
+    policies on businesses and investors worldwide will have a feedback loop back on us,
+    so it's something that we have to understand and appreciate as we think about our
+    policy approaches, but it's not the primary driver. You know, for us, we have our
+    dual mandate of maximum employment and stable prices, and that's really where I try
+    to keep most of my focus.
+
+[00:02:22] SPEAKER_00
+    I have to quickly ask you about one of the stories of the day here. Does the Fed
+    care if Bitcoin or Ethereum? Or any of the other cryptocurrencies are plunging in
+    value?
+
+[00:02:33] SPEAKER_01
+    Well, you know, I think that, you know, the crypto space is one that's very exciting
+    and interesting to watch. There's a lot of volatility in it, but right now it's not
+    at a scale and it doesn't have a reach into the economy that has systemic
+    implications for us. So at this point, it's, you know, personal curiosity. I watch
+    these markets and try to understand them, watch it on Bloomberg, for example, but
+    it's not something that I really incorporate very much into how I think about where
+    our policy should be.
+
+[00:02:59] SPEAKER_00
+    Well, if you get FedNow, your coming instant payment system up and running, is there
+    going to be any need, do you think, for a Fed digital currency? I know you're, as
+    the Fed is looking at it, but is there any cryptocurrency in the Fed's future or are
+    you going to be able to cover that with instantaneous day one transmission?
+
+[00:03:19] SPEAKER_01
+    Well, you asked two questions here, and then, you know, first I would say FedNow,
+    which would be our instant real-time gross settlement system, I think serves a lot
+    of the purposes that you would need to have. Thank you. Thank you. Thank you. Thank
+    you. Thank you. Thank you. Thank you. Thank you.
+
+[00:03:59] SPEAKER_01
+    Thank you. And, you know, one of the things that's been very interesting on this is
+    that there are lots of issues around this, you know, questions about the
+    relationship between a central bank and the American public that we really have to
+    sort through. And so that work needs to happen. It's going to take some time for us
+    to get through it. And when we do, we'll take that information as well as what we're
+    seeing globally to make a decision about where to move forward.
+
+[00:04:24] SPEAKER_00
+    Let's turn to monetary policy and the economy now. We haven't had a pandemic like
+    this ever, at least internationally. terms of since we've had data. And in recent
+    weeks, we've had a big downside miss on jobs, a big upside miss on inflation. And
+    I'm wondering, as you try to figure out how the economy is going to evolve, how much
+    trust you can have in your forecasts, in your staff forecasts?
+
+[00:04:49] SPEAKER_01
+    Well, Mike, to start, I would just say you nailed it right on the head. We've never
+    had an experience with a pandemic. There's not a pandemic response chapter in my
+    econ textbooks. So we're going to have to be very nimble in terms of our monitoring
+    of the economy and our policy responses. When I think about where we are right now
+    from an economic perspective, the word that comes to my mind is transitional. We've
+    gone through this pandemic. We've seen the loss of millions of jobs. And now we're
+    transitioning out of a pandemic space into more of a recreational space. And I think
+    that's a very important part of the economy. As we've gotten that public health
+    challenge under control with vaccines and better management of social distancing and
+    other measures, now we can turn ahead. And so we're actually transitioning out of
+    the depths of a pandemic into a recovery period. And it's just a lot of moving parts
+    that we'll have to keep tabs up. What I will say, though, is that I'm expecting a
+    lot of volatility over the next several months. You're going to see fits and starts.
+    You mentioned that in the last several months, we've had data points that have not
+    met up with expectations. I think that's to be expected. And what that will mean is
+    that we're going to have to do extra work. And at our bank, we do lots of surveys of
+    business leaders and communities. And we also do a lot of outreach to have one-on-
+    one conversations with folks on the front lines to get a better sense of what
+    they're seeing and, more importantly, perhaps, how they're thinking about what their
+    strategies are going to be moving forward.
+
+[00:06:24] SPEAKER_00
+    Well, let me ask you about those conversations. I'm going to ask you about those
+    conversations. I'm going to ask you about the conversations that you have. And we'll
+    break it into two parts. First, unemployment. What are CEOs telling you in your
+    district about whether they can find workers, whether they're having to raise pay?
+
+[00:06:39] SPEAKER_01
+    So I'm definitely hearing concerns. You know, this is in the news reports all over
+    the place that, you know, the labor market is such that a lot of firms are having
+    problems finding people to fill the slots that they have available. Some are
+    responding by increasing pay. And some had been thinking about increasing pay
+    before. And this is really just an acceleration of that realization. But I think
+    this question about what's happening in labor markets, what's happening on the
+    employment side, is something that everyone's starting to work through. And here
+    again, I would say the word that comes to my mind is transitional. As we are
+    transitioning, we're going to have policies that were designed for the pandemic,
+    such as the unemployment insurance. That still is going to influence the
+    unemployment insurance. And I think that's going to influence the unemployment
+    insurance. And I think that's going to influence the unemployment insurance. And I
+    think that's going to influence the unemployment insurance. But I think that's going
+    to also influence where markets are. But we also have ongoing concerns about just
+    safety in the workplace. We have issues around how do we manage childcare, issues
+    around just burnout. I've talked to a number of people and workers who have said,
+    you know, this has been so stressful. I just need a break. I need to step back. And
+    then others are really starting to think, well, maybe this is a time for me to
+    retire. I've been eligible. I've enjoyed work. But, you know, in a pandemic world,
+    you know, there's a lot of self-restraint. reflection that goes on that might lead
+    to changes so there's a just a lot going on here the other half of this uh is if
+    they do give raises they've got to pay for them somehow are companies telling you
+    that they are not not just raising prices if they are but that they are going to
+    continue to raise prices in other words an ongoing acceleration of inflation so this
+    is where there is some uncertainty so today right now most businesses that i talk to
+    who say they're they're having to pay more for workers are telling me that they've
+    been able to pass that through into the the final price of goods on the marketplace
+    what they have been less clear on is whether this is going to be the new normal so
+    that that pace of inflation uh continues once we get through say the summer time and
+    that you know the relief payments have been spent by so many families uh and savings
+    go back to a normal level so i think this is one of the big unknowns as we move
+    forward and it's going to be something that i actually spent a lot of time on i'm
+    not going to spend too much time on that but i'm going to spend a lot of a lot of
+    time thinking about and paying attention to to get a sense of whether employers and
+    whether firms believe that they have a different relationship with consumers and
+    their ability to pass on price increases well i have to get to the key question kind
+    of early here in the interview but uh there's definitely going to be a staring
+    contest between you and the markets given the volatility and the uncertainty you're
+    talking about as we get data points over the next couple of months and i'm wondering
+    with your new framework can the fed resist market pressure i'm sure you'll say yes
+    but the markets remember december 2018 when we had the powell reversal so all i'll
+    say is yes you know i you know my job is to look at the data as it comes in uh
+    collect as much uh on the ground intelligence as possible and then make a judgment
+    about where the appropriate stance of policy is if we see that substantial
+    significant progress towards our goals uh i'm going to be advocating for us moving
+    policy now we are not there right now and i want to emphasize no one should take
+    this as an expectation that uh i'm advocating that we move our policies tomorrow
+    we're still eight million jobs short uh we have not had the sustained level of
+    inflation above our target that we uh are looking for uh but but i'm paying
+    attention and because this is such an unprecedented time uh i'm going to try to be
+    as prepared as i can for whatever happens coming down the road well i guess one of
+    the questions everybody on wall street trading desk wants to know is how do you
+    Raphael Bostic define the word transitory so you know what i look for in transitory
+    is uh really the notion that you have a shock to the economy on either on the supply
+    side of the demand side it's going to resolve itself and it's clear that that's
+    going to happen and that the impacts of that shock uh don't have long-standing
+    implications but it's going to have long-standing effects on terms of in terms of
+    how businesses and how consumers view their approach to producing and buying goods
+    so if we have an impact uh and it leads to sort of some temporary some temporary or
+    contextual changes in behavior if that behavior then dissipates we go back to where
+    we were before then we're transitory that looks like transitory to me if on the
+    other hand we see that it leads to a rethinking by business leaders and by consumers
+    about maybe the patterns in their approach to buying goods then that's going to look
+    a little more structural but what i will tell you and you know this undoubtedly it's
+    very difficult to identify structural changes in real-time data and this is one of
+    the reasons why i'm spending a lot of time out there talking to business leaders my
+    team is doing the same so that we can try to identify those structural changes as
+    early as possible well how long do you think it would take we're going back to the
+    way it was or we've got a new normal so i think this is going to vary by industry or
+    sector what i will say is this i'm expecting a fair amount of volatility through the
+    summertime and i think businesses are going to be really evaluating their
+    experiences as we see the the stimulus payments uh spent down as we see families uh
+    really go through that pent-up demand period everyone is really looking to get out
+    and be engaged in the economy and all that kind of stuff once we get that settled
+    down once the kids are back to school once we start to see how families are
+    allocating their their labor and workforce then i think we will start to get signals
+    from business leaders about um how they're thinking about their strategies so i'm
+    going to continue to ask as we go through the summer i'm expecting they're going to
+    say well you know there's a lot going on here hold on but you know starting in
+    september and moving in through the fall into the winter time i think i'll start to
+    get some signals that will allow me to answer that question uh i'm looking forward
+    to coming to the next atlanta fed financial markets conference but i'm not sure if
+    you're going to have larry summers come back after yesterday's speech there he told
+    your conference yesterday that the fed's new framework policy is a mistake it's too
+    mechanical and you need to focus on overheating as the main risk to the economy can
+    you tell me uh where and why you might think he's wrong so you know i actually think
+    that what we said in our statement is that we're going to let experience be our
+    guide and we're not going to be preemptive or proactive to stop things that may or
+    may not happen and what we've seen over the last 10 years is that um you know that
+    expectation that inflation was just going to emerge didn't happen and so policy
+    could have a sort of an inappropriate or unintended impact on the trajectory of the
+    economy i don't think that the framework says that we're not worried about
+    overheating i think for me when i see the framework and i looked at the way that
+    we're looking at the way that we're looking at the way that we're looking at the
+    words what it told me was that um we're going to look for evidence of overheating
+    before we move uh definitively uh and so in that regard i i don't think that that
+    larry is saying something that different than us i think you know he has his own
+    style of communicating which is very larry summers and you know i'm not even going
+    to try to replicate that uh but but i think people just should understand that for
+    me i i actually do worry about both sides of economic performance to make we our
+    policy is deployed in a way that allows us to have a stable predictable and uh and
+    prosperous trajectory for growth well alan blinder who you know served at the fed uh
+    said today he's not entirely unsympathetic to professor summers uh because he says
+    there is a hell of a lot of aggregate demand out there chasing less aggregate supply
+    do you feel you have a good handle on both sides of that enough to make you feel
+    like you have a good handle on both sides of that enough to know whether overheating
+    is taking place in time to do something about it so i actually do you know one of
+    the things that's been very interesting about this uh this this pandemic uh and it's
+    actually was evident very early on is that demand has responded much faster to the
+    marketplace than supply has and has taken supply time to sort of catch up and we're
+    seeing this in in a number of different ways whether it be you know semiconductors
+    or uh lumber response you know or even appliances and their availability for for
+    families that are looking to upgrade at their homes the question is not whether
+    there's that imbalance that happens initially is whether that persists over time and
+    as i've talked to business leaders what they've said is that for many of these
+    things they're not expecting them to to really last for an extended period uh so
+    that the dynamic that we're seeing now is not that new steady state dynamic uh and
+    so um so there's a reason to be uh less concerned but i think it's important for us
+    to understand that there's a lot i do want to emphasize again you know this is why
+    we talk to people on a repeated basis i want to know whether their views on this are
+    changing because if they are changing then that will lead me to have to rethink sort
+    of my approach to where our policy should be um you put in place 120 billion dollars
+    a month of quantitative easing bond buying a year ago as an emergency action do we
+    still need that much money markets are functioning bank lending is actually lower
+    than it was so it doesn't seem to be of adding anything to stimulus at this point
+    could we do with less than that and still have the economy on the same track it is
+    today so that i think that's a fair question and it's something that i'm talking
+    about with my team internally uh right now i would say i i've not come to a clearer
+    view on this i do think that as we continue to move forward we continue to see
+    progress in the labor market we see inflation at or above our target um this is a
+    question that we're really going to have to uh sort of ground ourselves in and i'm
+    going to have to have a view on it um i've i will say i've and i've said this in the
+    past i've told you this you know i i stay open to every possible scenario and you
+    know as we see the world happen um i want to make sure that i'm ready with a with a
+    view on what an adjustment should look like so as we go through the summer time as
+    we start to get some of the jobs reports and see where inflation is um i'm going to
+    really try to hone down my my thinking on this uh and and be able to articulate this
+    to our committee in a way that hopefully is compelling and and leads us to a policy
+    shift when the time is right that that accomplishes the things that we're hoping to
+    your background as an economist is in housing and i'm wondering if you agree with
+    the boston fed president eric rosengren who said the mortgage market doesn't need as
+    much support as it's getting right now in fact it might be becoming a financial
+    stability concern is there a case for tapering mortgage bond buying ahead of
+    treasury buying well i think that's something we're going to definitely have to
+    think about you know i i actually don't agree with eric to the extent that and what
+    we're seeing in mortgage markets today is doesn't come close to approximating uh
+    where we were in at the outset of the great financial crisis where we had a large
+    amount of subprime lending there was a lot of fraud in the marketplace uh and there
+    was just a lot of uh we will just say um not uh good good behavior going on that's
+    not happening today and in fact you know where what we what we're seeing is and what
+    i'm seeing is uh biz uh home buyers uh eagerly trying to engage in the marketplace
+    home sellers far less uh eager to put their homes on on the market in part i think
+    because we're still in this transitional period uh and so there is that imbalance i
+    think that that's a huge part of the balance and new home construction is struggling
+    because of you know input costs so i think there's some some foundational issues in
+    the housing market that can justify where we are today uh my hope is that you know
+    some of these supply issues get resolved uh and consumers and homeowners um return
+    to their mindset as to you know how frequently they want to move and how willing
+    they are to engage in in the sales market before we let you go i want to ask a
+    little bit the fed's focus on helping the poor and marginalized sectors of society
+    there's some concern that you'll be so focused on that that you'll be late to
+    respond to inflation and there's other concerns that it's a hard sell to certain uh
+    aspects of the american body politic because it's sort of outside your remit well to
+    the to the second point i i actually think that it is very much inside our remit you
+    know i i i worry about you know economic prosperity and an economy that works for
+    all if we do that well our economy will grow faster it will be more innovative and
+    it'll be more resilient so anything that's a barrier to that i think is something
+    that is is worthy of talking about uh and letting policy makers know that we're
+    seeing it and that they should be thinking about ways to act i think that's that
+    falls well within our our purview uh when we think about you know is is that going
+    to become too much of a focus i actually don't think that that's really something
+    that's not something i worry about very much i i think that um we're going to take
+    and i'm going to take as broad a perspective as possible on how labor markets are
+    performing and you know my job is to do risk management and weigh the various
+    factors that are are out there to come up with good policy so i won't forget
+    everybody else but this is just going to be one more data point that i have in
+    thinking about where we should go

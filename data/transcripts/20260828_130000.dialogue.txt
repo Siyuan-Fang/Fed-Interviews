@@ -1,0 +1,234 @@
+# 20260828_130000 -- speaker-attributed dialogue
+# model large-v3 | language en | 4 speakers | 32 turns
+# audio 00:09:42 | processed in 50s (11.6x real time)
+# generated 2026-11-30T11:21:47+08:00
+
+[00:00:00] SPEAKER_02
+    Bloomberg Audio Studios.
+
+[00:00:02] SPEAKER_03
+    Podcasts. Radio. News. As clouds rolled in late last night, Fed officials were
+    gathering in the main hall. And joining us now is one of those Fed officials,
+    Cleveland Fed President Beth Hammack. It is so good to have you, President Hammack,
+    on set with us this morning. You have been very vocal about your desire to raise
+    rates, that you think that the inflation has been too hot for too long. Have you
+    heard anything at this meeting that changes your mind?
+
+[00:00:27] SPEAKER_02
+    Well, the meeting starts in earnest this morning with the chairman's speech. And
+    that'll be the kickoff. The data that I've seen since our last meeting has been, to
+    me, very much in line with the picture that I was seeing before. And, of course, I'm
+    setting my policy views based on the forecast of where I think policy is headed,
+    where I think the economy is headed, rather than where we were over the past several
+    years. But we've been missing on our inflation target for more than five years. My
+    forecast is that we're going to continue to end this year around 3% inflation. And
+    by the end of 27, we'll hopefully get down to the mid 2.5s, the mid 2%. But that's
+    not meeting our 2% objective. So, to me, you know, there's... There's no tension in
+    our mandate. We've got an employment picture that's right around my estimate of
+    maximum employment. It's been stable and in balance for the past 12 months. And
+    we've been missing on the inflation side. I don't see restrictiveness in the
+    markets. When I talk to people in the capital markets, what I'm hearing is that
+    capital is free-flowing. Investors are looking to put more capital to work.
+    Businesses are looking to make bigger investments. And so I think we need to put
+    some restriction into policy. And so I believe it's time to act for us to do that.
+    The longer that we wait to get inflation under control, the more pain is felt by
+    everyday Americans. And the more difficult it may be for us to ultimately get it
+    back down.
+
+[00:01:32] SPEAKER_00
+    We were talking last night about the meanings of the word reaction function. And
+    some of our colleagues were saying, well, that's kind of a fancy name. Super
+    technical. Super technical name. Mathematical formula. What is it that Kevin Warsh
+    is not doing? I mean, how do you define what Wall Street is looking for? And how do
+    you put your own views into that?
+
+[00:01:52] SPEAKER_02
+    Well, I can't tell you anymore what Wall Street's looking for because now I'm on the
+    policymaker side. I'm no longer on the market participant side. But I can tell you,
+    I view... Communicating about my viewpoints is a critical part of the job. I think
+    talking to the public, listening to the public, hearing what they're experiencing,
+    hearing how they're seeing the economy unfold is a critical part of what I do every
+    day. And I need to help put my views out there so that businesses and households can
+    make better informed decisions. I like to tell people when new data comes in, how is
+    that going to change my perspective? How might that change the decisions that I and
+    maybe my colleagues are going to make? Because I feel like that will help them to
+    manage their businesses and their household finances.
+
+[00:02:28] SPEAKER_00
+    Well, when you look at what the chair might have to say today, kind of the bottom
+    line question for other members of the Open Market Committee is how do you feel
+    about the idea of not giving forward guidance and particularly given your
+    background, having the bond market tell the Fed what it thinks is happening in the
+    economy?
+
+[00:02:47] SPEAKER_02
+    Well, the markets are definitely one component that I look at. Financial conditions
+    and FCI indices are something that I spend time looking at to get a sense of how
+    monetary policy is transmitting into the real economy. But having said that, I've
+    spent 30 years in markets. I can tell you that market participants tend to be
+    focused on making money for themselves and their clients. And they do that by
+    betting on what the Fed will do, not what the Fed should do. And so I think markets
+    are an important complement, but not a substitute for the Fed.
+
+[00:03:12] SPEAKER_01
+    You're selling yourself 30 years. You are sterling in the repo market at Goldman
+    Sachs. There's no one in the history of the Fed that understands short term paper
+    like you do. You got it done. But it's true. You understand yourself. I think we
+    have a lot of experts.
+
+[00:03:26] SPEAKER_02
+    The staff is incredible at the Fed. That has been one of them. I agree on that.
+
+[00:03:29] SPEAKER_01
+    Plus, you're out of Cleveland Fed, where you invented in 1983 how we look at
+    inflation with the Cleveland series. Do you still see trust in the market before and
+    after this speech? In the litmus paper, the narrowness of the repo market, do we
+    still see trust in what we're doing?
+
+[00:03:45] SPEAKER_02
+    I think our credibility comes from our ability to deliver on our commitment to the
+    dual mandate. And we are committed to delivering on bringing inflation back down to
+    target.
+
+[00:03:53] SPEAKER_01
+    So this is critical. Ed Yardeni, you had the Gulf Stream. Sorry. I was coming out
+    United slow motion. And Ed Yardeni published it. Look where nominal GDP is. We have
+    plenty of room. Let's not fear it. Beth says raise interest rates. Let's raise them
+    because we're nowhere near nominal GDP. Discuss that dynamic.
+
+[00:04:12] SPEAKER_02
+    I think what I'm seeing is that there's not a lot of restriction in the economy. You
+    see businesses going out and raising lots of capital, trying to make new
+    investments. That is good for growth. That can be helpful. But as Ed Yardeni points
+    out, we've been seeing GDP growth coming in above what I think of as kind of long
+    term averages. When you have that kind of growth, that can put pressure on
+    inflation, that can put pressure on people chasing prices higher. And what I hear
+    when I'm out in the district is I hear from businesses that they're seeing their
+    input costs go up. I was talking with a auto parts manufacturer in northeast Ohio
+    who is telling me he's seeing double digit inflation in some of his input costs.
+    He's trying to pass those on. But it's hard to get those those increments to go
+    through. Do you actually see signs of froth in the market? Things that actually are
+    excesses that need to be taken out? That's not what I'm focused on from a policy
+    restriction perspective. It's more about getting inflation under control.
+
+[00:05:01] SPEAKER_03
+    But I guess that the question is, what exactly would raising rates do if it can't
+    necessarily affect the price of oil? It can't necessarily affect the price of
+    tariffs. And frankly, it's not exactly going to curtail a borrowing if there is all
+    of this backlog that we're seeing from the likes of Nvidia and other semiconductors.
+    We have one blunt tool.
+
+[00:05:19] SPEAKER_02
+    We have interest rates. That is our main policy tool that we have. We have the
+    balance sheet. We have our communications. That's kind of the full suite. But
+    primarily we use interest rates. And so when I see an economy that to me seems like
+    we've got inflation too high for too long, what monetary policy would tell you to do
+    is to raise interest rates.
+
+[00:05:36] SPEAKER_03
+    Do you think that interest rates are still the primary tool of this Federal Reserve,
+    given some of the questions around exactly what Fed Chairman Kevin Warsh plans to
+    do?
+
+[00:05:45] SPEAKER_02
+    I think they're the clearest, most transparent, easiest to communicate tool that we
+    have. I think we have a long history in knowing how raising interest rates or
+    lowering interest rates can impact the economy broadly. The balance sheet that we
+    have today is the confluence of a lot of different things that have happened over
+    time, starting back in the GFC. It's, you know, both some amount of QE that
+    happened. So actually policy when you were at the zero lower bound. It's some amount
+    of plumbing, of making sure that you've got ample reserves in the system, and it's
+    some amount of market functioning purchases. So all three of those have sort of
+    gotten us to where we are today. But we don't really know a lot about how changes in
+    the balance sheet will flow through into the broader economy.
+
+[00:06:23] SPEAKER_00
+    I know you talk about what other members of the Open Market Committee have said, but
+    when you start doing a count of who said what, you get a pretty divided committee.
+    And I'm wondering, we get the CPI report on September 12th. I'm wondering how close
+    a call the next meeting is on the 16th, because we seem to be hanging on every
+    inflation report that comes out. If we get a bad CPI, do you think maybe that moves
+    the needle on September?
+
+[00:06:52] SPEAKER_02
+    I walk into every meeting with an open mind and I think my colleagues do as well.
+    What's important to all of us is that we're squarely focused on the data that's come
+    in, the stories that we're hearing from around the district and making sure that
+    we're setting policy to really support the American public and support growth
+    overall.
+
+[00:07:05] SPEAKER_00
+    Well, I got to ask you this question, too. October 28, five days before the midterm
+    elections. Is that really, in effect, off the table because it's too close to the
+    elections?
+
+[00:07:15] SPEAKER_02
+    I will give you the exact same answer. Every meeting is I walk in with an open mind
+    and every meeting to me is live.
+
+[00:07:20] SPEAKER_01
+    I look at this and, you know, you're weaned at Stanford. You drank the John Taylor
+    Kool-Aid. Are we slipping away from rules based? And do we have a risk of an
+    unanchored moment?
+
+[00:07:30] SPEAKER_02
+    You know, rules are very helpful. They're helpful for giving you guideposts of how
+    you should set policy, but they're not the only thing that I look at. They're one of
+    many things that I look at. I look at the hard data that's coming in. I travel the
+    district extensively to make sure I'm getting firsthand information about what's
+    going on, because that gives me a better viewpoint as to what's happening down the
+    road. And the rules are something as a guidepost that I can use to help.
+
+[00:07:49] SPEAKER_01
+    The number of fossils will say and there's a number of fossils here assembled. We're
+    just back to normal interest rates. Respond to that. But for the younger crew, it's
+    like, OMG, two year, 10 year, 30 year, they're higher yields now, let's panic. I'm
+    like, really?
+
+[00:08:04] SPEAKER_02
+    Yeah, well, I share that same view. I mean, I grew up in the markets in the 90s and
+    in the 90s, you had interest rates between three and six percent. And that felt
+    pretty good. I'm out in the district talking to people who say, gosh, seven, eight
+    percent mortgages. My first mortgage was 17 percent. Exactly right. And so I think
+    you have to normalize. You know, I think when we go back and look at the history, I
+    think what we'll see is that period from 2008 to 2020 was the abnormal part. Not not
+    this period. We're out today.
+
+[00:08:27] SPEAKER_03
+    A lot of debt got incurred in that time, though. And housing prices are a lot
+    higher. The U.S. now has 40 trillion dollars of debt. How much does that compromise
+    this argument that this may be the normal, but it isn't sustainable for this at
+    least government and certainly the spending there?
+
+[00:08:41] SPEAKER_02
+    Well, I have one job, and that's to make sure that we're delivering on maximum
+    employment and price stability. That's the only thing that I'm focused on when I'm
+    walking in the room.
+
+[00:08:48] SPEAKER_03
+    Do you care about the 30 year yield today?
+
+[00:08:50] SPEAKER_02
+    I do look at the 30 year yield. I look at the 10 year yield. I look at the full
+    shape of the interest rate curve because it does give me some sense of, again, where
+    financial conditions are and how difficult or easy it is for businesses and
+    households to borrow.
+
+[00:09:00] SPEAKER_03
+    Do you think that the 30 year yield is rising because of fundamentals or do you
+    think it's rising in part because of this anxiety, this agita around the Fed's
+    reaction function?
+
+[00:09:09] SPEAKER_02
+    You have access to a bunch of amazing market commentators who can give you much
+    better insights as to why it's rising than I can. But I look at a variety of factors
+    that are driving it. And I think there is a confluence of expectations of what our
+    policy is going to be, expectation of how persistent inflation is going to be,
+    supply and demand. So I think the Fed is going to be the one that is going to be
+    having the most resources at play. All of those, I think, are coming to play.
+    President Hammock, have you seen any bears yet? No, but my kids did yesterday.
+
+[00:09:37] SPEAKER_03
+    They were in Yellowstone and they got me a great video of a bear kind of nosing
+    around in the bushes and I'm hoping not to see anymore. President Hammock, thank you
+    so much. Cleveland Fed President Beth Hammack there.

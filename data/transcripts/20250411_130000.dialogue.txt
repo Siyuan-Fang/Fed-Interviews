@@ -1,0 +1,226 @@
+# 20250411_130000 -- speaker-attributed dialogue
+# model large-v3 | language en | 2 speakers | 25 turns
+# audio 00:14:45 | processed in 69s (12.9x real time)
+# generated 2026-11-30T10:15:24+08:00
+
+[00:00:00] SPEAKER_00
+    Susan, it's great to see you. Thank you so much for sitting down with me.
+    Absolutely.
+
+[00:00:03] SPEAKER_01
+    I'm delighted to be here this morning. It's great to have you in Washington, too.
+    Yeah, I'd love to come visit Washington. Absolutely. The president has paused steep
+    reciprocal tariffs for 90 days, but he has retained the universal 10% tariff. At the
+    same time, he ratcheted up tariffs on China to 145%. This morning, China is hitting
+    back. What concerns you most about this current environment as tariffs stand right
+    now, as well as the impact on the economy?
+
+[00:00:32] SPEAKER_00
+    Yeah, well, you know, the higher the increase in tariffs and the more broad-based,
+    of course, the larger the impact would be on our economy, on inflation, on growth.
+    But as I think about things, my starting point really is that we came into the first
+    quarter of this year with economic conditions that were quite solid overall. You
+    know, in terms of labor markets, in terms of inflation that was slowly, perhaps
+    unevenly, moving back down. And so in that context, the tariff increases that have
+    been announced and the uncertainty in terms of tariff, but also other policies,
+    certainly does influence the outlook and also clouds it. And I think it's important
+    to recognize that up front. So, you know, my outlook. It would be for higher tariffs
+    throughout, higher inflation, I'm sorry, throughout this year with slower growth.
+    And, you know, the uncertainty, again, does cloud the outlook. And there are a
+    number of other things to watch from the financial market volatility, while markets
+    continue to function well, to possible impacts on inflation expectations, which
+    could also be a concern. So those are some of the things that. I'm quite focused on
+    as as I look forward for the U.S. economy.
+
+[00:02:00] SPEAKER_01
+    Do you believe we are in a full blown trade war with China right now? And what are
+    the implications there, given how high tariffs are on the U.S. and now from China's
+    side as well? Do you see the U.S. economy decoupling from China? And what are the
+    implications in terms of supply chains, product availability and pricing in this
+    country? Yeah.
+
+[00:02:22] SPEAKER_00
+    So there are a lot of pieces. Just to that, you know, certainly the tariffs that
+    have been announced on our imports from China and the announcements that China made
+    are extremely significant. And that is is concerning in terms of potential impacts.
+    You know, the integration of U.S. supply chains and production processes has evolved
+    over many, many years. And China has been a really integral part of that. Yeah.
+    Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. And so, you know,
+    looking forward, the implications in terms of costs and efficiencies are
+    significant. And when I talk to firms in the first district, they're obviously very
+    focused on that. Many firms, particularly in apparel and some types of electronics,
+    had shifted some processes away from China, for example, to other countries in Asia
+    relative to where they were six to eight years ago. So at the same time, significant
+    investments like that are difficult to make in periods of extreme uncertainty,
+    especially if, as a firm, you have recently made major adjustments. So there are a
+    variety of things to recognize looking forward. And what I hear is really a
+    pervasive wait and see approach as firms consider how to react to an environment
+    that is highly uncertain. And with the... The tariffs quite elevated. 10% overall is
+    very high. That is a large increase. And then of course the ones on China are much
+    more substantial.
+
+[00:04:03] SPEAKER_01
+    You've mentioned that you expect slower growth this year. The Fed has penciled in
+    1.7% for GDP. But given the tit for tat that we're seeing now specifically with
+    China, are the odds growing for a recession or are you growing more concerned that
+    we could see a contraction in growth later this year?
+
+[00:04:20] SPEAKER_00
+    Well, as I mentioned at the outset, higher... the higher the tariffs are, the more
+    the potential slowdown in growth as well as elevation and inflation that one would
+    expect. You know, certainly there are more adverse scenarios that I wouldn't rule
+    out, but my own kind of modal scenario is one of slower growth, not a significant
+    downturn. But there are a number of factors to watch in that context more broadly,
+    in particular, you know, the kind of wait and see approach that I mentioned. I think
+    the financial market movements are something to stay focused on as well. And so, my
+    current outlook, again, is not the more adverse one, but I wouldn't rule it out.
+
+[00:05:09] SPEAKER_01
+    In terms of the outlook for inflation, we stand at 2.8% right now on inflation. And
+    you mentioned in your speech last night that if we had an effective tariff rate of
+    just over 10%, Yeah. then we could see inflation well above 3% this year. However,
+    given that the tariff on China is 145%, JPMorgan's estimating that the effective
+    rate could be as high as north of 25%, so more than double. So could we be looking
+    at inflation of over 5% this year or as high as what we saw during the pandemic?
+
+[00:05:41] SPEAKER_00
+    Well, so there are a number of factors of that. I mean, as I mentioned, the higher
+    they are, the bigger the impact would be, certainly. Boston Fed staff is assessing
+    and estimating what the ranges would be. And in that context, it's really important
+    to take into account the fact that tariffs are applied not just to final goods that
+    are imported in, but also to imported intermediates, which are about 44% or so of
+    those imports. They're much more broad-based than many people realize, and so the
+    breadth of sectors that would be impacted is quite low. And so the estimates that I
+    mentioned when I was at Georgetown yesterday do take all of those factors into
+    account. How long they would take to impact inflation is hard to tell because there
+    are a number of factors, right? Even if the tariff amount, the level of tariffs
+    don't keep moving, how long it takes for firms to adjust to pass through. What I
+    hear when I talk to firms, what we've heard in surveys that we do is that that's
+    likely to take a year or more, perhaps as long as two years. And so the persistence
+    and how much of the increase we would see in 2025 versus perhaps longer than that is
+    a little hard to assess in that standpoint. But I would expect inflation rates well
+    over 3% for 2025 in the current context.
+
+[00:07:12] SPEAKER_01
+    To your point then, you and your colleagues have stressed keeping long-term
+    inflation expectations in check. Yes. And some of your colleagues have said that
+    that raises the bar on rate cuts for later this year. Do you share that assessment?
+    Does that put off the notion of rate cuts?
+
+[00:07:31] SPEAKER_00
+    I do think it's a really important consideration. One of the very important assets
+    that the Federal Reserve has is its credibility. And that is manifested in anchored
+    longer-term inflation expectations. One of the key reasons that the disinflation was
+    not associated with larger downturns that we've seen so far was associated with that
+    anchoring. And so it's something I watch very closely going forward. Many indicators
+    of longer-term inflation expectations are still in the range that we would hope to
+    see. But some of them have been more elevated recently. And so that very much would
+    factor in to my own view. I think it's a very important factor. Thank you. Thank
+    you. And how much confidence I would have in inflation moving down over the longer
+    term, that's what I would need to be looking at to consider additional normalization
+    of policy rates.
+
+[00:08:31] SPEAKER_01
+    So then do you see a scenario where you end up holding rates steady for the entire
+    year?
+
+[00:08:36] SPEAKER_00
+    So I think at this point, my expectation is that we are likely to have to hold for
+    longer than I had before. It may still be appropriate to begin normalizing towards
+    the end of the year, but I would need to see that confidence and anchored inflation
+    expectations at the longer term would be a key part of that determination on my
+    part.
+
+[00:09:03] SPEAKER_01
+    Susan, you mentioned that it could take a couple of years for inflation from tariffs
+    to really filter through our economy. We know that there are going to be tariffs on
+    intermediate goods filtering through our supply chains. How are you thinking about
+    the prolonged effects on that? I think that's a good question. I think that's a good
+    question. How are you thinking about the prolonged effects on inflation?
+
+[00:09:18] SPEAKER_00
+    Yeah, so typically, if you have a tariff put in place and it's maintained over the
+    longer term, I would see that as causing a change in price levels, and it's the
+    adjustment to that new price level that is what gives you the inflation. But if it
+    takes some time for that adjustment to happen, then the persistence of the inflation
+    is going to last for longer. And there are a number of factors in that in terms of
+    how firms do the pass-through, how various other kinds of adjustments are made. But
+    as I've talked to both large and small employers and firms in my district and looked
+    at some of the results of surveys of small businesses, what I'm hearing and we're
+    seeing in those surveys is that many firms expect it to take longer to really factor
+    through what, you know, what's happening. You know, what their own pricing looks
+    like. And so I am rethinking my initial view that it may only take a couple of
+    months if the tariffs were to be kept at a certain level. And then, of course, we
+    know the tariffs have been evolving. And so that can have an impact as well in terms
+    of the persistence.
+
+[00:10:33] SPEAKER_01
+    So do you think that inflation could not just increase for this year, but persist
+    then through 2026?
+
+[00:10:41] SPEAKER_00
+    So you know, I would, it's early in the year. And so. If it takes a year plus, my
+    kind of modal outlook, again, don't know how to factor in continued changes in the
+    tariffs. Would that be that into 2026, we would start to see inflation begin to
+    moderate. At the same time, one of the things I would be looking carefully at was
+    not seeing expectations become unmoored, which would have broader implications for
+    price setting. And that would be more persistent. And that's something that I would
+    take very seriously as I think about policy.
+
+[00:11:21] SPEAKER_01
+    Do you worry about stagflation?
+
+[00:11:24] SPEAKER_00
+    Well, I certainly am concerned about both sides of our mandate. And as I mentioned,
+    my expectation is slower growth combined with higher inflation. And we'd be looking
+    at both sides of that. I think that can be a complicated challenge for policy.
+    Because, you know, with slower growth. If growth slows dramatically, you would want
+    to ease. But with higher elevated inflation, it's really important to maintain the
+    restrictive posture. So how to balance those is certainly something that I think
+    about and is something that we would have to navigate as the economic conditions
+    became clearer.
+
+[00:12:06] SPEAKER_01
+    You mentioned you're watching the financial markets closely. And the Treasury market
+    has been on a wild ride over the past week and a half. What are your takeaways from
+    that? Are there implications for your balance sheet and how that's being managed?
+    Obviously, the runoff has now been slowed down. Could we see changes on account of
+    that? And what would it take for you to intervene in the Treasury market?
+
+[00:12:32] SPEAKER_00
+    Let me say a couple of things about that. Maybe I would start by saying that the
+    markets are continuing to function well. Liquidity has been maintained. That's
+    something. Of course, we're watching very carefully. And we do have tools to
+    intervene if there were concerns in terms of market function or in terms of
+    liquidity. And we are absolutely prepared to move as appropriate in those
+    circumstances. You know, we did slow the pace of runoff recently. And I think that
+    that positions us well to continue normalizing the balance sheet in a steady way.
+    That does not contribute to a stable balance sheet. That does not contribute to a
+    stable balance sheet. That does not contribute to a stable balance sheet. That does
+    not contribute to some of the market changes that we've seen. But again, it's
+    something we'll continue to watch carefully. But I think we're well positioned in
+    that context as we are in terms of the policy stance for monetary policy.
+
+[00:13:30] SPEAKER_01
+    Do you worry that the tariffs could somewhat sully the reputation of the U.S. and
+    hurt foreign demand for U.S. Treasuries? That's been a concern in markets this week.
+
+[00:13:42] SPEAKER_00
+    So there are a variety of things. There are a variety of things. There are a variety
+    of things that could influence, you know, financial flows and demands. And we
+    continue to try to assess how things are evolving. And at this point, it's very
+    difficult to parse out particular pieces of what impacts some of these many
+    considerations could have.
+
+[00:14:04] SPEAKER_01
+    And before we wrap up, you've said that you need to see inflation start to come down
+    before you would normalize policy. The markets are factoring in. Right. And there's
+    a great cut in June. Too soon?
+
+[00:14:17] SPEAKER_00
+    Yeah. So what I would say is I think we're well positioned. We need to look at both
+    sides of the mandate. I would be looking for more confidence that we were back on
+    that disinflation trajectory. You know, of course, unless we are in a more adverse
+    context. Not my baseline. Again, there is quite a bit of strength in some of the
+    underlying fundamentals of the economy. And policy is well positioned to react as
+    well. To react as appropriate.
