@@ -1,28 +1,28 @@
 # Table 2
 
-Table 2 reports two importance measures for five monetary policy announcement
-types:
+Importance of each type of Federal Reserve communication for asset prices.
 
-- Panel A: sum of absolute changes in percentage points.
-- Panel B: mean absolute change per announcement in basis points.
+- Panel A: sum of absolute price changes over the sample, in percentage
+  points.
+- Panel B: mean absolute price change per event, in basis points.
 
-## Outputs
+## Files
 
-- [`table2.csv`](table2.csv): full-precision table.
-- [`table2.md`](table2.md): readable Markdown version.
+- [`table2.csv`](table2.csv): full precision
+- [`table2.md`](table2.md): rounded to two decimals
 
-## How it is generated
+## Construction
 
 ```text
-Data/table2/overtime_sum_variance.csv
-    +
-Data/common/matched/*.csv
-    |
-    v
-Code/table2/run_table2.py
-    |
-    v
-Tables/table2/table2.{csv,md}
+Data/common/matched/*.csv ──► Code/table2/run_table2.py ──► Tables/table2/table2.{csv,md}
+                                                    └──► Data/table2/monthly_abs_change.csv
 ```
 
-The sample is restricted to `2019-01-01` through `2024-07-31`.
+```bash
+python3 Code/table2/run_table2.py
+```
+
+The number of events used in Panel B (61 FOMC announcements, 52 Chair
+speeches, 225 interviews, and 61 Minutes releases) is the same as in
+Table 1. The program also writes the monthly totals used in Figure 2 from
+the same events.

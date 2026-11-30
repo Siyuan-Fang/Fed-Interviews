@@ -1,25 +1,28 @@
 # Table 2 Code
 
-## Script
+| Program | Description |
+|---|---|
+| `run_table2.py` | Computes Table 2 and the monthly totals used by Figure 2 |
 
-`run_table2.py` reads:
+## Usage
 
-- `Data/table2/overtime_sum_variance.csv` for Panel A totals;
-- `Data/common/matched/` for the filtered event counts used in Panel B.
-
-It writes Table 2.
+From the package root:
 
 ```bash
 python3 Code/table2/run_table2.py
 ```
 
+Input: `Data/common/matched/`, restricted to the common sample defined in
+`Code/common/analysis_sample.py`.
+
 Outputs:
 
 - `Tables/table2/table2.csv`
 - `Tables/table2/table2.md`
+- `Data/table2/monthly_abs_change.csv` (input to Figure 2)
 
-## Calculation
+## Definitions
 
-- Panel A: `sum(abs(change)) * 100`, reported in percentage points.
-- Panel B: `sum(abs(change)) / N * 10000`, reported in basis points.
-- Sample filter: `2019-01-01` through `2024-07-31`.
+- Panel A: `sum(abs(change)) * 100`, in percentage points.
+- Panel B: `sum(abs(change)) / N * 10000`, in basis points, where `N` is the
+  number of events of each type.

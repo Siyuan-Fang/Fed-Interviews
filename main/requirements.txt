@@ -1,7 +1,7 @@
 # Python 3.12.2
 # pip install -r requirements.txt
 #
-# Figures 3-6 are MATLAB (R2021b, Optimization Toolbox) and need nothing here.
+# Figures 3–6 use MATLAB R2021b + Optimization Toolbox; their input preparation uses pandas/numpy.
 
 pandas==2.2.2
 numpy==1.26.4

@@ -4,51 +4,32 @@
 from __future__ import annotations
 
 from pathlib import Path
+import sys
 
 import pandas as pd
 
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[2]
-MATCHED_DIR = PACKAGE_ROOT / "Data" / "common" / "matched"
-OVERTIME_PATH = PACKAGE_ROOT / "Data" / "table2" / "overtime_sum_variance.csv"
+MONTHLY_PATH = PACKAGE_ROOT / "Data" / "table2" / "monthly_abs_change.csv"
 OUTPUT_DIR = PACKAGE_ROOT / "Tables" / "table2"
 
-EVENTS = [
-    ("fomc_announcement", "fomc_announcement", "FOMC announcements"),
-    ("baha_powell_79", "baha_powell_79", "Chair speeches"),
-    ("interviews_top100", "interviews_top100", "Interviews (Top 100)"),
-    ("interviews_top200", "interviews_top200", "Interviews (Top 200)"),
-    ("minutes", "minutes_", "Minutes"),
-]
-ASSETS = ["ED2", "ED3", "ED4", "SP500"]
-
-START_DATE = pd.Timestamp("2019-01-01", tz="UTC")
-END_DATE = pd.Timestamp("2024-07-31 23:59:59", tz="UTC")
-
-
-def load_filtered_count(event_key: str, asset: str) -> int:
-    path = MATCHED_DIR / f"{event_key}{asset}.csv"
-    df = pd.read_csv(path)
-    times = pd.to_datetime(df["Publish_Times"], utc=True)
-    changes = pd.to_numeric(df["change"], errors="coerce")
-    mask = (times >= START_DATE) & (times <= END_DATE)
-    return int(changes[mask].notna().sum())
+sys.path.insert(0, str(PACKAGE_ROOT / "Code" / "common"))
+from analysis_sample import ASSETS, EVENTS, SAMPLE_NOTE, build_monthly_totals, load_event_samples
 
 
 def main() -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    overtime = pd.read_csv(OVERTIME_PATH)
+    samples = {event: load_event_samples(event) for event, _ in EVENTS}
+    monthly = build_monthly_totals(samples)
+    monthly.to_csv(MONTHLY_PATH, index=False)
     rows = []
 
-    for event_key, overtime_col, event_label in EVENTS:
+    for event_key, event_label in EVENTS:
         panel_a = {}
         panel_b = {}
         for asset in ASSETS:
-            overtime_subset = overtime[overtime["ED"] == f"{asset}.csv"]
-            sum_abs = pd.to_numeric(
-                overtime_subset[overtime_col], errors="coerce"
-            ).sum()
-            count = load_filtered_count(event_key, asset)
+            sum_abs = monthly.loc[monthly["asset"].eq(asset), event_key].sum()
+            count = len(samples[event_key][asset])
             panel_a[asset] = sum_abs * 100
             panel_b[asset] = sum_abs / count * 10000 if count else float("nan")
 
@@ -67,6 +48,8 @@ def main() -> None:
         "",
         "Panel A is the sum of absolute changes in percentage points.",
         "Panel B is the mean absolute change per announcement in basis points.",
+        "",
+        SAMPLE_NOTE,
         "",
         "| Panel | Event | ED2 | ED3 | ED4 | SP500 |",
         "|:---:|---|---:|---:|---:|---:|",

@@ -1,38 +1,45 @@
 # Figure 5
 
-Figure 5 shows Fed Interviews Top 100 responses to two standardized shocks:
+Responses of TFUT02 and SP500 to the two shocks identified from interviews
+with Federal Reserve officials (224 events), with bands of ±2 asymptotic
+standard errors. The two shocks are interpreted as pure forward guidance and
+information forward guidance.
 
-- Pure forward guidance
-- Information forward guidance
-
-## Output
+## File
 
 - [`figure5_full.png`](figure5_full.png)
 
-The paper crops this full figure into the two shock panels with LaTeX
-`\adjustbox{trim=...}`.
+The file contains both shock panels; the paper displays them as separate
+panels.
 
-## How it is generated
+## Construction
 
-Run in MATLAB from the package root:
+After preparing the inputs (see [`Figures/figure3/README.md`](../figure3/README.md#construction)),
+run in MATLAB from the package root:
 
 ```matlab
 addpath('Code/figure4_6')
 run_figures_4_5_6(5)
 ```
 
-## Inputs
+## Inputs and code
 
-- [`Data/figure4_6/reg_interview_top100_without200402.csv`](../../Data/figure4_6/reg_interview_top100_without200402.csv) — 99 announcement-window observations
+- Data: [`Data/figure3_6/reg_interviews.csv`](../../Data/figure3_6/reg_interviews.csv)
 - Code: [`Code/figure4_6/run_figures_4_5_6.m`](../../Code/figure4_6/run_figures_4_5_6.m),
-  [`Code/figure4_6/private/plot_resp.m`](../../Code/figure4_6/private/plot_resp.m)
-- Shared MATLAB helpers: [`Code/common/matlab/`](../../Code/common/matlab/)
+  [`Code/figure4_6/private/plot_resp.m`](../../Code/figure4_6/private/plot_resp.m),
+  and [`Code/common/matlab/`](../../Code/common/matlab/)
 
-Only the `TFUT02` and `SP500` columns are used, so the model has two shocks.
+## Additional output
 
-## Also written
+- `Data/figure3_6/figure5_maxl.mat`: estimates, Hessian, shocks, and
+  variance decomposition
 
-- `Data/figure4_6/figure5_maxl.mat` — estimated `C`, `W`, `U`, shocks, and variance decomposition
+The optimizer starts from `inv(chol(cov(Y)))`, so the estimation is
+deterministic.
 
-Estimation is deterministic (the starting point is `inv(chol(cov(Y)))` with no
-random perturbation), so repeated runs reproduce the figure exactly.
+## Sample
+
+The common sample contains 225 interviews, broadcast by Bloomberg, CNBC, Fox
+Business, Yahoo Finance, and CNN. The interview of 29 May 2026 is excluded
+because its TFUT02 starting quote is 16 minutes from the window start. See
+`Data/figure3_6/input_readiness.csv`.

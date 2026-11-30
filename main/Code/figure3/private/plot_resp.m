@@ -10,8 +10,9 @@ xxylds = vmaturities(vylds);
 xxnoty = [-0.5 0.5];
 
 xxylds_lab = arrayfun(@(x) sprintf('%dY',x), xxylds, 'UniformOutput', false);
-xxylds_lab(logical(rem(xxylds,1))) = {''};
-xxylds_lab = [{'0'} xxylds_lab];
+for k = find(xxylds < 1)
+    xxylds_lab{k} = sprintf('%dM', round(12*xxylds(k)));
+end
 
 [Ns, Nv] = size(Cm);
 
@@ -35,7 +36,7 @@ for ss = 1:Ns
     plot(xxylds, toplot(1,:), '-b', 'LineWidth', 1.5, 'Marker', '.', 'MarkerSize',14)
     ylim([floor(min(varminmax(vylds,1))) ceil(max(varminmax(vylds,2)))])
     yline(0)
-    xticks([0 xxylds])
+    xticks(xxylds)
     xticklabels(xxylds_lab)
     ylabel('basis points')
     set(gca, 'YGrid', 'on', 'XGrid', 'off')

@@ -5,11 +5,36 @@
 __pycache__/
 *.pyc
 
-# Local raw data should not be committed
+# Licensed raw data (not redistributable)
 Data/*/raw/
 Data/raw/
+Data/common/events/*_eco.xlsx
 
-# LaTeX/editor artifacts that may appear later
+# Private working notes, never publish
+INTERNAL_NOTES.md
+trace_table.md
+todo_fang.md
+
+# Exploratory analyses not part of the replication package
+Code/r1/
+Code/r3/
+Code/r5/
+Code/r8/
+Code/interview_expectations/
+Data/r5/
+Data/r8/
+
+# Archival inputs and outputs not used by the current pipeline
+Data/figure3/
+Data/figure4_6/
+Data/common/events/backup/
+Data/common/matched/interviews_top100*
+Data/common/matched/interviews_top200*
+Data/common/matched/bloomberg_surprise.zip
+Data/table3/*_interviews_top100.csv
+Data/table3/*_interviews_top200.csv
+
+# LaTeX/editor artifacts
 *.aux
 *.bbl
 *.blg
@@ -20,6 +45,3 @@ Data/raw/
 *.fls
 *.xdv
 .idea/
-
-# Internal working notes, never publish
-INTERNAL_NOTES.md

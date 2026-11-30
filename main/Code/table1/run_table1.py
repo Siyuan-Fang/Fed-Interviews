@@ -2,29 +2,18 @@
 """Generate Table 1 summary statistics from the committed matched files."""
 
 from pathlib import Path
+import sys
 
 import pandas as pd
 
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[2]
-MATCHED_DIR = PACKAGE_ROOT / "Data" / "common" / "matched"
 OUTPUT_DIR = PACKAGE_ROOT / "Tables" / "table1"
 
-EVENTS = [
-    ("fomc_announcement", "FOMC announcements"),
-    ("baha_powell_79", "Chair speeches"),
-    ("interviews_top100", "Interviews (Top 100)"),
-    ("interviews_top200", "Interviews (Top 200)"),
-    ("minutes", "Minutes"),
-]
+sys.path.insert(0, str(PACKAGE_ROOT / "Code" / "common"))
+from analysis_sample import EVENTS, SAMPLE_NOTE, load_event_samples
 ASSETS = ["ED2", "ED4", "SP500"]
 METRICS = ["std", "min", "max", "mean"]
-
-
-def read_changes(event_key: str, asset: str) -> pd.Series:
-    path = MATCHED_DIR / f"{event_key}{asset}.csv"
-    df = pd.read_csv(path)
-    return pd.to_numeric(df["change"], errors="coerce").dropna() * 10000
 
 
 def main() -> None:
@@ -32,9 +21,10 @@ def main() -> None:
     event_keys = [key for key, _ in EVENTS]
     event_labels = [label for _, label in EVENTS]
 
+    samples = {event: load_event_samples(event) for event in event_keys}
     data = {
         event_key: {
-            asset: read_changes(event_key, asset)
+            asset: samples[event_key][asset]["change"] * 10000
             for asset in ASSETS
         }
         for event_key in event_keys
@@ -62,6 +52,8 @@ def main() -> None:
         "# Table 1",
         "",
         "Interest rates are in basis points. SP500 is 10000 times the log change.",
+        "",
+        SAMPLE_NOTE,
         "",
         "| Metric | Asset | " + " | ".join(event_labels) + " |",
         "|---|:---|" + "---:|" * len(event_labels),

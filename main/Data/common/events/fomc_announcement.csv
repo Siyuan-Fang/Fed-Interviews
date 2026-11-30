@@ -1,47 +1,64 @@
 Time,Country,Impact,Event
-2019-1-31 03:30:00,United States of America,3,FOMC Press conference
-2019-3-21 02:30:00,United States of America,3,FOMC Press Conference
-2019-5-2 02:30:00,United States of America,3,FOMC Press Conference
-2019-6-20 02:30:00,United States of America,3,FOMC Press Conference
-2019-8-1 02:30:00,United States of America,3,FOMC Press Conference
-2019-9-19 02:30:00,United States of America,3,FOMC Press Conference
-2019-10-31 02:30:00,United States of America,3,FOMC Press Conference
-2019-12-12 03:30:00,United States of America,3,FOMC Press Conference
-2020-1-30 03:30:00,United States of America,3,FOMC Press Conference
-2020-3-4 00:00:00,United States of America,3,FOMC Press Conference
-2020-4-30 02:30:00,United States of America,3,FOMC Press Conference
-2020-6-11 02:30:00,United States of America,3,FOMC Press Conference
-2020-7-30 02:30:00,United States of America,3,FOMC Press Conference
-2020-9-17 02:30:00,United States of America,3,FOMC Press Conference
-2020-11-6 03:30:00,United States of America,3,FOMC Press Conference
-2020-12-17 03:30:00,United States of America,3,FOMC Press Conference
-2021-1-28 03:30:00,United States of America,3,FOMC Press Conference
-2021-3-18 02:30:00,United States of America,3,FOMC Press Conference
-2021-4-29 02:30:00,United States of America,3,FOMC Press Conference
-2021-6-17 02:30:00,United States of America,3,FOMC Press Conference
-2021-7-29 02:30:00,United States of America,3,FOMC Press Conference
-2021-9-23 02:30:00,United States of America,3,FOMC Press Conference
-2021-11-4 02:30:00,United States of America,3,FOMC Press Conference
-2021-12-16 03:30:00,United States of America,3,FOMC Press Conference
-2022-1-27 03:30:00,United States of America,3,FOMC Press Conference
-2022-3-17 02:30:00,United States of America,3,FOMC Press Conference
-2022-5-5 02:30:00,United States of America,3,FOMC Press Conference
-2022-6-16 02:30:00,United States of America,3,FOMC Press Conference
-2022-7-28 02:30:00,United States of America,3,FOMC Press Conference
-2022-9-22 02:30:00,United States of America,3,FOMC Press Conference
-2022-11-3 02:30:00,United States of America,3,FOMC Press Conference
-2022-12-15 03:30:00,United States of America,3,FOMC Press Conference
-2023-2-2 03:30:00,United States of America,3,FOMC Press Conference
-2023-3-23 02:30:00,United States of America,3,FOMC Press Conference
-2023-5-4 02:30:00,United States of America,3,FOMC Press Conference
-2023-6-15 02:30:00,United States of America,3,FOMC Press Conference
-2023-7-27 02:30:00,United States of America,3,FOMC Press Conference
-2023-9-21 02:30:00,United States of America,3,FOMC Press Conference
-2023-11-2 02:30:00,United States of America,3,FOMC Press Conference
-2023-12-14 03:30:00,United States of America,3,FOMC Press Conference
-2024-2-1 03:30:00,United States of America,3,FOMC Press Conference
-2024-3-21 02:30:00,United States of America,3,FOMC Press Conference
-2024-5-2 02:30:00,United States of America,3,FOMC Press Conference
-2024-6-13 02:30:00,United States of America,3,FOMC Press Conference
-2024-8-1 02:30:00,United States of America,3,FOMC Press Conference
-2024-9-19 02:30:00,United States of America,3,FOMC Press Conference
+2019-01-30 14:00:00-05:00,United States of America,3,Fomc Announcement
+2019-03-20 14:00:00-04:00,United States of America,3,Fomc Announcement
+2019-05-01 14:00:00-04:00,United States of America,3,Fomc Announcement
+2019-06-19 14:00:00-04:00,United States of America,3,Fomc Announcement
+2019-07-31 14:00:00-04:00,United States of America,3,Fomc Announcement
+2019-09-18 14:00:00-04:00,United States of America,3,Fomc Announcement
+2019-10-30 14:00:00-04:00,United States of America,3,Fomc Announcement
+2019-12-11 14:00:00-05:00,United States of America,3,Fomc Announcement
+2020-01-29 14:00:00-05:00,United States of America,3,Fomc Announcement
+2020-03-03 11:00:00-05:00,United States of America,3,Fomc Announcement
+2020-04-29 14:00:00-04:00,United States of America,3,Fomc Announcement
+2020-06-10 14:00:00-04:00,United States of America,3,Fomc Announcement
+2020-07-29 14:00:00-04:00,United States of America,3,Fomc Announcement
+2020-09-16 14:00:00-04:00,United States of America,3,Fomc Announcement
+2020-11-05 14:00:00-05:00,United States of America,3,Fomc Announcement
+2020-12-16 14:00:00-05:00,United States of America,3,Fomc Announcement
+2021-01-27 14:00:00-05:00,United States of America,3,Fomc Announcement
+2021-03-17 14:00:00-04:00,United States of America,3,Fomc Announcement
+2021-04-28 14:00:00-04:00,United States of America,3,Fomc Announcement
+2021-06-16 14:00:00-04:00,United States of America,3,Fomc Announcement
+2021-07-28 14:00:00-04:00,United States of America,3,Fomc Announcement
+2021-09-22 14:00:00-04:00,United States of America,3,Fomc Announcement
+2021-11-03 14:00:00-04:00,United States of America,3,Fomc Announcement
+2021-12-15 14:00:00-05:00,United States of America,3,Fomc Announcement
+2022-01-26 14:00:00-05:00,United States of America,3,Fomc Announcement
+2022-03-16 14:00:00-04:00,United States of America,3,Fomc Announcement
+2022-05-04 14:00:00-04:00,United States of America,3,Fomc Announcement
+2022-06-15 14:00:00-04:00,United States of America,3,Fomc Announcement
+2022-07-27 14:00:00-04:00,United States of America,3,Fomc Announcement
+2022-09-21 14:00:00-04:00,United States of America,3,Fomc Announcement
+2022-11-02 14:00:00-04:00,United States of America,3,Fomc Announcement
+2022-12-14 14:00:00-05:00,United States of America,3,Fomc Announcement
+2023-02-01 14:00:00-05:00,United States of America,3,Fomc Announcement
+2023-03-22 14:00:00-04:00,United States of America,3,Fomc Announcement
+2023-05-03 14:00:00-04:00,United States of America,3,Fomc Announcement
+2023-06-14 14:00:00-04:00,United States of America,3,Fomc Announcement
+2023-07-26 14:00:00-04:00,United States of America,3,Fomc Announcement
+2023-09-20 14:00:00-04:00,United States of America,3,Fomc Announcement
+2023-11-01 14:00:00-04:00,United States of America,3,Fomc Announcement
+2023-12-13 14:00:00-05:00,United States of America,3,Fomc Announcement
+2024-01-31 14:00:00-05:00,United States of America,3,Fomc Announcement
+2024-03-20 14:00:00-04:00,United States of America,3,Fomc Announcement
+2024-05-01 14:00:00-04:00,United States of America,3,Fomc Announcement
+2024-06-12 14:00:00-04:00,United States of America,3,Fomc Announcement
+2024-07-31 14:00:00-04:00,United States of America,3,Fomc Announcement
+2024-09-18 14:00:00-04:00,United States of America,3,Fomc Announcement
+2024-11-07 14:00:00-05:00,United States of America,3,Fomc Announcement
+2024-12-18 14:00:00-05:00,United States of America,3,Fomc Announcement
+2025-01-29 14:00:00-05:00,United States of America,3,Fomc Announcement
+2025-03-19 14:00:00-04:00,United States of America,3,Fomc Announcement
+2025-05-07 14:00:00-04:00,United States of America,3,Fomc Announcement
+2025-06-18 14:00:00-04:00,United States of America,3,Fomc Announcement
+2025-07-30 14:00:00-04:00,United States of America,3,Fomc Announcement
+2025-09-17 14:00:00-04:00,United States of America,3,Fomc Announcement
+2025-10-29 14:00:00-04:00,United States of America,3,Fomc Announcement
+2025-12-10 14:00:00-05:00,United States of America,3,Fomc Announcement
+2026-01-28 14:00:00-05:00,United States of America,3,Fomc Announcement
+2026-03-18 14:00:00-04:00,United States of America,3,Fomc Announcement
+2026-04-29 14:00:00-04:00,United States of America,3,Fomc Announcement
+2026-06-17 14:00:00-04:00,United States of America,3,Fomc Announcement
+2026-07-29 14:00:00-04:00,United States of America,3,Fomc Announcement
+2026-09-16 14:00:00-04:00,United States of America,3,Fomc Announcement
+2026-10-28 14:00:00-04:00,United States of America,3,Fomc Announcement

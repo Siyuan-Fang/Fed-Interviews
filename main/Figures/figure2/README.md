@@ -1,20 +1,24 @@
 # Figure 2
 
-Figure 2 shows six-month trailing rolling sums of absolute asset-price changes
-around five monetary policy announcement types.
+Six-month trailing sums of absolute price changes in ED2, ED3, ED4, and
+SP500 around FOMC announcements, Fed Chair speeches, interviews with Federal
+Reserve officials, and FOMC Minutes releases.
 
-## Output
+## File
 
 - [`figure2.png`](figure2.png)
 
-## How it is generated
+## Construction
 
 ```bash
-python Code/figure2/run_figure2.py
+python3 Code/table2/run_table2.py     # writes the input file
+python3 Code/figure2/run_figure2.py
 ```
 
-Input:
+Input: `Data/table2/monthly_abs_change.csv`, which contains monthly sums
+of absolute log price changes for the common sample (see
+[`Data/table2/README.md`](../../Data/table2/README.md)).
 
-```text
-Data/table2/overtime_sum_variance.csv
-```
+Values are in log-change units. The first value is plotted for June 2019,
+the first month with six months of data. The last month, November 2026,
+includes events through 18 November.

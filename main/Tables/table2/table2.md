@@ -3,15 +3,15 @@
 Panel A is the sum of absolute changes in percentage points.
 Panel B is the mean absolute change per announcement in basis points.
 
+January 2019–18 November 2026 (UTC). Only common events across ED2, ED3, ED4, and SP500 are retained; both endpoint quote gaps must be at most 5 minutes.
+
 | Panel | Event | ED2 | ED3 | ED4 | SP500 |
 |:---:|---|---:|---:|---:|---:|
-| A | FOMC announcements | 1.10 | 1.58 | 1.18 | 20.12 |
-| B | FOMC announcements | 2.45 | 3.51 | 2.62 | 44.72 |
-| A | Chair speeches | 0.92 | 1.26 | 1.08 | 27.41 |
-| B | Chair speeches | 1.17 | 1.59 | 1.37 | 34.69 |
-| A | Interviews (Top 100) | 1.11 | 1.54 | 1.19 | 28.45 |
-| B | Interviews (Top 100) | 1.11 | 1.54 | 1.19 | 28.45 |
-| A | Interviews (Top 200) | 1.76 | 2.45 | 2.02 | 58.24 |
-| B | Interviews (Top 200) | 0.88 | 1.23 | 1.02 | 29.27 |
-| A | Minutes | 0.36 | 0.49 | 0.58 | 11.37 |
-| B | Minutes | 0.81 | 1.09 | 1.29 | 25.26 |
+| A | FOMC announcements | 1.52 | 2.15 | 2.03 | 18.70 |
+| B | FOMC announcements | 2.48 | 3.53 | 3.32 | 30.66 |
+| A | Chair speeches | 0.77 | 1.08 | 1.23 | 19.56 |
+| B | Chair speeches | 1.49 | 2.08 | 2.36 | 37.62 |
+| A | Interviews | 2.20 | 3.66 | 4.41 | 52.84 |
+| B | Interviews | 0.98 | 1.63 | 1.96 | 23.49 |
+| A | Minutes | 0.49 | 0.63 | 0.62 | 13.92 |
+| B | Minutes | 0.81 | 1.04 | 1.01 | 22.83 |

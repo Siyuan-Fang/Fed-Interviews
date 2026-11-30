@@ -3,10 +3,11 @@
 Coefficients and HC0 standard errors are reported in basis points per
 one-standard-deviation forward-guidance factor.
 
-| Event | ED2 | ED3 | ED4 | SP500 |
-|---|---:|---:|---:|---:|
-| FOMC announcements | 4.40<br>(0.65) | 5.39<br>(0.31) | 3.28<br>(0.96) | 37.40<br>(7.17) |
-| Chair speeches | 1.87<br>(0.20) | 2.77<br>(0.14) | 2.30<br>(0.39) | 15.41<br>(7.23) |
-| Interviews (Top 100) | 1.91<br>(0.10) | 2.38<br>(0.08) | 1.84<br>(0.13) | -3.62<br>(4.40) |
-| Interviews (Top 200) | 1.51<br>(0.10) | 1.97<br>(0.05) | 1.58<br>(0.13) | -3.74<br>(3.41) |
-| Minutes | 1.17<br>(0.14) | 1.57<br>(0.10) | 1.11<br>(0.23) | 6.97<br>(6.39) |
+January 2019–18 November 2026 (UTC). Only common events across ED2, ED3, ED4, and SP500 are retained; both endpoint quote gaps must be at most 5 minutes.
+
+| Event | N | ED2 | ED3 | ED4 | SP500 |
+|---|---:|---:|---:|---:|---:|
+| FOMC announcements | 61 | 3.65<br>(0.29) | 5.11<br>(0.21) | 4.39<br>(0.52) | 21.04<br>(4.71) |
+| Chair speeches | 52 | 2.30<br>(0.24) | 3.46<br>(0.06) | 3.73<br>(0.39) | 7.80<br>(8.67) |
+| Interviews | 225 | 2.01<br>(0.08) | 3.29<br>(0.04) | 3.38<br>(0.17) | 2.09<br>(2.65) |
+| Minutes | 61 | 1.15<br>(0.07) | 1.60<br>(0.07) | 1.64<br>(0.12) | -1.63<br>(8.13) |

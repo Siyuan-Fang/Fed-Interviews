@@ -56,15 +56,27 @@ for ss = 1:Ns
     nexttile(yldspan)
     toplot = [Cm(ss,vylds); Cl(ss,vylds); Cu(ss,vylds)];
     hold on
-    fill([xxylds fliplr(xxylds)], [toplot(2,:) fliplr(toplot(3,:))], [0.7, 0.8, 1], 'EdgeColor', 'none')
-    plot(xxylds, toplot(1,:), '-b', 'LineWidth', 1.5, 'Marker', '.', 'MarkerSize',14)
+    if numel(xxylds) == 1
+        errorbar(xxylds, toplot(1,:), toplot(1,:)-toplot(2,:), ...
+            toplot(3,:)-toplot(1,:), '.b', 'LineWidth', 1.5, ...
+            'MarkerSize', 14, 'CapSize', 10)
+    else
+        fill([xxylds fliplr(xxylds)], [toplot(2,:) fliplr(toplot(3,:))], [0.7, 0.8, 1], 'EdgeColor', 'none')
+        plot(xxylds, toplot(1,:), '-b', 'LineWidth', 1.5, 'Marker', '.', 'MarkerSize',14)
+    end
     ylim([floor(min(opt.varminmax(vylds,1))) ceil(max(opt.varminmax(vylds,2)))])
     yline(0)
     xticks([0 xxylds])
     xticklabels(xxylds_lab)
     ylabel('basis points')
     set(gca, 'YGrid', 'on', 'XGrid', 'off')
-    if ss==1 && opt.showTitles, title('yield curve'), end
+    if ss==1 && opt.showTitles
+        if numel(vylds) == 1
+            title(opt.variableNames(vylds), 'Interpreter', 'none')
+        else
+            title('yield curve')
+        end
+    end
     % plot the other variables
     for ivv = 1:Nnoty
         vv = vnoty(ivv);

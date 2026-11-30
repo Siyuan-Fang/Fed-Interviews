@@ -1,135 +1,210 @@
-# Replication Package
+# Replication Package for "[Paper Title]"
 
-This is the replication package for the paper. It is organized around the
-paper's tables and figures, so each output traces back to the code and data
-that produced it. [`trace_table.md`](trace_table.md) maps every output to its
-code and inputs.
+[Author 1], [Author 2], and [Author 3]
 
-It covers Tables 1–3 Panel A and Figures 1–6.
+[Journal, Year. DOI: to be added.]
 
-## Directory layout
+## Overview
 
-```text
-main/
-├── README.md
-├── trace_table.md
-├── requirements.txt
-├── Code/
-│   ├── README.md
-│   ├── common/matlab/
-│   ├── table1/
-│   ├── table2/
-│   ├── table3/
-│   ├── figure1/
-│   ├── figure2/
-│   ├── figure3/
-│   └── figure4_6/
-├── Data/
-│   ├── README.md
-│   ├── common/
-│   ├── figure3/
-│   ├── figure4_6/
-│   ├── table2/
-│   └── table3/
-├── Tables/
-│   ├── README.md
-│   ├── table1/
-│   ├── table2/
-│   └── table3/
-└── Figures/
-    ├── README.md
-    ├── figure1/
-    ├── figure2/
-    ├── figure3/
-    ├── figure4/
-    ├── figure5/
-    └── figure6/
-```
+This package reproduces Tables 1–3 (Panel A) and Figures 1–6 of the paper.
+The empirical analysis measures high-frequency asset-price responses around
+four types of Federal Reserve communication: FOMC announcements, Fed Chair
+speeches, interviews with Federal Reserve officials, and FOMC Minutes.
 
-Each table or figure gets a stable identifier, for example `table1` or
-`figure3`. Its code lives in `Code/<id>/`, and its output in `Tables/<id>/` or
-`Figures/<id>/`. Shared inputs live in `Data/common/`; table-specific inputs
-live in `Data/<id>/`.
+The package is organized by output. Each table or figure has a stable
+identifier (for example `table1` or `figure3`), and its code, data, and
+output are stored under `Code/<id>/`, `Data/<id>/`, and `Tables/<id>/` or
+`Figures/<id>/`. Inputs used by more than one output are stored under
+`Data/common/` and `Code/common/`.
 
-## How to add a new table or figure
+Tables 1–3 and Figures 1–2 are produced in Python. Figures 3–6 are estimated
+in MATLAB from inputs prepared in Python. Every table and figure can be
+reproduced from the intraday event-window data included in
+`Data/common/matched/`. The raw minute-level futures data are needed only
+to rebuild those event-window files (step 0 below).
 
-1. Add a row to [`trace_table.md`](trace_table.md).
-2. Create `Code/<id>/`, and either `Tables/<id>/` or `Figures/<id>/`. Only add
-   `Data/<id>/` for data that is not shared.
-3. Number scripts in execution order: `01_...`, `02_...`.
-4. Keep shared input data under `Data/common/` and table-specific input data
-   under `Data/<id>/`.
-5. Document raw upstream files and external data sources in `Data/common/README.md`
-   or `Data/<id>/README.md`.
-6. Record the output and its provenance in `Tables/<id>/README.md` or `Figures/<id>/README.md`.
+## Data Availability and Provenance Statements
 
-## Requirements
+### Statement about rights
 
-Python 3.12 with the packages in [`requirements.txt`](requirements.txt):
+[To be completed by the authors: confirm that the authors have legitimate
+access to all data used in this manuscript and state whether each data
+source may be redistributed in this package.]
+
+### Summary of availability
+
+- Some data **cannot be made** publicly available. The raw minute-level
+  futures data are licensed commercial data and are not included.
+- All derived data needed to reproduce the tables and figures **are**
+  included.
+
+### Data sources
+
+| Data | Source | Provided | Location |
+|---|---|---|---|
+| Intraday futures, ED2, ED3, ED4 (CME Eurodollar `GE` through 2022, CME 3-Month SOFR `SR3` thereafter) and SP500 (CME E-mini S&P 500 `ES`) | [Vendor to be specified], one-minute OHLCV bars | No | `Data/common/raw/` (not included) |
+| Intraday futures, MP1 (CME `ZQ`), TFUT02 (CBOT `ZT`), TFUT10 (CBOT `ZN`) | Databento, dataset `GLBX.MDP3`, schema `ohlcv-1m` | No | `Data/common/raw/` (not included) |
+| FOMC announcement, Chair speech, and Minutes calendars | [Source to be specified] | Yes | `Data/common/events/` |
+| Interviews with Federal Reserve officials | Bloomberg ECO calendar export, extended by the authors | Yes | `Data/common/events/` |
+| Macroeconomic release times | BLS, BEA, and MNI/ISM-Chicago release schedules | Yes | `Data/common/auxiliary/` |
+| Event-window prices and log changes | Constructed from the sources above | Yes | `Data/common/matched/` |
+
+See [`Data/common/README.md`](Data/common/README.md) and
+[`Data/common/auxiliary/figure_sources.md`](Data/common/auxiliary/figure_sources.md)
+for detailed descriptions of each source, the time conventions, and the
+construction of the event windows. File hashes, row counts, and time
+coverage of the raw MP1 and Treasury futures files are recorded in
+[`Data/common/auxiliary/figure_raw_manifest.csv`](Data/common/auxiliary/figure_raw_manifest.csv)
+and
+[`Data/common/auxiliary/figure_raw_extension_manifest.csv`](Data/common/auxiliary/figure_raw_extension_manifest.csv).
+
+### Sample
+
+The sample runs from 1 January 2019 through 18 November 2026 (UTC). An event
+is retained only if ED2, ED3, ED4, and SP500 all have a finite price change
+and both matched quotes are within 5 minutes of the window endpoints. The
+resulting sample contains 61 FOMC announcements, 52 Chair speeches, 225
+interviews, and 61 Minutes releases. The same sample is used in every table
+and figure; [Notes on the sample](#notes-on-the-sample) lists the
+model-specific restrictions applied in Figures 3–6.
+
+## Computational Requirements
+
+### Software
+
+- Python 3.12 with the packages pinned in [`requirements.txt`](requirements.txt):
+  pandas 2.2.2, numpy 1.26.4, statsmodels 0.14.2, and matplotlib 3.8.4.
+- MATLAB R2021b with the Optimization Toolbox (`fminunc`, `fmincon`), for
+  Figures 3–6.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Figures 3–6 additionally require MATLAB (verified on R2021b) with the
-Optimization Toolbox.
+### Randomness
 
-## Quick start for Table 1
+Figure 3 draws a random starting value for the optimizer. The seed is set in
+`Code/figure3/run_figure3.m` with `rng(seed, "twister")`, and the default
+seed is `0`. All other programs are deterministic.
 
-To regenerate the matched inputs and recompute Table 1:
+### Hardware and runtime
+
+[To be completed: machine used for the reference run and approximate
+runtime of each step.] Rebuilding the event-window data from the raw futures
+files (step 0) reads approximately 1 GB of minute-level data.
+
+## Description of Programs
+
+| Directory | Language | Description |
+|---|---|---|
+| [`Code/common/`](Code/common/) | Python, MATLAB | Common sample selection, Figure 3–6 input preparation, and shared MATLAB likelihood routines |
+| [`Code/table1/`](Code/table1/) | Python | Event-window matching from raw futures data; Table 1 |
+| [`Code/table2/`](Code/table2/) | Python | Table 2 and the monthly totals used by Figure 2 |
+| [`Code/table3/`](Code/table3/) | Python | Regression inputs, forward-guidance factors, and Table 3 Panel A |
+| [`Code/figure1/`](Code/figure1/) | Python | Figure 1 |
+| [`Code/figure2/`](Code/figure2/) | Python | Figure 2 |
+| [`Code/figure3/`](Code/figure3/) | MATLAB | Estimation and plotting for Figure 3 |
+| [`Code/figure4_6/`](Code/figure4_6/) | MATLAB | Estimation and plotting for Figures 4, 5, and 6 |
+
+All programs resolve paths relative to the package root and contain no
+machine-specific paths. Details are in [`Code/README.md`](Code/README.md).
+
+## Instructions to Replicators
+
+Run all commands from the package root (the directory containing this file).
+
+**Step 0 (optional): rebuild the event-window data.** This step requires the
+raw futures files in `Data/common/raw/` (see [`Data/README.md`](Data/README.md)).
+It overwrites `Data/common/matched/`.
 
 ```bash
-python3 Code/table1/generate_matched.py
+python3 Code/table1/generate_matched.py --assets ED2 ED3 ED4 SP500 MP1 TFUT02 TFUT10
+```
+
+**Step 1: tables and Figures 1–2.** Table 2 must be run before Figure 2, and
+the first Table 3 script must be run before step 2.
+
+```bash
 python3 Code/table1/run_table1.py
-```
-
-If the matched inputs already exist, only the second command is required.
-
-## Quick start for Table 2
-
-```bash
 python3 Code/table2/run_table2.py
-```
-
-## Quick start for Table 3 Panel A
-
-```bash
 python3 Code/table3/01_prepare_reg_inputs.py
 python3 Code/table3/02_build_forward_guidance.py
 python3 Code/table3/03_estimate_table3_panel_a.py
-```
-
-## Quick start for Figure 1
-
-```bash
 python3 Code/figure1/run_figure1.py
-```
-
-## Quick start for Figure 2
-
-```bash
 python3 Code/figure2/run_figure2.py
 ```
 
-## Quick start for Figure 3
+**Step 2: prepare inputs for Figures 3–6.**
 
-Run in MATLAB from the package root:
-
-```matlab
-addpath('Code/figure3')
-run_figure3
+```bash
+python3 Code/common/prepare_figure_inputs.py --mp1-gap-policy nearest
 ```
 
-## Quick start for Figures 4–6
-
-Run in MATLAB from the package root:
+**Step 3: estimate and plot Figures 3–6** in MATLAB, from the package root:
 
 ```matlab
-addpath('Code/figure4_6')
-run_figures_4_5_6(4)
+addpath('Code/figure3');   run_figure3
+addpath('Code/figure4_6'); run_figures_4_5_6(4)
 run_figures_4_5_6(5)
 run_figures_4_5_6(6)
 ```
 
-Figures 3–6 were developed and verified on MATLAB R2021b and require the
-Optimization Toolbox.
+## List of Tables and Figures
+
+| Output | Program(s) | Input data | Output file(s) |
+|---|---|---|---|
+| Table 1 | `Code/table1/run_table1.py` | `Data/common/matched/` | `Tables/table1/` |
+| Table 2 | `Code/table2/run_table2.py` | `Data/common/matched/` | `Tables/table2/`, `Data/table2/monthly_abs_change.csv` |
+| Table 3, Panel A | `Code/table3/01_prepare_reg_inputs.py`, `02_build_forward_guidance.py`, `03_estimate_table3_panel_a.py` | `Data/common/matched/` | `Tables/table3/`, `Data/table3/` |
+| Figure 1 | `Code/figure1/run_figure1.py` | `Data/common/matched/` | `Figures/figure1/figure1.png` |
+| Figure 2 | `Code/figure2/run_figure2.py` | `Data/table2/monthly_abs_change.csv` | `Figures/figure2/figure2.png` |
+| Figure 3 | `Code/common/prepare_figure_inputs.py`, `Code/figure3/run_figure3.m` | `Data/figure3_6/reg_fomc_announcement.csv` | `Figures/figure3/figure3_full.{png,pdf}` |
+| Figure 4 | `Code/common/prepare_figure_inputs.py`, `Code/figure4_6/run_figures_4_5_6.m` (argument 4) | `Data/figure3_6/reg_chair_speeches.csv` | `Figures/figure4/figure4_full.png` |
+| Figure 5 | `Code/common/prepare_figure_inputs.py`, `Code/figure4_6/run_figures_4_5_6.m` (argument 5) | `Data/figure3_6/reg_interviews.csv` | `Figures/figure5/figure5_full.png` |
+| Figure 6 | `Code/common/prepare_figure_inputs.py`, `Code/figure4_6/run_figures_4_5_6.m` (argument 6) | `Data/figure3_6/reg_minutes.csv` | `Figures/figure6/figure6_full.png` |
+
+All tables and figures use the common sample selected by
+`Code/common/analysis_sample.py`. Each output directory contains a
+`README.md` describing the output and how it is generated.
+
+## Notes on the sample
+
+- **Figure 3** uses MP1 in addition to the four base assets. MP1 is matched
+  to the nearest available quote without the 5-minute restriction, which
+  affects 25 of the 61 FOMC announcements (maximum endpoint gap: 56 minutes).
+  This choice does not affect any other table or figure.
+- **Figure 5** uses 224 of the 225 interviews. One interview (29 May 2026)
+  is excluded because its TFUT02 starting quote is 16 minutes from the
+  window endpoint.
+- The actual quote times, endpoint gaps, and model eligibility of every event
+  are reported in `Data/figure3_6/input_readiness.csv`.
+
+## Directory Structure
+
+```text
+.
+├── README.md
+├── requirements.txt
+├── Code/
+│   ├── common/          shared Python and MATLAB code
+│   ├── table1/  table2/  table3/
+│   ├── figure1/ figure2/
+│   ├── figure3/         MATLAB
+│   └── figure4_6/       MATLAB
+├── Data/
+│   ├── common/          event calendars, event-window data, auxiliary data
+│   ├── table2/  table3/
+│   └── figure3_6/       inputs and estimates for Figures 3–6
+├── Tables/
+│   └── table1/  table2/  table3/
+└── Figures/
+    └── figure1/ … figure6/
+```
+
+## Citation
+
+[To be added.]
+
+## License
+
+[To be added: license for the code and for the included data.]

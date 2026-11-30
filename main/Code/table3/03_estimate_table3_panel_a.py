@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import sys
 
 import numpy as np
 import pandas as pd
@@ -12,15 +13,9 @@ import pandas as pd
 PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PACKAGE_ROOT / "Data" / "table3"
 OUTPUT_DIR = PACKAGE_ROOT / "Tables" / "table3"
-
-EVENTS = [
-    ("fomc_announcement", "FOMC announcements"),
-    ("baha_powell_79", "Chair speeches"),
-    ("interviews_top100", "Interviews (Top 100)"),
-    ("interviews_top200", "Interviews (Top 200)"),
-    ("minutes", "Minutes"),
-]
-ASSETS = ["ED2", "ED3", "ED4", "SP500"]
+sys.path.insert(0, str(PACKAGE_ROOT / "Code" / "common"))
+from analysis_sample import ASSETS, EVENTS, SAMPLE_NOTE
+EVENT_KEYS = ["event_time_utc", "title"]
 
 
 def ols_hc0(y: np.ndarray, factor: np.ndarray) -> tuple[float, float]:
@@ -39,7 +34,16 @@ def main() -> None:
 
     for event_key, event_label in EVENTS:
         data = pd.read_csv(DATA_DIR / f"reg_{event_key}.csv")
-        factor = pd.read_csv(DATA_DIR / f"factor_{event_key}.csv")["factor"].to_numpy()
+        factors = pd.read_csv(DATA_DIR / f"factor_{event_key}.csv")
+        data = data.merge(
+            factors[EVENT_KEYS + ["factor"]],
+            on=EVENT_KEYS, how="outer", validate="one_to_one", indicator=True,
+        )
+        if not data["_merge"].eq("both").all():
+            raise ValueError(f"Factor and regression event identities differ for {event_key}")
+        if not np.isfinite(data[ASSETS + ["factor"]].to_numpy(dtype=float)).all():
+            raise ValueError(f"Nonfinite regression data for {event_key}")
+        factor = data["factor"].to_numpy(dtype=float)
 
         for asset in ASSETS:
             values = data[asset].to_numpy(dtype=float)
@@ -48,6 +52,7 @@ def main() -> None:
                 {
                     "event": event_label,
                     "asset": asset,
+                    "nobs": len(data),
                     "coefficient": coefficient * 10000,
                     "standard_error": standard_error * 10000,
                 }
@@ -62,8 +67,10 @@ def main() -> None:
         "Coefficients and HC0 standard errors are reported in basis points per",
         "one-standard-deviation forward-guidance factor.",
         "",
-        "| Event | ED2 | ED3 | ED4 | SP500 |",
-        "|---|---:|---:|---:|---:|",
+        SAMPLE_NOTE,
+        "",
+        "| Event | N | ED2 | ED3 | ED4 | SP500 |",
+        "|---|---:|---:|---:|---:|---:|",
     ]
     for event_key, event_label in EVENTS:
         cells = []
@@ -74,7 +81,8 @@ def main() -> None:
             cells.append(
                 f"{row['coefficient']:.2f}<br>({row['standard_error']:.2f})"
             )
-        md_lines.append(f"| {event_label} | " + " | ".join(cells) + " |")
+        count = int(table.loc[table["event"] == event_label, "nobs"].iloc[0])
+        md_lines.append(f"| {event_label} | {count} | " + " | ".join(cells) + " |")
 
     (OUTPUT_DIR / "table3_panel_a.md").write_text(
         "\n".join(md_lines) + "\n", encoding="utf-8"

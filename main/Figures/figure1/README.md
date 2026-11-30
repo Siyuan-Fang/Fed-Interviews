@@ -1,21 +1,22 @@
 # Figure 1
 
-Figure 1 shows histograms of high-frequency responses for FOMC announcements,
-Fed Chair speeches, and Fed Presidents interviews (Top 100) for ED2, ED4, and
-SP500.
+Histograms of high-frequency price changes in ED2, ED4, and SP500 around FOMC
+announcements (61 events), Fed Chair speeches (52), and interviews with
+Federal Reserve officials (225).
 
-## Output
+## File
 
 - [`figure1.png`](figure1.png)
 
-## How it is generated
+## Construction
 
 ```bash
-python Code/figure1/run_figure1.py
+python3 Code/figure1/run_figure1.py
 ```
 
-The figure uses the corrected matched data in:
+Input: `Data/common/matched/`, restricted to the common sample defined in
+`Code/common/analysis_sample.py`.
 
-```text
-Data/common/matched/
-```
+The horizontal axis is 100 times the log price change. Within each row
+(asset), all panels share a symmetric horizontal range that contains every
+observation.

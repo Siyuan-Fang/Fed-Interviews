@@ -23,18 +23,24 @@ scriptDir = fileparts(mfilename("fullpath"));
 packageRoot = fileparts(fileparts(scriptDir));
 addpath(fullfile(packageRoot, "Code", "common", "matlab"));
 
-dataPath = fullfile(packageRoot, "Data", "figure3", "reg_fomc_announcement.csv");
+dataPath = fullfile(packageRoot, "Data", "figure3_6", "reg_fomc_announcement.csv");
 figDir = fullfile(packageRoot, "Figures", "figure3");
-outDir = fullfile(packageRoot, "Data", "figure3");
+outDir = fullfile(packageRoot, "Data", "figure3_6");
 if ~exist(figDir, "dir"), mkdir(figDir); end
 
 tab = readtable(dataPath);
+if ~isdatetime(tab.date)
+    tab.date = datetime(tab.date, "InputFormat", "yyyy-MM-dd");
+end
 tab.date.Format = "uuuu-MM-dd";
 
 fprintf("Data from %s to %s, T=%d\n", tab{1, "date"}, tab{end, "date"}, size(tab, 1));
 
 ynames = {'MP1', 'TFUT02', 'TFUT10', 'SP500'};
 Y = tab{:, ynames};
+if any(~isfinite(Y), "all")
+    error("Figure 3 inputs are incomplete; inspect Data/figure3_6/input_readiness.csv.");
+end
 ymaturities = [1/12 2 10 NaN];
 [T, N] = size(Y);
 
@@ -43,6 +49,9 @@ options = optimoptions("fminunc");
 options.Display = "iter";
 options.MaxFunctionEvaluations = 1e4 * N^2;
 options.OptimalityTolerance = 1e-8;
+options.FunctionTolerance = 1e-12;
+options.StepTolerance = 1e-12;
+options.MaxIterations = 2000;
 options.Algorithm = "trust-region";
 options.SpecifyObjectiveGradient = true;
 
@@ -54,7 +63,7 @@ W = inv(chol(cov(Y)) + randn(N, N));
 par0 = [W(:); repmat(log(3), N, 1)];
 
 fun = @(par) nlogl_iidstudent_Wzn(Y, reshape(par(1:N^2), N, N), par(N^2+1:end));
-[parmaxlik, fval, ~, ~, ~, hessian] = fminunc(fun, par0, options);
+[parmaxlik, fval, firstExitflag, firstOutput, ~, hessian] = fminunc(fun, par0, options);
 W = reshape(parmaxlik(1:N^2), N, N);
 C = inv(W);
 v = exp(parmaxlik(N^2+1:end));
@@ -69,12 +78,18 @@ vnormalized = abs(P) * v;
 
 % Minimize again to get the reordered hessian
 par0 = [Wnormalized(:); log(vnormalized)];
-[parmaxlik, fval, ~, ~, ~, hessian] = fminunc(fun, par0, options);
+[parmaxlik, fval, exitflag, optimizerOutput, gradient, hessian] = fminunc(fun, par0, options);
+hessian = full(hessian);
 
 maxl.Y = Y;
 maxl.ll = -fval;
 maxl.parmaxlik = parmaxlik;
 maxl.hessian = hessian;
+maxl.first_exitflag = firstExitflag;
+maxl.first_optimizer_output = firstOutput;
+maxl.exitflag = exitflag;
+maxl.optimizer_output = optimizerOutput;
+maxl.gradient_inf_norm = norm(gradient, Inf);
 maxl.v = exp(parmaxlik(N^2+1:end));
 maxl.W = reshape(parmaxlik(1:N^2), N, N);
 maxl.C = inv(maxl.W);
@@ -93,7 +108,6 @@ disp("C1bp"), disp(maxl.C1bp)
 disp("vdec"), disp(maxl.vdec)
 disp("v"), disp(maxl.v)
 
-save(fullfile(outDir, "figure3_maxl.mat"), "maxl");
 writetable([tab(:, "date"), array2table(round(maxl.U, 5))], ...
     fullfile(outDir, "figure3_U.csv"));
 writetable([tab(:, "date"), array2table(round(maxl.U1s, 5))], ...
@@ -109,6 +123,13 @@ asyvarCv = inv(JacobianWzCv' * hessian * JacobianWzCv);
 asystdCv = sqrt(diag(asyvarCv));
 Cstd = reshape(asystdCv(1:N^2), N, N);
 vstd = asystdCv(N^2+1:end);
+maxl.asyvarCv = asyvarCv;
+maxl.Cstd = Cstd;
+maxl.hessian_rcond = rcond(hessian);
+maxl.hessian_min_eigenvalue = min(eig((hessian + hessian') / 2));
+maxl.ci_valid = isreal(asyvarCv) && all(isfinite(asyvarCv), "all") ...
+    && all(diag(asyvarCv) >= 0) && maxl.hessian_min_eigenvalue > 0;
+save(fullfile(outDir, "figure3_maxl.mat"), "maxl");
 disp(array2table([maxl.v vstd], ...
     "VariableNames", ["MLE", "asy-std"], "RowNames", "v" + (1:N)))
 
@@ -117,10 +138,12 @@ Cl = Cm - 2 * Cstd;
 Cu = Cm + 2 * Cstd;
 fh = plot_resp(diag(std(maxl.U)) * Cm, diag(std(maxl.U)) * Cl, ...
     diag(std(maxl.U)) * Cu, ymaturities, ynames);
+sgtitle(sprintf("FOMC announcements (N = %d)", T));
 
 pngPath = fullfile(figDir, "figure3_full.png");
 print(fh, pngPath, "-dpng", "-r300");
 exportgraphics(fh, fullfile(figDir, "figure3_full.pdf"));
 fprintf("wrote %s\n", pngPath);
+close(fh);
 
 end
