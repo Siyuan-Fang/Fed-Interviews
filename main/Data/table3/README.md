@@ -6,7 +6,7 @@
 | `factor_<event>.csv` | Standardized forward-guidance factor for each event | `Code/table3/02_build_forward_guidance.py` |
 
 `<event>` is one of `fomc_announcement` (61 events), `chair_speeches` (52),
-`interviews` (225), and `minutes` (61). The sample is
+`interviews` (224), and `minutes` (61). The sample is
 defined in `Code/common/analysis_sample.py`.
 
 Both file types contain `date` (UTC calendar date), `event_time_utc`, and

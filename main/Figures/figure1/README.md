@@ -2,7 +2,7 @@
 
 Histograms of high-frequency price changes in ED2, ED4, and SP500 around FOMC
 announcements (61 events), Fed Chair speeches (52), and interviews with
-Federal Reserve officials (225).
+Federal Reserve officials (224).
 
 ## File
 

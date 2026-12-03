@@ -12,4 +12,4 @@ construction.
 
 All tables use the common sample defined in `Code/common/analysis_sample.py`:
 1 January 2019 through 18 November 2026 (UTC), with 61 FOMC announcements,
-52 Chair speeches, 225 interviews, and 61 FOMC Minutes releases.
+52 Chair speeches, 224 interviews, and 61 FOMC Minutes releases.

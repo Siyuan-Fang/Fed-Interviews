@@ -1,7 +1,7 @@
 # Figure 5
 
 Responses of TFUT02 and SP500 to the two shocks identified from interviews
-with Federal Reserve officials (224 events), with bands of ±2 asymptotic
+with Federal Reserve officials (223 events), with bands of ±2 asymptotic
 standard errors. The two shocks are interpreted as pure forward guidance and
 information forward guidance.
 
@@ -39,7 +39,7 @@ deterministic.
 
 ## Sample
 
-The common sample contains 225 interviews, broadcast by Bloomberg, CNBC, Fox
+The common sample contains 224 interviews, broadcast by Bloomberg, CNBC, Fox
 Business, Yahoo Finance, and CNN. The interview of 29 May 2026 is excluded
 because its TFUT02 starting quote is 16 minutes from the window start. See
 `Data/figure3_6/input_readiness.csv`.

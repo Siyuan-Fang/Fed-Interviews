@@ -30,6 +30,9 @@ the [top-level README](../README.md#instructions-to-replicators).
 - a finite log price change for each of ED2, ED3, ED4, and SP500;
 - both matched quotes within 5 minutes (inclusive) of the intended window
   endpoints, for every asset;
+- an event window that does not span the CME daily trading halt
+  (17:00–18:00 ET), so that both endpoints fall in the same trading session
+  and on the same futures contract;
 - the intersection of eligible events across the four assets.
 
 Events are identified by their full UTC timestamp and title. The `date`

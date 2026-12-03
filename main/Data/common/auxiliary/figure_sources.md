@@ -84,12 +84,13 @@ All variables are computed at full precision.
 ## Quote-gap restrictions
 
 The common sample requires both endpoint quotes of ED2, ED3, ED4, and SP500
-to lie within 5 minutes of the window endpoints. Figures 3–6 additionally
+to lie within 5 minutes of the window endpoints, and excludes event windows
+that span the CME daily trading halt. Figures 3–6 additionally
 require:
 
 - **TFUT02 and TFUT10**: both endpoint quotes within 5 minutes. This
   excludes one interview (29 May 2026; starting-quote gap of 16 minutes),
-  so Figure 5 uses 224 of the 225 interviews.
+  so Figure 5 uses 223 of the 224 interviews.
 - **MP1** (Figure 3 only): the nearest available quote is used without a
   gap restriction. Of the 61 FOMC announcements, 25 have an MP1 endpoint gap
   larger than 5 minutes, with a maximum of 56 minutes.

@@ -62,8 +62,9 @@ and
 
 The sample runs from 1 January 2019 through 18 November 2026 (UTC). An event
 is retained only if ED2, ED3, ED4, and SP500 all have a finite price change
-and both matched quotes are within 5 minutes of the window endpoints. The
-resulting sample contains 61 FOMC announcements, 52 Chair speeches, 225
+both matched quotes are within 5 minutes of the window endpoints, and the
+event window does not span the CME daily trading halt (17:00–18:00 ET). The
+resulting sample contains 61 FOMC announcements, 52 Chair speeches, 224
 interviews, and 61 Minutes releases. The same sample is used in every table
 and figure; [Notes on the sample](#notes-on-the-sample) lists the
 model-specific restrictions applied in Figures 3–6.
@@ -173,7 +174,7 @@ All tables and figures use the common sample selected by
   to the nearest available quote without the 5-minute restriction, which
   affects 25 of the 61 FOMC announcements (maximum endpoint gap: 56 minutes).
   This choice does not affect any other table or figure.
-- **Figure 5** uses 224 of the 225 interviews. One interview (29 May 2026)
+- **Figure 5** uses 223 of the 224 interviews. One interview (29 May 2026)
   is excluded because its TFUT02 starting quote is 16 minutes from the
   window endpoint.
 - The actual quote times, endpoint gaps, and model eligibility of every event

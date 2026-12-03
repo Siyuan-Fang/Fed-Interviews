@@ -7,7 +7,7 @@ sample runs from January 2019 through 18 November 2026 (UTC).
 |---|---|---:|---|---:|---:|
 | 3 | FOMC announcements | 61 | 1.023, 1.076, 2.365, 3.053 | 3 | 6.59e-04 |
 | 4 | Chair speeches | 52 | 1.057, 2.747 | 3 | 5.68e-05 |
-| 5 | Interviews | 224 | 2.432, 4.436 | 3 | 8.42e-04 |
+| 5 | Interviews | 223 | 2.447, 4.496 | 3 | 7.06e-04 |
 | 6 | FOMC Minutes | 61 | 3.946, 1.662 | 3 | 2.17e-04 |
 
 Full diagnostics, including the gradient norm, Hessian condition number and
@@ -33,7 +33,7 @@ minimum eigenvalue, and log-likelihood, are in
 - Figure 3 retains the nearest MP1 quote for 25 of the 61 FOMC
   announcements whose MP1 endpoint gap exceeds 5 minutes (maximum: 56
   minutes).
-- Figure 5 excludes one of the 225 interviews (29 May 2026) because its
+- Figure 5 excludes one of the 224 interviews (29 May 2026) because its
   TFUT02 starting quote is 16 minutes from the window start.
 
 Event-level quote gaps are reported in

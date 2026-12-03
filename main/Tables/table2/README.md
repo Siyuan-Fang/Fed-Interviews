@@ -23,6 +23,6 @@ python3 Code/table2/run_table2.py
 ```
 
 The number of events used in Panel B (61 FOMC announcements, 52 Chair
-speeches, 225 interviews, and 61 Minutes releases) is the same as in
+speeches, 224 interviews, and 61 Minutes releases) is the same as in
 Table 1. The program also writes the monthly totals used in Figure 2 from
 the same events.

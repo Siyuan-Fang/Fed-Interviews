@@ -21,8 +21,14 @@ LAST_SAMPLE_DATE = END_DATE_EXCLUSIVE - pd.Timedelta(days=1)
 SAMPLE_PERIOD = f"{START_DATE:%B %Y}–{LAST_SAMPLE_DATE:%d %B %Y}"
 SAMPLE_NOTE = (
     f"{SAMPLE_PERIOD} (UTC). Only common events across ED2, ED3, ED4, and "
-    "SP500 are retained; both endpoint quote gaps must be at most 5 minutes."
+    "SP500 are retained; both endpoint quote gaps must be at most 5 minutes, "
+    "and event windows may not span the CME daily trading halt."
 )
+
+
+def cme_session(times: pd.Series) -> pd.Series:
+    """CME Globex trading day: the session that opens at 18:00 ET belongs to the next date."""
+    return (times.dt.tz_convert("America/New_York") + pd.Timedelta(hours=7)).dt.date
 
 
 def load_event_samples(event: str) -> dict[str, pd.DataFrame]:
@@ -49,6 +55,7 @@ def load_event_samples(event: str) -> dict[str, pd.DataFrame]:
             & frame["change"].abs().lt(float("inf"))
             & (frame["Datetime"] - frame["15bf"]).abs().le(MAX_ENDPOINT_GAP)
             & (frame["Datetime2"] - frame["75aft"]).abs().le(MAX_ENDPOINT_GAP)
+            & cme_session(frame["15bf"]).eq(cme_session(frame["75aft"]))
         )
         accepted = set(keys[eligible])
         common_keys = accepted if common_keys is None else common_keys & accepted

@@ -22,7 +22,7 @@ python3 Code/table3/03_estimate_table3_panel_a.py
 ## Method
 
 - The sample is the common sample defined in `Code/common/analysis_sample.py`:
-  61 FOMC announcements, 52 Chair speeches, 225 interviews, and 61 Minutes
+  61 FOMC announcements, 52 Chair speeches, 224 interviews, and 61 Minutes
   releases.
 - The forward-guidance factor is the first principal component of ED2, ED3,
   and ED4. Each series is centered and divided by its sample standard

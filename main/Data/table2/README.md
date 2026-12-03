@@ -17,5 +17,5 @@ changes by event type and asset. It is written by
   the UTC calendar month in `YYYY-MM` format.
 
 The events are the common sample defined in `Code/common/analysis_sample.py`
-(61 FOMC announcements, 52 Chair speeches, 225 interviews, and 61 Minutes
+(61 FOMC announcements, 52 Chair speeches, 224 interviews, and 61 Minutes
 releases).
